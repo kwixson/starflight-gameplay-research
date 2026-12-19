@@ -1,5 +1,13 @@
 # Changelog
 
+## Journal 101 — 2026-12-19
+
+- Added one validated archive, six runs, 891 matching timestamped capture digests, 771 attempted inputs and 82 curated measurements; no new exceptions.
+- Confirmed orbit and fresh sensor/analysis readings in a distinct system; independently reloaded orbital checkpoint.
+- Compared another site on previously observed frozen planet, measured short out-and-back vehicle energy and reboarding; independently reloaded landed checkpoint.
+- Observed active hull job replaced by engine job, which ceased when aluminum was insufficient; recorded historic station notices as broad context only.
+- Reconciled public counts; retained earlier records, corrections and dynamic AI documentation. No private evidence distributed.
+
 ## Journal 100 — 2026-12-19
 
 - Added one validated archive, nine runs, 709 matching timestamped capture digests, 1,162 attempted inputs and 102 curated measurements; no new exceptions.

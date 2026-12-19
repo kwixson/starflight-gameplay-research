@@ -1,0 +1,83 @@
+journal,category,metric,value,unit,context,source_reference,qualification
+101,exploration,position_x,143,displayed_coordinate,New system local survey status,J101-R001 frame 6,Direct display; single branch observation
+101,exploration,position_y,82,displayed_coordinate,New system local survey status,J101-R001 frame 6,Direct display; single branch observation
+101,exploration,ship_energy,13.8,displayed_units,New system local survey status,J101-R001 frame 6,Direct display; single branch observation
+101,exploration,cargo_fullness,13,percent,New system local survey status,J101-R001 frame 6,Direct display; single branch observation
+101,exploration,position_x,143,displayed_coordinate,New system local survey status,J101-R001 frame 339,Direct display; single branch observation
+101,exploration,position_y,82,displayed_coordinate,New system local survey status,J101-R001 frame 339,Direct display; single branch observation
+101,exploration,ship_energy,13.8,displayed_units,New system local survey status,J101-R001 frame 339,Direct display; single branch observation
+101,exploration,cargo_fullness,13,percent,New system local survey status,J101-R001 frame 339,Direct display; single branch observation
+101,exploration,orbit_range_failure,1,boolean,Approach overshot orbital invitation,J101-R001 frame 286,"Failed approach, not permanent restriction"
+101,exploration,orbit_confirmed,1,boolean,Fresh invitation accepted after course adjustment,J101-R001 frame 296,Direct display; single branch observation
+101,exploration,planet_mass,5e+21,displayed_tons,New orbital sensor scan,J101-R001 frame 326,Names of lithospheric elements do not prove accessible deposits
+101,exploration,bio_reading,0,displayed_units,New orbital sensor scan,J101-R001 frame 326,Names of lithospheric elements do not prove accessible deposits
+101,exploration,min_reading,0,displayed_units,New orbital sensor scan,J101-R001 frame 326,Names of lithospheric elements do not prove accessible deposits
+101,exploration,hydrosphere,none,category,New orbital sensor scan,J101-R001 frame 326,Names of lithospheric elements do not prove accessible deposits
+101,exploration,orbit_number,3,orbit_index,New orbital analysis at 143 × 82,J101-R001 frame 333,Direct display; single branch observation
+101,exploration,gravity,0.97,G,New orbital analysis at 143 × 82,J101-R001 frame 333,Direct display; single branch observation
+101,exploration,predominant_surface,rock,category,New orbital analysis at 143 × 82,J101-R001 frame 333,Direct display; single branch observation
+101,exploration,atmosphere_density,very_thin,category,New orbital analysis at 143 × 82,J101-R001 frame 333,Direct display; single branch observation
+101,exploration,global_temperature,tropical_to_inferno,category,New orbital analysis at 143 × 82,J101-R001 frame 333,Direct display; single branch observation
+101,exploration,global_weather,none,category,New orbital analysis at 143 × 82,J101-R001 frame 333,Direct display; single branch observation
+101,exploration,displayed_energy_delta,0,displayed_units,Local travel and orbit,J101-R001 frame 339,Calculated difference between frames6 and339; display precision only
+101,surface,latitude,16,degrees_signed,Previous site then selected alternative landing; N/E positive,J101-R002 frame 6,Source landed display
+101,surface,longitude,143,degrees_signed,Previous site then selected alternative landing; N/E positive,J101-R002 frame 6,Source landed display
+101,surface,latitude,-14,degrees_signed,Previous site then selected alternative landing; N/E positive,J101-R002 frame 104,Selected site at frame104; confirmed landed at117 and177
+101,surface,longitude,66,degrees_signed,Previous site then selected alternative landing; N/E positive,J101-R002 frame 104,Selected site at frame104; confirmed landed at117 and177
+101,surface,latitude,-14,degrees_signed,Previous site then selected alternative landing; N/E positive,J101-R002 frame 117,Selected site at frame104; confirmed landed at117 and177
+101,surface,longitude,66,degrees_signed,Previous site then selected alternative landing; N/E positive,J101-R002 frame 117,Selected site at frame104; confirmed landed at117 and177
+101,surface,latitude,-14,degrees_signed,Previous site then selected alternative landing; N/E positive,J101-R002 frame 177,Selected site at frame104; confirmed landed at117 and177
+101,surface,longitude,66,degrees_signed,Previous site then selected alternative landing; N/E positive,J101-R002 frame 177,Selected site at frame104; confirmed landed at117 and177
+101,exploration,surface_launch_to_orbit,1,boolean,Surface launch returned directly to orbit interface,J101-R002 frame 36,Direct display; single branch observation
+101,exploration,safe_landing_confirmed,1,boolean,Alternative frozen-world landing,J101-R002 frame 117,Direct display; single branch observation
+101,surface,vehicle_energy,100,percent,Alternative frozen-world surface route,J101-R002 frame 128,Direct display; single branch observation
+101,surface,vehicle_efficiency,18,percent,Alternative frozen-world surface route,J101-R002 frame 128,Direct display; single branch observation
+101,surface,ship_distance,1,km,Alternative frozen-world surface route,J101-R002 frame 128,Direct display; single branch observation
+101,surface,vehicle_cargo_fullness,0,percent,Alternative frozen-world surface route,J101-R002 frame 128,Direct display; single branch observation
+101,surface,crew_vitality,100,percent,Alternative frozen-world surface route,J101-R002 frame 128,Direct display; single branch observation
+101,surface,vehicle_energy,97,percent,Alternative frozen-world surface route,J101-R002 frame 143,Direct display; single branch observation
+101,surface,vehicle_efficiency,18,percent,Alternative frozen-world surface route,J101-R002 frame 143,Direct display; single branch observation
+101,surface,ship_distance,6,km,Alternative frozen-world surface route,J101-R002 frame 143,Direct display; single branch observation
+101,surface,vehicle_cargo_fullness,0,percent,Alternative frozen-world surface route,J101-R002 frame 143,Direct display; single branch observation
+101,surface,crew_vitality,100,percent,Alternative frozen-world surface route,J101-R002 frame 143,Direct display; single branch observation
+101,surface,vehicle_energy,94,percent,Alternative frozen-world surface route,J101-R002 frame 153,Direct display; single branch observation
+101,surface,vehicle_efficiency,22,percent,Alternative frozen-world surface route,J101-R002 frame 153,Direct display; single branch observation
+101,surface,ship_distance,12,km,Alternative frozen-world surface route,J101-R002 frame 153,Direct display; single branch observation
+101,surface,vehicle_cargo_fullness,0,percent,Alternative frozen-world surface route,J101-R002 frame 153,Direct display; single branch observation
+101,surface,crew_vitality,100,percent,Alternative frozen-world surface route,J101-R002 frame 153,Direct display; single branch observation
+101,surface,vehicle_energy,89,percent,Alternative frozen-world surface route,J101-R002 frame 168,Direct display; single branch observation
+101,surface,vehicle_efficiency,18,percent,Alternative frozen-world surface route,J101-R002 frame 168,Direct display; single branch observation
+101,surface,ship_distance,1,km,Alternative frozen-world surface route,J101-R002 frame 168,Direct display; single branch observation
+101,surface,vehicle_cargo_fullness,0,percent,Alternative frozen-world surface route,J101-R002 frame 168,Direct display; single branch observation
+101,surface,crew_vitality,100,percent,Alternative frozen-world surface route,J101-R002 frame 168,Direct display; single branch observation
+101,surface,local_weather,haze,category,Local map report at alternative site,J101-R002 frame 132,Direct display; single branch observation
+101,surface,local_temperature,subfreezing,category,Local map report at alternative site,J101-R002 frame 132,Direct display; single branch observation
+101,surface,gravity,0.7,G,Local map report at alternative site,J101-R002 frame 132,Direct display; single branch observation
+101,surface,reboard_confirmed,1,boolean,Returned to landed ship after reversed course,J101-R002 frame 177,Direct display; single branch observation
+101,surface,vehicle_energy_difference,11,percentage_points,Short out/back route,J101-R002 frame 168,Calculated starting minus final energy; not per-distance law
+101,cargo,fuel_volume,11.9,cubic_meters,Before and after alternate landing,J101-R002 frame 6,Direct display; single branch observation
+101,cargo,fuel_volume,11.7,cubic_meters,Before and after alternate landing,J101-R002 frame 183,Direct display; single branch observation
+101,cargo,fuel_difference,0.2,cubic_meters,"Across launch, relocation, landing and surface interval",J101-R002 frame 183,Calculated from frames6 and183; attribution uncertain
+101,station,stated_onboarding_funding,12000,MU,Historical station notice,J101-R003 frame 161,"In-world guidance, not newly observed transaction or current balance"
+101,station,dated_notices_seen,4,count,Notice browse to end,J101-R003 frame 275,"Count of distinct dated headers in frames161,216,261,265"
+101,station,end_of_notices_reached,1,boolean,Terminal notice listing,J101-R003 frame 275,Direct display; single branch observation
+101,repair,hull_job_active,1,boolean,Verified source active repair,J101-R004 frame 6,Direct display; single branch observation
+101,repair,engine_efficiency,82,percent,Before and after insufficient-material attempts,J101-R004 frame 11,Direct display; single branch observation
+101,repair,engine_repair_estimate,22,hours,"Displayed estimate, not observed completion time",J101-R004 frame 11,Direct display; single branch observation
+101,repair,engine_efficiency,82,percent,Before and after insufficient-material attempts,J101-R004 frame 35,Direct display; single branch observation
+101,repair,engine_repair_estimate,22,hours,"Displayed estimate, not observed completion time",J101-R004 frame 35,Direct display; single branch observation
+101,repair,repair_switch_accepted,1,boolean,Hull job stopped and engine job began after confirmation,J101-R004 frame 17,Direct display; single branch observation
+101,repair,aluminum_requested,6,cubic_meters,Engine repair ended after resource warning,J101-R004 frame 20,Resource request for this state only; no universal formula
+101,repair,engine_repair_ceased,1,boolean,Insufficient material warning,J101-R004 frame 20,Direct display; single branch observation
+101,repair,aluminum_requested,6,cubic_meters,Engine repair ended after resource warning,J101-R004 frame 39,Resource request for this state only; no universal formula
+101,repair,engine_repair_ceased,1,boolean,Insufficient material warning,J101-R004 frame 39,Direct display; single branch observation
+101,repair,hull_efficiency,53,percent,After failed switch,J101-R004 frame 25,Direct display; single branch observation
+101,repair,hull_repair_estimate,2,days,Displayed estimate,J101-R004 frame 25,Direct display; single branch observation
+101,repair,hull_efficiency,53,percent,After failed switch,J101-R004 frame 43,Direct display; single branch observation
+101,repair,hull_repair_estimate,2,days,Displayed estimate,J101-R004 frame 43,Direct display; single branch observation
+101,repair,hull_repair_restart,1,boolean,Explicit restart observed; no completion,J101-R004 frame 44,Direct display; single branch observation
+101,communications,hostile_contact_interrupt,1,boolean,Incoming contact and warning of armed weapons; branch stopped,J101-R004 frame 49,Direct display; single branch observation
+101,cargo,fuel_volume,11.7,cubic_meters,Independent reload at alternative landing,J101-R005 frame 6,Direct display; single branch observation
+101,surface,latitude,-14,degrees_signed,Independent reload at alternative landing,J101-R005 frame 6,Direct display; single branch observation
+101,surface,longitude,66,degrees_signed,Independent reload at alternative landing,J101-R005 frame 6,Direct display; single branch observation
+101,exploration,ship_energy,13.8,displayed_units,Independent orbital reload,J101-R006 frame 6,Direct display; single branch observation
