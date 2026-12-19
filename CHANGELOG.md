@@ -1,5 +1,13 @@
 # Changelog
 
+## Journal 100 — 2026-12-19
+
+- Added one validated archive, nine runs, 709 matching timestamped capture digests, 1,162 attempted inputs and 102 curated measurements; no new exceptions.
+- Measured fractional commodity transactions, zero and excessive-quantity sale tests, and engineering training on a previously multi-role character.
+- Established frozen-planet orbit and descent; observed heavy local snow despite calm global analysis, and near-start reboarding despite unavailable tracking.
+- Reached a distinct southern system; sampled hail negative. Four normal save/reload endpoints verified.
+- Reconciled public counts; retained prior records, corrections and dynamic AI documentation. No raw game evidence distributed.
+
 ## Journal 99 — 2026-12-19
 
 - Added one validated archive, six runs, 674 matching timestamped capture digests, 1,159 attempted inputs, and 78 curated observations; no new exceptions.

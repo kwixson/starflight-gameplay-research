@@ -1,0 +1,2 @@
+journal,archive_filename,research_title,archive_bytes,archive_sha256,zip_crc,run_logs,capture_records,hash_match,hash_mismatch,file_missing,key_attempts,first_utc,last_utc,archive_crc32
+100,Starflight_Journal_100.zip,"Fractional commodity trade, engineering training, snow recovery and new system arrival",4021487,7e4259b7ecf5efdfacd263866e03d254e5ada3196b3e89655f3291c81a4d4a6a,pass,9,709,709,0,0,1162,2026-12-19T19:25:06.627754+00:00,2026-12-19T19:39:09.264614+00:00,eb380762

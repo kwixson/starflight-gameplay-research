@@ -1,6 +1,6 @@
 # Incremental data partitions
 
-Journals 86–99 are published as append-only CSV partitions rather than rewriting the larger historical tables. This makes the updates independently reviewable while preserving the earlier data tables byte-for-byte.
+Journals 86–100 are published as append-only CSV partitions rather than rewriting the larger historical tables. This makes the updates independently reviewable while preserving the earlier data tables byte-for-byte.
 
 - `data/archives_86.csv` is compatible with `data/archives.csv` and adds one documented trailing field, `archive_crc32`, for the CRC-32 of the private archive file itself. `zip_crc` remains the ZIP member-integrity test result.
 - `data/runs_86.csv` uses the same schema as `data/runs.csv`.
@@ -34,5 +34,7 @@ Journals 86–99 are published as append-only CSV partitions rather than rewriti
 
 - Journal 99 adds equivalent `*_99.csv` partitions: one archive, six runs, 674 matching captures, 78 curated measurements and no new exceptions (header-only table). Two independently verified normal saves. Existing schemas and dynamic discovery rules unchanged.
 
-Consumers should concatenate each base table with its numbered incremental partitions, matching columns by name. Deduplicate captures on `(journal, run_id, frame_name, recorded_png_sha256)` (retain line for provenance, especially filename reuse), runs on `(journal, run_id)`, archives on `journal`, and corrections on `(correction_journal, target_journal, target_run_id, target_frame, metric, source_png_sha256)`. The combined snapshot through Journal 99 contains 98 archives, 598 runs, 57,341 capture rows, 57,325 digest matches, 16 retained mismatches, no missing referenced captures, 88,557 attempted inputs, 874 curated measurement rows, and 13 correction records. Historical row counts intentionally include superseded records. Full-size visual rereads and cross-check arithmetic should supplement checksum audits: intact evidence can still be misinterpreted.
+- Journal 100 adds equivalent `*_100.csv` partitions: one archive, nine runs, 709 matching captures, 102 curated measurements and no new exceptions (header-only table). Four independently verified normal saves. The existing numeric partition discovery supports three-digit journal numbers; no schema change.
+
+Consumers should concatenate each base table with its numbered incremental partitions, matching columns by name. Deduplicate captures on `(journal, run_id, frame_name, recorded_png_sha256)` (retain line for provenance, especially filename reuse), runs on `(journal, run_id)`, archives on `journal`, and corrections on `(correction_journal, target_journal, target_run_id, target_frame, metric, source_png_sha256)`. The combined snapshot through Journal 100 contains 99 archives, 607 runs, 58,050 capture rows, 58,034 digest matches, 16 retained mismatches, no missing referenced captures, 89,719 attempted inputs, 976 curated measurement rows, and 13 correction records. Historical row counts intentionally include superseded records. Full-size visual rereads and cross-check arithmetic should supplement checksum audits: intact evidence can still be misinterpreted.
 

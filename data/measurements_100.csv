@@ -1,0 +1,103 @@
+journal,category,metric,value,unit,context,source_reference,qualification
+100,trade,balance,9728,MU,Actual station commodity transactions,J100-R001 frame 9,Direct display
+100,trade,cobalt_buy_quote,160,MU_per_cubic_meter,Actual station commodity transactions,J100-R001 frame 26,Direct display
+100,trade,cobalt_purchase_maximum,60.8,cubic_meters,Actual station commodity transactions,J100-R001 frame 26,Direct display
+100,trade,cobalt_volume,2.5,cubic_meters,Actual station commodity transactions,J100-R001 frame 30,Direct display
+100,trade,balance,9328,MU,Actual station commodity transactions,J100-R001 frame 30,Direct display
+100,trade,aluminum_buy_quote,440,MU_per_cubic_meter,Actual station commodity transactions,J100-R001 frame 37,Direct display
+100,trade,aluminum_volume,1.3,cubic_meters,Actual station commodity transactions,J100-R001 frame 37,Direct display
+100,trade,balance,8756,MU,Actual station commodity transactions,J100-R001 frame 37,Direct display
+100,trade,aluminum_sell_quote,220,MU_per_cubic_meter,Actual station commodity transactions,J100-R001 frame 42,Direct display
+100,trade,cobalt_sell_quote,80,MU_per_cubic_meter,Actual station commodity transactions,J100-R001 frame 42,Direct display
+100,trade,aluminum_volume,1.0,cubic_meters,Actual station commodity transactions,J100-R001 frame 49,Direct display
+100,trade,balance,8822,MU,Actual station commodity transactions,J100-R001 frame 49,Direct display
+100,trade,cobalt_volume,1.8,cubic_meters,Actual station commodity transactions,J100-R001 frame 56,Direct display
+100,trade,balance,8878,MU,Actual station commodity transactions,J100-R001 frame 56,Direct display
+100,trade,cobalt_volume,1.8,cubic_meters,Actual station commodity transactions,J100-R001 frame 60,Direct display
+100,trade,balance,8878,MU,Actual station commodity transactions,J100-R001 frame 60,Direct display
+100,trade,cobalt_sale_maximum,1.8,cubic_meters,Actual station commodity transactions,J100-R001 frame 64,Direct display
+100,trade,cobalt_volume,0,cubic_meters,Actual station commodity transactions,J100-R001 frame 68,Zero cobalt means no cobalt line shown after sale
+100,trade,balance,9022,MU,Actual station commodity transactions,J100-R001 frame 68,Direct display
+100,trade,cobalt_purchase_debit,400,MU,Balance differences and purchase basis,J100-R001 frame 30,Calculated from preceding and current endpoints; realized loss only for sold volume
+100,trade,aluminum_purchase_debit,572,MU,Balance differences and purchase basis,J100-R001 frame 37,Calculated from preceding and current endpoints; realized loss only for sold volume
+100,trade,aluminum_partial_sale_credit,66,MU,Balance differences and purchase basis,J100-R001 frame 49,Calculated from preceding and current endpoints; realized loss only for sold volume
+100,trade,cobalt_partial_sale_credit,56,MU,Balance differences and purchase basis,J100-R001 frame 56,Calculated from preceding and current endpoints; realized loss only for sold volume
+100,trade,cobalt_final_sale_credit,144,MU,Balance differences and purchase basis,J100-R001 frame 68,Calculated from preceding and current endpoints; realized loss only for sold volume
+100,trade,cobalt_roundtrip_loss,200,MU,Balance differences and purchase basis,J100-R001 frame 68,Calculated from preceding and current endpoints; realized loss only for sold volume
+100,trade,aluminum_partial_sale_loss,66,MU,Balance differences and purchase basis,J100-R001 frame 68,Calculated from preceding and current endpoints; realized loss only for sold volume
+100,trade,zero_sale_balance_delta,0,MU,Submitted zero quantity,J100-R001 frame 60,Calculated from frames56 and60
+100,trade,excess_sale_requested,2.0,cubic_meters,Requested 2.0 against 1.8 shown available,J100-R001 frame 68,"Input amount, not fulfilled quantity"
+100,trade,excess_sale_actual,1.8,cubic_meters,Inventory reduction and credit consistent with available quantity,J100-R001 frame 68,Calculated from before and after list and quote
+100,trade,aluminum_volume,1.0,cubic_meters,Independent reload of sell list,J100-R006 frame 10,Cobalt zero means absent line; other values direct display
+100,trade,fuel_volume,13.4,cubic_meters,Independent reload of sell list,J100-R006 frame 10,Cobalt zero means absent line; other values direct display
+100,trade,artifact_volume,0.2,cubic_meters,Independent reload of sell list,J100-R006 frame 10,Cobalt zero means absent line; other values direct display
+100,trade,balance,9022,MU,Independent reload of sell list,J100-R006 frame 10,Cobalt zero means absent line; other values direct display
+100,trade,cobalt_volume,0,cubic_meters,Independent reload of sell list,J100-R006 frame 10,Cobalt zero means absent line; other values direct display
+100,crew,science_skill,59,displayed_units,Training one skill of previously multi-role officer,J100-R002 frame 52,Direct display; single branch observation
+100,crew,navigation_skill,30,displayed_units,Training one skill of previously multi-role officer,J100-R002 frame 52,Direct display; single branch observation
+100,crew,engineering_skill,30,displayed_units,Training one skill of previously multi-role officer,J100-R002 frame 52,Direct display; single branch observation
+100,crew,communications_skill,30,displayed_units,Training one skill of previously multi-role officer,J100-R002 frame 52,Direct display; single branch observation
+100,crew,medicine_skill,30,displayed_units,Training one skill of previously multi-role officer,J100-R002 frame 52,Direct display; single branch observation
+100,crew,science_skill,59,displayed_units,Training one skill of previously multi-role officer,J100-R002 frame 65,Direct display; single branch observation
+100,crew,navigation_skill,30,displayed_units,Training one skill of previously multi-role officer,J100-R002 frame 65,Direct display; single branch observation
+100,crew,engineering_skill,48,displayed_units,Training one skill of previously multi-role officer,J100-R002 frame 65,Direct display; single branch observation
+100,crew,communications_skill,30,displayed_units,Training one skill of previously multi-role officer,J100-R002 frame 65,Direct display; single branch observation
+100,crew,medicine_skill,30,displayed_units,Training one skill of previously multi-role officer,J100-R002 frame 65,Direct display; single branch observation
+100,crew,science_skill,59,displayed_units,Training one skill of previously multi-role officer,J100-R002 frame 71,Direct display; single branch observation
+100,crew,navigation_skill,30,displayed_units,Training one skill of previously multi-role officer,J100-R002 frame 71,Direct display; single branch observation
+100,crew,engineering_skill,48,displayed_units,Training one skill of previously multi-role officer,J100-R002 frame 71,Direct display; single branch observation
+100,crew,communications_skill,30,displayed_units,Training one skill of previously multi-role officer,J100-R002 frame 71,Direct display; single branch observation
+100,crew,medicine_skill,30,displayed_units,Training one skill of previously multi-role officer,J100-R002 frame 71,Direct display; single branch observation
+100,crew,balance,33445,MU,Engineering training prompt,J100-R002 frame 61,Direct display; single branch observation
+100,crew,balance,32845,MU,After two sessions,J100-R002 frame 71,Direct display; single branch observation
+100,crew,training_price,300,MU_per_session,Engineering training prompt,J100-R002 frame 61,Direct display; single branch observation
+100,crew,engineering_gain,18,displayed_units,Two paid training sessions,J100-R002 frame 65,Calculated from frames52 and65
+100,crew,training_debit,600,MU,Two paid training sessions,J100-R002 frame 71,Calculated from frames61 and71
+100,crew,engineering_skill,48,displayed_units,Independent reload,J100-R007 frame 6,Direct display; single branch observation
+100,crew,balance,32845,MU,Independent reload training prompt,J100-R007 frame 13,Direct display; single branch observation
+100,exploration,planet_mass,4e+21,displayed_tons,Orbital sensor scan,J100-R003 frame 146,Direct display; single branch observation
+100,exploration,bio_reading,0,displayed_units,Orbital sensor scan,J100-R003 frame 146,Direct display; single branch observation
+100,exploration,min_reading,7,displayed_units,Orbital sensor scan,J100-R003 frame 146,Direct display; single branch observation
+100,exploration,orbit_number,6,orbit_index,Orbital analysis,J100-R003 frame 152,Direct display; single branch observation
+100,exploration,gravity,0.7,G,Orbital analysis,J100-R003 frame 152,Direct display; single branch observation
+100,exploration,global_weather,calm,category,Orbital analysis,J100-R003 frame 152,Direct display; single branch observation
+100,exploration,global_temperature,sub_arctic,category,Orbital analysis,J100-R003 frame 152,Direct display; single branch observation
+100,exploration,predominant_surface,frozen,category,Orbital analysis,J100-R003 frame 152,Direct display; single branch observation
+100,exploration,orbit_confirmed,1,boolean,Successful orbit after fresh invitation,J100-R003 frame 118,Direct display; single branch observation
+100,exploration,safe_landing_confirmed,1,boolean,16N 143E,J100-R003 frame 207,Direct display; single branch observation
+100,surface,vehicle_energy,100,percent,Heavy snow near initial disembarkation point,J100-R003 frame 226,Direct display; single branch observation
+100,surface,vehicle_efficiency,11,percent,Heavy snow near initial disembarkation point,J100-R003 frame 226,Direct display; single branch observation
+100,surface,crew_vitality,100,percent,Heavy snow near initial disembarkation point,J100-R003 frame 226,Direct display; single branch observation
+100,surface,vehicle_cargo_fullness,0,percent,Heavy snow near initial disembarkation point,J100-R003 frame 226,Direct display; single branch observation
+100,surface,ship_tracking_lost,1,boolean,Heavy snow near initial disembarkation point,J100-R003 frame 226,Direct display; single branch observation
+100,surface,vehicle_energy,100,percent,Heavy snow near initial disembarkation point,J100-R003 frame 233,Direct display; single branch observation
+100,surface,vehicle_efficiency,11,percent,Heavy snow near initial disembarkation point,J100-R003 frame 233,Direct display; single branch observation
+100,surface,crew_vitality,100,percent,Heavy snow near initial disembarkation point,J100-R003 frame 233,Direct display; single branch observation
+100,surface,vehicle_cargo_fullness,0,percent,Heavy snow near initial disembarkation point,J100-R003 frame 233,Direct display; single branch observation
+100,surface,ship_tracking_lost,1,boolean,Heavy snow near initial disembarkation point,J100-R003 frame 233,Direct display; single branch observation
+100,surface,vehicle_energy,99,percent,Heavy snow near initial disembarkation point,J100-R003 frame 251,Direct display; single branch observation
+100,surface,vehicle_efficiency,11,percent,Heavy snow near initial disembarkation point,J100-R003 frame 251,Direct display; single branch observation
+100,surface,crew_vitality,100,percent,Heavy snow near initial disembarkation point,J100-R003 frame 251,Direct display; single branch observation
+100,surface,vehicle_cargo_fullness,0,percent,Heavy snow near initial disembarkation point,J100-R003 frame 251,Direct display; single branch observation
+100,surface,ship_tracking_lost,1,boolean,Heavy snow near initial disembarkation point,J100-R003 frame 251,Direct display; single branch observation
+100,surface,local_weather,heavy_snow,category,In contrast to orbital global calm; local map report,J100-R003 frame 229,Direct display; single branch observation
+100,surface,local_temperature,subfreezing,category,Local map report,J100-R003 frame 229,Direct display; single branch observation
+100,surface,gravity,0.7,G,Local map report,J100-R003 frame 229,Direct display; single branch observation
+100,surface,reboard_confirmed,1,boolean,After one northward attempt while tracking lost,J100-R003 frame 260,Landed ship interface at same selected location; no general lost-ship recovery rule
+100,cargo,fuel_volume,11.9,cubic_meters,Reboarded cargo,J100-R003 frame 266,Direct display; single branch observation
+100,cargo,fuel_volume,11.9,cubic_meters,Independent landed reload,J100-R009 frame 6,Direct display; single branch observation
+100,travel,position_x,145,displayed_coordinate,Distinct southern route; observed status endpoints,J100-R005 frame 6,Direct display; single branch observation
+100,travel,position_y,107,displayed_coordinate,Distinct southern route; observed status endpoints,J100-R005 frame 6,Direct display; single branch observation
+100,travel,ship_energy,26.14,displayed_units,Distinct southern route; observed status endpoints,J100-R005 frame 6,Direct display; single branch observation
+100,travel,position_x,144,displayed_coordinate,Distinct southern route; observed status endpoints,J100-R005 frame 73,Direct display; single branch observation
+100,travel,position_y,82,displayed_coordinate,Distinct southern route; observed status endpoints,J100-R005 frame 73,Direct display; single branch observation
+100,travel,ship_energy,14.0,displayed_units,Distinct southern route; observed status endpoints,J100-R005 frame 73,Direct display; single branch observation
+100,travel,position_x,143,displayed_coordinate,Distinct southern route; observed status endpoints,J100-R005 frame 150,Direct display; single branch observation
+100,travel,position_y,82,displayed_coordinate,Distinct southern route; observed status endpoints,J100-R005 frame 150,Direct display; single branch observation
+100,travel,ship_energy,13.8,displayed_units,Distinct southern route; observed status endpoints,J100-R005 frame 150,Direct display; single branch observation
+100,exploration,spectral_class,F,category,New system view at 143 × 82,J100-R005 frame 79,Direct display; single branch observation
+100,exploration,ecosphere_lower,4,orbit_index,New system view at 143 × 82,J100-R005 frame 79,Direct display; single branch observation
+100,exploration,ecosphere_upper,6,orbit_index,New system view at 143 × 82,J100-R005 frame 79,Direct display; single branch observation
+100,communications,hail_contact_confirmed,0,boolean,No contact on sampled hail,J100-R005 frame 121,Failed trial; not regional absence
+100,travel,aggregate_energy_difference,12.34,displayed_units,Startup minus final refreshed status,J100-R005 frame 150,Calculated across all travel and menu activity
+100,travel,ship_energy,13.8,displayed_units,Independent reload at 143 × 82,J100-R008 frame 6,Direct display; single branch observation
