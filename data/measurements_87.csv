@@ -1,0 +1,24 @@
+journal,category,metric,value,unit,context,source_reference,qualification
+87,engineering,undamaged_hull_efficiency,100,percent,Undamaged orbital branch,J87-R001 frame 18,Displayed reading; not an actual repair
+87,engineering,shield_equipment_present,0,boolean,Engineering shield selection,J87-R001 frame 23,Absent equipment; no repair outcome established
+87,navigation,departure_energy,18.0,displayed_energy,Orbit checkpoint 156 x 94,J87-R001 frame 6,Displayed reading
+87,navigation,travel_energy,12.75,displayed_energy,Travel to 174 x 94,J87-R001 frame 65,Displayed reading; not a cost law
+87,exploration,stellar_ecosphere_min_orbit,1,orbit_index,System at 175 x 94,J87-R001 frame 78,Visible lower bound
+87,exploration,stellar_ecosphere_max_orbit,3,orbit_index,System at 175 x 94,J87-R001 frame 78,Visible upper bound
+87,communication,visible_contact_on_first_hail,0,boolean,System 175 x 94,J87-R001 frame 95,Failed trial; no available contact displayed
+87,communication,visible_contact_after_local_maneuver,0,boolean,Second hail attempt after moving locally,J87-R001 frame 127,Failed trial; message may have persisted
+87,trade,initial_zinc_volume,9.0,volume,Sell screen aboard home station,J87-R003 frame 242,Direct observation
+87,trade,zinc_unit_value,140,MU_per_volume,Sell screen aboard home station,J87-R003 frame 242,Direct observation; prior value transcription corrected
+87,trade,initial_balance,32485,MU,Before zinc transactions,J87-R003 frame 234,Direct observation
+87,trade,first_sale_volume,0.1,volume,First partial zinc sale,J87-R003 frames 242 and 255,Difference of displayed quantities
+87,trade,first_sale_credit,14,MU,First partial zinc sale,J87-R003 frames 234 and 255,Difference of displayed balances
+87,trade,zinc_remaining_after_partial,8.9,volume,First partial zinc sale,J87-R003 frame 255,Direct observation
+87,trade,second_sale_volume,8.9,volume,Sale of all remaining zinc,J87-R003 frames 255 and 265,Difference from prior quantity; row gone
+87,trade,second_sale_credit,1246,MU,Sale of all remaining zinc,J87-R003 frames 255 and 265,Difference of displayed balances
+87,trade,total_credit,1260,MU,Both sales in same visit,J87-R003 frames 234 and 265,Difference equals volume times listed unit value
+87,trade,titanium_remaining,1.1,volume,After both zinc sales,J87-R003 frame 265,Unchanged from prior cargo screen
+87,trade,fuel_remaining,13.4,volume,After both zinc sales,J87-R003 frame 265,Unchanged from prior cargo screen
+87,bank,new_visible_trade_credit,1260,MU,Single new dated entry after both sales,J87-R003 frame 309,Observed aggregation only; not universal
+87,bank,ending_balance,33745,MU,After both sales,J87-R003 frame 309,Direct observation
+87,checkpoint,save_complete,1,boolean,Station save after sale,J87-R003 frame 337,Direct visible confirmation
+87,checkpoint,balance_after_reload,33745,MU,Independent fresh checkpoint boot,J87-R002 frame 6,Financial persistence verified; cargo not reinspected

@@ -1,0 +1,14 @@
+correction_journal,target_journal,target_run_id,target_frame,metric,prior_reading,corrected_reading,source_png_sha256,reason
+87,86,J86-R002,13,initial_efficiency,67%,17%,81504a31aa3b749d12edac4f1087a569ea59a46eac22b50b631ec42215710e99,Full-size numeral reread
+87,86,J86-R002,13,initial_ship_distance_direction,0 km north,1 km north,81504a31aa3b749d12edac4f1087a569ea59a46eac22b50b631ec42215710e99,Full-size numeral reread
+87,86,J86-R002,26,ship_direction_after_10_east,west,northwest,f9fd9a3fe6e0a259a0ed437e937f270de89347e02b86864d26855022383f02f8,Full-size compass reread; distance 10 km unchanged
+87,86,J86-R002,41,zinc_listed_value,40,140,957d93f25cc2441f0f20279517b02c8652ed3caf53a45fbdb775302f60812f59,Full-size numeral reread; separately corroborated by actual sale J87-R003 frame 242
+87,86,J86-R001,37,initial_efficiency,67%,17%,cf37731081781ec26a02d5f507e9286bd9a52fc9498db275ac320e72dd9d6900,Corroborates clean replay
+87,86,J86-R001,188,zinc_listed_value,40,140,2cfb57b62fb36206f4cf6481299b5a2643e666acbde0500c901e4522cc574153,Corroborates clean replay
+87,86,J86-R003,6,zinc_listed_value,40,140,2cfb57b62fb36206f4cf6481299b5a2643e666acbde0500c901e4522cc574153,Independent prior reload corroborates 140
+87,86,J86-R004,6,control_checkpoint_longitude,14 W,19 W,d3412084f10285d62d10dca0244c3d760e8a1d93bc775596ec470abb54a44ce6,Full-size coordinate reread; latitude 43 N unchanged
+87,86,J86-R004,14,control_initial_ship_distance_direction,0 km north,1 km north,12790407b7901e03a827ffa97104cecc37abc727745b35c76e7712edd211ae07,Full-size numeral reread
+87,86,J86-R004,27,control_ship_direction_after_10_east,west,northwest,4709eb7f02c8d3e2095c0f879fb2771b4dd4179e19d05838e5c17576c5180ec7,Full-size compass reread; distance 10 km unchanged
+87,86,J86-R004,27,control_energy_after_10_east,100%,95%,4709eb7f02c8d3e2095c0f879fb2771b4dd4179e19d05838e5c17576c5180ec7,Full-size numeral reread; earlier no-visible-loss claim withdrawn
+87,86,J86-R004,38,control_ship_distance_after_return,0 km,1 km north,fbadcb1feaae8e5b156ea7cf35241c8f2408de02cbad49cffe6b66800e7b4eee,Full-size numeral reread
+87,86,J86-R004,38,control_energy_after_20_moves,100%,90%,fbadcb1feaae8e5b156ea7cf35241c8f2408de02cbad49cffe6b66800e7b4eee,Full-size numeral reread; earlier route contrast withdrawn

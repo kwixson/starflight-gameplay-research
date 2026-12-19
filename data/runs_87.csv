@@ -1,0 +1,4 @@
+journal,run_id,source_folder,first_utc,last_utc,capture_records,passive_captures,key_attempts,hash_match,hash_mismatch,file_missing,utc_nondecreasing
+87,J87-R001,contact,2026-12-19T06:29:26.643373+00:00,2026-12-19T06:34:04.559358+00:00,127,34,676,127,0,0,true
+87,J87-R002,verify,2026-12-19T06:37:09.723407+00:00,2026-12-19T06:37:27.819572+00:00,6,2,8,6,0,0,true
+87,J87-R003,zinc,2026-12-19T06:29:26.561498+00:00,2026-12-19T06:36:56.725241+00:00,342,123,288,342,0,0,true

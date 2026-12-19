@@ -1,0 +1,2 @@
+journal,archive_filename,research_title,archive_bytes,archive_sha256,zip_crc,run_logs,capture_records,hash_match,hash_mismatch,file_missing,key_attempts,first_utc,last_utc,archive_crc32
+87,Starflight_Journal_87.zip,Zinc sale and ledger persistence; contact and engineering controls,2392449,6e7f18119cf714893b5023fab98ecc99e71a2d512a8be316bfb3bf0772ffdefa,pass,3,475,475,0,0,972,2026-12-19T06:29:26.561498+00:00,2026-12-19T06:37:27.819572+00:00,db35cca4

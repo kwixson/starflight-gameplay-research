@@ -1,5 +1,7 @@
 # Journal 86 findings
 
+**Correction notice (Journal 87):** The historical narrative below is retained for provenance, but several readings were mistranscribed. Zinc was listed at 140, not 40; starting efficiency was 17%, not 67%; the control's energy was 100% → 95% → 90%, not a constant 100%. Both sampled 10-input legs and 20-input totals thus show equal displayed declines, and the claimed contrasting energy behavior is withdrawn. Ship distances/directions and the control longitude were also corrected. See the [explicit corrections](../data/corrections_87.csv) and [Journal 87 findings](findings-87.md) for authoritative amended interpretations. The cargo-separation and zinc-volume findings remain supported.
+
 Journal 86 extends the surface-exploration evidence with a clean mineral-collection replay and a second terrain-vehicle control. These are descriptive observations, not a reconstruction of the original game's implementation.
 
 ## Cargo separation and persistence

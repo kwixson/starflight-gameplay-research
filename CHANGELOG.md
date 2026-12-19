@@ -1,5 +1,13 @@
 # Changelog
 
+## Journal 87 — 2026-12-19
+
+- Added one validated archive inventory entry, three runs, 475 timestamped capture-digest records (all matching), 972 input attempts and 23 curated measurements.
+- Observed two zinc sales at a unit rate of 140 MU, total credit of 1260 MU, a single new aggregate ledger entry and independently reloaded financial state.
+- Recorded two unsuccessful hail attempts in a local trial and undamaged/absent-component engineering controls, with no general assertion about contact or repair.
+- Reopened and independently rehashed Journal 86 evidence; added 13 correction records, including withdrawal of the reported energy-drain contrast. Prior CSVs preserved; amended interpretation prominently linked from README and the historical findings.
+- Reconciled snapshot counts and documented the correction-table schema. No private game material or raw inputs published.
+
 ## Journal 86 — 2026-12-19
 
 - Added one validated private-archive inventory record, four run records, 340 timestamped capture-digest records, six explicit validation exceptions, and 20 curated measurements.
