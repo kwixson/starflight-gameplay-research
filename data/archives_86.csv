@@ -1,0 +1,3 @@
+journal,archive_filename,research_title,archive_bytes,archive_sha256,zip_crc,run_logs,capture_records,hash_match,hash_mismatch,file_missing,key_attempts,first_utc,last_utc,archive_crc32
+86,Starflight_Journal_86.zip,Starflight 86 — Zinc collection replay and terrain-vehicle energy comparison,1513779,fbe699181103883d0e49c3ba8de39ad2c03266da034c4b598922a124a8b4b20a,pass,4,340,334,6,0,240,2026-12-19T05:27:47.640705+00:00,2026-12-19T05:43:55.393276+00:00,b88c49ee
+

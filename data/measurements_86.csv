@@ -1,0 +1,22 @@
+journal,category,metric,value,unit,context,source_reference,qualification
+86,vehicle,initial_energy,100,percent,Zinc checkpoint clean disembarkation,J86-R002 frame 13,Direct observation
+86,vehicle,initial_efficiency,67,percent,Zinc checkpoint clean disembarkation,J86-R002 frame 13,Direct observation
+86,vehicle,initial_cargo,0,percent_full,Zinc checkpoint with minerals aboard ship,J86-R002 frame 13,Ship cargo did not preload vehicle indicator
+86,vehicle,initial_vitality,100,percent,Zinc checkpoint clean disembarkation,J86-R002 frame 13,Direct observation
+86,exploration,ship_distance_after_10_east,10,km,First controlled outbound leg,J86-R002 frame 26,Ship displayed west of vehicle
+86,exploration,energy_after_10_east,95,percent,First controlled outbound leg,J86-R002 frame 26,From 100 percent start
+86,exploration,energy_at_deposit,90,percent,After 20 outbound movement inputs,J86-R002 frame 37,Whole-percent display
+86,mining,zinc_volume,9.0,volume,Deposit cargo listing,J86-R002 frame 41,Direct observation
+86,mining,zinc_listed_value,40,value_units,Deposit cargo listing,J86-R002 frame 41,Actual sale proceeds not yet tested
+86,vehicle,cargo_after_zinc_pickup,18,percent_full,One Zinc 9.0 load,J86-R002 frame 48,Direct observation
+86,ship,zinc_volume_after_boarding,9.0,volume,Ship cargo after return,J86-R002 frame 83,Shown with pre-existing minerals
+86,checkpoint,save_complete,1,boolean,Normal save path,J86-R002 frame 98,Direct visible confirmation
+86,checkpoint,zinc_volume_after_reload,9.0,volume,Independent fresh boot from new checkpoint,J86-R003 frame 6,Persistence verified
+86,vehicle,control_initial_energy,100,percent,Clear 43 N 14 W checkpoint,J86-R004 frame 14,Direct observation
+86,vehicle,control_initial_efficiency,16,percent,Clear 43 N 14 W checkpoint,J86-R004 frame 14,Direct observation
+86,vehicle,control_initial_cargo,0,percent_full,Chromium and Promethium aboard ship,J86-R004 frame 14,Ship cargo did not preload vehicle indicator
+86,exploration,control_ship_distance_after_10_east,10,km,Second checkpoint outbound leg,J86-R004 frame 27,Ship displayed west of vehicle
+86,exploration,control_energy_after_10_east,100,percent,Second checkpoint outbound leg,J86-R004 frame 27,No visible whole-percent change
+86,exploration,control_ship_distance_after_return,0,km,Ten east then ten west,J86-R004 frame 38,Returned to ship
+86,exploration,control_energy_after_20_moves,100,percent,Ten east then ten west,J86-R004 frame 38,Small hidden consumption remains possible
+

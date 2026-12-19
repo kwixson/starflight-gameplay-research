@@ -1,0 +1,6 @@
+journal,run_id,source_folder,first_utc,last_utc,capture_records,passive_captures,key_attempts,hash_match,hash_mismatch,file_missing,utc_nondecreasing
+86,J86-R001,exploratory,2026-12-19T05:27:47.640705+00:00,2026-12-19T05:37:43.439145+00:00,194,71,127,188,6,0,True
+86,J86-R002,zinc_replay,2026-12-19T05:38:07.587757+00:00,2026-12-19T05:41:45.465258+00:00,102,34,72,102,0,0,True
+86,J86-R003,zinc_verify,2026-12-19T05:42:12.391180+00:00,2026-12-19T05:42:30.526723+00:00,6,2,8,6,0,0,True
+86,J86-R004,cargo_control,2026-12-19T05:42:48.720228+00:00,2026-12-19T05:43:55.393276+00:00,38,9,33,38,0,0,True
+
