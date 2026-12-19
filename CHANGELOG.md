@@ -1,5 +1,12 @@
 # Changelog
 
+## Journal 98 — 2026-12-19
+
+- Added a validated archive record, six runs, 602 matching timestamped capture checksums, 499 attempted inputs and 112 curated measurement rows, with no new validation exceptions.
+- Observed pickup, drop, recovery and reboarding of a 1.0 cubic-meter chromium sample; independently reloaded resulting cargo.
+- Recorded a limited negative prospecting corridor, a safe frozen-world surface traverse and reboarding, and new stellar-system entry with a familiar contact rather than a new species.
+- Updated archive/run totals and linked findings. Existing machine-readable documentation and corrections preserved; no private raw evidence distributed.
+
 ## Journal 97 — 2026-12-19
 
 - Added one validated archive, five runs, 532 matching timestamped capture digests, 394 recorded input attempts, and 89 curated measurements. No new digest exceptions.

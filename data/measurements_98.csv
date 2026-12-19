@@ -1,0 +1,113 @@
+journal,category,metric,value,unit,context,source_reference,qualification
+98,cargo,chromium_volume,7.9,cubic_meters,Landed ship cargo before or after reversible pickup,J98-R001 frame 9,Direct display; single branch observation
+98,cargo,promethium_volume,4.3,cubic_meters,Landed ship cargo before or after reversible pickup,J98-R001 frame 9,Direct display; single branch observation
+98,cargo,fuel_volume,13.4,cubic_meters,Landed ship cargo before or after reversible pickup,J98-R001 frame 9,Direct display; single branch observation
+98,cargo,chromium_volume,8.9,cubic_meters,Landed ship cargo before or after reversible pickup,J98-R001 frame 159,Direct display; single branch observation
+98,cargo,promethium_volume,4.3,cubic_meters,Landed ship cargo before or after reversible pickup,J98-R001 frame 159,Direct display; single branch observation
+98,cargo,fuel_volume,13.4,cubic_meters,Landed ship cargo before or after reversible pickup,J98-R001 frame 159,Direct display; single branch observation
+98,surface,vehicle_energy,100,percent,Reversible chromium sample route,J98-R001 frame 18,Direct display; single branch observation
+98,surface,vehicle_efficiency,16,percent,Reversible chromium sample route,J98-R001 frame 18,Direct display; single branch observation
+98,surface,crew_vitality,100,percent,Reversible chromium sample route,J98-R001 frame 18,Direct display; single branch observation
+98,surface,vehicle_cargo_fullness,0,percent,Reversible chromium sample route,J98-R001 frame 18,Direct display; single branch observation
+98,surface,ship_distance,1,km,"Displayed distance to ship, not odometry",J98-R001 frame 18,Direct display; single branch observation
+98,surface,vehicle_energy,97,percent,Reversible chromium sample route,J98-R001 frame 54,Direct display; single branch observation
+98,surface,vehicle_efficiency,15,percent,Reversible chromium sample route,J98-R001 frame 54,Direct display; single branch observation
+98,surface,crew_vitality,100,percent,Reversible chromium sample route,J98-R001 frame 54,Direct display; single branch observation
+98,surface,vehicle_cargo_fullness,0,percent,Reversible chromium sample route,J98-R001 frame 54,Direct display; single branch observation
+98,surface,ship_distance,5,km,"Displayed distance to ship, not odometry",J98-R001 frame 54,Direct display; single branch observation
+98,surface,vehicle_energy,95,percent,Reversible chromium sample route,J98-R001 frame 64,Direct display; single branch observation
+98,surface,vehicle_efficiency,17,percent,Reversible chromium sample route,J98-R001 frame 64,Direct display; single branch observation
+98,surface,crew_vitality,100,percent,Reversible chromium sample route,J98-R001 frame 64,Direct display; single branch observation
+98,surface,vehicle_cargo_fullness,0,percent,Reversible chromium sample route,J98-R001 frame 64,Direct display; single branch observation
+98,surface,ship_distance,7,km,"Displayed distance to ship, not odometry",J98-R001 frame 64,Direct display; single branch observation
+98,surface,vehicle_energy,94,percent,Reversible chromium sample route,J98-R001 frame 75,Direct display; single branch observation
+98,surface,vehicle_efficiency,16,percent,Reversible chromium sample route,J98-R001 frame 75,Direct display; single branch observation
+98,surface,crew_vitality,100,percent,Reversible chromium sample route,J98-R001 frame 75,Direct display; single branch observation
+98,surface,vehicle_cargo_fullness,0,percent,Reversible chromium sample route,J98-R001 frame 75,Direct display; single branch observation
+98,surface,ship_distance,8,km,"Displayed distance to ship, not odometry",J98-R001 frame 75,Direct display; single branch observation
+98,surface,vehicle_energy,94,percent,Reversible chromium sample route,J98-R001 frame 95,Direct display; single branch observation
+98,surface,vehicle_efficiency,16,percent,Reversible chromium sample route,J98-R001 frame 95,Direct display; single branch observation
+98,surface,crew_vitality,100,percent,Reversible chromium sample route,J98-R001 frame 95,Direct display; single branch observation
+98,surface,vehicle_cargo_fullness,2,percent,Reversible chromium sample route,J98-R001 frame 95,Direct display; single branch observation
+98,surface,ship_distance,8,km,"Displayed distance to ship, not odometry",J98-R001 frame 95,Direct display; single branch observation
+98,surface,vehicle_energy,94,percent,Reversible chromium sample route,J98-R001 frame 115,Direct display; single branch observation
+98,surface,vehicle_efficiency,16,percent,Reversible chromium sample route,J98-R001 frame 115,Direct display; single branch observation
+98,surface,crew_vitality,100,percent,Reversible chromium sample route,J98-R001 frame 115,Direct display; single branch observation
+98,surface,vehicle_cargo_fullness,0,percent,Reversible chromium sample route,J98-R001 frame 115,Direct display; single branch observation
+98,surface,ship_distance,8,km,"Displayed distance to ship, not odometry",J98-R001 frame 115,Direct display; single branch observation
+98,surface,vehicle_energy,94,percent,Reversible chromium sample route,J98-R001 frame 125,Direct display; single branch observation
+98,surface,vehicle_efficiency,16,percent,Reversible chromium sample route,J98-R001 frame 125,Direct display; single branch observation
+98,surface,crew_vitality,100,percent,Reversible chromium sample route,J98-R001 frame 125,Direct display; single branch observation
+98,surface,vehicle_cargo_fullness,2,percent,Reversible chromium sample route,J98-R001 frame 125,Direct display; single branch observation
+98,surface,ship_distance,8,km,"Displayed distance to ship, not odometry",J98-R001 frame 125,Direct display; single branch observation
+98,surface,vehicle_energy,92,percent,Reversible chromium sample route,J98-R001 frame 141,Direct display; single branch observation
+98,surface,vehicle_efficiency,17,percent,Reversible chromium sample route,J98-R001 frame 141,Direct display; single branch observation
+98,surface,crew_vitality,100,percent,Reversible chromium sample route,J98-R001 frame 141,Direct display; single branch observation
+98,surface,vehicle_cargo_fullness,2,percent,Reversible chromium sample route,J98-R001 frame 141,Direct display; single branch observation
+98,surface,ship_distance,2,km,"Displayed distance to ship, not odometry",J98-R001 frame 141,Direct display; single branch observation
+98,mining,listed_surface_chromium,1.0,cubic_meters,Surface inventory at same displayed location,J98-R001 frame 84,Zero means no chromium line shown in the local surface compartment
+98,mining,listed_vehicle_chromium,0,cubic_meters,Vehicle inventory at same displayed location,J98-R001 frame 84,Zero means no chromium line shown in the vehicle compartment
+98,mining,listed_surface_chromium,0,cubic_meters,Surface inventory at same displayed location,J98-R001 frame 95,Zero means no chromium line shown in the local surface compartment
+98,mining,listed_vehicle_chromium,1.0,cubic_meters,Vehicle inventory at same displayed location,J98-R001 frame 95,Zero means no chromium line shown in the vehicle compartment
+98,mining,listed_surface_chromium,1.0,cubic_meters,Surface inventory at same displayed location,J98-R001 frame 115,Zero means no chromium line shown in the local surface compartment
+98,mining,listed_vehicle_chromium,0,cubic_meters,Vehicle inventory at same displayed location,J98-R001 frame 115,Zero means no chromium line shown in the vehicle compartment
+98,mining,listed_surface_chromium,0,cubic_meters,Surface inventory at same displayed location,J98-R001 frame 125,Zero means no chromium line shown in the local surface compartment
+98,mining,listed_vehicle_chromium,1.0,cubic_meters,Vehicle inventory at same displayed location,J98-R001 frame 125,Zero means no chromium line shown in the vehicle compartment
+98,mining,chromium_listed_value,260,displayed_value,"Listed value, not paid sale proceeds",J98-R001 frame 84,Direct display; single branch observation
+98,cargo,chromium_net_transfer,1.0,cubic_meters,8.9 minus 7.9,J98-R001 frame 159,Calculated from frames9 and159
+98,cargo,chromium_volume,8.9,cubic_meters,Independent reload of reclaimed chromium checkpoint,J98-R006 frame 6,Direct display; single branch observation
+98,cargo,promethium_volume,4.3,cubic_meters,Independent reload of reclaimed chromium checkpoint,J98-R006 frame 6,Direct display; single branch observation
+98,cargo,fuel_volume,13.4,cubic_meters,Independent reload of reclaimed chromium checkpoint,J98-R006 frame 6,Direct display; single branch observation
+98,surface,vehicle_energy,100,percent,Limited west and return corridor,J98-R002 frame 26,Direct display; single branch observation
+98,surface,vehicle_efficiency,17,percent,Limited west and return corridor,J98-R002 frame 26,Direct display; single branch observation
+98,surface,crew_vitality,100,percent,Limited west and return corridor,J98-R002 frame 26,Direct display; single branch observation
+98,surface,vehicle_cargo_fullness,0,percent,Limited west and return corridor,J98-R002 frame 26,Direct display; single branch observation
+98,surface,ship_distance,1,km,"Displayed distance, not odometry",J98-R002 frame 26,Direct display; single branch observation
+98,surface,vehicle_energy,97,percent,Limited west and return corridor,J98-R002 frame 40,Direct display; single branch observation
+98,surface,vehicle_efficiency,20,percent,Limited west and return corridor,J98-R002 frame 40,Direct display; single branch observation
+98,surface,crew_vitality,100,percent,Limited west and return corridor,J98-R002 frame 40,Direct display; single branch observation
+98,surface,vehicle_cargo_fullness,0,percent,Limited west and return corridor,J98-R002 frame 40,Direct display; single branch observation
+98,surface,ship_distance,5,km,"Displayed distance, not odometry",J98-R002 frame 40,Direct display; single branch observation
+98,surface,vehicle_energy,95,percent,Limited west and return corridor,J98-R002 frame 50,Direct display; single branch observation
+98,surface,vehicle_efficiency,17,percent,Limited west and return corridor,J98-R002 frame 50,Direct display; single branch observation
+98,surface,crew_vitality,100,percent,Limited west and return corridor,J98-R002 frame 50,Direct display; single branch observation
+98,surface,vehicle_cargo_fullness,0,percent,Limited west and return corridor,J98-R002 frame 50,Direct display; single branch observation
+98,surface,ship_distance,10,km,"Displayed distance, not odometry",J98-R002 frame 50,Direct display; single branch observation
+98,surface,vehicle_energy,91,percent,Limited west and return corridor,J98-R002 frame 70,Direct display; single branch observation
+98,surface,vehicle_efficiency,17,percent,Limited west and return corridor,J98-R002 frame 70,Direct display; single branch observation
+98,surface,crew_vitality,100,percent,Limited west and return corridor,J98-R002 frame 70,Direct display; single branch observation
+98,surface,vehicle_cargo_fullness,0,percent,Limited west and return corridor,J98-R002 frame 70,Direct display; single branch observation
+98,surface,ship_distance,1,km,"Displayed distance, not odometry",J98-R002 frame 70,Direct display; single branch observation
+98,cargo,titanium_volume,1.1,cubic_meters,Landed start,J98-R002 frame 17,Direct display; single branch observation
+98,exploration,reboard_confirmed,1,boolean,Returns to ship view; no collected cargo,J98-R002 frame 78,Direct display; single branch observation
+98,travel,ship_energy,26.14,displayed_units,Near-star start,J98-R003 frame 17,Direct display; single branch observation
+98,exploration,system_x,145,displayed_coordinate,New system view,J98-R003 frame 30,Direct display; single branch observation
+98,exploration,system_y,107,displayed_coordinate,New system view,J98-R003 frame 30,Direct display; single branch observation
+98,exploration,spectral_class,F,category,New system view,J98-R003 frame 30,Direct display; single branch observation
+98,exploration,ecosphere_lower,4,orbit_index,New system view,J98-R003 frame 30,Direct display; single branch observation
+98,exploration,ecosphere_upper,6,orbit_index,New system view,J98-R003 frame 30,Direct display; single branch observation
+98,communications,familiar_contact_observed,1,boolean,Previously encountered species in system view,J98-R003 frame 136,No new species identified; no dialogue or combat test
+98,exploration,planet_orbit_number,8,orbit_index,Frozen-world orbital analysis,J98-R004 frame 6,Direct display; single branch observation
+98,exploration,gravity,0.4,G,Orbital analysis,J98-R004 frame 6,Direct display; single branch observation
+98,travel,ship_energy,15.2,displayed_units,Before descent,J98-R004 frame 6,Direct display; single branch observation
+98,exploration,safe_landing_confirmed,1,boolean,Landing at 0 latitude and longitude,J98-R004 frame 36,Direct display; single branch observation
+98,exploration,gravity,0.4,G,Local map report,J98-R004 frame 76,Direct display; single branch observation
+98,exploration,local_temperature_category,subfreezing,category,Local map report,J98-R004 frame 76,Direct display; single branch observation
+98,surface,vehicle_energy,100,percent,Short frozen equatorial route,J98-R004 frame 58,Direct display; single branch observation
+98,surface,vehicle_efficiency,14,percent,Short frozen equatorial route,J98-R004 frame 58,Direct display; single branch observation
+98,surface,crew_vitality,100,percent,Short frozen equatorial route,J98-R004 frame 58,Direct display; single branch observation
+98,surface,vehicle_cargo_fullness,0,percent,Short frozen equatorial route,J98-R004 frame 58,Direct display; single branch observation
+98,surface,ship_distance,1,km,"Displayed distance to ship, not odometry",J98-R004 frame 58,Direct display; single branch observation
+98,surface,vehicle_energy,97,percent,Short frozen equatorial route,J98-R004 frame 94,Direct display; single branch observation
+98,surface,vehicle_efficiency,14,percent,Short frozen equatorial route,J98-R004 frame 94,Direct display; single branch observation
+98,surface,crew_vitality,100,percent,Short frozen equatorial route,J98-R004 frame 94,Direct display; single branch observation
+98,surface,vehicle_cargo_fullness,0,percent,Short frozen equatorial route,J98-R004 frame 94,Direct display; single branch observation
+98,surface,ship_distance,5,km,"Displayed distance to ship, not odometry",J98-R004 frame 94,Direct display; single branch observation
+98,surface,vehicle_energy,91,percent,Short frozen equatorial route,J98-R004 frame 114,Direct display; single branch observation
+98,surface,vehicle_efficiency,14,percent,Short frozen equatorial route,J98-R004 frame 114,Direct display; single branch observation
+98,surface,crew_vitality,100,percent,Short frozen equatorial route,J98-R004 frame 114,Direct display; single branch observation
+98,surface,vehicle_cargo_fullness,0,percent,Short frozen equatorial route,J98-R004 frame 114,Direct display; single branch observation
+98,surface,ship_distance,5,km,"Displayed distance to ship, not odometry",J98-R004 frame 114,Direct display; single branch observation
+98,cargo,fuel_volume,15.1,cubic_meters,"After descent, route, boarding",J98-R004 frame 139,Direct display; single branch observation
+98,exploration,reboard_confirmed,1,boolean,Captain cargo view,J98-R004 frame 139,Direct display; single branch observation
+98,cargo,fuel_volume,15.1,cubic_meters,Independent reload of frozen landed checkpoint,J98-R005 frame 19,Direct display; single branch observation

@@ -1,0 +1,2 @@
+journal,archive_filename,research_title,archive_bytes,archive_sha256,zip_crc,run_logs,capture_records,hash_match,hash_mismatch,file_missing,key_attempts,first_utc,last_utc,archive_crc32
+98,Starflight_Journal_98.zip,Reversible mineral pickup and drop; distinct surface route and stellar-system entry,2823296,6e081e51a90df43c49797a989b626f4764bce283ce1264f598c26f25f881fc12,pass,6,602,602,0,0,499,2026-12-19T17:22:02.451998+00:00,2026-12-19T17:30:43.438341+00:00,2c15e60a
