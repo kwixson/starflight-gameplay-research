@@ -1,0 +1,2 @@
+journal,archive_filename,research_title,archive_bytes,archive_sha256,zip_crc,run_logs,capture_records,hash_match,hash_mismatch,file_missing,key_attempts,first_utc,last_utc,archive_crc32
+102,Starflight_Journal_102.zip,"Neighboring orbital survey, surface scan and storm injury, outfitting and mineral revisit",3240086,a007f3f6e1a1cf5b62833eabf58ac7adfacb6a79ae2dee4ce366fec7028ea34a,pass,7,606,606,0,0,348,2026-12-19T21:23:30.205859+00:00,2026-12-19T21:32:43.878647+00:00,605c8891

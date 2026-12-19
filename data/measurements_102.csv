@@ -1,0 +1,193 @@
+journal,category,metric,value,unit,context,source_reference,qualification
+102,exploration,position_x,143,displayed_coordinate,Local survey before and after next orbit,J102-R001 frame 6,Direct display; single branch observation
+102,exploration,position_y,82,displayed_coordinate,Local survey before and after next orbit,J102-R001 frame 6,Direct display; single branch observation
+102,exploration,ship_energy,13.8,displayed_units,Local survey before and after next orbit,J102-R001 frame 6,Direct display; single branch observation
+102,exploration,cargo_fullness,13,percent,Local survey before and after next orbit,J102-R001 frame 6,Direct display; single branch observation
+102,exploration,damage_reported,0,boolean,Local survey before and after next orbit,J102-R001 frame 6,Direct display; single branch observation
+102,exploration,position_x,143,displayed_coordinate,Local survey before and after next orbit,J102-R001 frame 122,Direct display; single branch observation
+102,exploration,position_y,82,displayed_coordinate,Local survey before and after next orbit,J102-R001 frame 122,Direct display; single branch observation
+102,exploration,ship_energy,13.8,displayed_units,Local survey before and after next orbit,J102-R001 frame 122,Direct display; single branch observation
+102,exploration,cargo_fullness,13,percent,Local survey before and after next orbit,J102-R001 frame 122,Direct display; single branch observation
+102,exploration,damage_reported,0,boolean,Local survey before and after next orbit,J102-R001 frame 122,Direct display; single branch observation
+102,exploration,orbit_range_failure,1,boolean,Approach exceeded orbital range,J102-R001 frame 74,"Failed approach, not permanent restriction"
+102,exploration,orbit_confirmed,1,boolean,New orbital invitation accepted,J102-R001 frame 84,Direct display; single branch observation
+102,exploration,planet_mass,6e+21,displayed_tons,New orbital sensor scan,J102-R001 frame 109,"Sensor reading, not proof of actual accessible deposits"
+102,exploration,bio_reading,0,displayed_units,New orbital sensor scan,J102-R001 frame 109,"Sensor reading, not proof of actual accessible deposits"
+102,exploration,min_reading,5,displayed_units,New orbital sensor scan,J102-R001 frame 109,"Sensor reading, not proof of actual accessible deposits"
+102,exploration,orbit_number,2,orbit_index,Second local orbit analysis,J102-R001 frame 116,Direct display; single branch observation
+102,exploration,gravity,1.07,G,Second local orbit analysis,J102-R001 frame 116,Direct display; single branch observation
+102,exploration,predominant_surface,rock,category,Second local orbit analysis,J102-R001 frame 116,Direct display; single branch observation
+102,exploration,atmosphere_density,very_thin,category,Second local orbit analysis,J102-R001 frame 116,Direct display; single branch observation
+102,exploration,global_temperature,very_hot_to_extreme,category,Second local orbit analysis,J102-R001 frame 116,Direct display; single branch observation
+102,exploration,global_weather,none,category,Second local orbit analysis,J102-R001 frame 116,Direct display; single branch observation
+102,exploration,displayed_energy_difference,0,displayed_units,Orbit relocation,J102-R001 frame 122,"Calculated frames6 and122, displayed precision only"
+102,surface,vehicle_energy,100,percent,Stationary surface scan trial,J102-R002 frame 16,Direct display; single branch observation
+102,surface,vehicle_efficiency,18,percent,Stationary surface scan trial,J102-R002 frame 16,Direct display; single branch observation
+102,surface,crew_vitality,100,percent,Stationary surface scan trial,J102-R002 frame 16,Direct display; single branch observation
+102,surface,vehicle_cargo_fullness,0,percent,Stationary surface scan trial,J102-R002 frame 16,Direct display; single branch observation
+102,surface,ship_distance,1,km,Stationary surface scan trial,J102-R002 frame 16,Direct display; single branch observation
+102,surface,vehicle_energy,100,percent,Stationary surface scan trial,J102-R002 frame 32,Direct display; single branch observation
+102,surface,vehicle_efficiency,18,percent,Stationary surface scan trial,J102-R002 frame 32,Direct display; single branch observation
+102,surface,crew_vitality,100,percent,Stationary surface scan trial,J102-R002 frame 32,Direct display; single branch observation
+102,surface,vehicle_cargo_fullness,0,percent,Stationary surface scan trial,J102-R002 frame 32,Direct display; single branch observation
+102,surface,ship_distance,1,km,Stationary surface scan trial,J102-R002 frame 32,Direct display; single branch observation
+102,surface,vehicle_energy,100,percent,Stationary surface scan trial,J102-R002 frame 41,Direct display; single branch observation
+102,surface,vehicle_efficiency,18,percent,Stationary surface scan trial,J102-R002 frame 41,Direct display; single branch observation
+102,surface,crew_vitality,100,percent,Stationary surface scan trial,J102-R002 frame 41,Direct display; single branch observation
+102,surface,vehicle_cargo_fullness,0,percent,Stationary surface scan trial,J102-R002 frame 41,Direct display; single branch observation
+102,surface,ship_distance,1,km,Stationary surface scan trial,J102-R002 frame 41,Direct display; single branch observation
+102,surface,own_ship_identified,1,boolean,Positive scanner target control,J102-R002 frame 32,Direct display; single branch observation
+102,surface,target_identification_text_present,0,boolean,Blank area targeted,J102-R002 frame 41,No target text visible; not an explicit no-target result
+102,surface,injury_report,1,boolean,Stationary second excursion,J102-R002 frame 72,Direct display; single branch observation
+102,surface,vehicle_energy,100,percent,Stationary weather change,J102-R002 frame 75,Coincident injury and tracking loss; causality not established
+102,surface,vehicle_efficiency,9,percent,Stationary weather change,J102-R002 frame 75,Coincident injury and tracking loss; causality not established
+102,surface,crew_vitality,85,percent,Stationary weather change,J102-R002 frame 75,Coincident injury and tracking loss; causality not established
+102,surface,ship_tracking_lost,1,boolean,Stationary weather change,J102-R002 frame 75,Coincident injury and tracking loss; causality not established
+102,surface,local_weather,thunderstorm,category,Stationary weather change,J102-R002 frame 75,Coincident injury and tracking loss; causality not established
+102,surface,vehicle_energy,99,percent,Return at same site,J102-R002 frame 84,Direct display; single branch observation
+102,surface,vehicle_efficiency,8,percent,Return at same site,J102-R002 frame 84,Direct display; single branch observation
+102,surface,crew_vitality,85,percent,Return at same site,J102-R002 frame 84,Direct display; single branch observation
+102,surface,reboard_refuel_message,1,boolean,Return at same site,J102-R002 frame 84,Direct display; single branch observation
+102,crew,crew_vitality,86,percent,Doctor examination after local injury,J102-R002 frame 123,Direct display; single branch observation
+102,crew,durability,6,displayed_units,Doctor examination after local injury,J102-R002 frame 123,Direct display; single branch observation
+102,crew,crew_vitality,86,percent,Doctor examination after local injury,J102-R002 frame 146,Direct display; single branch observation
+102,crew,durability,6,displayed_units,Doctor examination after local injury,J102-R002 frame 146,Direct display; single branch observation
+102,crew,crew_vitality,86,percent,Doctor examination after local injury,J102-R002 frame 164,Direct display; single branch observation
+102,crew,durability,6,displayed_units,Doctor examination after local injury,J102-R002 frame 164,Direct display; single branch observation
+102,crew,treatment_started,1,boolean,Doctor started treatment,J102-R002 frame 133,Direct display; single branch observation
+102,crew,treatment_active,1,boolean,"Repeat examination, no completion observed",J102-R002 frame 164,Direct display; single branch observation
+102,outfitting,account_balance,17728,MU,Equipment transaction state; class0 denotes none,J102-R003 frame 6,Direct display; single branch observation
+102,outfitting,ship_mass,181,tons,Equipment transaction state; class0 denotes none,J102-R003 frame 6,Direct display; single branch observation
+102,outfitting,shield_class,0,class,Equipment transaction state; class0 denotes none,J102-R003 frame 6,Direct display; single branch observation
+102,outfitting,laser_class,0,class,Equipment transaction state; class0 denotes none,J102-R003 frame 6,Direct display; single branch observation
+102,outfitting,acceleration,5,G,Equipment transaction state; class0 denotes none,J102-R003 frame 6,Direct display; single branch observation
+102,outfitting,fuel_volume,13.4,cubic_meters,Equipment transaction state; class0 denotes none,J102-R003 frame 6,Direct display; single branch observation
+102,outfitting,missile_class,0,class,Equipment transaction state; class0 denotes none,J102-R003 frame 6,Direct display; single branch observation
+102,outfitting,account_balance,5728,MU,Equipment transaction state; class0 denotes none,J102-R003 frame 15,Direct display; single branch observation
+102,outfitting,ship_mass,186,tons,Equipment transaction state; class0 denotes none,J102-R003 frame 15,Direct display; single branch observation
+102,outfitting,shield_class,2,class,Equipment transaction state; class0 denotes none,J102-R003 frame 15,Direct display; single branch observation
+102,outfitting,laser_class,0,class,Equipment transaction state; class0 denotes none,J102-R003 frame 15,Direct display; single branch observation
+102,outfitting,acceleration,5,G,Equipment transaction state; class0 denotes none,J102-R003 frame 15,Direct display; single branch observation
+102,outfitting,fuel_volume,13.4,cubic_meters,Equipment transaction state; class0 denotes none,J102-R003 frame 15,Direct display; single branch observation
+102,outfitting,missile_class,0,class,Equipment transaction state; class0 denotes none,J102-R003 frame 15,Direct display; single branch observation
+102,outfitting,account_balance,5728,MU,Equipment transaction state; class0 denotes none,J102-R003 frame 21,Direct display; single branch observation
+102,outfitting,ship_mass,186,tons,Equipment transaction state; class0 denotes none,J102-R003 frame 21,Direct display; single branch observation
+102,outfitting,shield_class,2,class,Equipment transaction state; class0 denotes none,J102-R003 frame 21,Direct display; single branch observation
+102,outfitting,laser_class,0,class,Equipment transaction state; class0 denotes none,J102-R003 frame 21,Direct display; single branch observation
+102,outfitting,acceleration,5,G,Equipment transaction state; class0 denotes none,J102-R003 frame 21,Direct display; single branch observation
+102,outfitting,fuel_volume,13.4,cubic_meters,Equipment transaction state; class0 denotes none,J102-R003 frame 21,Direct display; single branch observation
+102,outfitting,missile_class,0,class,Equipment transaction state; class0 denotes none,J102-R003 frame 21,Direct display; single branch observation
+102,outfitting,account_balance,5728,MU,Equipment transaction state; class0 denotes none,J102-R003 frame 28,Direct display; single branch observation
+102,outfitting,ship_mass,186,tons,Equipment transaction state; class0 denotes none,J102-R003 frame 28,Direct display; single branch observation
+102,outfitting,shield_class,2,class,Equipment transaction state; class0 denotes none,J102-R003 frame 28,Direct display; single branch observation
+102,outfitting,laser_class,0,class,Equipment transaction state; class0 denotes none,J102-R003 frame 28,Direct display; single branch observation
+102,outfitting,acceleration,5,G,Equipment transaction state; class0 denotes none,J102-R003 frame 28,Direct display; single branch observation
+102,outfitting,fuel_volume,13.4,cubic_meters,Equipment transaction state; class0 denotes none,J102-R003 frame 28,Direct display; single branch observation
+102,outfitting,missile_class,0,class,Equipment transaction state; class0 denotes none,J102-R003 frame 28,Direct display; single branch observation
+102,outfitting,account_balance,17128,MU,Equipment transaction state; class0 denotes none,J102-R003 frame 52,Direct display; single branch observation
+102,outfitting,ship_mass,181,tons,Equipment transaction state; class0 denotes none,J102-R003 frame 52,Direct display; single branch observation
+102,outfitting,shield_class,0,class,Equipment transaction state; class0 denotes none,J102-R003 frame 52,Direct display; single branch observation
+102,outfitting,laser_class,0,class,Equipment transaction state; class0 denotes none,J102-R003 frame 52,Direct display; single branch observation
+102,outfitting,acceleration,5,G,Equipment transaction state; class0 denotes none,J102-R003 frame 52,Direct display; single branch observation
+102,outfitting,fuel_volume,13.4,cubic_meters,Equipment transaction state; class0 denotes none,J102-R003 frame 52,Direct display; single branch observation
+102,outfitting,missile_class,0,class,Equipment transaction state; class0 denotes none,J102-R003 frame 52,Direct display; single branch observation
+102,outfitting,account_balance,13128,MU,Equipment transaction state; class0 denotes none,J102-R003 frame 67,Direct display; single branch observation
+102,outfitting,ship_mass,186,tons,Equipment transaction state; class0 denotes none,J102-R003 frame 67,Direct display; single branch observation
+102,outfitting,shield_class,1,class,Equipment transaction state; class0 denotes none,J102-R003 frame 67,Direct display; single branch observation
+102,outfitting,laser_class,0,class,Equipment transaction state; class0 denotes none,J102-R003 frame 67,Direct display; single branch observation
+102,outfitting,acceleration,5,G,Equipment transaction state; class0 denotes none,J102-R003 frame 67,Direct display; single branch observation
+102,outfitting,fuel_volume,13.4,cubic_meters,Equipment transaction state; class0 denotes none,J102-R003 frame 67,Direct display; single branch observation
+102,outfitting,missile_class,0,class,Equipment transaction state; class0 denotes none,J102-R003 frame 67,Direct display; single branch observation
+102,outfitting,account_balance,5128,MU,Equipment transaction state; class0 denotes none,J102-R003 frame 78,Direct display; single branch observation
+102,outfitting,ship_mass,191,tons,Equipment transaction state; class0 denotes none,J102-R003 frame 78,Direct display; single branch observation
+102,outfitting,shield_class,1,class,Equipment transaction state; class0 denotes none,J102-R003 frame 78,Direct display; single branch observation
+102,outfitting,laser_class,1,class,Equipment transaction state; class0 denotes none,J102-R003 frame 78,Direct display; single branch observation
+102,outfitting,acceleration,5,G,Equipment transaction state; class0 denotes none,J102-R003 frame 78,Direct display; single branch observation
+102,outfitting,fuel_volume,13.4,cubic_meters,Equipment transaction state; class0 denotes none,J102-R003 frame 78,Direct display; single branch observation
+102,outfitting,missile_class,0,class,Equipment transaction state; class0 denotes none,J102-R003 frame 78,Direct display; single branch observation
+102,outfitting,equipment_price,4000,MU,Class1 shield buy quote,J102-R003 frame 10,Direct display; single branch observation
+102,outfitting,equipment_price,12000,MU,Class2 shield buy quote,J102-R003 frame 10,Direct display; single branch observation
+102,outfitting,equipment_price,12000,MU,Class1 missile quote,J102-R003 frame 20,Direct display; single branch observation
+102,outfitting,equipment_price,28000,MU,Class2 missile quote,J102-R003 frame 28,Direct display; single branch observation
+102,outfitting,equipment_price,11400,MU,Class2 shield sell quote,J102-R003 frame 47,Direct display; single branch observation
+102,outfitting,equipment_price,8000,MU,Class1 laser buy quote,J102-R003 frame 73,Direct display; single branch observation
+102,outfitting,insufficient_funds,1,boolean,Missile purchase refused,J102-R003 frame 21,Direct display; single branch observation
+102,outfitting,insufficient_funds,1,boolean,Missile purchase refused,J102-R003 frame 28,Direct display; single branch observation
+102,outfitting,resale_loss,600,MU,Class2 shield round trip,J102-R003 frame 52,"Calculated frames6,15,52; one instance"
+102,outfitting,resale_fraction,95,percent,Class2 shield round trip,J102-R003 frame 52,"Calculated 11400 / 12000, not universal"
+102,outfitting,mass_added,5,tons,Relative to immediate prior equipment state,J102-R003 frame 15,Calculated displayed mass change; no universal class or acceleration law
+102,outfitting,mass_added,5,tons,Relative to immediate prior equipment state,J102-R003 frame 67,Calculated displayed mass change; no universal class or acceleration law
+102,outfitting,mass_added,5,tons,Relative to immediate prior equipment state,J102-R003 frame 78,Calculated displayed mass change; no universal class or acceleration law
+102,surface,vehicle_energy,100,percent,Bounded mineral revisit and return,J102-R004 frame 18,Direct display; single branch observation
+102,surface,vehicle_efficiency,16,percent,Bounded mineral revisit and return,J102-R004 frame 18,Direct display; single branch observation
+102,surface,ship_distance,1,km,Bounded mineral revisit and return,J102-R004 frame 18,Direct display; single branch observation
+102,surface,crew_vitality,100,percent,Bounded mineral revisit and return,J102-R004 frame 18,Direct display; single branch observation
+102,surface,vehicle_cargo_fullness,0,percent,Bounded mineral revisit and return,J102-R004 frame 18,Direct display; single branch observation
+102,surface,vehicle_energy,95,percent,Bounded mineral revisit and return,J102-R004 frame 30,Direct display; single branch observation
+102,surface,vehicle_efficiency,13,percent,Bounded mineral revisit and return,J102-R004 frame 30,Direct display; single branch observation
+102,surface,ship_distance,8,km,Bounded mineral revisit and return,J102-R004 frame 30,Direct display; single branch observation
+102,surface,crew_vitality,100,percent,Bounded mineral revisit and return,J102-R004 frame 30,Direct display; single branch observation
+102,surface,vehicle_cargo_fullness,0,percent,Bounded mineral revisit and return,J102-R004 frame 30,Direct display; single branch observation
+102,surface,vehicle_energy,90,percent,Bounded mineral revisit and return,J102-R004 frame 39,Direct display; single branch observation
+102,surface,vehicle_efficiency,14,percent,Bounded mineral revisit and return,J102-R004 frame 39,Direct display; single branch observation
+102,surface,ship_distance,12,km,Bounded mineral revisit and return,J102-R004 frame 39,Direct display; single branch observation
+102,surface,crew_vitality,100,percent,Bounded mineral revisit and return,J102-R004 frame 39,Direct display; single branch observation
+102,surface,vehicle_cargo_fullness,0,percent,Bounded mineral revisit and return,J102-R004 frame 39,Direct display; single branch observation
+102,surface,vehicle_energy,86,percent,Bounded mineral revisit and return,J102-R004 frame 48,Direct display; single branch observation
+102,surface,vehicle_efficiency,14,percent,Bounded mineral revisit and return,J102-R004 frame 48,Direct display; single branch observation
+102,surface,ship_distance,9,km,Bounded mineral revisit and return,J102-R004 frame 48,Direct display; single branch observation
+102,surface,crew_vitality,100,percent,Bounded mineral revisit and return,J102-R004 frame 48,Direct display; single branch observation
+102,surface,vehicle_cargo_fullness,0,percent,Bounded mineral revisit and return,J102-R004 frame 48,Direct display; single branch observation
+102,surface,vehicle_energy,83,percent,Bounded mineral revisit and return,J102-R004 frame 58,Direct display; single branch observation
+102,surface,vehicle_efficiency,15,percent,Bounded mineral revisit and return,J102-R004 frame 58,Direct display; single branch observation
+102,surface,ship_distance,8,km,Bounded mineral revisit and return,J102-R004 frame 58,Direct display; single branch observation
+102,surface,crew_vitality,100,percent,Bounded mineral revisit and return,J102-R004 frame 58,Direct display; single branch observation
+102,surface,vehicle_cargo_fullness,0,percent,Bounded mineral revisit and return,J102-R004 frame 58,Direct display; single branch observation
+102,surface,vehicle_energy,80,percent,Bounded mineral revisit and return,J102-R004 frame 67,Direct display; single branch observation
+102,surface,vehicle_efficiency,16,percent,Bounded mineral revisit and return,J102-R004 frame 67,Direct display; single branch observation
+102,surface,ship_distance,1,km,Bounded mineral revisit and return,J102-R004 frame 67,Direct display; single branch observation
+102,surface,crew_vitality,100,percent,Bounded mineral revisit and return,J102-R004 frame 67,Direct display; single branch observation
+102,surface,vehicle_cargo_fullness,0,percent,Bounded mineral revisit and return,J102-R004 frame 67,Direct display; single branch observation
+102,surface,vehicle_energy,74,percent,Bounded mineral revisit and return,J102-R004 frame 80,Direct display; single branch observation
+102,surface,vehicle_efficiency,16,percent,Bounded mineral revisit and return,J102-R004 frame 80,Direct display; single branch observation
+102,surface,ship_distance,8,km,Bounded mineral revisit and return,J102-R004 frame 80,Direct display; single branch observation
+102,surface,crew_vitality,100,percent,Bounded mineral revisit and return,J102-R004 frame 80,Direct display; single branch observation
+102,surface,vehicle_cargo_fullness,0,percent,Bounded mineral revisit and return,J102-R004 frame 80,Direct display; single branch observation
+102,surface,vehicle_energy,72,percent,Bounded mineral revisit and return,J102-R004 frame 98,Direct display; single branch observation
+102,surface,vehicle_efficiency,16,percent,Bounded mineral revisit and return,J102-R004 frame 98,Direct display; single branch observation
+102,surface,ship_distance,1,km,Bounded mineral revisit and return,J102-R004 frame 98,Direct display; single branch observation
+102,surface,crew_vitality,100,percent,Bounded mineral revisit and return,J102-R004 frame 98,Direct display; single branch observation
+102,surface,vehicle_cargo_fullness,0,percent,Bounded mineral revisit and return,J102-R004 frame 98,Direct display; single branch observation
+102,surface,vehicle_energy,100,percent,Bounded mineral revisit and return,J102-R004 frame 110,Direct display; single branch observation
+102,surface,vehicle_efficiency,16,percent,Bounded mineral revisit and return,J102-R004 frame 110,Direct display; single branch observation
+102,surface,ship_distance,1,km,Bounded mineral revisit and return,J102-R004 frame 110,Direct display; single branch observation
+102,surface,crew_vitality,100,percent,Bounded mineral revisit and return,J102-R004 frame 110,Direct display; single branch observation
+102,surface,vehicle_cargo_fullness,0,percent,Bounded mineral revisit and return,J102-R004 frame 110,Direct display; single branch observation
+102,surface,vehicle_energy,94,percent,Bounded mineral revisit and return,J102-R004 frame 141,Direct display; single branch observation
+102,surface,vehicle_efficiency,16,percent,Bounded mineral revisit and return,J102-R004 frame 141,Direct display; single branch observation
+102,surface,ship_distance,8,km,Bounded mineral revisit and return,J102-R004 frame 141,Direct display; single branch observation
+102,surface,crew_vitality,100,percent,Bounded mineral revisit and return,J102-R004 frame 141,Direct display; single branch observation
+102,surface,vehicle_cargo_fullness,0,percent,Bounded mineral revisit and return,J102-R004 frame 141,Direct display; single branch observation
+102,surface,vehicle_energy,92,percent,Bounded mineral revisit and return,J102-R004 frame 152,Direct display; single branch observation
+102,surface,vehicle_efficiency,17,percent,Bounded mineral revisit and return,J102-R004 frame 152,Direct display; single branch observation
+102,surface,ship_distance,2,km,Bounded mineral revisit and return,J102-R004 frame 152,Direct display; single branch observation
+102,surface,crew_vitality,100,percent,Bounded mineral revisit and return,J102-R004 frame 152,Direct display; single branch observation
+102,surface,vehicle_cargo_fullness,0,percent,Bounded mineral revisit and return,J102-R004 frame 152,Direct display; single branch observation
+102,surface,vehicle_energy_gain,28,percentage_points,Reboard and redisembark without disk reload,J102-R004 frame 110,"Calculated frames98 and110, no universal refuel rule"
+102,mining,surface_items_listed,0,count,Revisit prior deposit vicinity,J102-R004 frame 87,Empty surface list at same coarse coordinates; exact location uncertain
+102,mining,surface_items_listed,0,count,Revisit prior deposit vicinity,J102-R004 frame 141,Empty surface list at same coarse coordinates; exact location uncertain
+102,cargo,chromium_volume,8.9,cubic_meters,Before and after mineral revisit,J102-R004 frame 6,Direct display; single branch observation
+102,cargo,chromium_volume,8.9,cubic_meters,Before and after mineral revisit,J102-R004 frame 168,Direct display; single branch observation
+102,cargo,promethium_volume,4.3,cubic_meters,Before and after mineral revisit,J102-R004 frame 6,Direct display; single branch observation
+102,cargo,promethium_volume,4.3,cubic_meters,Before and after mineral revisit,J102-R004 frame 168,Direct display; single branch observation
+102,cargo,fuel_volume,13.4,cubic_meters,Before and after mineral revisit,J102-R004 frame 6,Direct display; single branch observation
+102,cargo,fuel_volume,13.4,cubic_meters,Before and after mineral revisit,J102-R004 frame 168,Direct display; single branch observation
+102,outfitting,account_balance,5128,MU,Independent reload,J102-R005 frame 6,Direct display; single branch observation
+102,outfitting,shield_class,1,class,Independent reload,J102-R005 frame 6,Direct display; single branch observation
+102,outfitting,laser_class,1,class,Independent reload,J102-R005 frame 6,Direct display; single branch observation
+102,outfitting,ship_mass,191,tons,Independent reload,J102-R005 frame 6,Direct display; single branch observation
+102,outfitting,acceleration,5,G,Independent reload,J102-R005 frame 6,Direct display; single branch observation
+102,exploration,orbit_number,2,orbit_index,Independent reload,J102-R006 frame 6,Direct display; single branch observation
+102,exploration,ship_energy,13.8,displayed_units,Independent reload,J102-R006 frame 6,Direct display; single branch observation
+102,crew,crew_vitality,86,percent,Independent reload and doctor examination,J102-R007 frame 11,Direct display; single branch observation
+102,crew,treatment_active,1,boolean,Independent reload confirms treatment state,J102-R007 frame 11,Direct display; single branch observation
