@@ -1,5 +1,14 @@
 # Changelog
 
+## Journal 104 — 2026-12-19
+
+- Added one validated archive, seven runs, 475 matching timestamped captures, 237 attempted inputs and 116 curated measurement rows; no new exceptions.
+- Measured a commodity purchase, whole-artifact resale and refusal for insufficient funds; independently verified financial and cargo state.
+- Confirmed completion of medical recovery and persistence after reload.
+- Observed display of east longitude beyond 180 during a bounded excursion and safe return without new samples.
+- Recorded an adverse hostile communication trial ending with damage and critical crew injury; stopped without saving. No posture-only causation inferred.
+- Preserved historical records, corrections and dynamic AI documentation; no private raw evidence distributed.
+
 ## Journal 103 — 2026-12-19
 
 - Added one validated archive, six runs, 606 matching timestamped captures, 413 attempted inputs and 125 curated measurement rows; no new exceptions.

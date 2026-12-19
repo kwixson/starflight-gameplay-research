@@ -1,0 +1,117 @@
+journal,category,metric,value,unit,context,source_reference,qualification
+104,trade,account_balance,9022,MU,Independent trade branch,J104-R001 frame 13,Direct display; single branch observation
+104,trade,account_balance,9022,MU,Independent trade branch,J104-R001 frame 70,Direct display; single branch observation
+104,trade,account_balance,8302,MU,Independent trade branch,J104-R001 frame 75,Direct display; single branch observation
+104,trade,account_balance,8302,MU,Independent trade branch,J104-R001 frame 82,Direct display; single branch observation
+104,trade,account_balance,8302,MU,Independent trade branch,J104-R001 frame 88,Direct display; single branch observation
+104,trade,account_balance,11302,MU,Independent trade branch,J104-R001 frame 92,Direct display; single branch observation
+104,trade,account_balance,11302,MU,Independent trade branch,J104-R001 frame 99,Direct display; single branch observation
+104,trade,account_balance,11302,MU,Independent trade branch,J104-R001 frame 113,Direct display; single branch observation
+104,trade,account_balance,11302,MU,Independent trade branch,J104-R001 frame 121,Direct display; single branch observation
+104,trade,promethium_volume,0,cubic_meters,Commodity inventory,J104-R001 frame 70,Direct display; single branch observation
+104,trade,promethium_volume,1.2,cubic_meters,Commodity inventory,J104-R001 frame 75,Direct display; single branch observation
+104,trade,promethium_volume,1.2,cubic_meters,Commodity inventory,J104-R001 frame 82,Direct display; single branch observation
+104,trade,promethium_volume,1.2,cubic_meters,Commodity inventory,J104-R001 frame 121,Direct display; single branch observation
+104,trade,commodity_buy_rate,600,MU_per_cubic_meter,Quoted displayed amount,J104-R001 frame 70,Direct display; single branch observation
+104,trade,commodity_sell_rate,300,MU_per_cubic_meter,Quoted displayed amount,J104-R001 frame 82,Direct display; single branch observation
+104,trade,owned_artifact_listed_value,3000,MU,Quoted displayed amount,J104-R001 frame 88,Direct display; single branch observation
+104,trade,sold_artifact_buy_quote,6000,MU,Quoted displayed amount,J104-R001 frame 99,Direct display; single branch observation
+104,trade,second_artifact_buy_quote,30000,MU,Quoted displayed amount,J104-R001 frame 113,Direct display; single branch observation
+104,trade,maximum_purchase_volume,15.0,cubic_meters,Promethium purchase prompt,J104-R001 frame 70,Direct display; single branch observation
+104,trade,actual_purchase_debit,720,MU,1.2 cubic meters purchased,J104-R001 frame 75,Calculated frames70 and75
+104,trade,owned_artifact_volume,0.2,cubic_meters,Artifact selected for sale,J104-R001 frame 88,Direct display; single branch observation
+104,trade,actual_artifact_sale_credit,3000,MU,Whole artifact sold,J104-R001 frame 92,Calculated frames88 and92; not multiplied by volume
+104,trade,purchase_refused_insufficient_funds,1,boolean,Attempted second artifact purchase,J104-R001 frame 113,Direct display; single branch observation
+104,trade,net_balance_change,2280,MU,Completed purchase and artifact sale,J104-R001 frame 121,Calculated frames13 and121; retained commodity
+104,trade,artifact_entries_in_cargo,0,count,Sell inventory after sale and refused purchase,J104-R001 frame 121,Direct display; single branch observation
+104,crew,crew_vitality,94,percent,Refreshed medical examination,J104-R002 frame 10,Direct display; single branch observation
+104,crew,durability,6,displayed_units,Refreshed medical examination,J104-R002 frame 10,Direct display; single branch observation
+104,crew,active_treatment_statement_present,1,boolean,Refreshed examination; not stale notice,J104-R002 frame 10,Direct display; single branch observation
+104,crew,crew_vitality,98,percent,Refreshed medical examination,J104-R002 frame 40,Direct display; single branch observation
+104,crew,durability,6,displayed_units,Refreshed medical examination,J104-R002 frame 40,Direct display; single branch observation
+104,crew,active_treatment_statement_present,1,boolean,Refreshed examination; not stale notice,J104-R002 frame 40,Direct display; single branch observation
+104,crew,crew_vitality,100,percent,Refreshed medical examination,J104-R002 frame 62,Direct display; single branch observation
+104,crew,durability,6,displayed_units,Refreshed medical examination,J104-R002 frame 62,Direct display; single branch observation
+104,crew,active_treatment_statement_present,0,boolean,Refreshed examination; not stale notice,J104-R002 frame 62,Direct display; single branch observation
+104,crew,healing_completion_notice,1,boolean,Passive observation; old exam still displayed,J104-R002 frame 43,Direct display; single branch observation
+104,crew,vitality_gain,6,percentage_points,Completed treatment,J104-R002 frame 62,Calculated frames10 and62; no untreated control
+104,exploration,position_x,156,displayed_coordinate,Orbit source verification,J104-R003 frame 6,Direct display; single branch observation
+104,exploration,position_y,94,displayed_coordinate,Orbit source verification,J104-R003 frame 6,Direct display; single branch observation
+104,exploration,ship_energy,18,displayed_units,Orbit source verification,J104-R003 frame 6,Direct display; single branch observation
+104,exploration,cargo_fullness,18,percent,Orbit source verification,J104-R003 frame 6,Direct display; single branch observation
+104,exploration,damage_reported,0,boolean,Orbit source verification,J104-R003 frame 6,Direct display; single branch observation
+104,exploration,safe_landing_confirmed,1,boolean,New high-latitude site,J104-R003 frame 50,Direct display; single branch observation
+104,surface,latitude_north,46,displayed_degrees,East/west bounded traversal; display only,J104-R003 frame 86,Direct display; single branch observation
+104,surface,longitude_east,179,displayed_degrees,East/west bounded traversal; display only,J104-R003 frame 86,Direct display; single branch observation
+104,surface,vehicle_energy,100,percent,East/west bounded traversal; display only,J104-R003 frame 86,Direct display; single branch observation
+104,surface,ship_distance,1,km,East/west bounded traversal; display only,J104-R003 frame 86,Direct display; single branch observation
+104,surface,vehicle_efficiency,14,percent,East/west bounded traversal; display only,J104-R003 frame 86,Direct display; single branch observation
+104,surface,crew_vitality,100,percent,East/west bounded traversal; display only,J104-R003 frame 86,Direct display; single branch observation
+104,surface,vehicle_cargo_fullness,0,percent,East/west bounded traversal; display only,J104-R003 frame 86,Direct display; single branch observation
+104,surface,latitude_north,46,displayed_degrees,East/west bounded traversal; display only,J104-R003 frame 108,Direct display; single branch observation
+104,surface,longitude_east,180,displayed_degrees,East/west bounded traversal; display only,J104-R003 frame 108,Direct display; single branch observation
+104,surface,vehicle_energy,96,percent,East/west bounded traversal; display only,J104-R003 frame 108,Direct display; single branch observation
+104,surface,ship_distance,6,km,East/west bounded traversal; display only,J104-R003 frame 108,Direct display; single branch observation
+104,surface,vehicle_efficiency,14,percent,East/west bounded traversal; display only,J104-R003 frame 108,Direct display; single branch observation
+104,surface,crew_vitality,100,percent,East/west bounded traversal; display only,J104-R003 frame 108,Direct display; single branch observation
+104,surface,vehicle_cargo_fullness,0,percent,East/west bounded traversal; display only,J104-R003 frame 108,Direct display; single branch observation
+104,surface,latitude_north,46,displayed_degrees,East/west bounded traversal; display only,J104-R003 frame 111,Direct display; single branch observation
+104,surface,longitude_east,181,displayed_degrees,East/west bounded traversal; display only,J104-R003 frame 111,Direct display; single branch observation
+104,surface,vehicle_energy,93,percent,East/west bounded traversal; display only,J104-R003 frame 111,Direct display; single branch observation
+104,surface,ship_distance,12,km,East/west bounded traversal; display only,J104-R003 frame 111,Direct display; single branch observation
+104,surface,vehicle_efficiency,14,percent,East/west bounded traversal; display only,J104-R003 frame 111,Direct display; single branch observation
+104,surface,crew_vitality,100,percent,East/west bounded traversal; display only,J104-R003 frame 111,Direct display; single branch observation
+104,surface,vehicle_cargo_fullness,0,percent,East/west bounded traversal; display only,J104-R003 frame 111,Direct display; single branch observation
+104,surface,latitude_north,46,displayed_degrees,East/west bounded traversal; display only,J104-R003 frame 116,Direct display; single branch observation
+104,surface,longitude_east,179,displayed_degrees,East/west bounded traversal; display only,J104-R003 frame 116,Direct display; single branch observation
+104,surface,vehicle_energy,86,percent,East/west bounded traversal; display only,J104-R003 frame 116,Direct display; single branch observation
+104,surface,ship_distance,1,km,East/west bounded traversal; display only,J104-R003 frame 116,Direct display; single branch observation
+104,surface,vehicle_efficiency,14,percent,East/west bounded traversal; display only,J104-R003 frame 116,Direct display; single branch observation
+104,surface,crew_vitality,100,percent,East/west bounded traversal; display only,J104-R003 frame 116,Direct display; single branch observation
+104,surface,vehicle_cargo_fullness,0,percent,East/west bounded traversal; display only,J104-R003 frame 116,Direct display; single branch observation
+104,surface,latitude_north,47,displayed_degrees,East/west bounded traversal; display only,J104-R003 frame 117,Direct display; single branch observation
+104,surface,longitude_east,179,displayed_degrees,East/west bounded traversal; display only,J104-R003 frame 117,Direct display; single branch observation
+104,surface,vehicle_energy,86,percent,East/west bounded traversal; display only,J104-R003 frame 117,Direct display; single branch observation
+104,surface,ship_distance,0,km,East/west bounded traversal; display only,J104-R003 frame 117,Direct display; single branch observation
+104,surface,vehicle_efficiency,14,percent,East/west bounded traversal; display only,J104-R003 frame 117,Direct display; single branch observation
+104,surface,crew_vitality,100,percent,East/west bounded traversal; display only,J104-R003 frame 117,Direct display; single branch observation
+104,surface,vehicle_cargo_fullness,0,percent,East/west bounded traversal; display only,J104-R003 frame 117,Direct display; single branch observation
+104,surface,local_temperature,temperate,category,Maps readout,J104-R003 frame 91,Direct display; single branch observation
+104,surface,local_weather,clear,category,Maps readout,J104-R003 frame 91,Direct display; single branch observation
+104,surface,gravity,1.07,G,Maps readout,J104-R003 frame 91,Direct display; single branch observation
+104,surface,longitude_over_180_east_observed,1,boolean,Displayed east longitude 181; no complete wrap rule,J104-R003 frame 111,Direct display; single branch observation
+104,surface,vehicle_energy_decline,14,percentage_points,Return to ship,J104-R003 frame 117,Calculated frames86 and117
+104,surface,reboard_confirmed,1,boolean,Landed captain menu returned,J104-R003 frame 127,Direct display; single branch observation
+104,cargo,fuel_volume,17.8,cubic_meters,Only listed cargo item,J104-R003 frame 134,Direct display; single branch observation
+104,cargo,new_samples_collected,0,count,Bounded surface excursion; not evidence of resource absence elsewhere,J104-R003 frame 134,Direct display; single branch observation
+104,communications,ship_energy,11.2,displayed_units,Hostile alternative contact; display before attack,J104-R004 frame 6,Direct display; single branch observation
+104,communications,cargo_fullness,27,percent,Hostile alternative contact; display before attack,J104-R004 frame 6,Direct display; single branch observation
+104,communications,damage_reported,0,boolean,Hostile alternative contact; display before attack,J104-R004 frame 6,Direct display; single branch observation
+104,communications,weapons_armed,0,boolean,Hostile alternative contact; display before attack,J104-R004 frame 6,Direct display; single branch observation
+104,communications,ship_energy,11.2,displayed_units,Hostile alternative contact; display before attack,J104-R004 frame 16,Direct display; single branch observation
+104,communications,cargo_fullness,27,percent,Hostile alternative contact; display before attack,J104-R004 frame 16,Direct display; single branch observation
+104,communications,damage_reported,0,boolean,Hostile alternative contact; display before attack,J104-R004 frame 16,Direct display; single branch observation
+104,communications,weapons_armed,0,boolean,Hostile alternative contact; display before attack,J104-R004 frame 16,Direct display; single branch observation
+104,communications,ship_energy,11.2,displayed_units,Hostile alternative contact; display before attack,J104-R004 frame 44,Direct display; single branch observation
+104,communications,cargo_fullness,27,percent,Hostile alternative contact; display before attack,J104-R004 frame 44,Direct display; single branch observation
+104,communications,damage_reported,0,boolean,Hostile alternative contact; display before attack,J104-R004 frame 44,Direct display; single branch observation
+104,communications,weapons_armed,0,boolean,Hostile alternative contact; display before attack,J104-R004 frame 44,Direct display; single branch observation
+104,communications,ship_energy,11.2,displayed_units,Hostile alternative contact; display before attack,J104-R004 frame 46,Direct display; single branch observation
+104,communications,cargo_fullness,27,percent,Hostile alternative contact; display before attack,J104-R004 frame 46,Direct display; single branch observation
+104,communications,damage_reported,0,boolean,Hostile alternative contact; display before attack,J104-R004 frame 46,Direct display; single branch observation
+104,communications,weapons_armed,0,boolean,Hostile alternative contact; display before attack,J104-R004 frame 46,Direct display; single branch observation
+104,communications,hostile_posture_selected,1,boolean,Alternative branch from matched prior checkpoint,J104-R004 frame 16,Direct display; single branch observation
+104,communications,other_party_armed_notice,1,boolean,Explicit notification during conversation,J104-R004 frame 20,Direct display; single branch observation
+104,communications,additional_ships_notice,1,boolean,Explicit notification; not attacker count,J104-R004 frame 39,Direct display; single branch observation
+104,communications,communications_terminated_notice,1,boolean,Before damage appears,J104-R004 frame 44,Direct display; single branch observation
+104,combat,damage_panel_visible,1,boolean,First hit report after communications terminated,J104-R004 frame 47,Direct display; single branch observation
+104,combat,crew_critical_wound_notice,1,boolean,Halted unsaved alternative; no death confirmed,J104-R004 frame 50,Direct display; single branch observation
+104,combat,damaged_component_rows,4,count,Visible red portions on four installed component bars,J104-R004 frame 50,Display count; not exact individual damage percentages
+104,crew,crew_vitality,100,percent,Independent reload and fresh examination,J104-R005 frame 10,Direct display; single branch observation
+104,crew,active_treatment_statement_present,0,boolean,Independent reload and fresh examination,J104-R005 frame 10,Direct display; single branch observation
+104,cargo,fuel_volume,17.8,cubic_meters,Independent reload of landed state,J104-R006 frame 10,Direct display; single branch observation
+104,exploration,latitude_north,46,displayed_degrees,Independent reload landed site,J104-R006 frame 10,Direct display; single branch observation
+104,exploration,longitude_east,179,displayed_degrees,Independent reload landed site,J104-R006 frame 10,Direct display; single branch observation
+104,trade,account_balance,11302,MU,Independent reload sell inventory,J104-R007 frame 11,Direct display; single branch observation
+104,trade,promethium_volume,1.2,cubic_meters,Independent reload sell inventory,J104-R007 frame 11,Direct display; single branch observation
+104,trade,artifact_entries_in_cargo,0,count,Independent reload sell inventory,J104-R007 frame 11,Direct display; single branch observation

@@ -1,0 +1,2 @@
+journal,archive_filename,research_title,archive_bytes,archive_sha256,zip_crc,run_logs,capture_records,hash_match,hash_mismatch,file_missing,key_attempts,first_utc,last_utc,archive_crc32
+104,Starflight_Journal_104.zip,"Artifact resale, affordability, completed healing, longitude crossing and adverse contact",2640432,bc8ed72ad00344191bd09fc4482e27cfb93a966ba95872667a1cb242e0f32eeb,pass,7,475,475,0,0,237,2026-12-19T23:23:27.861416+00:00,2026-12-19T23:29:34.113077+00:00,ac03cbce
