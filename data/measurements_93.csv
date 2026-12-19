@@ -1,0 +1,61 @@
+journal,category,metric,value,unit,context,source_reference,qualification
+93,exploration,sensor_bio,25,displayed_units,Fresh planetary scan,J93-R001 frame 10,Direct display; single branch observation
+93,exploration,sensor_min,20,displayed_units,Fresh planetary scan,J93-R001 frame 10,Direct display; single branch observation
+93,exploration,planet_mass,6e+21,displayed_tons,Fresh planetary scan,J93-R001 frame 10,Direct display; single branch observation
+93,exploration,gravity,1.05,G,Fresh orbital analysis,J93-R001 frame 28,Direct display; single branch observation
+93,exploration,uncertain_global_conditions,3,count,"Atmospheric density, temperature, global weather explicitly uncertain",J93-R001 frame 28,Direct display; single branch observation
+93,exploration,gravity,1.05,G,Fresh orbital analysis,J93-R001 frame 56,Direct display; single branch observation
+93,exploration,uncertain_global_conditions,3,count,"Atmospheric density, temperature, global weather explicitly uncertain",J93-R001 frame 56,Direct display; single branch observation
+93,exploration,gravity,1.05,G,Fresh orbital analysis,J93-R001 frame 78,Direct display; single branch observation
+93,exploration,uncertain_global_conditions,3,count,"Atmospheric density, temperature, global weather explicitly uncertain",J93-R001 frame 78,Direct display; single branch observation
+93,exploration,new_sensor_reading_required,1,boolean,Attempted repeat analysis without new reading,J93-R001 frame 37,Direct display; single branch observation
+93,surface,gravity,1.05,G,Brief local landing observation,J93-R001 frame 193,Direct display; single branch observation
+93,surface,vehicle_energy,100,percent,Brief local landing observation,J93-R001 frame 193,Direct display; single branch observation
+93,surface,vehicle_efficiency,14,percent,Brief local landing observation,J93-R001 frame 193,Direct display; single branch observation
+93,surface,vehicle_cargo_fullness,0,percent,Brief local landing observation,J93-R001 frame 193,Direct display; single branch observation
+93,surface,crew_vitality,100,percent,Brief local landing observation,J93-R001 frame 193,Direct display; single branch observation
+93,surface,ship_distance,1,km,Brief local landing observation,J93-R001 frame 193,Direct display; single branch observation
+93,surface,local_temperature,temperate,categorical,"Local report, not global planet temperature",J93-R001 frame 193,Direct display; single branch observation
+93,surface,local_sky,hazy,categorical,"Local report, not global weather",J93-R001 frame 193,Direct display; single branch observation
+93,exploration,recommendation_logged,1,boolean,Candidate screened and logged; colony acceptance untested,J93-R001 frame 244,Direct display; single branch observation
+93,checkpoint,duplicate_recommendation_accepted,0,boolean,Independent reload; already logged response,J93-R005 frame 11,Direct display; single branch observation
+93,equipment,pods,0,count,Zero-pod starting configuration,J93-R002 frame 6,Direct display; single branch observation
+93,equipment,mass,100,tons,Zero-pod starting configuration,J93-R002 frame 6,Direct display; single branch observation
+93,equipment,acceleration,5,G,Zero-pod starting configuration,J93-R002 frame 6,Direct display; single branch observation
+93,equipment,balance,31228,MU,Zero-pod starting configuration,J93-R002 frame 6,Direct display; single branch observation
+93,equipment,endurium_volume,13.4,cubic_meters,Zero-pod starting configuration,J93-R002 frame 6,Direct display; single branch observation
+93,trade,maximum_titanium_purchase,36.6,cubic_meters,Displayed transfer limit,J93-R002 frame 86,Direct display; single branch observation
+93,trade,maximum_titanium_purchase,35.6,cubic_meters,Displayed transfer limit,J93-R002 frame 100,Direct display; single branch observation
+93,trade,titanium_buy_unit_cost,480,MU_per_cubic_meter,Displayed buy quote,J93-R002 frame 86,Direct display; single branch observation
+93,trade,titanium_volume,1,cubic_meters,Purchase sequence,J93-R002 frame 94,Direct display; single branch observation
+93,trade,balance,30748,MU,Purchase sequence,J93-R002 frame 94,Direct display; single branch observation
+93,trade,titanium_volume,36.6,cubic_meters,Purchase sequence,J93-R002 frame 106,Direct display; single branch observation
+93,trade,balance,13660,MU,Purchase sequence,J93-R002 frame 106,Direct display; single branch observation
+93,trade,titanium_volume,36.6,cubic_meters,Purchase sequence,J93-R002 frame 119,Direct display; single branch observation
+93,trade,balance,13660,MU,Purchase sequence,J93-R002 frame 119,Direct display; single branch observation
+93,trade,attempted_titanium_purchase,35.7,cubic_meters,Entered quantity exceeded displayed remaining limit,J93-R002 frame 101,Input visible; not actual transfer volume
+93,trade,titanium_paid_total,17568,MU,Starting balance minus final balance; 36.6 x 480,J93-R002 frame 106,"Calculated from R002 frames 6, 86, 106"
+93,trade,second_titanium_purchase,35.6,cubic_meters,36.6 minus 1.0; balance change equals 35.6 x 480,J93-R002 frame 106,"Calculated from R002 frames 94, 100, 106; apparent clamping"
+93,trade,additional_purchase_accepted,0,boolean,Explicit insufficient cargo space,J93-R002 frame 119,Direct display; single branch observation
+93,cargo,titanium_volume,36.6,cubic_meters,Zero-pod loaded cargo,J93-R002 frame 216,Direct display; single branch observation
+93,cargo,endurium_volume,13.4,cubic_meters,Zero-pod loaded cargo,J93-R002 frame 216,Direct display; single branch observation
+93,cargo,cargo_fullness,100,percent,Zero-pod loaded cargo,J93-R002 frame 216,Direct display; single branch observation
+93,cargo,titanium_volume,36.6,cubic_meters,Independent reload,J93-R006 frame 6,Direct display; single branch observation
+93,cargo,endurium_volume,13.4,cubic_meters,Independent reload,J93-R006 frame 6,Direct display; single branch observation
+93,cargo,cargo_fullness,100,percent,Independent reload,J93-R006 frame 6,Direct display; single branch observation
+93,cargo,combined_fuel_and_ore,50,cubic_meters,"36.6 titanium + 13.4 fuel, zero pods, 100% cargo",J93-R002 frame 216,Calculated sum; artifact accounting and general capacity formula untested
+93,cargo,titanium_displayed_unit_value,240,displayed_value,Ship cargo list; not measured resale proceeds,J93-R002 frame 216,Direct display; single branch observation
+93,station,bank_fine,100,MU,Before or after viewing saved evaluation,J93-R003 frame 4,Direct display; single branch observation
+93,station,bank_interest,12,MU,Before or after viewing saved evaluation,J93-R003 frame 4,Direct display; single branch observation
+93,station,bank_balance,30640,MU,Before or after viewing saved evaluation,J93-R003 frame 4,Direct display; single branch observation
+93,station,bank_fine,100,MU,Before or after viewing saved evaluation,J93-R003 frame 73,Direct display; single branch observation
+93,station,bank_interest,12,MU,Before or after viewing saved evaluation,J93-R003 frame 73,Direct display; single branch observation
+93,station,bank_balance,30640,MU,Before or after viewing saved evaluation,J93-R003 frame 73,Direct display; single branch observation
+93,station,prior_evaluation_number,2,count,Persisted evaluation,J93-R003 frame 36,Direct display; single branch observation
+93,station,prior_evaluation_fine,100,MU,Reread persisted negative evaluation,J93-R003 frame 36,Direct display; single branch observation
+93,station,additional_fine,0,MU,No ledger or balance change after viewing,J93-R003 frame 73,Comparison of R003 frames 4 and 73; not future referral behavior
+93,cargo,tungsten_volume,2.6,cubic_meters,Starting landed checkpoint,J93-R004 frame 6,Direct display; single branch observation
+93,navigation,endurium_volume,13.4,cubic_meters,Refreshed status during unsuccessful home-system navigation,J93-R004 frame 143,Direct display; single branch observation
+93,navigation,cargo_fullness,28,percent,Refreshed status during unsuccessful home-system navigation,J93-R004 frame 143,Direct display; single branch observation
+93,navigation,docking_confirmed,0,boolean,"Unsuccessful trial, stopped without docking",J93-R004 frame 187,Not evidence docking cannot be achieved
+93,trade,tungsten_sale_observed,0,boolean,Trial ended before reaching Trade Depot,J93-R004 frame 187,No proceeds observed; not failed sale transaction

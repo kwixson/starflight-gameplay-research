@@ -1,0 +1,2 @@
+journal,archive_filename,research_title,archive_bytes,archive_sha256,zip_crc,run_logs,capture_records,hash_match,hash_mismatch,file_missing,key_attempts,first_utc,last_utc,archive_crc32
+93,Starflight_Journal_93.zip,Screened colony candidate and referral persistence; zero-pod capacity; prior evaluation reread; navigation trial,4353438,42f1eed3e8d8377d2f76b0897171f964f583dfc1b7290988d2dec3a5a0004dd6,pass,6,778,778,0,0,840,2026-12-19T12:22:38.217034+00:00,2026-12-19T12:36:24.272229+00:00,7988893e

@@ -1,5 +1,12 @@
 # Changelog
 
+## Journal 93 — 2026-12-19
+
+- Added one archive, six runs, 778 matching capture digests, 840 attempted inputs, 60 curated measurements and no new validation exceptions.
+- Observed unresolved orbital conditions versus local surface findings; logged a screened candidate and verified its recommendation persisted on reload. Colony acceptance untested.
+- Measured zero-pod loaded capacity and purchase clamping in one configuration; confirmed the loaded cargo on reload.
+- Recorded reread of an earlier evaluation without a new debit, and unsuccessful home-system navigation without a tungsten sale. Reconciled totals while preserving earlier corrections and machine-readable documentation.
+
 ## Journal 92 — 2026-12-19
 
 - Added one validated private-archive inventory record, seven runs, 731 timestamped capture checksums (all matching), 1,717 attempted inputs, and 73 curated measurements.
