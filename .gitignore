@@ -1,0 +1,14 @@
+# Never commit private research source archives, game media or saves.
+*.COM
+*.com
+*.EXE
+*.exe
+*.msi
+*.tar.gz
+Starflight_Journal_*.zip
+Starflight_Resume_*
+private-source/
+screens/
+capture/
+play/
+start/

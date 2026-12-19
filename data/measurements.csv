@@ -1,0 +1,43 @@
+journal,category,metric,value,unit,context,source_reference,qualification
+4,trade,zinc_delivered,9,volume,First completed zinc run,149–155,Separate proceeds and interest
+4,trade,zinc_proceeds,1260,MU,First completed zinc run,149–155,Realized sale
+4,trade,interest,4,MU,First completed zinc run,162–163,Separate bank entry
+8,colony,accepted_recommendation_bonus,35000,MU,One suitable world,Evaluation and Bank,Other worlds rejected
+24,mining,mixed_ore_collected,27.1,volume,Two rover collection trips,119,Before sale
+24,mining,listed_value_total,4276,MU,Three materials,119,Not yet realized receipts
+28,navigation,fuel_on_arrival,3.7,fuel units,Distant class 1 expedition,99,Not a round-trip budget
+43,rover,move_count,120,horizontal steps,14 percent efficiency,367,Out-and-back route
+43,rover,energy_remaining,33,percent,120 horizontal steps,367,Started 100 percent
+50,medical,vitality_gain,3,points,Medicine 30 untreated,comparison Y,Same display interval
+50,medical,vitality_gain,6,points,Medicine 30 treated,comparison W,Same display interval
+50,medical,vitality_gain,10,points,Medicine 200 untreated,comparison X,Same display interval
+50,medical,vitality_gain,20,points,Medicine 200 treated,comparison V,Same display interval
+51,medical,mean_detection_interval,60.1,host seconds,Medicine 30 comparison,J49–51,Host time includes capture pauses
+51,medical,mean_detection_interval,39.9,host seconds,Medicine 102 comparison,J51 100–142,Host time includes capture pauses
+51,medical,mean_detection_interval,15.0,host seconds,Medicine 200 comparison,J49–51,Host time includes capture pauses
+54,time,vitality_at_212s,77,points,Idle control,run I,Single matched history
+54,time,vitality_at_212s,76,points,Captures only,run C,Single matched history
+54,time,vitality_at_212s,76,points,Frequent examinations,run E,Single matched history
+70,equipment,initial_mass,110,tons,Class 1 engine and one pod,outfit 27,No additional equipment
+70,equipment,final_mass,134,tons,After shielding armor and weapons installation,outfit 44,Same Class 1 propulsion
+70,equipment,final_acceleration,3,G,Fully equipped comparison,outfit 44,Observed displayed value
+77,colony,suitable_world_bonus,40000,MU,Accepted fifth-orbit recommendation,recommend 254,Distinct tow charge
+77,rescue,tow_charge,88200,MU,Distant rescue,recommend 252,Origin differs from other tow trials
+78,mining,titanium_collected,1.1,volume,First local expedition,609,Listed not in named lithosphere
+78,mining,chromium_collected,7.9,volume,Second local expedition,225,Different site and conditions
+78,mining,promethium_collected,4.3,volume,Second local expedition,278,Different site and conditions
+79,trade,two_material_sale_proceeds,3344,MU,Trained expedition,ore 451,Reconciled with ledger
+79,trade,titanium_sale_proceeds,264,MU,Untrained expedition,metal 365,Reconciled with ledger
+81,equipment,class2_engine_purchase,8000,MU,Engine exchange,engine 85,Original engine sold first
+81,equipment,class1_engine_sale,900,MU,Engine exchange,engine 71,Original buy quote 1000
+81,navigation,departure_fuel,38.4,fuel units,Class 1 expedition,expedition 79,Route history differs
+81,navigation,departure_fuel,31.3,fuel units,Class 2 expedition,fast 76,Route history differs
+81,navigation,arrival_fuel,15.2,fuel units,Class 1 expedition,expedition 320,Route history differs
+81,navigation,arrival_fuel,12.0,fuel units,Class 2 expedition,fast 359,Route history differs
+82,colony,accepted_bonus,35000,MU,Accepted inner world,logCheck 151,Distinct alternative history
+82,colony,rejected_fine,100,MU,Rejected middle world,middleCheck 166,Distinct alternative history
+82,rescue,tow_charge,96000,MU,Class 1 orbit origin,middleCheck 157,Not a controlled engine comparison
+82,rescue,tow_charge,80000,MU,Class 2 landed origin,logCheck 142,Not a controlled engine comparison
+83,navigation,departure_fuel,31.3,fuel units,Class 2 circuit,neutral 13,No tow and no new cargo
+83,navigation,return_fuel,5.4,fuel units,Class 2 circuit,returnTrip 184,Refreshed ship cargo
+83,trade,final_bank_balance,28,MU,Class 2 circuit,returnTrip 216,No new towing fine
