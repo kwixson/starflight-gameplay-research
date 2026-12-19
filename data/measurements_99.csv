@@ -1,0 +1,79 @@
+journal,category,metric,value,unit,context,source_reference,qualification
+99,equipment,ship_mass,100,tons,Station equipment transaction endpoint,J99-R001 frame 6,Displayed; acceleration not independently tested in flight
+99,equipment,acceleration,5,G,Station equipment transaction endpoint,J99-R001 frame 6,Displayed; acceleration not independently tested in flight
+99,equipment,balance,31228,MU,Station equipment transaction endpoint,J99-R001 frame 6,Displayed; acceleration not independently tested in flight
+99,equipment,ship_mass,136,tons,Station equipment transaction endpoint,J99-R001 frame 20,Displayed; acceleration not independently tested in flight
+99,equipment,acceleration,3,G,Station equipment transaction endpoint,J99-R001 frame 20,Displayed; acceleration not independently tested in flight
+99,equipment,balance,28128,MU,Station equipment transaction endpoint,J99-R001 frame 20,Displayed; acceleration not independently tested in flight
+99,equipment,ship_mass,100,tons,Station equipment transaction endpoint,J99-R001 frame 54,Displayed; acceleration not independently tested in flight
+99,equipment,acceleration,5,G,Station equipment transaction endpoint,J99-R001 frame 54,Displayed; acceleration not independently tested in flight
+99,equipment,balance,31028,MU,Station equipment transaction endpoint,J99-R001 frame 54,Displayed; acceleration not independently tested in flight
+99,equipment,ship_mass,181,tons,Station equipment transaction endpoint,J99-R001 frame 76,Displayed; acceleration not independently tested in flight
+99,equipment,acceleration,2,G,Station equipment transaction endpoint,J99-R001 frame 76,Displayed; acceleration not independently tested in flight
+99,equipment,balance,24828,MU,Station equipment transaction endpoint,J99-R001 frame 76,Displayed; acceleration not independently tested in flight
+99,equipment,ship_mass,131,tons,Station equipment transaction endpoint,J99-R001 frame 94,Displayed; acceleration not independently tested in flight
+99,equipment,acceleration,0,G,Station equipment transaction endpoint,J99-R001 frame 94,Displayed; acceleration not independently tested in flight
+99,equipment,balance,25728,MU,Station equipment transaction endpoint,J99-R001 frame 94,Displayed; acceleration not independently tested in flight
+99,equipment,ship_mass,181,tons,Station equipment transaction endpoint,J99-R001 frame 109,Displayed; acceleration not independently tested in flight
+99,equipment,acceleration,5,G,Station equipment transaction endpoint,J99-R001 frame 109,Displayed; acceleration not independently tested in flight
+99,equipment,balance,17728,MU,Station equipment transaction endpoint,J99-R001 frame 109,Displayed; acceleration not independently tested in flight
+99,trade,armor2_purchase_quote,3100,MU,Equipment transaction,J99-R001 frame 15,Displayed quote or accepted transaction
+99,trade,armor2_sale_quote,2900,MU,Equipment transaction,J99-R001 frame 50,Displayed quote or accepted transaction
+99,trade,armor3_purchase_price,6200,MU,Equipment transaction,J99-R001 frame 76,Displayed quote or accepted transaction
+99,trade,engine2_purchase_quote,8000,MU,Equipment transaction,J99-R001 frame 83,Displayed quote or accepted transaction
+99,trade,engine1_sale_credit,900,MU,Equipment transaction,J99-R001 frame 94,Displayed quote or accepted transaction; engine1 credit from balance difference
+99,trade,armor2_round_trip_loss,200,MU,3100 paid minus 2900 received,J99-R001 frame 54,Calculated from frames20 and54
+99,equipment,direct_armor_replacement_refused,1,boolean,Replacement without first removing installed item,J99-R001 frame 38,Direct refusal; not evidence for all equipment types
+99,equipment,direct_engine_replacement_refused,1,boolean,Replacement without first removing installed item,J99-R001 frame 83,Direct refusal; not evidence for all equipment types
+99,equipment,armor_class,2,class_index,Installed equipment,J99-R001 frame 20,Zero means none installed
+99,equipment,armor_class,0,class_index,Installed equipment,J99-R001 frame 54,Zero means none installed
+99,equipment,armor_class,3,class_index,Installed equipment,J99-R001 frame 76,Zero means none installed
+99,equipment,engine_class,0,class_index,Installed equipment,J99-R001 frame 94,Zero means none installed
+99,equipment,engine_class,2,class_index,Installed equipment,J99-R001 frame 109,Zero means none installed
+99,equipment,armor_class,3,class_index,Installed equipment,J99-R001 frame 109,Zero means none installed
+99,equipment,armor_class,3,class_index,Independent reload of armor and engine endpoint,J99-R005 frame 6,Direct display; single branch observation
+99,equipment,engine_class,2,class_index,Independent reload of armor and engine endpoint,J99-R005 frame 6,Direct display; single branch observation
+99,equipment,ship_mass,181,tons,Independent reload of armor and engine endpoint,J99-R005 frame 6,Direct display; single branch observation
+99,equipment,acceleration,5,G,Independent reload of armor and engine endpoint,J99-R005 frame 6,Direct display; single branch observation
+99,equipment,balance,17728,MU,Independent reload of armor and engine endpoint,J99-R005 frame 6,Direct display; single branch observation
+99,equipment,fuel_volume,13.4,cubic_meters,Independent reload of armor and engine endpoint,J99-R005 frame 6,Direct display; single branch observation
+99,crew,navigation_skill,150,displayed_units,Personnel record before deletion,J99-R002 frame 70,Direct display; single branch observation
+99,crew,engineering_skill,100,displayed_units,Personnel record before deletion,J99-R002 frame 70,Direct display; single branch observation
+99,crew,learning_rate,0,displayed_units,Personnel record before deletion,J99-R002 frame 70,Direct display; single branch observation
+99,crew,durability,10,displayed_units,Personnel record before deletion,J99-R002 frame 70,Direct display; single branch observation
+99,crew,vitality,100,percent,Personnel record before deletion,J99-R002 frame 70,Direct display; single branch observation
+99,crew,personnel_record_cleared,1,boolean,Confirmed deletion in expendable branch,J99-R002 frame 76,Direct display; single branch observation
+99,crew,unassigned_roles,2,roles,After deletion and reassignment; six roles,J99-R002 frame 137,Direct display; single branch observation
+99,crew,roles_assigned_to_first_character,2,roles,After deletion and reassignment; six roles,J99-R002 frame 137,Direct display; single branch observation
+99,crew,roles_assigned_to_second_character,2,roles,After deletion and reassignment; six roles,J99-R002 frame 137,Direct display; single branch observation
+99,crew,unassigned_roles,0,roles,After deletion and reassignment; six roles,J99-R002 frame 146,Direct display; single branch observation
+99,crew,roles_assigned_to_first_character,4,roles,After deletion and reassignment; six roles,J99-R002 frame 146,Direct display; single branch observation
+99,crew,roles_assigned_to_second_character,2,roles,After deletion and reassignment; six roles,J99-R002 frame 146,Direct display; single branch observation
+99,crew,unassigned_roles,0,roles,After deletion and reassignment; six roles,J99-R002 frame 182,Direct display; single branch observation
+99,crew,roles_assigned_to_first_character,4,roles,After deletion and reassignment; six roles,J99-R002 frame 182,Direct display; single branch observation
+99,crew,roles_assigned_to_second_character,2,roles,After deletion and reassignment; six roles,J99-R002 frame 182,Direct display; single branch observation
+99,crew,unassigned_roles,0,roles,Independent reload; assignment screen,J99-R006 frame 6,Direct display; single branch observation
+99,crew,roles_assigned_to_first_character,4,roles,Independent reload; assignment screen,J99-R006 frame 6,Direct display; single branch observation
+99,crew,roles_assigned_to_second_character,2,roles,Independent reload; assignment screen,J99-R006 frame 6,Direct display; single branch observation
+99,cargo,tungsten_volume,2.6,cubic_meters,Landed near-home checkpoint,J99-R003 frame 6,Direct display; single branch observation
+99,cargo,chromium_volume,7.9,cubic_meters,Landed near-home checkpoint,J99-R003 frame 6,Direct display; single branch observation
+99,cargo,promethium_volume,4.3,cubic_meters,Landed near-home checkpoint,J99-R003 frame 6,Direct display; single branch observation
+99,cargo,fuel_volume,13.4,cubic_meters,Landed near-home checkpoint,J99-R003 frame 6,Direct display; single branch observation
+99,exploration,system_x,125,displayed_coordinate,Home system view,J99-R003 frame 56,Direct display; single branch observation
+99,exploration,system_y,100,displayed_coordinate,Home system view,J99-R003 frame 56,Direct display; single branch observation
+99,exploration,spectral_class,G,category,Home system view,J99-R003 frame 56,Direct display; single branch observation
+99,exploration,ecosphere_lower,3,orbit_index,Home system view,J99-R003 frame 56,Direct display; single branch observation
+99,exploration,ecosphere_upper,5,orbit_index,Home system view,J99-R003 frame 56,Direct display; single branch observation
+99,travel,dock_invitation_observed,1,boolean,Approach to identified local station,J99-R003 frame 129,Explicit docking prompt; not a successful dock
+99,travel,dock_confirmed,0,boolean,Limit of this approach trial,J99-R003 frame 150,Failed trial; no depot or sale observed
+99,travel,ship_energy,9,displayed_units,Outbound from previously visited region,J99-R004 frame 99,Refreshed or visible status; no fuel consumption formula inferred
+99,travel,position_x,183,displayed_coordinate,Outbound location,J99-R004 frame 99,Direct display; single branch observation
+99,travel,position_y,94,displayed_coordinate,Outbound location,J99-R004 frame 99,Direct display; single branch observation
+99,travel,ship_energy,7.9,displayed_units,Outbound from previously visited region,J99-R004 frame 148,Refreshed or visible status; no fuel consumption formula inferred
+99,travel,position_x,185,displayed_coordinate,Outbound location,J99-R004 frame 148,Direct display; single branch observation
+99,travel,position_y,96,displayed_coordinate,Outbound location,J99-R004 frame 148,Direct display; single branch observation
+99,travel,ship_energy,7.85,displayed_units,Outbound from previously visited region,J99-R004 frame 160,Refreshed or visible status; no fuel consumption formula inferred
+99,travel,position_x,185,displayed_coordinate,Outbound location,J99-R004 frame 160,Direct display; single branch observation
+99,travel,position_y,96,displayed_coordinate,Outbound location,J99-R004 frame 160,Direct display; single branch observation
+99,communications,hail_contact_confirmed,0,boolean,No confirmed response to hail,J99-R004 frame 111,Negative trial only; not evidence of regional absence
+99,communications,motion_alert_observed,1,boolean,Outbound route,J99-R004 frame 148,Motion alert not proof of new species

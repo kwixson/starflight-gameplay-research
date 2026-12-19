@@ -1,0 +1,2 @@
+journal,archive_filename,research_title,archive_bytes,archive_sha256,zip_crc,run_logs,capture_records,hash_match,hash_mismatch,file_missing,key_attempts,first_utc,last_utc,archive_crc32
+99,Starflight_Journal_99.zip,"Equipment tradeoffs, crew reassignment, local docking and outbound contact trials",3717306,0e9494a43a87e9aa19be6c9a7dfe8c31c4e309b0cf2ee2413c693f025834d56e,pass,6,674,674,0,0,1159,2026-12-19T18:27:58.078729+00:00,2026-12-19T18:40:20.871601+00:00,ebc34bee

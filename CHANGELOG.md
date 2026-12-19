@@ -1,5 +1,12 @@
 # Changelog
 
+## Journal 99 — 2026-12-19
+
+- Added one validated archive, six runs, 674 matching timestamped capture digests, 1,159 attempted inputs, and 78 curated observations; no new exceptions.
+- Measured equipment cost, displayed mass and acceleration, and refusal of direct replacement; recorded personnel deletion and multi-role reassignment. Two normal save/reload endpoints verified.
+- Observed docking invitation but no completed docking or sale, and outbound motion reports but no new alien encounter.
+- Reconciled public totals and preserved older corrections and AI discovery documentation. No raw game evidence distributed.
+
 ## Journal 98 — 2026-12-19
 
 - Added a validated archive record, six runs, 602 matching timestamped capture checksums, 499 attempted inputs and 112 curated measurement rows, with no new validation exceptions.
