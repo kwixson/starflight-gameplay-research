@@ -1,0 +1,26 @@
+# Starflight gameplay research
+
+> Independent, observational research on the original DOS edition of Starflight, using a color EGA display and DOSBox. The repository contains curated measurements, run and archive inventories, capture digests, and interpretation corrections. It does not contain the game, original artwork, screenshots, dialogue, private journals, save binaries, or input sequences.
+
+Use the latest repository tree, or pin a commit for reproducibility. The JSON manifest defines file discovery and field semantics; it is designed to remain useful as new journals are appended. Do not infer the latest journal from a capture partition's filename range. Use the maximum journal value in the archive inventory.
+
+## Start here
+
+- [Machine-readable dataset manifest](https://raw.githubusercontent.com/kwixson/starflight-gameplay-research/main/data/manifest.json): JSON table schemas, discovery patterns, joins, deduplication keys, validation and correction policy.
+- [AI data-access and interpretation guide](https://github.com/kwixson/starflight-gameplay-research/blob/main/docs/ai-data-guide.md): Retrieval, examples and citation guidance.
+- [README](https://github.com/kwixson/starflight-gameplay-research/blob/main/README.md): Current snapshot, research scope, corrections and links.
+- [Incremental partitions](https://github.com/kwixson/starflight-gameplay-research/blob/main/docs/incremental-data.md): How additions extend the baseline without replacing historical evidence.
+- [Methods](https://github.com/kwixson/starflight-gameplay-research/blob/main/docs/methods.md): Collection procedure and historical data dictionary.
+
+## Data and results
+
+- [Data directory](https://github.com/kwixson/starflight-gameplay-research/tree/main/data): Discover all matching CSV partitions here; the base CSVs alone are not the full dataset.
+- [Findings directory](https://github.com/kwixson/starflight-gameplay-research/tree/main/docs): Read the baseline findings and per-journal findings, including qualifications and negative results.
+- [Journal 87 correction records](https://raw.githubusercontent.com/kwixson/starflight-gameplay-research/main/data/corrections_87.csv): Explicit amendments to Journal 86. Discover any later corrections through the manifest.
+
+## Interpretation essentials
+
+- Treat branches from a shared save as alternative trials, not one continuous history. A key attempt is not proof of an accepted action.
+- Prefer the latest explicit correction over the superseded reading while retaining and citing both provenance records. Corrections are not new trials.
+- An image digest is an integrity reference, not a published image or proof of a game's internal implementation. Retain mismatch records, exclude only documented duplicates, and distinguish direct observations, estimates, arithmetic, failed trials and hypotheses.
+- The data are selective and incomplete. Missing measurements do not establish absence; observed behavior is not a universal rule. Cite a repository commit, CSV path, journal, run and frame where available. Do not invent missing source evidence.

@@ -1,0 +1,728 @@
+{
+  "manifest_version": "1.0.0",
+  "title": "Starflight DOS gameplay research — public observational dataset",
+  "description": "Original research observations of the DOS edition of Starflight in DOSBox, with selective measurements and a checksum-based index of privately retained evidence. The public dataset is neither the game nor a reconstruction specification.",
+  "repository": {
+    "full_name": "kwixson/starflight-gameplay-research",
+    "url": "https://github.com/kwixson/starflight-gameplay-research",
+    "default_branch_discovery": "https://api.github.com/repos/kwixson/starflight-gameplay-research",
+    "branch_commit_lookup_template": "https://api.github.com/repos/kwixson/starflight-gameplay-research/branches/{branch}",
+    "commit_lookup_template": "https://api.github.com/repos/kwixson/starflight-gameplay-research/git/commits/{commit_sha}",
+    "tree_lookup_template": "https://api.github.com/repos/kwixson/starflight-gameplay-research/git/trees/{tree_sha}?recursive=1",
+    "raw_file_url_template": "https://raw.githubusercontent.com/kwixson/starflight-gameplay-research/{commit_sha}/{path}",
+    "browser_file_url_template": "https://github.com/kwixson/starflight-gameplay-research/blob/{commit_sha}/{path}",
+    "pin_one_commit": true,
+    "tree_truncation_policy": "Enumerate data and docs directories completely if recursive tree is truncated. Do not interpret a partial preview as a complete file."
+  },
+  "documentation": {
+    "entry_point": "llms.txt",
+    "guide": "docs/ai-data-guide.md",
+    "current_snapshot": "README.md",
+    "methods": "docs/methods.md",
+    "partition_policy": "docs/incremental-data.md",
+    "baseline_findings": "docs/findings.md",
+    "findings_path_regex": "^docs/findings-[0-9]+\\.md$",
+    "changelog": "CHANGELOG.md"
+  },
+  "csv": {
+    "encoding": "UTF-8",
+    "delimiter": ",",
+    "quote_char": "\"",
+    "header": true,
+    "line_endings": [
+      "LF",
+      "CRLF"
+    ],
+    "decimal_separator": ".",
+    "datetime_format": "ISO 8601 UTC",
+    "boolean_case_insensitive": true,
+    "blank_or_missing_optional_field": "unknown_or_not_recorded",
+    "zero_is_missing": false,
+    "union": "Concatenate all exact matching CSV paths once at a pinned commit; align by column name. Preserve source path and 1-based CSV data-row position, excluding header.",
+    "field_types": {
+      "integer": "Base-10 integer where present; preserve original text for provenance.",
+      "string": "Original text; trim only if normalization is justified. Hashes, IDs and filenames must retain significant characters.",
+      "boolean": "Parse textual true/false case-insensitively.",
+      "datetime": "Parse ISO 8601 UTC with offset; preserve original timestamp."
+    },
+    "unknown_field_policy": "Preserve unknown future columns and consult updated manifest. Missing required columns indicate schema drift or incomplete retrieval; do not silently fill."
+  },
+  "coverage": {
+    "derive_from_table": "archives",
+    "journal_column": "journal",
+    "latest": "max(journal)",
+    "count": "count distinct journal",
+    "expected_contiguity": false,
+    "never_infer_from_filename_range": true,
+    "example": "captures_84-93.csv historically contains journals 84–85; discover actual row values.",
+    "aggregate_snapshot_source": "README.md (cross-check against current archive inventory, not older historical totals in methods)."
+  },
+  "tables": [
+    {
+      "id": "archives",
+      "path_regex": "^data/archives(?:_[0-9]+)?\\.csv$",
+      "description": "Inventory of original private journal ZIPs and aggregate audit results. Each row establishes actual journal coverage.",
+      "key": [
+        "journal"
+      ],
+      "fields": [
+        {
+          "name": "journal",
+          "type": "integer",
+          "description": "Stable journal number; use actual values, not partition suffixes.",
+          "required": true
+        },
+        {
+          "name": "archive_filename",
+          "type": "string",
+          "description": "Private ZIP basename, not a public download path.",
+          "required": true
+        },
+        {
+          "name": "research_title",
+          "type": "string",
+          "description": "Original research-log title.",
+          "required": true
+        },
+        {
+          "name": "archive_bytes",
+          "type": "integer",
+          "description": "Private ZIP length in bytes.",
+          "required": true
+        },
+        {
+          "name": "archive_sha256",
+          "type": "string",
+          "description": "SHA-256 of entire original private ZIP.",
+          "required": true,
+          "pattern": "^[0-9a-f]{64}$"
+        },
+        {
+          "name": "zip_crc",
+          "type": "string",
+          "description": "ZIP member CRC/integrity test result; pass indicates successful test.",
+          "required": true
+        },
+        {
+          "name": "run_logs",
+          "type": "integer",
+          "description": "Indexed run-log count.",
+          "required": true
+        },
+        {
+          "name": "capture_records",
+          "type": "integer",
+          "description": "Canonical capture-record count (historical indexed count).",
+          "required": true
+        },
+        {
+          "name": "hash_match",
+          "type": "integer",
+          "description": "Number of referenced PNG digests that matched the private recheck.",
+          "required": true
+        },
+        {
+          "name": "hash_mismatch",
+          "type": "integer",
+          "description": "Number of retained digest mismatches.",
+          "required": true
+        },
+        {
+          "name": "file_missing",
+          "type": "integer",
+          "description": "Number of referenced PNGs missing on private verification.",
+          "required": true
+        },
+        {
+          "name": "key_attempts",
+          "type": "integer",
+          "description": "Count of input attempts across indexed capture records.",
+          "required": true
+        },
+        {
+          "name": "first_utc",
+          "type": "datetime",
+          "description": "First capture timestamp, UTC.",
+          "required": true
+        },
+        {
+          "name": "last_utc",
+          "type": "datetime",
+          "description": "Last capture timestamp, UTC.",
+          "required": true
+        },
+        {
+          "name": "archive_crc32",
+          "type": "string",
+          "description": "CRC-32 of entire private ZIP as eight hexadecimal characters; distinct from zip_crc.",
+          "required": false,
+          "pattern": "^[0-9a-f]{8}$"
+        }
+      ]
+    },
+    {
+      "id": "runs",
+      "path_regex": "^data/runs(?:_[0-9]+)?\\.csv$",
+      "description": "One row per indexed run log. Distinct runs can be alternative branches from a shared saved state.",
+      "key": [
+        "journal",
+        "run_id"
+      ],
+      "fields": [
+        {
+          "name": "journal",
+          "type": "integer",
+          "description": "Parent archive journal.",
+          "required": true
+        },
+        {
+          "name": "run_id",
+          "type": "string",
+          "description": "Generated identifier, e.g. J91-R006. Preserve spelling.",
+          "required": true,
+          "pattern": "^J[0-9]+-R[0-9]+$"
+        },
+        {
+          "name": "source_folder",
+          "type": "string",
+          "description": "Original folder inside private archive; root may denote top-level log; not a public path.",
+          "required": true
+        },
+        {
+          "name": "first_utc",
+          "type": "datetime",
+          "description": "First run capture timestamp.",
+          "required": true
+        },
+        {
+          "name": "last_utc",
+          "type": "datetime",
+          "description": "Last run capture timestamp.",
+          "required": true
+        },
+        {
+          "name": "capture_records",
+          "type": "integer",
+          "description": "Canonical captures in this run.",
+          "required": true
+        },
+        {
+          "name": "passive_captures",
+          "type": "integer",
+          "description": "Capture records with no attempted input.",
+          "required": true
+        },
+        {
+          "name": "key_attempts",
+          "type": "integer",
+          "description": "Total attempted inputs in indexed run.",
+          "required": true
+        },
+        {
+          "name": "hash_match",
+          "type": "integer",
+          "description": "Matching capture digest records.",
+          "required": true
+        },
+        {
+          "name": "hash_mismatch",
+          "type": "integer",
+          "description": "Mismatching capture digest records.",
+          "required": true
+        },
+        {
+          "name": "file_missing",
+          "type": "integer",
+          "description": "Missing referenced captures.",
+          "required": true
+        },
+        {
+          "name": "utc_nondecreasing",
+          "type": "boolean",
+          "description": "Whether timestamps in the original event sequence were nondecreasing. Parse true/false case-insensitively.",
+          "required": true
+        }
+      ]
+    },
+    {
+      "id": "captures",
+      "path_regex": "^data/captures_[0-9]+(?:-[0-9]+)?\\.csv$",
+      "description": "Timestamped capture digest index (not images or raw input). Line is original event-log position; repeated filenames with different digests are distinct retained records.",
+      "key": [
+        "journal",
+        "run_id",
+        "frame_name",
+        "recorded_png_sha256"
+      ],
+      "fields": [
+        {
+          "name": "journal",
+          "type": "integer",
+          "description": "Parent journal.",
+          "required": true
+        },
+        {
+          "name": "run_id",
+          "type": "string",
+          "description": "Parent run ID.",
+          "required": true
+        },
+        {
+          "name": "line",
+          "type": "integer",
+          "description": "1-based original JSONL event position, not necessarily frame number.",
+          "required": true
+        },
+        {
+          "name": "frame_name",
+          "type": "string",
+          "description": "Exact recorded PNG basename, including leading zeros when present.",
+          "required": true
+        },
+        {
+          "name": "capture_utc",
+          "type": "datetime",
+          "description": "Host capture timestamp in UTC, not game elapsed time.",
+          "required": true
+        },
+        {
+          "name": "key_attempt_count",
+          "type": "integer",
+          "description": "Number of recorded input attempts in this event. Zero means passive.",
+          "required": true
+        },
+        {
+          "name": "width_px",
+          "type": "integer",
+          "description": "Recorded image width in pixels.",
+          "required": true
+        },
+        {
+          "name": "height_px",
+          "type": "integer",
+          "description": "Recorded image height in pixels.",
+          "required": true
+        },
+        {
+          "name": "recorded_png_sha256",
+          "type": "string",
+          "description": "Logged SHA-256 of capture PNG, not necessarily later bytes when mismatched.",
+          "required": true,
+          "pattern": "^[0-9a-f]{64}$"
+        },
+        {
+          "name": "recheck_status",
+          "type": "string",
+          "description": "Private evidence recheck: match, hash_mismatch or not_found.",
+          "required": true
+        }
+      ]
+    },
+    {
+      "id": "measurements",
+      "path_regex": "^data/measurements(?:_[0-9]+)?\\.csv$",
+      "description": "Selective curated measurements and observations. No universal primary key; retain provenance, qualifiers and units.",
+      "key": null,
+      "fields": [
+        {
+          "name": "journal",
+          "type": "integer",
+          "description": "Journal containing the observation.",
+          "required": true
+        },
+        {
+          "name": "category",
+          "type": "string",
+          "description": "Research topic; vocabulary is open.",
+          "required": true
+        },
+        {
+          "name": "metric",
+          "type": "string",
+          "description": "Named measured quantity or indicator; vocabulary is open.",
+          "required": true
+        },
+        {
+          "name": "value",
+          "type": "string",
+          "description": "Original reading, numeric when applicable; parse according to unit and context, retaining raw text.",
+          "required": true
+        },
+        {
+          "name": "unit",
+          "type": "string",
+          "description": "Reported unit, e.g. percent, volume, MU, boolean; not a universal normalized vocabulary.",
+          "required": true
+        },
+        {
+          "name": "context",
+          "type": "string",
+          "description": "Experimental circumstances and branch information.",
+          "required": true
+        },
+        {
+          "name": "source_reference",
+          "type": "string",
+          "description": "Free-text frame or run reference; may contain ranges, several frames or branch names.",
+          "required": true
+        },
+        {
+          "name": "qualification",
+          "type": "string",
+          "description": "Interpretation caveats, estimates, limitations or result status.",
+          "required": true
+        }
+      ]
+    },
+    {
+      "id": "validation_exceptions",
+      "path_regex": "^data/validation_exceptions(?:_[0-9]+)?\\.csv$",
+      "description": "Audit exceptions; header-only partitions are valid. An explicitly excluded exact duplicate is not a canonical capture.",
+      "key": [
+        "journal",
+        "run_id",
+        "line",
+        "status"
+      ],
+      "fields": [
+        {
+          "name": "journal",
+          "type": "integer",
+          "description": "Journal containing raw event.",
+          "required": true
+        },
+        {
+          "name": "run_id",
+          "type": "string",
+          "description": "Run containing raw event.",
+          "required": true
+        },
+        {
+          "name": "line",
+          "type": "integer",
+          "description": "Original event-log line; may not exist in canonical captures when excluded.",
+          "required": true
+        },
+        {
+          "name": "status",
+          "type": "string",
+          "description": "Audit disposition, e.g. hash_mismatch, not_found, duplicate_same_digest_excluded.",
+          "required": true
+        }
+      ]
+    },
+    {
+      "id": "corrections",
+      "path_regex": "^data/corrections(?:_[0-9]+)?\\.csv$",
+      "description": "Explicit reinterpretations of previous evidence. These are amendments, not additional experimental trials.",
+      "key": [
+        "correction_journal",
+        "target_journal",
+        "target_run_id",
+        "target_frame",
+        "metric",
+        "source_png_sha256"
+      ],
+      "fields": [
+        {
+          "name": "correction_journal",
+          "type": "integer",
+          "description": "Journal that issued the correction.",
+          "required": true
+        },
+        {
+          "name": "target_journal",
+          "type": "integer",
+          "description": "Journal whose interpretation was amended.",
+          "required": true
+        },
+        {
+          "name": "target_run_id",
+          "type": "string",
+          "description": "Target run identifier.",
+          "required": true
+        },
+        {
+          "name": "target_frame",
+          "type": "integer",
+          "description": "Target frame number (resolve actual PNG basename rather than assuming padding).",
+          "required": true
+        },
+        {
+          "name": "metric",
+          "type": "string",
+          "description": "Corrected metric or contextual statement; may differ from the original measurement metric name.",
+          "required": true
+        },
+        {
+          "name": "prior_reading",
+          "type": "string",
+          "description": "Original interpretation, possibly with units or directions.",
+          "required": true
+        },
+        {
+          "name": "corrected_reading",
+          "type": "string",
+          "description": "Revised interpretation, possibly with units or directions.",
+          "required": true
+        },
+        {
+          "name": "source_png_sha256",
+          "type": "string",
+          "description": "Independently rechecked evidence PNG digest supporting the correction.",
+          "required": true,
+          "pattern": "^[0-9a-f]{64}$"
+        },
+        {
+          "name": "reason",
+          "type": "string",
+          "description": "Why the interpretation was revised; may identify corroboration or a withdrawn conclusion.",
+          "required": true
+        }
+      ]
+    }
+  ],
+  "relations": [
+    {
+      "from": "runs",
+      "from_fields": [
+        "journal"
+      ],
+      "to": "archives",
+      "to_fields": [
+        "journal"
+      ],
+      "cardinality": "many_to_one"
+    },
+    {
+      "from": "captures",
+      "from_fields": [
+        "journal",
+        "run_id"
+      ],
+      "to": "runs",
+      "to_fields": [
+        "journal",
+        "run_id"
+      ],
+      "cardinality": "many_to_one"
+    },
+    {
+      "from": "validation_exceptions",
+      "from_fields": [
+        "journal",
+        "run_id",
+        "line"
+      ],
+      "to": "captures",
+      "to_fields": [
+        "journal",
+        "run_id",
+        "line"
+      ],
+      "cardinality": "zero_or_more",
+      "note": "Excluded duplicate events have no corresponding canonical capture. Resolve conflicting capture metadata explicitly."
+    },
+    {
+      "from": "measurements",
+      "from_fields": [
+        "journal"
+      ],
+      "to": "archives",
+      "to_fields": [
+        "journal"
+      ],
+      "cardinality": "many_to_one",
+      "note": "Source reference is free text. Resolve actual run and frame(s) contextually; do not globally join on frame number."
+    },
+    {
+      "from": "corrections",
+      "from_fields": [
+        "target_journal",
+        "target_run_id"
+      ],
+      "to": "runs",
+      "to_fields": [
+        "journal",
+        "run_id"
+      ],
+      "cardinality": "many_to_one",
+      "note": "Resolve target_frame against actual PNG name and use source_png_sha256 to distinguish evidence. Contextual corrections can address multiple or zero directly corresponding measurement rows."
+    }
+  ],
+  "validation": {
+    "status_meanings": {
+      "match": "Recomputed PNG digest matched logged SHA-256 during private audit.",
+      "hash_mismatch": "Logged event retained, referenced PNG did not match digest at time of audit.",
+      "not_found": "Referenced private PNG not found when checked.",
+      "duplicate_same_digest_excluded": "Exact canonical-key repeat already excluded from capture totals (exception only)."
+    },
+    "deduplication": {
+      "capture_key": [
+        "journal",
+        "run_id",
+        "frame_name",
+        "recorded_png_sha256"
+      ],
+      "run_key": [
+        "journal",
+        "run_id"
+      ],
+      "archive_key": [
+        "journal"
+      ],
+      "correction_key": [
+        "correction_journal",
+        "target_journal",
+        "target_run_id",
+        "target_frame",
+        "metric",
+        "source_png_sha256"
+      ],
+      "never_deduplicate_by_digest_alone": true,
+      "metadata_conflict": "Report differences between rows sharing a key; do not silently overwrite."
+    },
+    "reconciliation": [
+      {
+        "group_by": [
+          "journal"
+        ],
+        "check": "count(canonical captures) = archives.capture_records; count(runs) = archives.run_logs"
+      },
+      {
+        "group_by": [
+          "journal",
+          "run_id"
+        ],
+        "check": "count(canonical captures) = runs.capture_records; sum(capture.key_attempt_count) = runs.key_attempts"
+      },
+      {
+        "group_by": [
+          "journal"
+        ],
+        "check": "sum(runs.key_attempts) = archives.key_attempts; sum(capture.key_attempt_count) = archives.key_attempts"
+      },
+      {
+        "group_by": [
+          "journal",
+          "run_id"
+        ],
+        "check": "count each recheck_status and compare to run inventory hash_match/hash_mismatch/file_missing"
+      },
+      {
+        "group_by": [
+          "journal"
+        ],
+        "check": "sum run audit counts and compare to archive audit counts"
+      }
+    ],
+    "exception_policy": "Do not silently subtract excluded duplicates a second time or discard canonical mismatches. Report any reconciliation discrepancy and affected source.",
+    "private_evidence_rehash_possible_from_public_data": false
+  },
+  "correction_policy": {
+    "apply_before_interpretation": true,
+    "preserve_original": true,
+    "explicit_correction_takes_precedence_over_superseded_reading": true,
+    "count_as_new_measurement_or_trial": false,
+    "match": "Target journal, run, actual frame and metric or context; source digest corroborates evidence. Not an automatic one-to-one numeric replacement.",
+    "conflicts": "Read correction reason and later findings; if unresolved, label conflict rather than choose silently.",
+    "worked_example": {
+      "target_journal": 86,
+      "target_run_id": "J86-R002",
+      "target_frame": 41,
+      "metric": "zinc_listed_value",
+      "original": "40",
+      "corrected": "140",
+      "correction_journal": 87,
+      "correction_path": "data/corrections_87.csv",
+      "corroboration": "J87-R003 frame 242; sale proceeds also documented through frames 255 and 265."
+    }
+  },
+  "interpretation": {
+    "evidence_kinds": [
+      {
+        "kind": "direct_observation",
+        "meaning": "Displayed state at specific frame; not a universal mechanism."
+      },
+      {
+        "kind": "derived_measurement",
+        "meaning": "Arithmetic over observations; cite contributing frames."
+      },
+      {
+        "kind": "displayed_estimate",
+        "meaning": "Reported estimate; not measured elapsed time."
+      },
+      {
+        "kind": "failed_or_negative_trial",
+        "meaning": "Outcome unconfirmed or absent under tested conditions; not proof of impossibility."
+      },
+      {
+        "kind": "hypothesis",
+        "meaning": "Possible explanation not established by observed data."
+      }
+    ],
+    "classification_note": "These categories guide interpretation of free-text context and qualification; they are not a dedicated enumerated CSV field.",
+    "branch_relationship": "Distinct runs may start from same checkpoint; do not concatenate alternative outcomes as one history.",
+    "clock": "UTC captures are host time, not in-game ticks or dates.",
+    "input": "Key attempts do not establish accepted input.",
+    "units": "Keep reported units and categories; compare only compatible quantities and states.",
+    "causal_claims": "Avoid universal rules, rates or causal conclusions without controlled and repeated evidence.",
+    "missing_data": "Unknown or untested; not evidence of absence."
+  },
+  "provenance": {
+    "public_contains": [
+      "Original research narrative",
+      "Curated quantitative observations",
+      "Run and archive inventory",
+      "Timestamped capture checksums and metadata",
+      "Validation exceptions and corrections"
+    ],
+    "not_public": [
+      "Game executable or data files",
+      "Private archive ZIPs",
+      "Save binaries",
+      "Screenshots or artwork",
+      "Original dialogue or copy-protection material",
+      "Literal raw input logs",
+      "Credentials or private file identifiers"
+    ],
+    "digest_scope": "Integrity references to private bytes; not independent public visual or binary evidence.",
+    "licensing_note": "Original game expressive material remains with its rights holders; publication of research metadata is not permission to redistribute or reproduce game assets."
+  },
+  "citation": {
+    "required_when_available": [
+      "repository_url",
+      "commit_sha",
+      "public_csv_path",
+      "journal",
+      "run_id",
+      "frame_name_or_reference"
+    ],
+    "additional_when_relevant": [
+      "recorded_png_sha256",
+      "recheck_status",
+      "source_reference",
+      "qualification",
+      "correction_path"
+    ],
+    "example": {
+      "commit_sha": "38dc9a3d867e8402bf1cd3f786f932eb293cc99f",
+      "public_csv_path": "data/measurements_91.csv",
+      "journal": 91,
+      "run_id": "J91-R006",
+      "source_reference": "J91-R006 frame 4",
+      "metric": "hull_efficiency",
+      "value": "53",
+      "unit": "percent",
+      "qualification": "Independent reload; active hull job"
+    },
+    "rule": "Cite original and correction sources for corrected readings. If a source reference cannot be resolved, state the limitation."
+  },
+  "maintenance": {
+    "append_only_partitions": true,
+    "derive_latest_dynamically": true,
+    "update_manifest_when_schemas_change": true,
+    "preserve_historical_rows_and_corrections": true,
+    "update_readme_snapshot_and_findings": true
+  }
+}

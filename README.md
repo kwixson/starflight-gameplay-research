@@ -4,6 +4,8 @@ Independent observational research on the original DOS edition of *Starflight*, 
 
 ## Contents
 
+**For AI agents and automated analysis:** start with [llms.txt](llms.txt), the [machine-readable dataset manifest](data/manifest.json), and the [AI data-access and interpretation guide](docs/ai-data-guide.md). These describe partition discovery, schemas, joins, corrections, provenance, and citation conventions.
+
 - [Research findings](docs/findings.md) — concise results through Journal 85.
 - [Journal 86 findings](docs/findings-86.md) — zinc collection, cargo separation and persistence; see the material corrections below before using the traversal comparison.
 - [Journal 87 findings](docs/findings-87.md) — actual mineral-sale proceeds, bank persistence, engineering and unsuccessful contact controls, and corrections to Journal 86.
