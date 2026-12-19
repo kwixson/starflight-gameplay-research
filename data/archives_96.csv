@@ -1,0 +1,2 @@
+journal,archive_filename,research_title,archive_bytes,archive_sha256,zip_crc,run_logs,capture_records,hash_match,hash_mismatch,file_missing,key_attempts,first_utc,last_utc,archive_crc32
+96,Starflight_Journal_96.zip,Science training near saturation; reversible fuel trade; controlled return attempt,1863459,1dbed52c9a36f251761d32bcc0ebfc05cccf824e9626eb77c27960209f3f87bb,pass,5,358,358,0,0,1198,2026-12-19T15:26:14.983391+00:00,2026-12-19T15:37:15.949688+00:00,7cac5aaa

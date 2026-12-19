@@ -1,6 +1,6 @@
 # Incremental data partitions
 
-Journals 86–95 are published as append-only CSV partitions rather than rewriting the larger historical tables. This makes the updates independently reviewable while preserving the earlier data tables byte-for-byte.
+Journals 86–96 are published as append-only CSV partitions rather than rewriting the larger historical tables. This makes the updates independently reviewable while preserving the earlier data tables byte-for-byte.
 
 - `data/archives_86.csv` is compatible with `data/archives.csv` and adds one documented trailing field, `archive_crc32`, for the CRC-32 of the private archive file itself. `zip_crc` remains the ZIP member-integrity test result.
 - `data/runs_86.csv` uses the same schema as `data/runs.csv`.
@@ -26,5 +26,7 @@ Journals 86–95 are published as append-only CSV partitions rather than rewriti
 
 - Journal 95 adds equivalent `*_95.csv` partitions: one archive, six runs, 373 matching completed capture records, 58 curated measurements and no new digest exceptions (header-only exception table). One normal save/reload verified. R004 final uncompleted capture attempts may not be recorded; see the findings for the procedural limitation.
 
-Consumers should concatenate each base table with its numbered incremental partitions, matching columns by name. Deduplicate captures on `(journal, run_id, frame_name, recorded_png_sha256)` (retain line for provenance, especially filename reuse), runs on `(journal, run_id)`, archives on `journal`, and corrections on `(correction_journal, target_journal, target_run_id, target_frame, metric, source_png_sha256)`. The combined snapshot through Journal 95 contains 94 archives, 576 runs, 55,175 capture rows, 55,159 digest matches, 16 retained mismatches, no missing referenced captures, 85,307 attempted inputs, 540 curated measurement rows, and 13 correction records. Historical row counts intentionally include superseded records. Full-size visual rereads and cross-check arithmetic should supplement checksum audits: intact evidence can still be misinterpreted.
+- Journal 96 adds equivalent `*_96.csv` partitions: one archive, five runs, 358 matching captures, 55 curated measurements and no new exceptions (header-only exception table). One independently verified normal save; no schema or discovery change.
+
+Consumers should concatenate each base table with its numbered incremental partitions, matching columns by name. Deduplicate captures on `(journal, run_id, frame_name, recorded_png_sha256)` (retain line for provenance, especially filename reuse), runs on `(journal, run_id)`, archives on `journal`, and corrections on `(correction_journal, target_journal, target_run_id, target_frame, metric, source_png_sha256)`. The combined snapshot through Journal 96 contains 95 archives, 581 runs, 55,533 capture rows, 55,517 digest matches, 16 retained mismatches, no missing referenced captures, 86,505 attempted inputs, 595 curated measurement rows, and 13 correction records. Historical row counts intentionally include superseded records. Full-size visual rereads and cross-check arithmetic should supplement checksum audits: intact evidence can still be misinterpreted.
 

@@ -1,0 +1,56 @@
+journal,category,metric,value,unit,context,source_reference,qualification
+96,personnel,science_skill,212,displayed_skill,Before or after five sessions,J96-R001 frame 6,Direct display; single branch observation
+96,personnel,navigation_skill,57,displayed_skill,Unchanged,J96-R001 frame 6,Direct display; single branch observation
+96,personnel,learning_rate,9,displayed_units,Displayed learning rate,J96-R001 frame 6,Direct display; single branch observation
+96,personnel,science_skill,250,displayed_skill,Before or after five sessions,J96-R001 frame 16,Direct display; single branch observation
+96,personnel,navigation_skill,57,displayed_skill,Unchanged,J96-R001 frame 16,Direct display; single branch observation
+96,personnel,learning_rate,9,displayed_units,Displayed learning rate,J96-R001 frame 16,Direct display; single branch observation
+96,personnel,balance,1544,MU,Before five sessions,J96-R001 frame 10,Direct display; single branch observation
+96,personnel,cost_per_training_session,300,MU,Prompt,J96-R001 frame 10,Direct display; single branch observation
+96,personnel,maximum_training_sessions,5,count,Prompt,J96-R001 frame 10,Direct display; single branch observation
+96,personnel,training_sessions_purchased,5,count,Selected five sessions,J96-R001 frame 16,Direct display; single branch observation
+96,personnel,science_skill_gain,38,displayed_skill,250 minus 212,J96-R001 frame 16,Calculated; less than five times nine
+96,personnel,uncapped_expected_gain,45,displayed_skill,Five times displayed learning rate,J96-R001 frame 16,"Hypothetical linear gain, not observed"
+96,personnel,additional_training_refused,1,boolean,Insufficient funds notice,J96-R001 frame 22,No inference about funded post-cap sessions
+96,personnel,science_skill,250,displayed_skill,Independent reload,J96-R005 frame 6,Direct display; single branch observation
+96,personnel,navigation_skill,57,displayed_skill,Independent reload,J96-R005 frame 6,Direct display; single branch observation
+96,trade,training_paid,1500,MU,1544 minus 44,J96-R005 frame 28,Calculated from R001 frame 10 and R005 frame 28
+96,travel,fuel_volume,33.4,cubic_meters,Before attempted departure,J96-R002 frame 46,Direct display; single branch observation
+96,travel,cargo_fullness,66,percent,Before attempted departure,J96-R002 frame 46,Direct display; single branch observation
+96,travel,departure_confirmed,0,boolean,Launch challenge unresolved,J96-R002 frame 62,Failed trial; no departure
+96,cargo,tungsten_volume,2.6,cubic_meters,Matched starting surface cargo,J96-R003 frame 6,Direct display; single branch observation
+96,cargo,chromium_volume,7.9,cubic_meters,Matched starting surface cargo,J96-R003 frame 6,Direct display; single branch observation
+96,cargo,promethium_volume,4.3,cubic_meters,Matched starting surface cargo,J96-R003 frame 6,Direct display; single branch observation
+96,cargo,fuel_volume,13.4,cubic_meters,Matched starting surface cargo,J96-R003 frame 6,Direct display; single branch observation
+96,cargo,tungsten_volume,2.6,cubic_meters,Matched starting surface cargo,J96-R004 frame 6,Direct display; single branch observation
+96,cargo,chromium_volume,7.9,cubic_meters,Matched starting surface cargo,J96-R004 frame 6,Direct display; single branch observation
+96,cargo,promethium_volume,4.3,cubic_meters,Matched starting surface cargo,J96-R004 frame 6,Direct display; single branch observation
+96,cargo,fuel_volume,13.4,cubic_meters,Matched starting surface cargo,J96-R004 frame 6,Direct display; single branch observation
+96,navigation,map_marker_left_x,504,pixels,Top-left of moving 4×2 map marker,J96-R004 frame 64,Measured in full image; not world coordinates
+96,navigation,map_marker_top_y,84,pixels,Top-left of moving 4×2 map marker,J96-R004 frame 64,Measured in full image; not world coordinates
+96,navigation,map_marker_left_x,568,pixels,Top-left of moving 4×2 map marker,J96-R004 frame 71,Measured in full image; not world coordinates
+96,navigation,map_marker_top_y,84,pixels,Top-left of moving 4×2 map marker,J96-R004 frame 71,Measured in full image; not world coordinates
+96,navigation,map_marker_left_x,492,pixels,Top-left of moving 4×2 map marker,J96-R004 frame 84,Measured in full image; not world coordinates
+96,navigation,map_marker_top_y,84,pixels,Top-left of moving 4×2 map marker,J96-R004 frame 84,Measured in full image; not world coordinates
+96,navigation,map_marker_left_x,480,pixels,Top-left of moving 4×2 map marker,J96-R004 frame 89,Measured in full image; not world coordinates
+96,navigation,map_marker_top_y,102,pixels,Top-left of moving 4×2 map marker,J96-R004 frame 89,Measured in full image; not world coordinates
+96,navigation,map_marker_left_x,480,pixels,Top-left of moving 4×2 map marker,J96-R004 frame 95,Measured in full image; not world coordinates
+96,navigation,map_marker_top_y,102,pixels,Top-left of moving 4×2 map marker,J96-R004 frame 95,Measured in full image; not world coordinates
+96,navigation,map_marker_left_x,452,pixels,Top-left of moving 4×2 map marker,J96-R004 frame 104,Measured in full image; not world coordinates
+96,navigation,map_marker_top_y,60,pixels,Top-left of moving 4×2 map marker,J96-R004 frame 104,Measured in full image; not world coordinates
+96,navigation,docking_confirmed,0,boolean,Controlled marker approach ended without docking,J96-R004 frame 118,Failed endpoint; not proof docking impossible
+96,trade,balance,44,MU,Fuel sale and repurchase branch,J96-R005 frame 28,Direct display; single branch observation
+96,trade,fuel_volume,33.4,cubic_meters,Fuel sale and repurchase branch,J96-R005 frame 28,Direct display; single branch observation
+96,trade,balance,1044,MU,Fuel sale and repurchase branch,J96-R005 frame 64,Direct display; single branch observation
+96,trade,fuel_volume,32.4,cubic_meters,Fuel sale and repurchase branch,J96-R005 frame 64,Direct display; single branch observation
+96,trade,balance,44,MU,Fuel sale and repurchase branch,J96-R005 frame 92,Direct display; single branch observation
+96,trade,fuel_volume,33.4,cubic_meters,Fuel sale and repurchase branch,J96-R005 frame 92,Direct display; single branch observation
+96,trade,fuel_sell_unit_value,1000,MU_per_cubic_meter,Sell quote,J96-R005 frame 41,Direct display; single branch observation
+96,trade,maximum_fuel_sale,33.4,cubic_meters,Transfer prompt,J96-R005 frame 58,Direct display; single branch observation
+96,trade,fuel_sale_proceeds,1000,MU,1044 minus 44,J96-R005 frame 64,Calculated from frames 41 and 64
+96,trade,fuel_sold,1.0,cubic_meters,33.4 minus 32.4,J96-R005 frame 64,Calculated from frames 41 and 64
+96,trade,fuel_buy_unit_cost,1000,MU_per_cubic_meter,Buy quote,J96-R005 frame 71,Direct display; single branch observation
+96,trade,maximum_fuel_purchase,1.0,cubic_meters,Transfer prompt,J96-R005 frame 86,Direct display; single branch observation
+96,trade,fuel_repurchase_cost,1000,MU,1044 minus 44,J96-R005 frame 92,Calculated from frames 71 and 92
+96,trade,fuel_repurchased,1.0,cubic_meters,33.4 minus 32.4,J96-R005 frame 92,Calculated from frames 71 and 92
+96,trade,fuel_round_trip_net_balance_change,0,MU,44 minus 44,J96-R005 frame 92,Calculated from frames 28 and 92

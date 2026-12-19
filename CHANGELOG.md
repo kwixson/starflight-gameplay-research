@@ -1,5 +1,13 @@
 # Changelog
 
+## Journal 96 — 2026-12-19
+
+- Added one validated archive, five runs, 358 matching timestamped capture digests, 1,198 recorded input attempts, and 55 curated measurements. No new digest exceptions.
+- Observed science skill increase from 212 to 250 after five paid sessions, with full cost and independently verified checkpoint. A funded post-limit trial remains untested.
+- Sold and repurchased one cubic meter of fuel at 1,000 MU each way; final volume and balance matched the initial state.
+- Bounded unsuccessful departure and mineral-return trials, including measured local map-marker displacement, without inferring a docking or sale result.
+- Reconciled totals and retained earlier corrections. No raw game evidence or input sequences published.
+
 ## Journal 95 — 2026-12-19
 
 - Added one archive, six runs, 373 matching completed capture records, 438 recorded input attempts and 58 curated measurement records; no new digest exceptions.
