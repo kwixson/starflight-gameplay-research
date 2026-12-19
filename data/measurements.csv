@@ -72,3 +72,19 @@ journal,category,metric,value,unit,context,source_reference,qualification
 84,equipment,laser_cannon_class1_resale,7600,MU,Immediate resale quote,outfit 94,95 percent of observed buy price
 84,equipment,cargo_pod_buy,500,MU,Three successive purchases,outfit 104–110,Stable count and balance states reconciled
 84,equipment,cargo_pod_resale,500,MU,Starting pod and two purchased pods,outfit 100–118,Full observed return for intact pods in this visit
+85,combat,unprotected_vitality_state_1,91,percent,First stable state after a damaging surface attack,unshielded 27,Starting value was 100 percent
+85,combat,unprotected_vitality_state_2,76,percent,Second stable damaging state,unshielded 30,Observed change from prior state: -15
+85,combat,unprotected_vitality_state_3,61,percent,Third stable damaging state,unshielded 31,Observed change from prior state: -15
+85,combat,unprotected_vitality_state_4,50,percent,Later stable damaging state,unshielded 76,Observed change from prior state: -11
+85,combat,unprotected_vitality_state_5,41,percent,Later stable damaging state,unshielded 87,Observed change from prior state: -9
+85,combat,unprotected_vitality_state_6,28,percent,Later stable damaging state,unshielded 140,Observed change from prior state: -13
+85,combat,unprotected_terminal_vitality,0,percent,End of hostile surface sequence,unshielded 146,Final damage is at least 28; overkill is not displayed
+85,combat,unprotected_explicit_miss,1,event,Explicitly displayed miss in the sequence,unshielded 134,"Minimum documented count, not a rate"
+85,combat,protected_vitality_end,100,percent,Comparison checkpoint after repeated surface actions,shielded 166,All visible attack outcomes in this run were misses; checkpoint differences remain confounded
+85,interface,surface_icon_categories,28,categories,Two-page surface legend,shielded 82–85,Count includes elevation scale as one category; artwork is not published
+85,exploration,vehicle_energy_after_first_move,99,percent,Start of controlled local traverse,shielded 118,Displayed efficiency 34 percent
+85,exploration,vehicle_energy_after_10_east,96,percent,After ten eastward movement inputs,shielded 128,No deposit collected
+85,exploration,ship_distance_after_10_east,10,km,After ten eastward movement inputs,shielded 128,Displayed direction northwest
+85,exploration,vehicle_energy_after_3_west,95,percent,After three westward return inputs,shielded 132,Thirteen total movement inputs
+85,exploration,ship_distance_after_3_west,7,km,After three westward return inputs,shielded 132,Distance reduced from 10 km
+85,exploration,traverse_cargo,0,percent_full,Controlled thirteen-input traverse,shielded 118–132,No deposit marker or automatic collection observed

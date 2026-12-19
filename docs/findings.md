@@ -60,6 +60,16 @@ Four class-1 component buy-and-immediate-resale trials produced observed returns
 
 The cargo sequence also exposed short-lived transition frames in which the balance and displayed count did not update simultaneously. Stable frames before and after each transaction reconciled correctly. Two earlier event rows in that run pointed to PNG filenames later reused by the recorder; their recorded digests do not match the later files at those names. They remain explicit validation exceptions and are not the sole support for any published finding.
 
+
+## Surface attack and protective-cargo comparison (J85)
+
+At a green, vegetated site with rain, high heat, strong gravity and mixed ocean/rock/dirt terrain, a nearby radial lifeform repeatedly attacked an unprotected surface party. Stable vitality states fell from 100% through 91, 76, 61, 50, 41 and 28 to 0; one explicit miss was also recorded. The last transition is a lower bound on damage because the display cannot show overkill. The vehicle interface remained visible at 0% during the final samples.
+
+A related landed checkpoint at the same displayed date and coordinate carried the previously studied flat device. Every visible attack outcome in that run was a miss and vitality remained 100% through the final sample. This is a strong association, not isolated causation: cargo, vehicle efficiency and saved-state history were not perfectly matched. A scan attempt was interrupted before a complete species report, so no scan result is claimed.
+
+The surface icon legend exposed 28 visible categories when its elevation scale is counted once. In the protected branch, ten eastward movement inputs changed vehicle energy from 99% to 96% and ship distance from 1 km to 10 km; three westward inputs changed them to 95% and 7 km. No deposit or cargo was collected. A separate attempt to choose a second global landing coordinate did not reach descent and remains an explicitly failed trial.
+
 ## Limits and follow-up
 
 This record is a collection of observations, not exhaustive coverage or a facsimile design. Timing, prior save history, player skill values, equipment, encounter location, and selection state can all affect outcomes. Where experiments were not isolated, comparisons remain associative. Retain disconfirming cases and validation failures; never silently replace earlier conclusions. Repeat tests, append corrections and state whether verified by a new reload or merely observed.
+
