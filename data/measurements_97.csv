@@ -1,0 +1,90 @@
+journal,category,metric,value,unit,context,source_reference,qualification
+97,travel,ship_energy,18.0,displayed_units,Matched orbital start,J97-R001 frame 6,Direct display; single branch observation
+97,travel,cargo_fullness,18,percent,Matched orbital start,J97-R001 frame 6,Direct display; single branch observation
+97,exploration,landing_latitude,0,degrees_north,Confirmed selected site,J97-R001 frame 46,Direct display; single branch observation
+97,exploration,landing_longitude,0,degrees_east,Matched longitude,J97-R001 frame 46,Direct display; single branch observation
+97,exploration,safe_landing_confirmed,1,boolean,Explicit landing confirmation,J97-R001 frame 58,Direct display; single branch observation
+97,exploration,gravity,1.07,G,Local map report,J97-R001 frame 80,Direct display; single branch observation
+97,exploration,local_temperature_category,tropical,category,Local map report,J97-R001 frame 80,Direct display; single branch observation
+97,exploration,initial_sky_category,overcast,category,Local map report,J97-R001 frame 80,Direct display; single branch observation
+97,surface,vehicle_efficiency,14,percent,Matched route phase,J97-R001 frame 99,Direct display; single branch observation
+97,surface,vehicle_energy,100,percent,Matched route phase,J97-R001 frame 99,Direct display; single branch observation
+97,surface,ship_distance,1,km,"Displayed distance to ship, not odometry",J97-R001 frame 99,Direct display; single branch observation
+97,surface,vehicle_efficiency,14,percent,Matched route phase,J97-R001 frame 109,Direct display; single branch observation
+97,surface,vehicle_energy,97,percent,Matched route phase,J97-R001 frame 109,Direct display; single branch observation
+97,surface,ship_distance,5,km,"Displayed distance to ship, not odometry",J97-R001 frame 109,Direct display; single branch observation
+97,surface,vehicle_efficiency,14,percent,Matched route phase,J97-R001 frame 119,Direct display; single branch observation
+97,surface,vehicle_energy,94,percent,Matched route phase,J97-R001 frame 119,Direct display; single branch observation
+97,surface,ship_distance,10,km,"Displayed distance to ship, not odometry",J97-R001 frame 119,Direct display; single branch observation
+97,surface,vehicle_efficiency,14,percent,Matched route phase,J97-R001 frame 129,Direct display; single branch observation
+97,surface,vehicle_energy,91,percent,Matched route phase,J97-R001 frame 129,Direct display; single branch observation
+97,surface,ship_distance,5,km,"Displayed distance to ship, not odometry",J97-R001 frame 129,Direct display; single branch observation
+97,surface,vehicle_efficiency,14,percent,Matched route phase,J97-R001 frame 139,Direct display; single branch observation
+97,surface,vehicle_energy,88,percent,Matched route phase,J97-R001 frame 139,Direct display; single branch observation
+97,surface,ship_distance,1,km,"Displayed distance to ship, not odometry",J97-R001 frame 139,Direct display; single branch observation
+97,surface,horizontal_direction_attempts,20,count,Four matched groups of five separated attempts,J97-R001 frame 139,Counted logged attempts; matching distance endpoints support comparable course
+97,surface,vehicle_energy_loss,12,percentage_points,Initial minus terminal displayed vehicle energy,J97-R001 frame 139,Calculated from frames 99 and 139; not physical energy units
+97,surface,crew_vitality,100,percent,After matched horizontal route,J97-R001 frame 139,Direct display; single branch observation
+97,surface,vehicle_cargo_fullness,0,percent,After matched horizontal route,J97-R001 frame 139,Direct display; single branch observation
+97,exploration,reboard_confirmed,1,boolean,Returned to ship interface,J97-R001 frame 149,Direct display; single branch observation
+97,cargo,fuel_volume,17.8,cubic_meters,"After descent, route and reboarding",J97-R001 frame 156,Direct display; single branch observation
+97,travel,ship_energy,18.0,displayed_units,Matched orbital start,J97-R003 frame 6,Direct display; single branch observation
+97,travel,cargo_fullness,18,percent,Matched orbital start,J97-R003 frame 6,Direct display; single branch observation
+97,exploration,landing_latitude,90,degrees_north,Confirmed selected site,J97-R003 frame 46,Direct display; single branch observation
+97,exploration,landing_longitude,0,degrees_east,Matched longitude,J97-R003 frame 46,Direct display; single branch observation
+97,exploration,safe_landing_confirmed,1,boolean,Explicit landing confirmation,J97-R003 frame 58,Direct display; single branch observation
+97,exploration,gravity,1.07,G,Local map report,J97-R003 frame 80,Direct display; single branch observation
+97,exploration,local_temperature_category,arctic,category,Local map report,J97-R003 frame 80,Direct display; single branch observation
+97,exploration,initial_sky_category,haze,category,Local map report,J97-R003 frame 80,Direct display; single branch observation
+97,surface,vehicle_efficiency,27,percent,Matched route phase,J97-R003 frame 99,Direct display; single branch observation
+97,surface,vehicle_energy,100,percent,Matched route phase,J97-R003 frame 99,Direct display; single branch observation
+97,surface,ship_distance,1,km,"Displayed distance to ship, not odometry",J97-R003 frame 99,Direct display; single branch observation
+97,surface,vehicle_efficiency,32,percent,Matched route phase,J97-R003 frame 109,Direct display; single branch observation
+97,surface,vehicle_energy,98,percent,Matched route phase,J97-R003 frame 109,Direct display; single branch observation
+97,surface,ship_distance,5,km,"Displayed distance to ship, not odometry",J97-R003 frame 109,Direct display; single branch observation
+97,surface,vehicle_efficiency,43,percent,Matched route phase,J97-R003 frame 119,Direct display; single branch observation
+97,surface,vehicle_energy,97,percent,Matched route phase,J97-R003 frame 119,Direct display; single branch observation
+97,surface,ship_distance,10,km,"Displayed distance to ship, not odometry",J97-R003 frame 119,Direct display; single branch observation
+97,surface,vehicle_efficiency,32,percent,Matched route phase,J97-R003 frame 129,Direct display; single branch observation
+97,surface,vehicle_energy,96,percent,Matched route phase,J97-R003 frame 129,Direct display; single branch observation
+97,surface,ship_distance,5,km,"Displayed distance to ship, not odometry",J97-R003 frame 129,Direct display; single branch observation
+97,surface,vehicle_efficiency,27,percent,Matched route phase,J97-R003 frame 139,Direct display; single branch observation
+97,surface,vehicle_energy,95,percent,Matched route phase,J97-R003 frame 139,Direct display; single branch observation
+97,surface,ship_distance,1,km,"Displayed distance to ship, not odometry",J97-R003 frame 139,Direct display; single branch observation
+97,surface,horizontal_direction_attempts,20,count,Four matched groups of five separated attempts,J97-R003 frame 139,Counted logged attempts; matching distance endpoints support comparable course
+97,surface,vehicle_energy_loss,5,percentage_points,Initial minus terminal displayed vehicle energy,J97-R003 frame 139,Calculated from frames 99 and 139; not physical energy units
+97,surface,crew_vitality,100,percent,After matched horizontal route,J97-R003 frame 139,Direct display; single branch observation
+97,surface,vehicle_cargo_fullness,0,percent,After matched horizontal route,J97-R003 frame 139,Direct display; single branch observation
+97,exploration,reboard_confirmed,1,boolean,Returned to ship interface,J97-R003 frame 149,Direct display; single branch observation
+97,cargo,fuel_volume,17.8,cubic_meters,"After descent, route and reboarding",J97-R003 frame 156,Direct display; single branch observation
+97,exploration,sky_category,overcast,category,Polar branch sky changes in first leg,J97-R003 frame 109,Direct display; single branch observation
+97,surface,relative_energy_loss_difference,7,percentage_points,Equatorial loss12 minus polar loss5,J97-R003 frame 139,Calculated matched observations R001 and R003 frame139; weather and terrain co-vary
+97,cargo,fuel_volume,17.6,cubic_meters,After additional ascent,J97-R001 frame 182,Direct display; single branch observation
+97,cargo,ascent_interval_fuel_loss,0.2,cubic_meters,17.8 minus 17.6,J97-R001 frame 182,Calculated from frames156 and182; interval includes menus
+97,exploration,landing_latitude,90,degrees_north,Independent save reload,J97-R005 frame 6,Direct display; single branch observation
+97,exploration,landing_longitude,0,degrees_east,Independent save reload,J97-R005 frame 6,Direct display; single branch observation
+97,cargo,fuel_volume,17.8,cubic_meters,Independent save reload,J97-R005 frame 6,Direct display; single branch observation
+97,surface,vehicle_energy,100,percent,Re-disembark after boarding and reload,J97-R005 frame 28,Direct display; single branch observation
+97,surface,vehicle_efficiency,27,percent,Re-disembark after boarding and reload,J97-R005 frame 28,Direct display; single branch observation
+97,surface,crew_vitality,100,percent,Re-disembark after boarding and reload,J97-R005 frame 28,Direct display; single branch observation
+97,surface,vehicle_cargo_fullness,0,percent,Re-disembark after boarding and reload,J97-R005 frame 28,Direct display; single branch observation
+97,trade,balance,44,MU,Funding branch,J97-R002 frame 28,Direct display; single branch observation
+97,trade,fuel_volume,33.4,cubic_meters,Funding branch,J97-R002 frame 28,Direct display; single branch observation
+97,trade,balance,1044,MU,Funding branch,J97-R002 frame 46,Direct display; single branch observation
+97,trade,fuel_volume,32.4,cubic_meters,Funding branch,J97-R002 frame 46,Direct display; single branch observation
+97,personnel,science_skill,250,displayed_skill,Funded maximum-skill refusal,J97-R002 frame 86,Direct display; single branch observation
+97,personnel,maximum_training_level_notice,1,boolean,Explicit refusal at science250 with funding,J97-R002 frame 86,Direct display; single branch observation
+97,personnel,balance,1044,MU,Navigation prompt after science refusal,J97-R002 frame 96,Direct display; single branch observation
+97,personnel,maximum_refusal_debit,0,MU,1044 minus 1044,J97-R002 frame 96,Calculated from frames46 and96
+97,personnel,maximum_training_sessions,3,count,Positive control navigation,J97-R002 frame 96,Direct display; single branch observation
+97,personnel,cost_per_session,300,MU,Positive control navigation,J97-R002 frame 96,Direct display; single branch observation
+97,personnel,navigation_skill,57,displayed_skill,Before one session,J97-R002 frame 96,Direct display; single branch observation
+97,personnel,navigation_skill,66,displayed_skill,After one session,J97-R002 frame 102,Direct display; single branch observation
+97,personnel,navigation_skill_gain,9,displayed_skill,66 minus 57,J97-R002 frame 102,Calculated from frames96 and102
+97,personnel,balance,744,MU,Reopened prompt after one session,J97-R002 frame 110,Direct display; single branch observation
+97,personnel,training_debit,300,MU,1044 minus 744,J97-R002 frame 110,Calculated from frames96 and110
+97,personnel,maximum_training_sessions,2,count,Reopened prompt,J97-R002 frame 110,Direct display; single branch observation
+97,personnel,science_skill,250,displayed_skill,Independent reload,J97-R004 frame 6,Direct display; single branch observation
+97,personnel,navigation_skill,66,displayed_skill,Independent reload,J97-R004 frame 6,Direct display; single branch observation
+97,personnel,balance,744,MU,Independent reload of prompt,J97-R004 frame 11,Direct display; single branch observation
+97,personnel,maximum_training_sessions,2,count,Independent reload of prompt,J97-R004 frame 11,Direct display; single branch observation

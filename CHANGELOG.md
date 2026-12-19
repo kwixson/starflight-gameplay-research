@@ -1,5 +1,12 @@
 # Changelog
 
+## Journal 97 — 2026-12-19
+
+- Added one validated archive, five runs, 532 matching timestamped capture digests, 394 recorded input attempts, and 89 curated measurements. No new digest exceptions.
+- Compared equatorial and polar surface routes from an identical orbital checkpoint and matched longitudinal start and movement attempts; distinct local temperature and sky, 12 versus 5 percentage points of displayed vehicle energy loss. Both reboarded without injury or cargo collection.
+- Tested a funded science-maximum refusal at skill 250, no debit, and a navigation positive control (+9 for 300 MU). Independently verified personnel and polar landing saves.
+- Reconciled totals and preserved older corrections and documentation. No raw game evidence or input sequences published.
+
 ## Journal 96 — 2026-12-19
 
 - Added one validated archive, five runs, 358 matching timestamped capture digests, 1,198 recorded input attempts, and 55 curated measurements. No new digest exceptions.

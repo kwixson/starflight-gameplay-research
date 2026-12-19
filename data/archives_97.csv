@@ -1,0 +1,2 @@
+journal,archive_filename,research_title,archive_bytes,archive_sha256,zip_crc,run_logs,capture_records,hash_match,hash_mismatch,file_missing,key_attempts,first_utc,last_utc,archive_crc32
+97,Starflight_Journal_97.zip,Matched latitude vehicle route; funded science maximum and positive control,2612850,12af18dfdb7789f16efe93a8bbffd11d600dbfd0fe445677ebb46d8a120ac618,pass,5,532,532,0,0,394,2026-12-19T16:29:23.574027+00:00,2026-12-19T16:37:06.006327+00:00,9c0b1c77
