@@ -1,0 +1,2 @@
+journal,archive_filename,research_title,archive_bytes,archive_sha256,zip_crc,run_logs,capture_records,hash_match,hash_mismatch,file_missing,key_attempts,first_utc,last_utc,archive_crc32
+103,Starflight_Journal_103.zip,"Docked readiness, medical recovery, surface efficiency contrast and directed survey",3053616,30c444aaaf0675155401b8a244f95e2d272fe8c2ce2034afe6e9b407d90d6aec,pass,6,606,606,0,0,413,2026-12-19T22:24:37.143421+00:00,2026-12-19T22:34:50.704247+00:00,ca81291e

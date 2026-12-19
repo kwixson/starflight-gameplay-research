@@ -1,0 +1,126 @@
+journal,category,metric,value,unit,context,source_reference,qualification
+103,exploration,position_x,143,displayed_coordinate,Before and after local survey; displayed precision only,J103-R001 frame 6,Direct display; single branch observation
+103,exploration,position_y,82,displayed_coordinate,Before and after local survey; displayed precision only,J103-R001 frame 6,Direct display; single branch observation
+103,exploration,ship_energy,13.8,displayed_units,Before and after local survey; displayed precision only,J103-R001 frame 6,Direct display; single branch observation
+103,exploration,cargo_fullness,13,percent,Before and after local survey; displayed precision only,J103-R001 frame 6,Direct display; single branch observation
+103,exploration,damage_reported,0,boolean,Before and after local survey; displayed precision only,J103-R001 frame 6,Direct display; single branch observation
+103,exploration,position_x,143,displayed_coordinate,Before and after local survey; displayed precision only,J103-R001 frame 164,Direct display; single branch observation
+103,exploration,position_y,82,displayed_coordinate,Before and after local survey; displayed precision only,J103-R001 frame 164,Direct display; single branch observation
+103,exploration,ship_energy,13.8,displayed_units,Before and after local survey; displayed precision only,J103-R001 frame 164,Direct display; single branch observation
+103,exploration,cargo_fullness,13,percent,Before and after local survey; displayed precision only,J103-R001 frame 164,Direct display; single branch observation
+103,exploration,damage_reported,0,boolean,Before and after local survey; displayed precision only,J103-R001 frame 164,Direct display; single branch observation
+103,exploration,map_marker_x,484,pixels,Moving 4x2 marker top left on original screen,J103-R001 frame 32,Display measurement; not game-world coordinate
+103,exploration,map_marker_y,94,pixels,Moving 4x2 marker top left on original screen,J103-R001 frame 32,Display measurement; not game-world coordinate
+103,exploration,map_marker_x,484,pixels,Moving 4x2 marker top left on original screen,J103-R001 frame 44,Display measurement; not game-world coordinate
+103,exploration,map_marker_y,96,pixels,Moving 4x2 marker top left on original screen,J103-R001 frame 44,Display measurement; not game-world coordinate
+103,exploration,map_marker_x,484,pixels,Moving 4x2 marker top left on original screen,J103-R001 frame 70,Display measurement; not game-world coordinate
+103,exploration,map_marker_y,98,pixels,Moving 4x2 marker top left on original screen,J103-R001 frame 70,Display measurement; not game-world coordinate
+103,exploration,map_marker_x,484,pixels,Moving 4x2 marker top left on original screen,J103-R001 frame 87,Display measurement; not game-world coordinate
+103,exploration,map_marker_y,112,pixels,Moving 4x2 marker top left on original screen,J103-R001 frame 87,Display measurement; not game-world coordinate
+103,exploration,map_marker_x,480,pixels,Moving 4x2 marker top left on original screen,J103-R001 frame 92,Display measurement; not game-world coordinate
+103,exploration,map_marker_y,114,pixels,Moving 4x2 marker top left on original screen,J103-R001 frame 92,Display measurement; not game-world coordinate
+103,exploration,map_marker_x,480,pixels,Moving 4x2 marker top left on original screen,J103-R001 frame 97,Display measurement; not game-world coordinate
+103,exploration,map_marker_y,116,pixels,Moving 4x2 marker top left on original screen,J103-R001 frame 97,Display measurement; not game-world coordinate
+103,exploration,map_marker_x,480,pixels,Moving 4x2 marker top left on original screen,J103-R001 frame 108,Display measurement; not game-world coordinate
+103,exploration,map_marker_y,116,pixels,Moving 4x2 marker top left on original screen,J103-R001 frame 108,Display measurement; not game-world coordinate
+103,exploration,map_marker_x,480,pixels,Moving 4x2 marker top left on original screen,J103-R001 frame 117,Display measurement; not game-world coordinate
+103,exploration,map_marker_y,122,pixels,Moving 4x2 marker top left on original screen,J103-R001 frame 117,Display measurement; not game-world coordinate
+103,exploration,new_orbit_confirmed,0,boolean,Bounded local marker approach,J103-R001 frame 117,No fresh invitation or orbit observed; prior prompt stale
+103,communications,hail_contact_available,0,boolean,Explicit no contact result at sampled time and location,J103-R001 frame 144,Direct display; single branch observation
+103,crew,crew_vitality,86,percent,"Treatment from matched source, landed then orbit",J103-R002 frame 7,Direct display; single branch observation
+103,crew,treatment_active,1,boolean,Direct repeated medical examination,J103-R002 frame 7,Direct display; single branch observation
+103,crew,durability,6,displayed_units,Direct repeated medical examination,J103-R002 frame 7,Direct display; single branch observation
+103,crew,crew_vitality,87,percent,"Treatment from matched source, landed then orbit",J103-R002 frame 29,Direct display; single branch observation
+103,crew,treatment_active,1,boolean,Direct repeated medical examination,J103-R002 frame 29,Direct display; single branch observation
+103,crew,durability,6,displayed_units,Direct repeated medical examination,J103-R002 frame 29,Direct display; single branch observation
+103,crew,crew_vitality,88,percent,"Treatment from matched source, landed then orbit",J103-R002 frame 106,Direct display; single branch observation
+103,crew,treatment_active,1,boolean,Direct repeated medical examination,J103-R002 frame 106,Direct display; single branch observation
+103,crew,durability,6,displayed_units,Direct repeated medical examination,J103-R002 frame 106,Direct display; single branch observation
+103,crew,crew_vitality,92,percent,"Treatment from matched source, landed then orbit",J103-R002 frame 125,Direct display; single branch observation
+103,crew,treatment_active,1,boolean,Direct repeated medical examination,J103-R002 frame 125,Direct display; single branch observation
+103,crew,durability,6,displayed_units,Direct repeated medical examination,J103-R002 frame 125,Direct display; single branch observation
+103,exploration,surface_launch_to_orbit,1,boolean,Confirmed orbit view and landing option,J103-R002 frame 79,Direct display; single branch observation
+103,crew,vitality_gain,6,percentage_points,Treatment continuing across landed and orbital intervals,J103-R002 frame 125,Calculated frames7 and125; no untreated control or causal rate
+103,readiness,ship_energy,13.4,displayed_units,Docked ship readiness trial; no launch,J103-R003 frame 27,Direct display; single branch observation
+103,readiness,cargo_fullness,26,percent,Docked ship readiness trial; no launch,J103-R003 frame 27,Direct display; single branch observation
+103,readiness,damage_reported,0,boolean,Docked ship readiness trial; no launch,J103-R003 frame 27,Direct display; single branch observation
+103,readiness,shield_raised,0,boolean,Docked ship readiness trial; no launch,J103-R003 frame 27,Direct display; single branch observation
+103,readiness,weapons_armed,0,boolean,Docked ship readiness trial; no launch,J103-R003 frame 27,Direct display; single branch observation
+103,readiness,ship_energy,13.4,displayed_units,Docked ship readiness trial; no launch,J103-R003 frame 41,Direct display; single branch observation
+103,readiness,cargo_fullness,26,percent,Docked ship readiness trial; no launch,J103-R003 frame 41,Direct display; single branch observation
+103,readiness,damage_reported,0,boolean,Docked ship readiness trial; no launch,J103-R003 frame 41,Direct display; single branch observation
+103,readiness,shield_raised,1,boolean,Docked ship readiness trial; no launch,J103-R003 frame 41,Direct display; single branch observation
+103,readiness,weapons_armed,0,boolean,Docked ship readiness trial; no launch,J103-R003 frame 41,Direct display; single branch observation
+103,readiness,ship_energy,13.4,displayed_units,Docked ship readiness trial; no launch,J103-R003 frame 48,Direct display; single branch observation
+103,readiness,cargo_fullness,26,percent,Docked ship readiness trial; no launch,J103-R003 frame 48,Direct display; single branch observation
+103,readiness,damage_reported,0,boolean,Docked ship readiness trial; no launch,J103-R003 frame 48,Direct display; single branch observation
+103,readiness,shield_raised,1,boolean,Docked ship readiness trial; no launch,J103-R003 frame 48,Direct display; single branch observation
+103,readiness,weapons_armed,1,boolean,Docked ship readiness trial; no launch,J103-R003 frame 48,Direct display; single branch observation
+103,readiness,ship_energy,13.4,displayed_units,Docked ship readiness trial; no launch,J103-R003 frame 58,Direct display; single branch observation
+103,readiness,cargo_fullness,26,percent,Docked ship readiness trial; no launch,J103-R003 frame 58,Direct display; single branch observation
+103,readiness,damage_reported,0,boolean,Docked ship readiness trial; no launch,J103-R003 frame 58,Direct display; single branch observation
+103,readiness,shield_raised,1,boolean,Docked ship readiness trial; no launch,J103-R003 frame 58,Direct display; single branch observation
+103,readiness,weapons_armed,1,boolean,Docked ship readiness trial; no launch,J103-R003 frame 58,Direct display; single branch observation
+103,combat,combat_interface_confirmed,0,boolean,Selected combat while docked,J103-R003 frame 58,No combat view or shot result observed; no explicit rejection
+103,repair,hull_efficiency,100,percent,Docked engineer equipment diagnostic,J103-R003 frame 81,Direct display; single branch observation
+103,repair,shield_efficiency,100,percent,Docked engineer equipment diagnostic,J103-R003 frame 88,Direct display; single branch observation
+103,repair,shield_operative,1,boolean,Docked engineer equipment diagnostic,J103-R003 frame 88,Direct display; single branch observation
+103,repair,missile_installed,0,boolean,Docked engineer equipment diagnostic,J103-R003 frame 89,Direct display; single branch observation
+103,repair,laser_efficiency,100,percent,Docked engineer equipment diagnostic,J103-R003 frame 92,Direct display; single branch observation
+103,repair,laser_operative,1,boolean,Docked engineer equipment diagnostic,J103-R003 frame 92,Direct display; single branch observation
+103,repair,laser_repair_needed,0,boolean,Docked engineer equipment diagnostic,J103-R003 frame 95,Direct display; single branch observation
+103,exploration,already_logged_notice,1,boolean,Existing referral confirmation prompt,J103-R004 frame 20,Direct display; single branch observation
+103,surface,target_identification_text_present,0,boolean,Scan aimed at visible green patch,J103-R004 frame 51,No target text; not proof of absence or object identification
+103,surface,vehicle_energy,100,percent,Out/back surface efficiency contrast; no isolated terrain effect,J103-R004 frame 30,Direct display; single branch observation
+103,surface,vehicle_efficiency,14,percent,Out/back surface efficiency contrast; no isolated terrain effect,J103-R004 frame 30,Direct display; single branch observation
+103,surface,ship_distance,1,km,Out/back surface efficiency contrast; no isolated terrain effect,J103-R004 frame 30,Direct display; single branch observation
+103,surface,crew_vitality,100,percent,Out/back surface efficiency contrast; no isolated terrain effect,J103-R004 frame 30,Direct display; single branch observation
+103,surface,vehicle_cargo_fullness,0,percent,Out/back surface efficiency contrast; no isolated terrain effect,J103-R004 frame 30,Direct display; single branch observation
+103,surface,vehicle_energy,98,percent,Out/back surface efficiency contrast; no isolated terrain effect,J103-R004 frame 62,Direct display; single branch observation
+103,surface,vehicle_efficiency,83,percent,Out/back surface efficiency contrast; no isolated terrain effect,J103-R004 frame 62,Direct display; single branch observation
+103,surface,ship_distance,2,km,Out/back surface efficiency contrast; no isolated terrain effect,J103-R004 frame 62,Direct display; single branch observation
+103,surface,crew_vitality,100,percent,Out/back surface efficiency contrast; no isolated terrain effect,J103-R004 frame 62,Direct display; single branch observation
+103,surface,vehicle_cargo_fullness,0,percent,Out/back surface efficiency contrast; no isolated terrain effect,J103-R004 frame 62,Direct display; single branch observation
+103,surface,vehicle_energy,97,percent,Out/back surface efficiency contrast; no isolated terrain effect,J103-R004 frame 68,Direct display; single branch observation
+103,surface,vehicle_efficiency,89,percent,Out/back surface efficiency contrast; no isolated terrain effect,J103-R004 frame 68,Direct display; single branch observation
+103,surface,ship_distance,5,km,Out/back surface efficiency contrast; no isolated terrain effect,J103-R004 frame 68,Direct display; single branch observation
+103,surface,crew_vitality,100,percent,Out/back surface efficiency contrast; no isolated terrain effect,J103-R004 frame 68,Direct display; single branch observation
+103,surface,vehicle_cargo_fullness,0,percent,Out/back surface efficiency contrast; no isolated terrain effect,J103-R004 frame 68,Direct display; single branch observation
+103,surface,vehicle_energy,97,percent,Out/back surface efficiency contrast; no isolated terrain effect,J103-R004 frame 75,Direct display; single branch observation
+103,surface,vehicle_efficiency,89,percent,Out/back surface efficiency contrast; no isolated terrain effect,J103-R004 frame 75,Direct display; single branch observation
+103,surface,ship_distance,5,km,Out/back surface efficiency contrast; no isolated terrain effect,J103-R004 frame 75,Direct display; single branch observation
+103,surface,crew_vitality,100,percent,Out/back surface efficiency contrast; no isolated terrain effect,J103-R004 frame 75,Direct display; single branch observation
+103,surface,vehicle_cargo_fullness,0,percent,Out/back surface efficiency contrast; no isolated terrain effect,J103-R004 frame 75,Direct display; single branch observation
+103,surface,vehicle_energy,97,percent,Out/back surface efficiency contrast; no isolated terrain effect,J103-R004 frame 90,Direct display; single branch observation
+103,surface,vehicle_efficiency,89,percent,Out/back surface efficiency contrast; no isolated terrain effect,J103-R004 frame 90,Direct display; single branch observation
+103,surface,ship_distance,5,km,Out/back surface efficiency contrast; no isolated terrain effect,J103-R004 frame 90,Direct display; single branch observation
+103,surface,crew_vitality,100,percent,Out/back surface efficiency contrast; no isolated terrain effect,J103-R004 frame 90,Direct display; single branch observation
+103,surface,vehicle_cargo_fullness,0,percent,Out/back surface efficiency contrast; no isolated terrain effect,J103-R004 frame 90,Direct display; single branch observation
+103,surface,vehicle_energy,95,percent,Out/back surface efficiency contrast; no isolated terrain effect,J103-R004 frame 103,Direct display; single branch observation
+103,surface,vehicle_efficiency,14,percent,Out/back surface efficiency contrast; no isolated terrain effect,J103-R004 frame 103,Direct display; single branch observation
+103,surface,ship_distance,2,km,Out/back surface efficiency contrast; no isolated terrain effect,J103-R004 frame 103,Direct display; single branch observation
+103,surface,crew_vitality,100,percent,Out/back surface efficiency contrast; no isolated terrain effect,J103-R004 frame 103,Direct display; single branch observation
+103,surface,vehicle_cargo_fullness,0,percent,Out/back surface efficiency contrast; no isolated terrain effect,J103-R004 frame 103,Direct display; single branch observation
+103,surface,vehicle_energy,94,percent,Out/back surface efficiency contrast; no isolated terrain effect,J103-R004 frame 105,Direct display; single branch observation
+103,surface,vehicle_efficiency,14,percent,Out/back surface efficiency contrast; no isolated terrain effect,J103-R004 frame 105,Direct display; single branch observation
+103,surface,ship_distance,0,km,Out/back surface efficiency contrast; no isolated terrain effect,J103-R004 frame 105,Direct display; single branch observation
+103,surface,crew_vitality,100,percent,Out/back surface efficiency contrast; no isolated terrain effect,J103-R004 frame 105,Direct display; single branch observation
+103,surface,vehicle_cargo_fullness,0,percent,Out/back surface efficiency contrast; no isolated terrain effect,J103-R004 frame 105,Direct display; single branch observation
+103,surface,gravity,1.05,G,Local surface map,J103-R004 frame 75,Direct display; single branch observation
+103,surface,local_temperature,temperate,category,Local surface map,J103-R004 frame 75,Direct display; single branch observation
+103,surface,local_weather,overcast,category,Local surface map,J103-R004 frame 75,Direct display; single branch observation
+103,surface,surface_items_listed,0,count,Green patch reached with empty surface cargo listing,J103-R004 frame 90,Not evidence of no resources elsewhere
+103,surface,vehicle_energy_decline,6,percentage_points,Out/back route,J103-R004 frame 105,Calculated frames30 and105
+103,surface,vehicle_efficiency_increase,75,percentage_points,Peak sampled compared with initial,J103-R004 frame 68,Calculated frames30 and68; conditions and time not isolated
+103,surface,reboard_confirmed,1,boolean,Returned to ship,J103-R004 frame 113,Direct display; single branch observation
+103,cargo,fuel_volume,12.5,cubic_meters,Landed cargo after bounded excursion,J103-R004 frame 120,Direct display; single branch observation
+103,readiness,ship_energy,13.4,displayed_units,Independent normal save reload at dock,J103-R005 frame 27,Direct display; single branch observation
+103,readiness,shield_raised,1,boolean,Independent normal save reload at dock,J103-R005 frame 27,Direct display; single branch observation
+103,readiness,weapons_armed,1,boolean,Independent normal save reload at dock,J103-R005 frame 27,Direct display; single branch observation
+103,readiness,damage_reported,0,boolean,Independent normal save reload at dock,J103-R005 frame 27,Direct display; single branch observation
+103,readiness,cargo_fullness,26,percent,Independent normal save reload at dock,J103-R005 frame 27,Direct display; single branch observation
+103,crew,crew_vitality,94,percent,"Extended passive orbital interval, refreshed exam",J103-R002 frame 150,Direct display; single branch observation
+103,crew,treatment_active,1,boolean,"Extended passive orbital interval, refreshed exam",J103-R002 frame 150,Direct display; single branch observation
+103,crew,vitality_gain,8,percentage_points,Entire observed treatment interval,J103-R002 frame 150,Calculated frames7 and150; no untreated control
+103,crew,crew_vitality,94,percent,Independent orbital save reload and examination,J103-R006 frame 11,Direct display; single branch observation
+103,crew,treatment_active,1,boolean,Independent orbital save reload and examination,J103-R006 frame 11,Direct display; single branch observation
