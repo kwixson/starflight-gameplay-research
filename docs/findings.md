@@ -52,6 +52,14 @@ J83 observed multiple tones of outgoing greeting and a change of tone after chan
 
 The most recent Class 2 expedition completed a multi-system round trip, alien contacts, surface descent/ascent, and unaided docking: 31.30 departure fuel, 5.4 fuel in refreshed cargo on return, no towing, unchanged 28 MU bank balance. This was safe in that history but expensive in fuel and yielded no new trade cargo. The recovered checkpoint was independently reloaded. Another species, alternate geological terrain and purposeful economic/crew experiments are sensible next directions.
 
+## Personnel and station transactions (J84)
+
+Nineteen Engineering training sessions at 300 MU each changed the tested human officer's displayed Engineering from 30 to 200 and debited exactly 5,700 MU. An immediate retry produced a maximum-level notice, and an independent fresh reload restored Engineering 200 with the other displayed attributes unchanged. This establishes the displayed ceiling for that officer and skill state, not a universal rule for every skill; the earlier Science edge case remains distinct.
+
+Four class-1 component buy-and-immediate-resale trials produced observed returns of 3,800/4,000 MU for shielding, 1,400/1,500 for armor, 11,400/12,000 for the missile launcher and 7,600/8,000 for the laser cannon. Intact cargo pods were quoted and transacted at 500 MU in both directions. All higher-class buy quotes are retained in the measurements table. These are same-visit prices; damaged equipment, repairs and later-date resale remain untested.
+
+The cargo sequence also exposed short-lived transition frames in which the balance and displayed count did not update simultaneously. Stable frames before and after each transaction reconciled correctly. Two earlier event rows in that run pointed to PNG filenames later reused by the recorder; their recorded digests do not match the later files at those names. They remain explicit validation exceptions and are not the sole support for any published finding.
+
 ## Limits and follow-up
 
-This record is a collection of observations, not exhaustive coverage or a facsimile design. Timing, prior save history, player skill values, equipment, encounter location, and selection state can all affect outcomes. Where experiments were not isolated, comparisons remain associative. Retain disconfirming cases and never silently replace earlier conclusions: repeat tests, append corrections and state whether verified by a new reload or merely observed.
+This record is a collection of observations, not exhaustive coverage or a facsimile design. Timing, prior save history, player skill values, equipment, encounter location, and selection state can all affect outcomes. Where experiments were not isolated, comparisons remain associative. Retain disconfirming cases and validation failures; never silently replace earlier conclusions. Repeat tests, append corrections and state whether verified by a new reload or merely observed.

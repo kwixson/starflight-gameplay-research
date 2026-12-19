@@ -8,7 +8,7 @@ Observational study is not a statement of the game's source implementation. When
 
 ## Data dictionary
 
-All CSVs are UTF-8; decimal values use a dot; times are ISO 8601 UTC. *Journal* is the stable numbered archive identifier (02–83). No Journal 01 ZIP was present in the saved-file inventory. The inventory was checked before and after Journal 83.
+All CSVs are UTF-8; decimal values use a dot; times are ISO 8601 UTC. *Journal* is the stable numbered archive identifier (02–84). No Journal 01 ZIP was present in the saved-file inventory. The inventory was checked immediately before creating Journal 84 and again after durable storage.
 
 ### archives.csv
 
@@ -36,11 +36,11 @@ Curated measurements extracted from original research notes; context, units, jou
 
 ## Verification at snapshot
 
-- 82 archive ZIPs passed CRC checks.
-- 514 JSONL logs parsed.
-- 49,179 referenced PNG files matched their recorded SHA-256; zero missing or mismatched.
-- 76,779 recorded key attempts across those rows.
+- 83 archive ZIPs passed CRC checks.
+- 517 JSONL logs parsed.
+- 49,396 capture records were indexed: 49,394 referenced PNG files matched their recorded SHA-256, two older records had hash mismatches caused by later filename reuse, and none were missing.
+- 76,955 recorded key attempts across those rows.
 - All per-run timestamps were nondecreasing.
 - No assertion that all images are unique; multiple passive observations often share the same digest.
 
-The archive inventory and digest index were derived by reading the saved journals; the curated measurements derive from journal descriptions rather than a separate replay of every earlier run. Findings that need isolation or repeat experiments remain explicitly qualified.
+The archive inventory and digest index were derived by reading the saved journals; the curated measurements derive from journal descriptions rather than a separate replay of every earlier run. A mismatch remains in the public exception table and does not become a match merely because a later event with the same filename validates. Findings that need isolation or repeat experiments remain explicitly qualified.

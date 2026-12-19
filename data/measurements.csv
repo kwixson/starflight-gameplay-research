@@ -41,3 +41,34 @@ journal,category,metric,value,unit,context,source_reference,qualification
 83,navigation,departure_fuel,31.3,fuel units,Class 2 circuit,neutral 13,No tow and no new cargo
 83,navigation,return_fuel,5.4,fuel units,Class 2 circuit,returnTrip 184,Refreshed ship cargo
 83,trade,final_bank_balance,28,MU,Class 2 circuit,returnTrip 216,No new towing fine
+84,crew,engineering_initial,30,skill points,Human officer before training,eng2 28,Other displayed skills unchanged by design
+84,crew,engineering_training_sessions,19,sessions,Single training purchase,eng2 45–49,Allowed entry range displayed as 0–19
+84,crew,training_cost_per_session,300,MU,Engineering training,eng2 45,Displayed station price
+84,crew,engineering_training_debit,5700,MU,Account change 32473 to 26773,eng2 45–49,Equals 19 times displayed session price
+84,crew,engineering_after_training,200,skill points,Human officer after 19 sessions,eng2 49–55,Maximum-level notice on immediate retry; persisted after reload
+84,equipment,shielding_class1_buy,4000,MU,Station buy list,outfit 25,Same-visit transaction
+84,equipment,shielding_class2_buy,12000,MU,Station buy list,outfit 25,Quote only
+84,equipment,shielding_class3_buy,32000,MU,Station buy list,outfit 25,Quote only
+84,equipment,shielding_class4_buy,70000,MU,Station buy list,outfit 25,Quote only
+84,equipment,shielding_class5_buy,125000,MU,Station buy list,outfit 25,Quote only
+84,equipment,shielding_class1_resale,3800,MU,Immediate resale quote,outfit 35,95 percent of observed buy price
+84,equipment,armor_class1_buy,1500,MU,Station buy list,outfit 45,Same-visit transaction
+84,equipment,armor_class2_buy,3100,MU,Station buy list,outfit 45,Quote only
+84,equipment,armor_class3_buy,6200,MU,Station buy list,outfit 45,Quote only
+84,equipment,armor_class4_buy,12500,MU,Station buy list,outfit 45,Quote only
+84,equipment,armor_class5_buy,25000,MU,Station buy list,outfit 45,Quote only
+84,equipment,armor_class1_resale,1400,MU,Immediate resale quote,outfit 55,93.33 percent of observed buy price
+84,equipment,missile_launcher_class1_buy,12000,MU,Station buy list,outfit 65,Same-visit transaction
+84,equipment,missile_launcher_class2_buy,28000,MU,Station buy list,outfit 65,Quote only
+84,equipment,missile_launcher_class3_buy,60000,MU,Station buy list,outfit 65,Quote only
+84,equipment,missile_launcher_class4_buy,120000,MU,Station buy list,outfit 65,Quote only
+84,equipment,missile_launcher_class5_buy,200000,MU,Station buy list,outfit 65,Quote only
+84,equipment,missile_launcher_class1_resale,11400,MU,Immediate resale quote,outfit 72,95 percent of observed buy price
+84,equipment,laser_cannon_class1_buy,8000,MU,Station buy list,outfit 80,Same-visit transaction
+84,equipment,laser_cannon_class2_buy,20000,MU,Station buy list,outfit 80,Quote only
+84,equipment,laser_cannon_class3_buy,54000,MU,Station buy list,outfit 80,Quote only
+84,equipment,laser_cannon_class4_buy,90000,MU,Station buy list,outfit 80,Quote only
+84,equipment,laser_cannon_class5_buy,150000,MU,Station buy list,outfit 80,Quote only
+84,equipment,laser_cannon_class1_resale,7600,MU,Immediate resale quote,outfit 94,95 percent of observed buy price
+84,equipment,cargo_pod_buy,500,MU,Three successive purchases,outfit 104–110,Stable count and balance states reconciled
+84,equipment,cargo_pod_resale,500,MU,Starting pod and two purchased pods,outfit 100–118,Full observed return for intact pods in this visit
