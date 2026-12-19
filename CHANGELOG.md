@@ -1,5 +1,13 @@
 # Changelog
 
+## Journal 89 — 2026-12-19
+
+- Added one archive record, seven runs, 802 canonical capture records, 799 matches, three mismatches, 1068 attempted inputs, and 30 curated measurements. One duplicate passive event excluded under the documented key; retained raw evidence privately and all exceptions documented.
+- Extended wounded-subject observations during travel, verified active treatment persistence on reload, and observed variable untreated recovery; no isolated healing-rate inference.
+- Tested two attitudes from a new contact checkpoint; three paired incoming message masks were identical despite different outgoing wording. Both conversations terminated without damage.
+- Recorded actual equipment and fuel costs, mass and acceleration readouts, and activation checks on an independently reloaded equipped ship.
+- Reconciled totals, preserved correction records, and published only sanitized data.
+
 ## Journal 88 — 2026-12-19
 
 - Added one validated archive record, four runs, 453 timestamped capture digests (all matching), 366 attempted inputs, and 27 curated measurement rows.

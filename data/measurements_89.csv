@@ -1,0 +1,31 @@
+journal,category,metric,value,unit,context,source_reference,qualification
+89,crew,starting_vitality_control,39,displayed_vitality,Identical wounded source,J89-R001 frame 9,"Independent examination, untreated"
+89,crew,starting_vitality_treatment,39,displayed_vitality,Identical wounded source,J89-R007 frame 9,"Independent examination, prior to starting treatment"
+89,crew,treatment_active_after_confirmation,1,boolean,Initial landed exam,J89-R007 frame 20,Explicit state; same vitality 39
+89,crew,vitality_after_launch_control,39,displayed_vitality,In orbit after ascent,J89-R001 frame 85,Untreated
+89,crew,vitality_after_launch_treated,39,displayed_vitality,In orbit after ascent,J89-R007 frame 85,Treatment ongoing
+89,crew,vitality_after_travel_treated,43,displayed_vitality,Interstellar contact; date 06.08-01-4620,J89-R007 frame 188,Treated; travel and elapsed simulation time not exactly matched
+89,crew,vitality_after_travel_untreated_deferential,41,displayed_vitality,Following contact termination; date 06.08-01-4620,J89-R003 frame 87,Untreated descendant; different location and conversation
+89,crew,vitality_after_travel_untreated_friendly,42,displayed_vitality,Following contact termination; date 06.08-01-4620,J89-R005 frame 90,Untreated descendant; additional topic asked; timing not matched
+89,checkpoint,treated_vitality_after_reload,43,displayed_vitality,Fresh medical examination,J89-R006 frame 14,Treatment still active
+89,communication,unsolicited_contact_replicated,2,count,Two independent travel histories reached 116 x 146,J89-R001 frame 136; J89-R007 frame 166,Same self-identified group; different timing and fuel
+89,communication,conversation_opened_friendly,1,boolean,Matched contact checkpoint,J89-R005 frame 16,Normal conversation menu
+89,communication,conversation_opened_deferential,1,boolean,Matched contact checkpoint,J89-R003 frame 21,Normal conversation menu
+89,communication,incoming_mask_pixel_difference,0,pixels,Matched posture branches; yellow mask selected 8360 pixels each,J89-R005 frame 16; J89-R003 frame 21,"Full-size y298:394; same incoming rendering, not general posture rule"
+89,communication,incoming_mask_pixel_difference,0,pixels,Matched posture branches; yellow mask selected 6848 pixels each,J89-R005 frame 28; J89-R003 frame 33,"Full-size y298:394; same incoming rendering, not general posture rule"
+89,communication,incoming_mask_pixel_difference,0,pixels,Matched posture branches; yellow mask selected 5008 pixels each,J89-R005 frame 51; J89-R003 frame 61,"Full-size y298:394; same incoming rendering, not general posture rule"
+89,communication,successful_termination_friendly,1,boolean,Friendly exchange,J89-R005 frame 74,"Returned to normal space, no damage"
+89,communication,successful_termination_deferential,1,boolean,Deferential exchange,J89-R003 frame 71,"Returned to normal space, no damage"
+89,equipment,initial_mass,110,tons,Before four purchases,J89-R002 frame 53,Displayed value
+89,equipment,armor_mass_increment,9,tons,Single class 1 armor purchase,J89-R002 frames 53 and 62,Difference of displayed masses
+89,equipment,armor_cost,1500,MU,Single armor purchase,J89-R002 frames 53 and 62,Difference of displayed balances
+89,equipment,package_cost,25500,MU,"Four purchases, armor shield and two weapons",J89-R002 frames 53 and 82,Difference of balances
+89,equipment,final_mass,134,tons,Four purchases,J89-R002 frame 82,Displayed mass
+89,equipment,initial_acceleration,4,G,Before purchase,J89-R002 frame 53,Displayed acceleration
+89,equipment,final_acceleration,3,G,After package,J89-R002 frame 82,"Displayed acceleration, no flight test"
+89,trade,fuel_purchased,7.9,volume,Purchase after outfitting,J89-R002 frames 144 and 149,Difference 21.3 minus 13.4
+89,trade,fuel_purchase_cost,7900,MU,Fuel purchase after outfitting,J89-R002 frames 144 and 149,Difference 7945 minus 45
+89,trade,ending_balance,45,MU,After equipment and fuel,J89-R002 frame 149,Displayed reading
+89,checkpoint,fuel_energy_after_reload,21.3,displayed_energy,Fresh equipped ship boot,J89-R004 frame 9,Displayed reading
+89,equipment,shield_up_after_activation,1,boolean,Rebooted equipped ship at dock,J89-R004 frame 34,Status up; not tested in flight
+89,equipment,weapons_armed_after_activation,1,boolean,Rebooted equipped ship at dock,J89-R004 frame 34,Arming messages for both types; no shot fired

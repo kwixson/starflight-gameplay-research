@@ -1,0 +1,2 @@
+journal,archive_filename,research_title,archive_bytes,archive_sha256,zip_crc,run_logs,capture_records,hash_match,hash_mismatch,file_missing,key_attempts,first_utc,last_utc,archive_crc32
+89,Starflight_Journal_89.zip,"Matched medical branches, new contact comparison and equipment package",4949803,e69f45aed37c2d8eb31bff595f86a11cac264f21eabfa7683db0718e0e0ade06,pass,7,802,799,3,0,1068,2026-12-19T08:22:26.496255+00:00,2026-12-19T08:32:41.594642+00:00,25ceca73

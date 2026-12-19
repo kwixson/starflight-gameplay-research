@@ -1,0 +1,5 @@
+journal,run_id,line,status
+89,J89-R001,100,hash_mismatch
+89,J89-R001,151,hash_mismatch
+89,J89-R007,101,duplicate_same_digest_excluded
+89,J89-R007,145,hash_mismatch
