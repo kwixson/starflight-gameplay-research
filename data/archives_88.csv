@@ -1,0 +1,2 @@
+journal,archive_filename,research_title,archive_bytes,archive_sha256,zip_crc,run_logs,capture_records,hash_match,hash_mismatch,file_missing,key_attempts,first_utc,last_utc,archive_crc32
+88,Starflight_Journal_88.zip,Personnel assignment and training; distinct hostile surface scan,2651144,b43efa54197a9ffcb3967ab576bf0aaaf070e438ac7fa3877a869e7c2f50c85d,pass,4,453,453,0,0,366,2026-12-19T07:25:02.801529+00:00,2026-12-19T07:35:48.293936+00:00,39b4bf9b

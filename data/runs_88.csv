@@ -1,0 +1,5 @@
+journal,run_id,source_folder,first_utc,last_utc,capture_records,passive_captures,key_attempts,hash_match,hash_mismatch,file_missing,utc_nondecreasing
+88,J88-R001,bio,2026-12-19T07:25:02.802753+00:00,2026-12-19T07:29:56.892647+00:00,154,81,97,154,0,0,true
+88,J88-R002,bioVerify,2026-12-19T07:30:12.324869+00:00,2026-12-19T07:30:41.528759+00:00,9,4,9,9,0,0,true
+88,J88-R003,crew,2026-12-19T07:25:02.801529+00:00,2026-12-19T07:34:56.906943+00:00,264,115,240,264,0,0,true
+88,J88-R004,crewVerify,2026-12-19T07:35:08.216846+00:00,2026-12-19T07:35:48.293936+00:00,26,10,20,26,0,0,true

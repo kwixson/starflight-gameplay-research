@@ -1,5 +1,12 @@
 # Changelog
 
+## Journal 88 — 2026-12-19
+
+- Added one validated archive record, four runs, 453 timestamped capture digests (all matching), 366 attempted inputs, and 27 curated measurement rows.
+- Recorded a single paid medicine-training session, crew-role sharing, ledger reconciliation and an independent checkpoint verification.
+- Recorded hostile surface vitality readings, a targeted scan of a distinct creature, successful reboarding and wounded checkpoint persistence. No general damage, training or healing formula inferred.
+- Updated snapshot totals and incremental documentation; no private game material or literal inputs published.
+
 ## Journal 87 — 2026-12-19
 
 - Added one validated archive inventory entry, three runs, 475 timestamped capture-digest records (all matching), 972 input attempts and 23 curated measurements.

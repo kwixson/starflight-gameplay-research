@@ -1,0 +1,28 @@
+journal,category,metric,value,unit,context,source_reference,qualification
+88,exploration,safe_landing,1,boolean,Distinct site 30 N 92 E,J88-R001 frame 62,Observed descent outcome
+88,surface,vehicle_energy,100,percent,Adjacent predatory creature,J88-R001 frame 72,Displayed reading during hostile encounter
+88,surface,ship_tracking_available,0,boolean,Adjacent predatory creature,J88-R001 frame 72,Displayed status; successful return later
+88,crew,observed_surface_vitality,78,percent,First recorded measurement in encounter,J88-R001 frame 72,Not established as initial pre-encounter vitality
+88,crew,observed_surface_vitality,58,percent,Later attack sequence,J88-R001 frame 80,Displayed reading
+88,crew,observed_surface_vitality,38,percent,Scan result,J88-R001 frames 91 and 96,Displayed reading; no universal damage formula
+88,biology,targeted_surface_scan_success,1,boolean,Adjacent predatory creature,J88-R001 frames 91–96,"Targeted reticle, visible result"
+88,biology,reported_approximate_height,60,cm,Scanned predatory creature,J88-R001 frame 96,"Approximate in-game estimate, not measured image scale"
+88,biology,carnivorous_niche,1,boolean,Scanned creature,J88-R001 frame 96,Displayed classification; not inferred diet simulation
+88,surface,successful_reboarding,1,boolean,After unavailable ship tracking,J88-R001 frame 117,Observed return to landed interface
+88,crew,doctor_exam_vitality,39,displayed_vitality,Exam after encounter,J88-R001 frame 136,No healing mechanism established
+88,checkpoint,wounded_vitality_after_reload,39,displayed_vitality,Independent wounded checkpoint boot,J88-R002 frame 9,Displayed reading matches before save
+88,crew,occupied_slot_creation_allowed,0,boolean,Occupied personnel file,J88-R003 frame 33,Explicit refusal
+88,crew,distinct_candidate_previews,5,count,Cycle through candidates,J88-R003 frames 38–58,Observed distinct previews before cycle returned
+88,crew,synthetic_training_allowed,0,boolean,"New synthetic member, training attempt",J88-R003 frame 70,Explicit refusal; no completed session
+88,crew,pre_training_medicine,50,skill_points,New plant crew member,J88-R003 frame 92,Displayed reading
+88,crew,post_training_medicine,60,skill_points,One paid medicine session,J88-R003 frame 96,Displayed reading
+88,crew,medicine_skill_increase,10,skill_points,One paid session,J88-R003 frames 92 and 96,Arithmetic difference; no general training rule
+88,crew,training_session_price,300,MU_per_session,Medicine training prompt,J88-R003 frame 92,Displayed price
+88,crew,initial_balance,33745,MU,Before recruitment and training,J88-R003 frame 6,Displayed balance
+88,crew,ending_balance,33445,MU,After recruitment and assignment,J88-R003 frame 162,Displayed balance
+88,crew,total_personnel_debit,300,MU,"Two created members, one completed training, assignment",J88-R003 frames 6 and 162,Balance difference and ledger entry; no separate fee visible in this visit
+88,crew,assigned_roles,6,count,Completed role assignment,J88-R003 frame 146,Displayed assignments
+88,crew,distinct_assigned_personnel,3,count,Completed role assignment,J88-R003 frame 146,Distinct names; multiple roles per member
+88,crew,examined_uninjured_members,3,count,After boarding ship,"J88-R003 frames 235, 240, 246",Each displayed vitality 100
+88,checkpoint,crew_examined_after_reload,2,count,Two newly created crew members,J88-R004 frames 10 and 18,"Both independently examined, vitality 100"
+88,checkpoint,assigned_roles_rechecked_after_reload,2,count,Doctor and engineer roles,J88-R004 frames 6 and 26,Distinct assigned members; other role persistence not independently tested
