@@ -1,5 +1,12 @@
 # Changelog
 
+## Journal 91 — 2026-12-19
+
+- Added one archive, seven runs, 453 matching capture digest rows, 811 attempted inputs and 60 curated measurements; no new exceptions.
+- Observed withdrawal following damage, two distinct component repairs including one completion and one partial repair that persisted on reload.
+- Recorded severe injury during a different landing-region trial, successful reboarding, and independently reloaded crew condition. No mineral collection or causal damage formula established.
+- Documented directed local survey without verified sensor target or orbit; preserved prior evidence and reconciled totals.
+
 ## Journal 90 — 2026-12-19
 
 - Added one archive, four runs, 475 matching capture digest rows, 1,227 attempted inputs and 36 curated measurements; no new exceptions.

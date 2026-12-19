@@ -1,0 +1,61 @@
+journal,category,metric,value,unit,context,source_reference,qualification
+91,combat,displayed_energy,5.80,displayed_energy_units,134 x 103; raised shields and armed,J91-R003 frame 4,Direct display; single branch observation
+91,combat,displayed_energy,4.50,displayed_energy_units,139 x 103,J91-R003 frame 12,Direct display; single branch observation
+91,combat,displayed_energy,2.60,displayed_energy_units,140 x 103; contact; no damage,J91-R003 frame 19,Direct display; single branch observation
+91,combat,displayed_energy,2.30,displayed_energy_units,138 x 103; contact terminated; moderate damage,J91-R003 frame 58,Direct display; single branch observation
+91,combat,displayed_energy,1.60,displayed_energy_units,138 x 103; after travel stop,J91-R003 frame 60,Direct display; single branch observation
+91,combat,encounter_terminated,1,boolean,Westward withdrawal; moderate damage,J91-R003 frame 58,Explicit termination; not proof of universal retreat threshold
+91,engineering,hull_efficiency,50,percent,Start; communications comparison,J91-R001 frame 11,Direct display; single branch observation
+91,engineering,hull_efficiency,50,percent,Start; hull repair branch,J91-R002 frame 11,Direct display; single branch observation
+91,engineering,hull_efficiency,50,percent,After communications repair completion,J91-R001 frame 33,Direct display; single branch observation
+91,engineering,hull_efficiency,50,percent,Late comparator; renewed contact,J91-R001 frame 51,Direct display; single branch observation
+91,engineering,hull_efficiency,52,percent,Hull repair active,J91-R002 frame 25,Direct display; single branch observation
+91,engineering,hull_efficiency,53,percent,Hull repair active; renewed contact,J91-R002 frame 39,Direct display; single branch observation
+91,engineering,hull_efficiency,53,percent,Independent reload; active hull job,J91-R006 frame 4,Direct display; single branch observation
+91,engineering,estimated_hull_repair_time,3,displayed_days,Hull repair selector,J91-R001 frame 11,"Estimated time, not measured elapsed duration"
+91,engineering,estimated_hull_repair_time,3,displayed_days,Hull repair selector,J91-R002 frame 11,"Estimated time, not measured elapsed duration"
+91,engineering,estimated_hull_repair_time,3,displayed_days,Hull repair selector,J91-R001 frame 33,"Estimated time, not measured elapsed duration"
+91,engineering,estimated_hull_repair_time,2,displayed_days,Hull repair selector,J91-R002 frame 25,"Estimated time, not measured elapsed duration"
+91,engineering,estimated_hull_repair_time,2,displayed_days,Hull repair selector,J91-R002 frame 39,"Estimated time, not measured elapsed duration"
+91,engineering,estimated_hull_repair_time,2,displayed_days,Hull repair selector,J91-R006 frame 4,"Estimated time, not measured elapsed duration"
+91,engineering,communications_efficiency,98,percent,Damaged but operative,J91-R001 frame 19,Direct display; single branch observation
+91,engineering,estimated_communications_repair_time,2,displayed_hours,Before repair,J91-R001 frame 19,"Estimate, not measured duration"
+91,engineering,communications_repair_completed,1,boolean,Selected communications job,J91-R001 frame 29,Explicit completion notice
+91,engineering,communications_efficiency,100,percent,After completion; operative,J91-R001 frame 37,Direct display; single branch observation
+91,engineering,active_hull_reselection_restarted,0,boolean,Reselection during active job,J91-R002 frame 29,Already-active feedback; no evidence of restart
+91,checkpoint,repair_active_on_reload,1,boolean,Hull job at 53 percent,J91-R006 frame 4,Direct display; single branch observation
+91,exploration,displayed_energy,18.00,displayed_energy_units,Orbital checkpoint; 156 x 94,J91-R004 frame 6,Direct display; single branch observation
+91,exploration,landing_latitude,57,degrees_north,Selected region,J91-R004 frame 26,Direct display; single branch observation
+91,exploration,landing_longitude,47,degrees_east,Selected region,J91-R004 frame 26,Direct display; single branch observation
+91,surface,crew_vitality,41,percent,First vehicle status; injury and lost ship tracking,J91-R004 frame 53,Direct display; no controlled weather causality
+91,surface,crew_vitality,11,percent,After attempted northward movement; injury,J91-R004 frame 75,Direct display; no controlled weather causality
+91,surface,crew_vitality,12,percent,Aboard; doctor examination,J91-R004 frame 108,Direct display; no controlled weather causality
+91,surface,crew_durability,6,displayed_units,Aboard; critically wounded,J91-R004 frame 108,Direct display; single branch observation
+91,checkpoint,crew_vitality,12,percent,Independent reload; doctor examination,J91-R007 frame 10,Direct display; single branch observation
+91,checkpoint,crew_durability,6,displayed_units,Independent reload; doctor examination,J91-R007 frame 10,Direct display; single branch observation
+91,surface,vehicle_energy,100,percent,Storm-associated hazard trial,J91-R004 frame 53,Direct display; single branch observation
+91,surface,vehicle_energy,98,percent,Storm-associated hazard trial,J91-R004 frame 75,Direct display; single branch observation
+91,surface,vehicle_efficiency,7,percent,Vehicle status,J91-R004 frame 53,Direct display; single branch observation
+91,surface,vehicle_cargo_fullness,0,percent,No collection was successful,J91-R004 frame 53,Direct display; single branch observation
+91,surface,vehicle_efficiency,7,percent,Vehicle status,J91-R004 frame 75,Direct display; single branch observation
+91,surface,vehicle_cargo_fullness,0,percent,No collection was successful,J91-R004 frame 75,Direct display; single branch observation
+91,surface,ship_tracking_lost,1,boolean,Vehicle state; return subsequently successful,J91-R004 frame 53,Direct display; single branch observation
+91,surface,successful_reboarding,1,boolean,Emergency return after injuries,J91-R004 frame 81,Direct display; single branch observation
+91,checkpoint,displayed_energy,12.10,displayed_energy_units,Independent local interior reload,J91-R005 frame 6,Full frame matches J90 R001 frame 277
+91,exploration,successful_sensor_target,0,boolean,Directed bright-feature scan,J91-R005 frame 42,Failed acquisition; object identity unknown
+91,navigation,white_marker_min_x,580,pixels,Local map ROI,J91-R005 frame 59,Computed from pure white pixels in map ROI; object identity not established
+91,navigation,white_marker_min_y,64,pixels,Local map ROI,J91-R005 frame 59,Computed from pure white pixels in map ROI; object identity not established
+91,navigation,white_marker_min_x,580,pixels,Local map ROI,J91-R005 frame 63,Computed from pure white pixels in map ROI; object identity not established
+91,navigation,white_marker_min_y,68,pixels,Local map ROI,J91-R005 frame 63,Computed from pure white pixels in map ROI; object identity not established
+91,navigation,white_marker_min_x,580,pixels,Local map ROI,J91-R005 frame 68,Computed from pure white pixels in map ROI; object identity not established
+91,navigation,white_marker_min_y,80,pixels,Local map ROI,J91-R005 frame 68,Computed from pure white pixels in map ROI; object identity not established
+91,navigation,white_marker_min_x,580,pixels,Local map ROI,J91-R005 frame 73,Computed from pure white pixels in map ROI; object identity not established
+91,navigation,white_marker_min_y,96,pixels,Local map ROI,J91-R005 frame 73,Computed from pure white pixels in map ROI; object identity not established
+91,navigation,white_marker_min_x,560,pixels,Local map ROI,J91-R005 frame 78,Computed from pure white pixels in map ROI; object identity not established
+91,navigation,white_marker_min_y,106,pixels,Local map ROI,J91-R005 frame 78,Computed from pure white pixels in map ROI; object identity not established
+91,navigation,white_marker_min_x,560,pixels,Local map ROI,J91-R005 frame 81,Computed from pure white pixels in map ROI; object identity not established
+91,navigation,white_marker_min_y,110,pixels,Local map ROI,J91-R005 frame 81,Computed from pure white pixels in map ROI; object identity not established
+91,navigation,white_marker_pixel_count,0,pixels,Local map ROI,J91-R005 frame 85,Computed; marker disappearance does not establish orbit
+91,navigation,white_marker_pixel_count,0,pixels,Local map ROI,J91-R005 frame 89,Computed; marker disappearance does not establish orbit
+91,navigation,white_marker_pixel_count,0,pixels,Local map ROI,J91-R005 frame 93,Computed; marker disappearance does not establish orbit
+91,exploration,verified_orbit,0,boolean,Directed local survey ended unsaved,J91-R005 frame 116,No confirmed orbit in this test; not an impossibility claim
