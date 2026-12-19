@@ -1,5 +1,13 @@
 # Changelog
 
+## Journal 94 — 2026-12-19
+
+- Added one archive, eight runs, 537 matching timestamped capture records, 439 attempted inputs and 64 curated measurement records; no new exceptions.
+- Documented whole-item artifact exchange versus ore volume transactions, including unaffordable repurchase and nonowned artifact analysis access.
+- Recorded actual titanium credits at 240 MU per cubic meter, matched purchase/resale loss of 50%, and independent reload.
+- Confirmed two player-authored log lines persist; bounded an incomplete surface trial and a homeward route estimate without claiming arrival or colony acceptance.
+- Reconciled inventory and snapshot totals; kept prior corrections and machine-readable discovery documentation unchanged.
+
 ## Journal 93 — 2026-12-19
 
 - Added one archive, six runs, 778 matching capture digests, 840 attempted inputs, 60 curated measurements and no new validation exceptions.

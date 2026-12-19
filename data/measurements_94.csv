@@ -1,0 +1,65 @@
+journal,category,metric,value,unit,context,source_reference,qualification
+94,trade,balance,728,MU,Artifact analysis and transaction sequence,J94-R001 frame 13,Direct display; single branch observation
+94,trade,balance,728,MU,Artifact analysis and transaction sequence,J94-R001 frame 74,Direct display; single branch observation
+94,trade,balance,15728,MU,Artifact analysis and transaction sequence,J94-R001 frame 115,Direct display; single branch observation
+94,trade,balance,15728,MU,Artifact analysis and transaction sequence,J94-R001 frame 153,Direct display; single branch observation
+94,trade,balance,9728,MU,Artifact analysis and transaction sequence,J94-R001 frame 161,Direct display; single branch observation
+94,trade,balance,9728,MU,Artifact analysis and transaction sequence,J94-R001 frame 168,Direct display; single branch observation
+94,trade,first_artifact_volume,0.3,displayed_volume,Artifact analysis list,J94-R001 frame 13,Direct display; single branch observation
+94,trade,second_artifact_volume,0.2,displayed_volume,Artifact analysis list,J94-R001 frame 13,Direct display; single branch observation
+94,trade,first_artifact_sale_quote,15000,MU,Artifact analysis list,J94-R001 frame 13,Direct display; single branch observation
+94,trade,second_artifact_sale_quote,3000,MU,Artifact analysis list,J94-R001 frame 13,Direct display; single branch observation
+94,trade,second_artifact_owned,0,boolean,Absent from pre-purchase sell inventory despite appearing in analysis list,J94-R001 frame 102,"Comparison of R001 frames 13, 52, 102"
+94,trade,first_artifact_sale_proceeds,15000,MU,"Whole-item sale, no fractional prompt",J94-R001 frame 115,Balance difference from 728; not proportional to display volume
+94,trade,first_artifact_buy_quote,30000,MU,Buy list,J94-R001 frame 131,Direct display; single branch observation
+94,trade,second_artifact_buy_quote,6000,MU,Buy list,J94-R001 frame 131,Direct display; single branch observation
+94,trade,first_artifact_repurchase_accepted,0,boolean,Explicit insufficient funds,J94-R001 frame 153,Direct display; single branch observation
+94,trade,second_artifact_paid,6000,MU,Whole-item purchase,J94-R001 frame 161,"Balance difference, not volume-proportional"
+94,trade,second_artifact_volume,0.2,displayed_volume,Final artifact inventory,J94-R001 frame 168,Direct display; single branch observation
+94,trade,second_artifact_sale_quote,3000,MU,Final artifact inventory,J94-R001 frame 168,Direct display; single branch observation
+94,trade,balance,9728,MU,Final artifact inventory,J94-R001 frame 168,Direct display; single branch observation
+94,trade,fuel_volume,13.4,cubic_meters,Final artifact inventory,J94-R001 frame 168,Direct display; single branch observation
+94,trade,second_artifact_volume,0.2,displayed_volume,Independent reload,J94-R006 frame 13,Direct display; single branch observation
+94,trade,second_artifact_sale_quote,3000,MU,Independent reload,J94-R006 frame 13,Direct display; single branch observation
+94,trade,balance,9728,MU,Independent reload,J94-R006 frame 13,Direct display; single branch observation
+94,trade,fuel_volume,13.4,cubic_meters,Independent reload,J94-R006 frame 13,Direct display; single branch observation
+94,surface,crew_vitality,98,percent,Storm during unsuccessful return trial,J94-R002 frame 15,Direct display; single branch observation
+94,surface,vehicle_energy,100,percent,Storm during unsuccessful return trial,J94-R002 frame 15,Direct display; single branch observation
+94,surface,vehicle_efficiency,11,percent,Storm during unsuccessful return trial,J94-R002 frame 15,Direct display; single branch observation
+94,surface,crew_vitality,74,percent,Storm during unsuccessful return trial,J94-R002 frame 26,Direct display; single branch observation
+94,surface,vehicle_energy,100,percent,Storm during unsuccessful return trial,J94-R002 frame 26,Direct display; single branch observation
+94,surface,vehicle_efficiency,11,percent,Storm during unsuccessful return trial,J94-R002 frame 26,Direct display; single branch observation
+94,surface,crew_vitality_change,-24,percentage_points,Between frames 15 and 26,J94-R002 frame 26,Calculated; no causal rate established
+94,surface,gravity,1.05,G,Local report,J94-R002 frame 26,Direct display; single branch observation
+94,surface,boarding_confirmed,0,boolean,Trial stopped without return,J94-R002 frame 26,Not evidence return impossible
+94,log,initial_player_written_lines,0,count,Separate editable log initially blank,J94-R003 frame 15,Direct display; single branch observation
+94,log,original_test_lines,2,count,Two lines of original test writing,J94-R003 frame 39,Direct display; single branch observation
+94,log,original_test_characters,10,count,Six then four characters,J94-R003 frame 39,Direct display; single branch observation
+94,log,persisted_test_lines,2,count,Fresh boot after normal save,J94-R007 frame 6,Direct display; single branch observation
+94,log,persisted_test_characters,10,count,Fresh boot after normal save,J94-R007 frame 6,Direct display; single branch observation
+94,cargo,titanium_volume,36.6,cubic_meters,Starting zero-pod load,J94-R004 frame 6,Direct display; single branch observation
+94,cargo,fuel_volume,13.4,cubic_meters,Starting zero-pod load,J94-R004 frame 6,Direct display; single branch observation
+94,cargo,cargo_fullness,100,percent,Starting zero-pod load,J94-R004 frame 6,Direct display; single branch observation
+94,trade,titanium_sell_unit_price,240,MU_per_cubic_meter,Actual resale quote,J94-R004 frame 36,Direct display; single branch observation
+94,trade,balance,13660,MU,Before resale,J94-R004 frame 36,Direct display; single branch observation
+94,trade,maximum_titanium_sale,36.6,cubic_meters,Displayed available transfer,J94-R004 frame 49,Direct display; single branch observation
+94,trade,titanium_volume,34.1,cubic_meters,After sale of 2.5,J94-R004 frame 58,Direct display; single branch observation
+94,trade,balance,14260,MU,After first sale,J94-R004 frame 58,Direct display; single branch observation
+94,trade,first_sale_proceeds,600,MU,Balance change,J94-R004 frame 58,"Calculated from frames 36, 58"
+94,trade,balance,22444,MU,After second sale,J94-R004 frame 67,Direct display; single branch observation
+94,trade,second_sale_proceeds,8184,MU,Balance change,J94-R004 frame 67,"Calculated from frames 58, 67"
+94,trade,total_resale_proceeds,8784,MU,Total balance increase,J94-R004 frame 67,"Calculated from frames 36, 67"
+94,trade,realized_resale_loss,8784,MU,Original purchase minus resale,J94-R004 frame 67,"Calculated using J93-R002 frame 106 outlay and J94-R004 frames 36, 67"
+94,trade,realized_resale_loss_fraction,50,percent,Matched titanium purchase and sale,J94-R004 frame 67,Calculated; not general pricing rule
+94,trade,balance,22444,MU,Independent reload,J94-R008 frame 13,Direct display; single branch observation
+94,trade,titanium_volume,0,cubic_meters,Absent from sell inventory following complete sale,J94-R008 frame 13,Direct display; single branch observation
+94,trade,fuel_volume,13.4,cubic_meters,Independent reload,J94-R008 frame 13,Direct display; single branch observation
+94,navigation,star_map_available_in_orbit,0,boolean,Explicit refusal in orbit,J94-R005 frame 55,Direct display; single branch observation
+94,navigation,fuel_display,12.3,displayed_units,Hyperspace after system departure,J94-R005 frame 101,Direct display; single branch observation
+94,navigation,fuel_display,12.3,displayed_units,Hyperspace after system departure,J94-R005 frame 109,Direct display; single branch observation
+94,navigation,estimated_distance,38,displayed_units,Map estimate for selected cursor destination,J94-R005 frame 114,Direct display; single branch observation
+94,navigation,estimated_fuel,18,displayed_units,"Map estimate, not actual trip expenditure",J94-R005 frame 114,Direct display; single branch observation
+94,navigation,estimated_distance,45,displayed_units,Map estimate for selected cursor destination,J94-R005 frame 133,Direct display; single branch observation
+94,navigation,estimated_fuel,21,displayed_units,"Map estimate, not actual trip expenditure",J94-R005 frame 133,Direct display; single branch observation
+94,navigation,estimated_fuel_shortfall,8.7,displayed_units,Home route not attempted,J94-R005 frame 133,Calculated 21 minus 12.30; assumes comparable displayed units
+94,navigation,home_arrival_confirmed,0,boolean,Trial ended before return,J94-R005 frame 133,Not evidence return impossible
