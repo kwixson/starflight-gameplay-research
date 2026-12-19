@@ -1,5 +1,12 @@
 # Changelog
 
+## Journal 90 — 2026-12-19
+
+- Added one archive, four runs, 475 matching capture digest rows, 1,227 attempted inputs and 36 curated measurements; no new exceptions.
+- Compared energy observations in paired shield-state travel and crossover, passive intervals, and a common diagonal course with weapons armed versus unarmed. Exact paths and ticks were not controlled.
+- Recorded stellar entry, an unsuccessful target acquisition, an undamaged repair negative control and identical verified interior checkpoint display.
+- Preserved earlier corrections and partitions, reconciled totals, and published only sanitized data.
+
 ## Journal 89 — 2026-12-19
 
 - Added one archive record, seven runs, 802 canonical capture records, 799 matches, three mismatches, 1068 attempted inputs, and 30 curated measurements. One duplicate passive event excluded under the documented key; retained raw evidence privately and all exceptions documented.

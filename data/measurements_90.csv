@@ -1,0 +1,37 @@
+journal,category,metric,value,unit,context,source_reference,qualification
+90,propulsion,displayed_energy,21.30,displayed_energy_units,125 x 100; raised,J90-R001 frame 51,Direct display; integer sector coordinate is not exact position
+90,propulsion,displayed_energy,20.70,displayed_energy_units,125 x 105; raised,J90-R001 frame 100,Direct display; integer sector coordinate is not exact position
+90,propulsion,displayed_energy,15.70,displayed_energy_units,125 x 110; raised,J90-R001 frame 109,Direct display; integer sector coordinate is not exact position
+90,propulsion,displayed_energy,15.70,displayed_energy_units,125 x 110; raised; after idle,J90-R001 frame 112,Direct display; integer sector coordinate is not exact position
+90,propulsion,displayed_energy,15.50,displayed_energy_units,125 x 110; lowered after menu actions,J90-R001 frame 117,Direct display; integer sector coordinate is not exact position
+90,propulsion,displayed_energy,15.44,displayed_energy_units,125 x 110; lowered after maneuver entry,J90-R001 frame 122,Direct display; integer sector coordinate is not exact position
+90,propulsion,displayed_energy,13.00,displayed_energy_units,125 x 105; lowered after return,J90-R001 frame 131,Direct display; integer sector coordinate is not exact position
+90,propulsion,displayed_energy,13.00,displayed_energy_units,125 x 105; weapons unarmed,J90-R001 frame 151,Direct display; integer sector coordinate is not exact position
+90,propulsion,displayed_energy,12.20,displayed_energy_units,123 x 107; weapons unarmed,J90-R001 frame 160,Direct display; integer sector coordinate is not exact position
+90,propulsion,displayed_energy,12.10,displayed_energy_units,123 x 107; local travel completed,J90-R001 frame 277,Direct display; integer sector coordinate is not exact position
+90,propulsion,displayed_energy,21.30,displayed_energy_units,125 x 100; lowered,J90-R002 frame 48,Direct display; integer sector coordinate is not exact position
+90,propulsion,displayed_energy,21.30,displayed_energy_units,125 x 105; lowered,J90-R002 frame 97,Direct display; integer sector coordinate is not exact position
+90,propulsion,displayed_energy,16.50,displayed_energy_units,125 x 110; lowered,J90-R002 frame 106,Direct display; integer sector coordinate is not exact position
+90,propulsion,displayed_energy,16.50,displayed_energy_units,125 x 110; lowered; after idle,J90-R002 frame 109,Direct display; integer sector coordinate is not exact position
+90,propulsion,displayed_energy,16.50,displayed_energy_units,125 x 110; raised after menu actions,J90-R002 frame 114,Direct display; integer sector coordinate is not exact position
+90,propulsion,displayed_energy,16.34,displayed_energy_units,125 x 110; raised after maneuver entry,J90-R002 frame 119,Direct display; integer sector coordinate is not exact position
+90,propulsion,displayed_energy,13.80,displayed_energy_units,125 x 105; raised after return,J90-R002 frame 128,Direct display; integer sector coordinate is not exact position
+90,propulsion,displayed_energy,13.80,displayed_energy_units,125 x 105; shields down; weapons armed,J90-R002 frame 147,Direct display; integer sector coordinate is not exact position
+90,propulsion,displayed_energy,13.00,displayed_energy_units,123 x 107; weapons armed,J90-R002 frame 156,Direct display; integer sector coordinate is not exact position
+90,propulsion,energy_change,5.00,displayed_energy_units,Northbound; shields up,J90-R001 frames 100/109,Difference of displayed values; timing and hidden trajectory not fixed
+90,propulsion,energy_change,4.80,displayed_energy_units,Northbound; shields down,J90-R002 frames 97/106,Difference of displayed values; timing and hidden trajectory not fixed
+90,propulsion,energy_change,0.00,displayed_energy_units,Three five-second passive captures; up,J90-R001 frames 109/112,Difference of displayed values; timing and hidden trajectory not fixed
+90,propulsion,energy_change,0.00,displayed_energy_units,Three five-second passive captures; down,J90-R002 frames 106/109,Difference of displayed values; timing and hidden trajectory not fixed
+90,propulsion,energy_change,2.44,displayed_energy_units,Southbound crossover; down,J90-R001 frames 122/131,Difference of displayed values; timing and hidden trajectory not fixed
+90,propulsion,energy_change,2.54,displayed_energy_units,Southbound crossover; up,J90-R002 frames 119/128,Difference of displayed values; timing and hidden trajectory not fixed
+90,propulsion,energy_change,0.80,displayed_energy_units,Short diagonal trip; shields down; weapons unarmed,J90-R001 frames 151/160,Difference of displayed values; timing and hidden trajectory not fixed
+90,propulsion,energy_change,0.80,displayed_energy_units,Short diagonal trip; shields down; weapons armed,J90-R002 frames 147/156,Difference of displayed values; timing and hidden trajectory not fixed
+90,navigation,map_distance,2,displayed_distance_units,125 x 105 to 123 x 107,J90-R001 frame 136,Direct display; no inferred metric formula
+90,navigation,map_fuel_estimate_upper_bound,1,displayed_energy_units,Map estimated strictly less than 1 for destination,J90-R001 frame 136,"Bound, not exact estimate; actual paired change 0.80"
+90,exploration,stellar_ecosphere_lower,7,displayed_range_index,System 123 x 107,J90-R001 frame 169,Direct display; no planet habitability inferred
+90,exploration,stellar_ecosphere_upper,8,displayed_range_index,System 123 x 107,J90-R001 frame 169,Direct display; no planet habitability inferred
+90,exploration,successful_sensor_target,0,boolean,Initial scan aimed at empty area,J90-R001 frame 192,Failed scan; no object identity inferred
+90,engineering,undamaged_hull_efficiency,100,percent,Undamaged repair selector,J90-R001 frame 253,Direct display
+90,engineering,undamaged_hull_repair_initiated,0,boolean,Attempt to repair undamaged hull,J90-R001 frame 257,Explicit no repair needed result; no repair job started
+90,checkpoint,approach_reload_energy,13.00,displayed_energy_units,Armed approach; first loaded frame prior to helper maneuver,J90-R003 frame 4,Independent reload
+90,checkpoint,interior_reload_energy,12.10,displayed_energy_units,Inside 123 x 107; status,J90-R004 frame 6,Independent reload; same full frame digest as R001 frame 277

@@ -1,0 +1,5 @@
+journal,run_id,source_folder,first_utc,last_utc,capture_records,passive_captures,key_attempts,hash_match,hash_mismatch,file_missing,utc_nondecreasing
+90,J90-R001,shieldOn,2026-12-19T09:22:57.858873+00:00,2026-12-19T09:35:12.124526+00:00,292,153,723,292,0,0,true
+90,J90-R002,shieldOff,2026-12-19T09:22:57.868264+00:00,2026-12-19T09:32:07.580454+00:00,171,90,488,171,0,0,true
+90,J90-R003,verifyApproach,2026-12-19T09:32:20.891917+00:00,2026-12-19T09:32:38.950872+00:00,6,2,8,6,0,0,true
+90,J90-R004,verifyInterior,2026-12-19T09:35:22.487992+00:00,2026-12-19T09:35:40.747680+00:00,6,2,8,6,0,0,true
