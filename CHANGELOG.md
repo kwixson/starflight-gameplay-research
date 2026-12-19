@@ -1,5 +1,13 @@
 # Changelog
 
+## Journal 95 — 2026-12-19
+
+- Added one archive, six runs, 373 matching completed capture records, 438 recorded input attempts and 58 curated measurement records; no new digest exceptions.
+- Compared hostile contact against previously recorded peaceful branches from the matched save; documented observed escalation, displayed damage-bar pixel counts and unsuccessful withdrawal.
+- Observed recovered-message playback and removal as separate from editable log; incomplete final playback capture attempts explicitly disclosed.
+- Recorded fuel purchase and three navigation training sessions, final balance and independently restored state.
+- Reconciled totals and preserved earlier corrections and discovery documentation.
+
 ## Journal 94 — 2026-12-19
 
 - Added one archive, eight runs, 537 matching timestamped capture records, 439 attempted inputs and 64 curated measurement records; no new exceptions.

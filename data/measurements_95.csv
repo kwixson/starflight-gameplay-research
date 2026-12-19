@@ -1,0 +1,59 @@
+journal,category,metric,value,unit,context,source_reference,qualification
+95,cargo,recovered_message_entries,1,count,Matched starting cargo inventory,J95-R001 frame 6,Direct display; single branch observation
+95,cargo,fuel_volume,11.6,cubic_meters,Matched starting inventory,J95-R001 frame 6,Direct display; single branch observation
+95,cargo,recovered_message_entries,1,count,Matched starting cargo inventory,J95-R004 frame 6,Direct display; single branch observation
+95,cargo,fuel_volume,11.6,cubic_meters,Matched starting inventory,J95-R004 frame 6,Direct display; single branch observation
+95,story_context,message_management_options,2,count,One recovered entry selected,J95-R001 frame 20,Direct display; single branch observation
+95,cargo,recovered_message_entries,0,count,After erase selection; visible list no longer contains message,J95-R001 frame 27,Direct display; single branch observation
+95,cargo,fuel_volume,11.6,cubic_meters,After erase selection,J95-R001 frame 27,Direct display; single branch observation
+95,story_context,message_management_options,2,count,Playback and erase available,J95-R004 frame 21,Direct display; single branch observation
+95,story_context,distinct_visible_playback_segments,1,count,Lower bound on observed segments; not total message length,J95-R004 frame 27,Direct display; single branch observation
+95,story_context,distinct_visible_playback_segments,2,count,Lower bound on observed segments; not total message length,J95-R004 frame 41,Direct display; single branch observation
+95,story_context,distinct_visible_playback_segments,3,count,Lower bound on observed segments; not total message length,J95-R004 frame 53,Direct display; single branch observation
+95,story_context,playback_exit_confirmed,0,boolean,Final captured state still in playback; interrupted capture at end,J95-R004 frame 53,Failed endpoint; no claim game failed
+95,log,persisted_original_lines,2,count,J94 player-authored log checkpoint,J95-R003 frame 6,Direct display; single branch observation
+95,log,cargo_access_confirmed,0,boolean,Attempt to exit editable log unsuccessful; changed to matched cargo checkpoint,J95-R003 frame 32,Failed trial
+95,contact,energy,11.2,displayed_units,Matched starting contact checkpoint,J95-R002 frame 6,Direct display; single branch observation
+95,contact,damage_displayed,0,boolean,Matched starting contact checkpoint,J95-R002 frame 6,Direct display; single branch observation
+95,contact,cargo_fullness,27,percent,Matched starting contact checkpoint,J95-R002 frame 6,Direct display; single branch observation
+95,contact,shields_raised,0,boolean,Matched starting contact checkpoint,J95-R002 frame 6,Direct display; single branch observation
+95,contact,weapons_armed,0,boolean,Matched starting contact checkpoint,J95-R002 frame 6,Direct display; single branch observation
+95,contact,opponent_weapons_armed_notice,1,boolean,After hostile greeting; explicit report,J95-R002 frame 15,Direct display; single branch observation
+95,contact,followup_yes_no_challenge,1,boolean,After hostile greeting,J95-R002 frame 17,Direct display; single branch observation
+95,contact,reinforcement_notices_visible,2,count,Two visible paired distress and reinforcement notices,J95-R002 frame 30,Not a count of actual unique arriving craft
+95,contact,communications_terminated,1,boolean,"Termination explicitly displayed, encounter remains active",J95-R002 frame 38,Direct display; single branch observation
+95,combat,damage_displayed,1,boolean,Damage panel and repeated hit indications,J95-R002 frame 44,Direct display; single branch observation
+95,combat,critical_injury_notice,1,boolean,Visible crew injury category,J95-R002 frame 56,Direct display; single branch observation
+95,combat,hull_green_bar_pixels,156,pixels,"RGB 0,170,0 count, y=46, x=456..615 in original image",J95-R002 frame 44,Display measurement over fixed 160px width; no calibrated percent
+95,combat,engine_green_bar_pixels,72,pixels,"RGB 0,170,0 count, y=60, x=456..615 in original image",J95-R002 frame 44,Display measurement over fixed 160px width; no calibrated percent
+95,combat,sensors_green_bar_pixels,160,pixels,"RGB 0,170,0 count, y=74, x=456..615 in original image",J95-R002 frame 44,Display measurement over fixed 160px width; no calibrated percent
+95,combat,communication_green_bar_pixels,156,pixels,"RGB 0,170,0 count, y=88, x=456..615 in original image",J95-R002 frame 44,Display measurement over fixed 160px width; no calibrated percent
+95,combat,hull_green_bar_pixels,152,pixels,"RGB 0,170,0 count, y=46, x=456..615 in original image",J95-R002 frame 56,Display measurement over fixed 160px width; no calibrated percent
+95,combat,engine_green_bar_pixels,48,pixels,"RGB 0,170,0 count, y=60, x=456..615 in original image",J95-R002 frame 56,Display measurement over fixed 160px width; no calibrated percent
+95,combat,sensors_green_bar_pixels,152,pixels,"RGB 0,170,0 count, y=74, x=456..615 in original image",J95-R002 frame 56,Display measurement over fixed 160px width; no calibrated percent
+95,combat,communication_green_bar_pixels,128,pixels,"RGB 0,170,0 count, y=88, x=456..615 in original image",J95-R002 frame 56,Display measurement over fixed 160px width; no calibrated percent
+95,combat,escape_confirmed,0,boolean,"Unsuccessful maneuver, engine failure indication, same sector",J95-R002 frame 66,Aborted unsaved; not proof escape impossible
+95,trade,balance,22444,MU,Fuel purchase branch,J95-R005 frame 9,Direct display; single branch observation
+95,trade,fuel_volume,13.4,cubic_meters,Fuel purchase branch,J95-R005 frame 9,Direct display; single branch observation
+95,trade,balance,2444,MU,Fuel purchase branch,J95-R005 frame 51,Direct display; single branch observation
+95,trade,fuel_volume,33.4,cubic_meters,Fuel purchase branch,J95-R005 frame 51,Direct display; single branch observation
+95,trade,max_fuel_purchase,22.4,cubic_meters,Displayed transfer limit,J95-R005 frame 46,Direct display; single branch observation
+95,trade,fuel_unit_cost,1000,MU_per_cubic_meter,Displayed quote,J95-R005 frame 9,Direct display; single branch observation
+95,trade,fuel_paid,20000,MU,Balance reduction,J95-R005 frame 51,Calculated from frames 9 and 51
+95,trade,fuel_purchased,20,cubic_meters,Volume change,J95-R005 frame 51,Calculated from frames 9 and 51
+95,personnel,navigation_skill,30,displayed_skill,Before or after three-session training,J95-R005 frame 97,Direct display; single branch observation
+95,personnel,learning_rate,9,displayed_units,Displayed personnel learning rate,J95-R005 frame 97,Direct display; single branch observation
+95,personnel,navigation_skill,57,displayed_skill,Before or after three-session training,J95-R005 frame 114,Direct display; single branch observation
+95,personnel,learning_rate,9,displayed_units,Displayed personnel learning rate,J95-R005 frame 114,Direct display; single branch observation
+95,personnel,cost_per_training_session,300,MU,Navigation training prompt,J95-R005 frame 108,Direct display; single branch observation
+95,personnel,maximum_training_sessions,8,count,Balance 2444,J95-R005 frame 108,Direct display; single branch observation
+95,personnel,training_sessions_purchased,3,count,Selected quantity and skill increase,J95-R005 frame 114,Direct display; single branch observation
+95,personnel,navigation_skill_gain,27,displayed_skill,57 minus 30,J95-R005 frame 114,"Calculated from frames 97,114; equals 3 × learning rate"
+95,personnel,balance,1544,MU,Reopened training prompt,J95-R005 frame 121,Direct display; single branch observation
+95,personnel,training_paid,900,MU,Balance difference,J95-R005 frame 121,"Calculated from frames 108,121"
+95,personnel,maximum_training_sessions,5,count,Reopened training prompt,J95-R005 frame 121,Direct display; single branch observation
+95,personnel,navigation_skill,57,displayed_skill,Independent fresh reload,J95-R006 frame 6,Direct display; single branch observation
+95,personnel,balance,1544,MU,Independent fresh reload prompt,J95-R006 frame 12,Direct display; single branch observation
+95,personnel,maximum_training_sessions,5,count,Independent fresh reload prompt,J95-R006 frame 12,Direct display; single branch observation
+95,trade,balance,1544,MU,Independent fresh reload depot,J95-R006 frame 51,Direct display; single branch observation
+95,trade,fuel_volume,33.4,cubic_meters,Independent fresh reload depot,J95-R006 frame 51,Direct display; single branch observation
