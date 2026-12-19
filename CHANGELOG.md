@@ -1,5 +1,12 @@
 # Changelog
 
+## Journal 92 — 2026-12-19
+
+- Added one validated private-archive inventory record, seven runs, 731 timestamped capture checksums (all matching), 1,717 attempted inputs, and 73 curated measurements.
+- Observed tungsten collection, transfer and reload persistence; a separate prospecting attempt ended early after creature attacks.
+- Recorded reversible cargo-pod transactions, a zero-pod boundary and persistence; recorded a rejected colony referral, duplicate guard, successful return and independently reloaded bank fine.
+- Reconciled public snapshot totals while preserving previous data, correction records, and the AI documentation and manifest; no change to table formats.
+
 ## Journal 91 — 2026-12-19
 
 - Added one archive, seven runs, 453 matching capture digest rows, 811 attempted inputs and 60 curated measurements; no new exceptions.

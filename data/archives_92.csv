@@ -1,0 +1,2 @@
+journal,archive_filename,research_title,archive_bytes,archive_sha256,zip_crc,run_logs,capture_records,hash_match,hash_mismatch,file_missing,key_attempts,first_utc,last_utc,archive_crc32
+92,Starflight_Journal_92.zip,Tungsten prospecting and persistence; cargo-pod transactions; colony referral and return,4144410,0685f1c2b700477a92ef212acc86478f7194490e0152807e45663bf3c4f14950,pass,7,731,731,0,0,1717,2026-12-19T11:26:30.150543+00:00,2026-12-19T11:41:21.748663+00:00,387055f8

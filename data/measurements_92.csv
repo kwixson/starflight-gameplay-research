@@ -1,0 +1,74 @@
+journal,category,metric,value,unit,context,source_reference,qualification
+92,surface,crew_vitality,100,percent,Hazard-aborted prospecting; creature attacks,J92-R002 frame 12,Direct display; single branch observation
+92,surface,crew_vitality,81,percent,Hazard-aborted prospecting; creature attacks,J92-R002 frame 16,Direct display; single branch observation
+92,surface,crew_vitality,61,percent,Hazard-aborted prospecting; creature attacks,J92-R002 frame 20,Direct display; single branch observation
+92,surface,crew_vitality,51,percent,Hazard-aborted prospecting; creature attacks,J92-R002 frame 24,Direct display; single branch observation
+92,surface,crew_vitality,51,percent,Hazard-aborted prospecting; creature attacks,J92-R002 frame 35,Direct display; single branch observation
+92,surface,successful_collection,0,boolean,Boarded; ship cargo fuel only,J92-R002 frame 50,Failed prospecting trial; not proof of resource absence
+92,cargo,endurium_volume,12.3,cubic_meters,After boarding,J92-R002 frame 50,Direct display; single branch observation
+92,surface,vehicle_energy,100,percent,Start of independent search,J92-R003 frame 14,Direct display; single branch observation
+92,surface,vehicle_efficiency,16,percent,Start of independent search,J92-R003 frame 14,Direct display; single branch observation
+92,surface,ship_distance,29,km,During prospecting,J92-R003 frame 41,Direct display; single branch observation
+92,surface,vehicle_energy,77,percent,Before pickup; 27 km ship distance,J92-R003 frame 45,Direct display; single branch observation
+92,surface,chromium_look_volume,8,displayed_cubic_meters,Targeted Look; possibly distinct deposit from cargo list,J92-R003 frame 59,Direct display; single branch observation
+92,surface,tungsten_surface_volume,2.6,cubic_meters,Surface cargo list,J92-R003 frame 63,Direct display; single branch observation
+92,surface,tungsten_displayed_unit_value,340,displayed_value,Surface cargo list,J92-R003 frame 63,Not actual sale proceeds
+92,surface,tungsten_vehicle_volume,2.6,cubic_meters,After transfer; no longer listed on surface,J92-R003 frame 72,Direct display; single branch observation
+92,surface,vehicle_cargo_fullness,0,percent,Before and after pickup,J92-R003 frame 70,Visible status; timing of refresh not isolated
+92,surface,vehicle_cargo_fullness,5,percent,Before and after pickup,J92-R003 frame 71,Visible status; timing of refresh not isolated
+92,surface,vehicle_cargo_fullness,5,percent,Before and after pickup,J92-R003 frame 80,Visible status; timing of refresh not isolated
+92,surface,crew_vitality,100,percent,Independent tungsten route,J92-R003 frame 14,Direct display; single branch observation
+92,surface,crew_vitality,100,percent,Independent tungsten route,J92-R003 frame 45,Direct display; single branch observation
+92,surface,crew_vitality,100,percent,Independent tungsten route,J92-R003 frame 108,Direct display; single branch observation
+92,cargo,tungsten_volume,2.6,cubic_meters,Ship cargo after boarding,J92-R003 frame 123,Direct display; single branch observation
+92,cargo,chromium_volume,7.9,cubic_meters,Ship cargo after boarding,J92-R003 frame 123,Direct display; single branch observation
+92,cargo,promethium_volume,4.3,cubic_meters,Ship cargo after boarding,J92-R003 frame 123,Direct display; single branch observation
+92,cargo,endurium_volume,13.4,cubic_meters,Ship cargo after boarding,J92-R003 frame 123,Direct display; single branch observation
+92,cargo,tungsten_volume,2.6,cubic_meters,Independent reload,J92-R006 frame 6,Direct display; single branch observation
+92,cargo,chromium_volume,7.9,cubic_meters,Independent reload,J92-R006 frame 6,Direct display; single branch observation
+92,cargo,promethium_volume,4.3,cubic_meters,Independent reload,J92-R006 frame 6,Direct display; single branch observation
+92,cargo,endurium_volume,13.4,cubic_meters,Independent reload,J92-R006 frame 6,Direct display; single branch observation
+92,equipment,pods,1,count,Cargo-pod transaction sequence,J92-R004 frame 120,Direct display; single branch observation
+92,equipment,mass,110,tons,Cargo-pod transaction sequence,J92-R004 frame 120,Direct display; single branch observation
+92,equipment,acceleration,4,G,Cargo-pod transaction sequence,J92-R004 frame 120,Direct display; single branch observation
+92,equipment,balance,30728,MU,Cargo-pod transaction sequence,J92-R004 frame 120,Direct display; single branch observation
+92,equipment,pods,2,count,Cargo-pod transaction sequence,J92-R004 frame 124,Direct display; single branch observation
+92,equipment,mass,120,tons,Cargo-pod transaction sequence,J92-R004 frame 124,Direct display; single branch observation
+92,equipment,acceleration,4,G,Cargo-pod transaction sequence,J92-R004 frame 124,Direct display; single branch observation
+92,equipment,balance,30228,MU,Cargo-pod transaction sequence,J92-R004 frame 124,Direct display; single branch observation
+92,equipment,pods,1,count,Cargo-pod transaction sequence,J92-R004 frame 132,Direct display; single branch observation
+92,equipment,mass,110,tons,Cargo-pod transaction sequence,J92-R004 frame 132,Direct display; single branch observation
+92,equipment,acceleration,4,G,Cargo-pod transaction sequence,J92-R004 frame 132,Direct display; single branch observation
+92,equipment,balance,30728,MU,Cargo-pod transaction sequence,J92-R004 frame 132,Direct display; single branch observation
+92,equipment,pods,0,count,Cargo-pod transaction sequence,J92-R004 frame 136,Direct display; single branch observation
+92,equipment,mass,100,tons,Cargo-pod transaction sequence,J92-R004 frame 136,Direct display; single branch observation
+92,equipment,acceleration,5,G,Cargo-pod transaction sequence,J92-R004 frame 136,Direct display; single branch observation
+92,equipment,balance,31228,MU,Cargo-pod transaction sequence,J92-R004 frame 136,Direct display; single branch observation
+92,equipment,pods,0,count,Cargo-pod transaction sequence,J92-R004 frame 140,Direct display; single branch observation
+92,equipment,mass,100,tons,Cargo-pod transaction sequence,J92-R004 frame 140,Direct display; single branch observation
+92,equipment,acceleration,5,G,Cargo-pod transaction sequence,J92-R004 frame 140,Direct display; single branch observation
+92,equipment,balance,31228,MU,Cargo-pod transaction sequence,J92-R004 frame 140,Direct display; single branch observation
+92,equipment,pod_buy_quote,500,MU,One pod displayed buy quote,J92-R004 frame 120,Direct display; single branch observation
+92,equipment,pod_sell_listing,1000,MU,Two installed pods,J92-R004 frame 130,Actual proceeds of one subsequent sale only 500 MU
+92,equipment,endurium_volume,13.4,cubic_meters,Zero pods; fuel unchanged,J92-R004 frame 136,Direct display; single branch observation
+92,checkpoint,pods,0,count,Independent zero-pod reload,J92-R005 frame 6,Direct display; single branch observation
+92,checkpoint,mass,100,tons,Independent zero-pod reload,J92-R005 frame 6,Direct display; single branch observation
+92,checkpoint,acceleration,5,G,Independent zero-pod reload,J92-R005 frame 6,Direct display; single branch observation
+92,checkpoint,balance,31228,MU,Independent zero-pod reload,J92-R005 frame 6,Direct display; single branch observation
+92,checkpoint,endurium_volume,13.4,cubic_meters,Independent zero-pod reload,J92-R005 frame 6,Direct display; single branch observation
+92,station,new_recommendations,0,count,Separate prior save history; not matched comparator,J92-R004 frame 35,Direct display; single branch observation
+92,exploration,sensor_bio,34,displayed_units,Prior report; current sensor selection requested new reading,J92-R001 frame 6,Direct display; single branch observation
+92,exploration,sensor_min,20,displayed_units,Prior report; current sensor selection requested new reading,J92-R001 frame 6,Direct display; single branch observation
+92,exploration,recommendation_logged,1,boolean,Explicit confirmation of first recommendation,J92-R001 frame 27,Direct display; single branch observation
+92,exploration,duplicate_recommendation_accepted,0,boolean,Explicit already-logged response,J92-R001 frame 37,Direct display; single branch observation
+92,navigation,dock_invitation,1,boolean,Home system 125 x 100,J92-R001 frame 151,Direct display; single branch observation
+92,navigation,docked,1,boolean,Docked; standby to launch,J92-R001 frame 192,Direct display; single branch observation
+92,navigation,endurium_volume,7.8,cubic_meters,Refreshed ship cargo after docking,J92-R001 frame 220,Direct display; single branch observation
+92,station,colony_recommendation_accepted,0,boolean,Evaluation rejected recommendation for gravity,J92-R001 frame 265,Direct display; single branch observation
+92,station,colony_evaluation_fine,100,MU,Evaluation warning for unsuitable planet,J92-R001 frame 265,Direct display; single branch observation
+92,station,bank_fine,100,MU,Bank ledger after evaluation,J92-R001 frame 315,Direct display; single branch observation
+92,station,bank_interest,12,MU,Separate positive interest line after evaluation,J92-R001 frame 315,Direct display; single branch observation
+92,station,bank_balance,30640,MU,Bank after return/evaluation,J92-R001 frame 315,Direct display; single branch observation
+92,checkpoint,bank_fine,100,MU,Independent bank reload,J92-R007 frame 4,Direct display; single branch observation
+92,checkpoint,bank_interest,12,MU,Independent bank reload,J92-R007 frame 4,Direct display; single branch observation
+92,checkpoint,bank_balance,30640,MU,Independent bank reload,J92-R007 frame 4,Direct display; single branch observation
