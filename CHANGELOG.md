@@ -1,5 +1,13 @@
 # Changelog
 
+## Journal 108 — 2026-12-19
+
+- Added one validated archive, eight runs, 454 matching captures, 314 attempted inputs and 158 measurement rows; no new validation exceptions.
+- Confirmed recovered-message deletion across save/reload; tested previously extracted deposit and nearby terrain, no new resource observed.
+- Two same-source positive contacts; safe one-way greeting versus accidental combat after faster menu actions. Not a causal or successful reply trial.
+- Bounded local survey, negative selected-target scan, three independently verified normal saves.
+- Earlier records, corrections and dynamic AI documentation preserved. Only sanitized research records published.
+
 ## Journal 107 — 2026-12-19
 
 - Added one validated archive, ten runs, 669 matching captures, 1,024 attempted inputs and 155 curated measurement rows; no new exceptions.

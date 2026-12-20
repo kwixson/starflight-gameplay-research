@@ -1,0 +1,2 @@
+journal,archive_filename,research_title,archive_bytes,archive_sha256,zip_crc,run_logs,capture_records,hash_match,hash_mismatch,file_missing,key_attempts,first_utc,last_utc,archive_crc32
+108,Starflight_Journal_108.zip,"Recovered-message persistence, deposit revisit and paired encounter observations",2682223,021775d06ad0eb21a2391182a37c47369483bd5a6fa1e26eb3fde35789f30f2e,pass,8,454,454,0,0,314,2026-12-20T03:23:55.684701+00:00,2026-12-20T03:29:32.359800+00:00,7bfecb18

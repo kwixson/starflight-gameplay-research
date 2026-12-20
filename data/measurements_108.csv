@@ -1,0 +1,159 @@
+journal,category,metric,value,unit,context,source_reference,qualification
+108,exploration,position_x,163,displayed_coordinate,Local survey status,J108-R001 frame 6,Direct display; single branch observation
+108,exploration,position_y,119,displayed_coordinate,Local survey status,J108-R001 frame 6,Direct display; single branch observation
+108,exploration,ship_energy,9.2,displayed_units,Local survey status,J108-R001 frame 6,Direct display; single branch observation
+108,exploration,cargo_percent,9,percent,Local survey status,J108-R001 frame 6,Direct display; single branch observation
+108,exploration,damage_reported,0,boolean,Local survey status,J108-R001 frame 6,Direct display; single branch observation
+108,exploration,position_x,163,displayed_coordinate,Local survey status,J108-R001 frame 104,Direct display; single branch observation
+108,exploration,position_y,119,displayed_coordinate,Local survey status,J108-R001 frame 104,Direct display; single branch observation
+108,exploration,ship_energy,9.2,displayed_units,Local survey status,J108-R001 frame 104,Direct display; single branch observation
+108,exploration,cargo_percent,9,percent,Local survey status,J108-R001 frame 104,Direct display; single branch observation
+108,exploration,damage_reported,0,boolean,Local survey status,J108-R001 frame 104,Direct display; single branch observation
+108,exploration,motion_x,-9,displayed_coordinate,Motion notification,J108-R001 frame 17,Observed notification; source identity and coordinate interpretation uncertain
+108,exploration,motion_y,-1,displayed_coordinate,Motion notification,J108-R001 frame 17,Observed notification; source identity and coordinate interpretation uncertain
+108,exploration,motion_x,-2,displayed_coordinate,Motion notification,J108-R001 frame 50,Observed notification; source identity and coordinate interpretation uncertain
+108,exploration,motion_y,0,displayed_coordinate,Motion notification,J108-R001 frame 50,Observed notification; source identity and coordinate interpretation uncertain
+108,exploration,target_scan_positive,0,boolean,Selected apparent point,J108-R001 frame 97,"Explicit negative target report, not evidence of regional absence"
+108,communications,position_x,123,displayed_coordinate,Equipped contact branch,J108-R002 frame 6,Direct display; single branch observation
+108,communications,position_y,109,displayed_coordinate,Equipped contact branch,J108-R002 frame 6,Direct display; single branch observation
+108,communications,ship_energy,11.5,displayed_units,Equipped contact branch,J108-R002 frame 6,Direct display; single branch observation
+108,communications,cargo_percent,12,percent,Equipped contact branch,J108-R002 frame 6,Direct display; single branch observation
+108,communications,shields_up,1,boolean,Equipped contact branch,J108-R002 frame 6,Direct display; single branch observation
+108,communications,weapons_armed,1,boolean,Equipped contact branch,J108-R002 frame 6,Direct display; single branch observation
+108,communications,damage_reported,0,boolean,Equipped contact branch,J108-R002 frame 6,Direct display; single branch observation
+108,communications,position_x,124,displayed_coordinate,Equipped contact branch,J108-R002 frame 28,Direct display; single branch observation
+108,communications,position_y,109,displayed_coordinate,Equipped contact branch,J108-R002 frame 28,Direct display; single branch observation
+108,communications,ship_energy,11.24,displayed_units,Equipped contact branch,J108-R002 frame 28,Direct display; single branch observation
+108,communications,cargo_percent,12,percent,Equipped contact branch,J108-R002 frame 28,Direct display; single branch observation
+108,communications,shields_up,1,boolean,Equipped contact branch,J108-R002 frame 28,Direct display; single branch observation
+108,communications,weapons_armed,1,boolean,Equipped contact branch,J108-R002 frame 28,Direct display; single branch observation
+108,communications,damage_reported,0,boolean,Equipped contact branch,J108-R002 frame 28,Direct display; single branch observation
+108,communications,position_x,126,displayed_coordinate,Equipped contact branch,J108-R002 frame 35,Direct display; single branch observation
+108,communications,position_y,109,displayed_coordinate,Equipped contact branch,J108-R002 frame 35,Direct display; single branch observation
+108,communications,ship_energy,10.22,displayed_units,Equipped contact branch,J108-R002 frame 35,Direct display; single branch observation
+108,communications,cargo_percent,11,percent,Equipped contact branch,J108-R002 frame 35,Direct display; single branch observation
+108,communications,shields_up,1,boolean,Equipped contact branch,J108-R002 frame 35,Direct display; single branch observation
+108,communications,weapons_armed,1,boolean,Equipped contact branch,J108-R002 frame 35,Direct display; single branch observation
+108,communications,damage_reported,0,boolean,Equipped contact branch,J108-R002 frame 35,Direct display; single branch observation
+108,communications,position_x,126,displayed_coordinate,Equipped contact branch,J108-R002 frame 70,Direct display; single branch observation
+108,communications,position_y,109,displayed_coordinate,Equipped contact branch,J108-R002 frame 70,Direct display; single branch observation
+108,communications,ship_energy,10.1,displayed_units,Equipped contact branch,J108-R002 frame 70,Direct display; single branch observation
+108,communications,cargo_percent,11,percent,Equipped contact branch,J108-R002 frame 70,Direct display; single branch observation
+108,communications,shields_up,1,boolean,Equipped contact branch,J108-R002 frame 70,Direct display; single branch observation
+108,communications,weapons_armed,1,boolean,Equipped contact branch,J108-R002 frame 70,Direct display; single branch observation
+108,communications,damage_reported,0,boolean,Equipped contact branch,J108-R002 frame 70,Direct display; single branch observation
+108,communications,position_x,123,displayed_coordinate,Equipped contact branch,J108-R007 frame 6,Direct display; single branch observation
+108,communications,position_y,109,displayed_coordinate,Equipped contact branch,J108-R007 frame 6,Direct display; single branch observation
+108,communications,ship_energy,11.5,displayed_units,Equipped contact branch,J108-R007 frame 6,Direct display; single branch observation
+108,communications,cargo_percent,12,percent,Equipped contact branch,J108-R007 frame 6,Direct display; single branch observation
+108,communications,shields_up,1,boolean,Equipped contact branch,J108-R007 frame 6,Direct display; single branch observation
+108,communications,weapons_armed,1,boolean,Equipped contact branch,J108-R007 frame 6,Direct display; single branch observation
+108,communications,damage_reported,0,boolean,Equipped contact branch,J108-R007 frame 6,Direct display; single branch observation
+108,communications,position_x,126,displayed_coordinate,Equipped contact branch,J108-R007 frame 35,Direct display; single branch observation
+108,communications,position_y,109,displayed_coordinate,Equipped contact branch,J108-R007 frame 35,Direct display; single branch observation
+108,communications,ship_energy,10.22,displayed_units,Equipped contact branch,J108-R007 frame 35,Direct display; single branch observation
+108,communications,cargo_percent,11,percent,Equipped contact branch,J108-R007 frame 35,Direct display; single branch observation
+108,communications,shields_up,1,boolean,Equipped contact branch,J108-R007 frame 35,Direct display; single branch observation
+108,communications,weapons_armed,1,boolean,Equipped contact branch,J108-R007 frame 35,Direct display; single branch observation
+108,communications,damage_reported,0,boolean,Equipped contact branch,J108-R007 frame 35,Direct display; single branch observation
+108,communications,position_x,126,displayed_coordinate,Equipped contact branch,J108-R007 frame 48,Direct display; single branch observation
+108,communications,position_y,109,displayed_coordinate,Equipped contact branch,J108-R007 frame 48,Direct display; single branch observation
+108,communications,ship_energy,10.19,displayed_units,Equipped contact branch,J108-R007 frame 48,Direct display; single branch observation
+108,communications,cargo_percent,11,percent,Equipped contact branch,J108-R007 frame 48,Direct display; single branch observation
+108,communications,shields_up,1,boolean,Equipped contact branch,J108-R007 frame 48,Direct display; single branch observation
+108,communications,weapons_armed,1,boolean,Equipped contact branch,J108-R007 frame 48,Direct display; single branch observation
+108,communications,damage_reported,0,boolean,Equipped contact branch,J108-R007 frame 48,Direct display; single branch observation
+108,communications,position_x,126,displayed_coordinate,Equipped contact branch,J108-R007 frame 56,Direct display; single branch observation
+108,communications,position_y,109,displayed_coordinate,Equipped contact branch,J108-R007 frame 56,Direct display; single branch observation
+108,communications,ship_energy,10.2,displayed_units,Equipped contact branch,J108-R007 frame 56,Direct display; single branch observation
+108,communications,cargo_percent,11,percent,Equipped contact branch,J108-R007 frame 56,Direct display; single branch observation
+108,communications,shields_up,1,boolean,Equipped contact branch,J108-R007 frame 56,Direct display; single branch observation
+108,communications,weapons_armed,1,boolean,Equipped contact branch,J108-R007 frame 56,Direct display; single branch observation
+108,communications,damage_reported,0,boolean,Equipped contact branch,J108-R007 frame 56,Direct display; single branch observation
+108,communications,incoming_contact_observed,1,boolean,Positive encounter at 126x109,J108-R002 frame 35,Direct display; single branch observation
+108,communications,incoming_contact_observed,1,boolean,Positive encounter at 126x109,J108-R007 frame 35,Direct display; single branch observation
+108,communications,encounter_terminated,1,boolean,One-way incoming greeting; reply not confirmed,J108-R002 frame 60,Direct display; single branch observation
+108,communications,decoded_species_name,Veloxi,category,Partly untranslated incoming greeting,J108-R002 frame 43,Name visible; identity not verified independently
+108,combat,combat_mode_observed,1,boolean,Rapid menu navigation accidentally enters combat,J108-R007 frame 42,Not a planned provocation
+108,combat,blue_line_observed,1,boolean,Space attempt in combat,J108-R007 frame 47,Possible unintended shot; causality and hits not confirmed
+108,combat,opponent_armed_report,1,boolean,Reported arming after possible unintended shot,J108-R007 frame 48,Not a causal rule
+108,combat,missile_class_notification,2,displayed_class,Displayed notification after attempted exit,J108-R007 frame 56,Ownership and firing not confirmed
+108,cargo,tungsten_volume,6.7,cubic_meters,Landed ship cargo,J108-R003 frame 6,Direct display; single branch observation
+108,cargo,titanium_volume,1.1,cubic_meters,Landed ship cargo,J108-R003 frame 6,Direct display; single branch observation
+108,cargo,fuel_volume,13.4,cubic_meters,Landed ship cargo,J108-R003 frame 6,Direct display; single branch observation
+108,cargo,latitude_north,25,displayed_degrees,Landed ship cargo,J108-R003 frame 6,Direct display; single branch observation
+108,cargo,longitude_west,20,displayed_degrees,Landed ship cargo,J108-R003 frame 6,Direct display; single branch observation
+108,cargo,tungsten_volume,6.7,cubic_meters,Landed ship cargo,J108-R003 frame 132,Direct display; single branch observation
+108,cargo,titanium_volume,1.1,cubic_meters,Landed ship cargo,J108-R003 frame 132,Direct display; single branch observation
+108,cargo,fuel_volume,13.4,cubic_meters,Landed ship cargo,J108-R003 frame 132,Direct display; single branch observation
+108,cargo,latitude_north,25,displayed_degrees,Landed ship cargo,J108-R003 frame 132,Direct display; single branch observation
+108,cargo,longitude_west,20,displayed_degrees,Landed ship cargo,J108-R003 frame 132,Direct display; single branch observation
+108,cargo,tungsten_volume,6.7,cubic_meters,Landed ship cargo,J108-R008 frame 6,Direct display; single branch observation
+108,cargo,titanium_volume,1.1,cubic_meters,Landed ship cargo,J108-R008 frame 6,Direct display; single branch observation
+108,cargo,fuel_volume,13.4,cubic_meters,Landed ship cargo,J108-R008 frame 6,Direct display; single branch observation
+108,cargo,latitude_north,25,displayed_degrees,Landed ship cargo,J108-R008 frame 6,Direct display; single branch observation
+108,cargo,longitude_west,20,displayed_degrees,Landed ship cargo,J108-R008 frame 6,Direct display; single branch observation
+108,surface,latitude_north,25,displayed_degrees,Deposit revisit,J108-R003 frame 15,Direct display; single branch observation
+108,surface,longitude_west,20,displayed_degrees,Deposit revisit,J108-R003 frame 15,Direct display; single branch observation
+108,surface,vehicle_energy,100,percent,Deposit revisit,J108-R003 frame 15,Direct display; single branch observation
+108,surface,vehicle_efficiency,14,percent,Deposit revisit,J108-R003 frame 15,Direct display; single branch observation
+108,surface,ship_distance,1,km,Deposit revisit,J108-R003 frame 15,Direct display; single branch observation
+108,surface,vehicle_cargo,0,percent,Deposit revisit,J108-R003 frame 15,Direct display; single branch observation
+108,surface,crew_vitality,100,percent,Deposit revisit,J108-R003 frame 15,Direct display; single branch observation
+108,surface,latitude_north,25,displayed_degrees,Deposit revisit,J108-R003 frame 21,Direct display; single branch observation
+108,surface,longitude_west,21,displayed_degrees,Deposit revisit,J108-R003 frame 21,Direct display; single branch observation
+108,surface,vehicle_energy,97,percent,Deposit revisit,J108-R003 frame 21,Direct display; single branch observation
+108,surface,vehicle_efficiency,13,percent,Deposit revisit,J108-R003 frame 21,Direct display; single branch observation
+108,surface,ship_distance,4,km,Deposit revisit,J108-R003 frame 21,Direct display; single branch observation
+108,surface,vehicle_cargo,0,percent,Deposit revisit,J108-R003 frame 21,Direct display; single branch observation
+108,surface,crew_vitality,100,percent,Deposit revisit,J108-R003 frame 21,Direct display; single branch observation
+108,surface,latitude_north,25,displayed_degrees,Deposit revisit,J108-R003 frame 68,Direct display; single branch observation
+108,surface,longitude_west,21,displayed_degrees,Deposit revisit,J108-R003 frame 68,Direct display; single branch observation
+108,surface,vehicle_energy,96,percent,Deposit revisit,J108-R003 frame 68,Direct display; single branch observation
+108,surface,vehicle_efficiency,14,percent,Deposit revisit,J108-R003 frame 68,Direct display; single branch observation
+108,surface,ship_distance,2,km,Deposit revisit,J108-R003 frame 68,Direct display; single branch observation
+108,surface,vehicle_cargo,0,percent,Deposit revisit,J108-R003 frame 68,Direct display; single branch observation
+108,surface,crew_vitality,100,percent,Deposit revisit,J108-R003 frame 68,Direct display; single branch observation
+108,surface,latitude_north,25,displayed_degrees,Deposit revisit,J108-R003 frame 83,Direct display; single branch observation
+108,surface,longitude_west,21,displayed_degrees,Deposit revisit,J108-R003 frame 83,Direct display; single branch observation
+108,surface,vehicle_energy,95,percent,Deposit revisit,J108-R003 frame 83,Direct display; single branch observation
+108,surface,vehicle_efficiency,13,percent,Deposit revisit,J108-R003 frame 83,Direct display; single branch observation
+108,surface,ship_distance,4,km,Deposit revisit,J108-R003 frame 83,Direct display; single branch observation
+108,surface,vehicle_cargo,0,percent,Deposit revisit,J108-R003 frame 83,Direct display; single branch observation
+108,surface,crew_vitality,100,percent,Deposit revisit,J108-R003 frame 83,Direct display; single branch observation
+108,surface,latitude_north,25,displayed_degrees,Deposit revisit,J108-R003 frame 98,Direct display; single branch observation
+108,surface,longitude_west,20,displayed_degrees,Deposit revisit,J108-R003 frame 98,Direct display; single branch observation
+108,surface,vehicle_energy,92,percent,Deposit revisit,J108-R003 frame 98,Direct display; single branch observation
+108,surface,vehicle_efficiency,14,percent,Deposit revisit,J108-R003 frame 98,Direct display; single branch observation
+108,surface,ship_distance,5,km,Deposit revisit,J108-R003 frame 98,Direct display; single branch observation
+108,surface,vehicle_cargo,0,percent,Deposit revisit,J108-R003 frame 98,Direct display; single branch observation
+108,surface,crew_vitality,100,percent,Deposit revisit,J108-R003 frame 98,Direct display; single branch observation
+108,surface,latitude_north,26,displayed_degrees,Deposit revisit,J108-R003 frame 117,Direct display; single branch observation
+108,surface,longitude_west,20,displayed_degrees,Deposit revisit,J108-R003 frame 117,Direct display; single branch observation
+108,surface,vehicle_energy,90,percent,Deposit revisit,J108-R003 frame 117,Direct display; single branch observation
+108,surface,vehicle_efficiency,14,percent,Deposit revisit,J108-R003 frame 117,Direct display; single branch observation
+108,surface,ship_distance,0,km,Deposit revisit,J108-R003 frame 117,Direct display; single branch observation
+108,surface,vehicle_cargo,0,percent,Deposit revisit,J108-R003 frame 117,Direct display; single branch observation
+108,surface,crew_vitality,100,percent,Deposit revisit,J108-R003 frame 117,Direct display; single branch observation
+108,mining,available_surface_deposit_observed,0,boolean,Empty surface cargo listing,J108-R003 frame 68,Local negative observation; not permanent depletion
+108,mining,available_surface_deposit_observed,0,boolean,Empty surface cargo listing,J108-R003 frame 83,Local negative observation; not permanent depletion
+108,mining,available_surface_deposit_observed,0,boolean,Empty surface cargo listing,J108-R003 frame 98,Local negative observation; not permanent depletion
+108,story,recovered_message_entries,1,count,Recovered-message inventory,J108-R004 frame 6,Complete displayed list; alternate save only
+108,story,fuel_volume,11.6,cubic_meters,Recovered-message inventory,J108-R004 frame 6,Complete displayed list; alternate save only
+108,story,latitude_north,22,displayed_degrees,Recovered-message inventory,J108-R004 frame 6,Complete displayed list; alternate save only
+108,story,longitude_west,47,displayed_degrees,Recovered-message inventory,J108-R004 frame 6,Complete displayed list; alternate save only
+108,story,recovered_message_entries,0,count,Recovered-message inventory,J108-R004 frame 27,Complete displayed list; alternate save only
+108,story,fuel_volume,11.6,cubic_meters,Recovered-message inventory,J108-R004 frame 27,Complete displayed list; alternate save only
+108,story,latitude_north,22,displayed_degrees,Recovered-message inventory,J108-R004 frame 27,Complete displayed list; alternate save only
+108,story,longitude_west,47,displayed_degrees,Recovered-message inventory,J108-R004 frame 27,Complete displayed list; alternate save only
+108,story,recovered_message_entries,0,count,Recovered-message inventory,J108-R005 frame 6,Complete displayed list; alternate save only
+108,story,fuel_volume,11.6,cubic_meters,Recovered-message inventory,J108-R005 frame 6,Complete displayed list; alternate save only
+108,story,latitude_north,22,displayed_degrees,Recovered-message inventory,J108-R005 frame 6,Complete displayed list; alternate save only
+108,story,longitude_west,47,displayed_degrees,Recovered-message inventory,J108-R005 frame 6,Complete displayed list; alternate save only
+108,communications,position_x,126,displayed_coordinate,Independent safe contact reload,J108-R006 frame 6,Direct display; single branch observation
+108,communications,position_y,109,displayed_coordinate,Independent safe contact reload,J108-R006 frame 6,Direct display; single branch observation
+108,communications,ship_energy,10.1,displayed_units,Independent safe contact reload,J108-R006 frame 6,Direct display; single branch observation
+108,communications,cargo_percent,11,percent,Independent safe contact reload,J108-R006 frame 6,Direct display; single branch observation
+108,communications,damage_reported,0,boolean,Independent safe contact reload,J108-R006 frame 6,Direct display; single branch observation
+108,communications,shields_up,1,boolean,Independent safe contact reload,J108-R006 frame 6,Direct display; single branch observation
+108,communications,weapons_armed,1,boolean,Independent safe contact reload,J108-R006 frame 6,Direct display; single branch observation
