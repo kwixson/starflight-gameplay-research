@@ -1,5 +1,13 @@
 # Changelog
 
+## Journal 109 — 2026-12-19
+
+- Added one archive, eight runs, 529 matching captures, 456 attempted inputs and 135 measurement rows; no new exceptions.
+- Confirmed two-way friendly contact, accidental tribute response and safe termination.
+- Fresh examinations suggest passive improvement before starting treatment; no controlled efficacy estimate.
+- Zero-skill communications training and 300 MU account change persisted; distinct hot rocky surface produced no resource. Four independent checkpoint reloads.
+- Existing records, corrections and machine-readable documentation preserved.
+
 ## Journal 108 — 2026-12-19
 
 - Added one validated archive, eight runs, 454 matching captures, 314 attempted inputs and 158 measurement rows; no new validation exceptions.

@@ -1,0 +1,2 @@
+journal,archive_filename,research_title,archive_bytes,archive_sha256,zip_crc,run_logs,capture_records,hash_match,hash_mismatch,file_missing,key_attempts,first_utc,last_utc,archive_crc32
+109,Starflight_Journal_109.zip,"Two-way contact, passive recovery, zero-skill training and hot surface survey",3600217,c908f683922ab814ad3606ddfc8e7731dad536992971afffd3c5962fe1e3cb3f,pass,8,529,529,0,0,456,2026-12-20T04:24:14.195495+00:00,2026-12-20T04:32:18.051701+00:00,85485257
