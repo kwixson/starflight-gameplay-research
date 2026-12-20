@@ -1,5 +1,14 @@
 # Changelog
 
+## Journal 107 — 2026-12-19
+
+- Added one validated archive, ten runs, 669 matching captures, 1,024 attempted inputs and 155 curated measurement rows; no new exceptions.
+- Observed molybdenum round-trip price spread and partial promethium sale with verified account and cargo.
+- Confirmed empty personnel record assignment refusal and successful alternate captain assignment; six staffed roles persisted.
+- Compared an immediate clear coastal return with the previous matched-source delayed storm-associated return, retaining causal limitations.
+- Entered a new stellar system and verified an already-outbound equipped checkpoint, with negative hail trials and no confirmed combat. Five normal saves independently reloaded.
+- Existing records, corrections and machine-readable AI documentation preserved; no private raw evidence distributed.
+
 ## Journal 106 — 2026-12-19
 
 - Added one validated archive, eight runs, 668 matching captures, 365 attempted inputs and 151 curated measurement rows; no new exceptions.

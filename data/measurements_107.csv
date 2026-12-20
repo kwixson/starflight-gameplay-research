@@ -1,0 +1,156 @@
+journal,category,metric,value,unit,context,source_reference,qualification
+107,trade,account_balance,11302,MU,Commodity branch,J107-R001 frame 6,Zero after sale inferred from transaction plus independently reloaded complete inventory; initial buy list displays owned volume
+107,trade,molybdenum_owned_volume,0,cubic_meters,Commodity branch,J107-R001 frame 6,Zero after sale inferred from transaction plus independently reloaded complete inventory; initial buy list displays owned volume
+107,trade,promethium_owned_volume,1.2,cubic_meters,Commodity branch,J107-R001 frame 6,Zero after sale inferred from transaction plus independently reloaded complete inventory; initial buy list displays owned volume
+107,trade,account_balance,10470,MU,Commodity branch,J107-R001 frame 31,Zero after sale inferred from transaction plus independently reloaded complete inventory; initial buy list displays owned volume
+107,trade,molybdenum_owned_volume,2.6,cubic_meters,Commodity branch,J107-R001 frame 31,Zero after sale inferred from transaction plus independently reloaded complete inventory; initial buy list displays owned volume
+107,trade,account_balance,10470,MU,Commodity branch,J107-R001 frame 39,Zero after sale inferred from transaction plus independently reloaded complete inventory; initial buy list displays owned volume
+107,trade,molybdenum_owned_volume,2.6,cubic_meters,Commodity branch,J107-R001 frame 39,Zero after sale inferred from transaction plus independently reloaded complete inventory; initial buy list displays owned volume
+107,trade,promethium_owned_volume,1.2,cubic_meters,Commodity branch,J107-R001 frame 39,Zero after sale inferred from transaction plus independently reloaded complete inventory; initial buy list displays owned volume
+107,trade,account_balance,10886,MU,Commodity branch,J107-R001 frame 48,Zero after sale inferred from transaction plus independently reloaded complete inventory; initial buy list displays owned volume
+107,trade,molybdenum_owned_volume,0,cubic_meters,Commodity branch,J107-R001 frame 48,Zero after sale inferred from transaction plus independently reloaded complete inventory; initial buy list displays owned volume
+107,trade,promethium_owned_volume,1.2,cubic_meters,Commodity branch,J107-R001 frame 48,Zero after sale inferred from transaction plus independently reloaded complete inventory; initial buy list displays owned volume
+107,trade,account_balance,11036,MU,Commodity branch,J107-R001 frame 56,Zero after sale inferred from transaction plus independently reloaded complete inventory; initial buy list displays owned volume
+107,trade,molybdenum_owned_volume,0,cubic_meters,Commodity branch,J107-R001 frame 56,Zero after sale inferred from transaction plus independently reloaded complete inventory; initial buy list displays owned volume
+107,trade,promethium_owned_volume,0.7,cubic_meters,Commodity branch,J107-R001 frame 56,Zero after sale inferred from transaction plus independently reloaded complete inventory; initial buy list displays owned volume
+107,trade,molybdenum_unit_cost,320,MU_per_cubic_meter,Molybdenum purchase quote,J107-R001 frame 25,Direct display; single branch observation
+107,trade,molybdenum_purchase_maximum,35.3,cubic_meters,Molybdenum purchase quote,J107-R001 frame 25,Direct display; single branch observation
+107,trade,molybdenum_unit_value,160,MU_per_cubic_meter,Sell listing,J107-R001 frame 39,Direct display; single branch observation
+107,trade,promethium_unit_value,300,MU_per_cubic_meter,Sell listing,J107-R001 frame 39,Direct display; single branch observation
+107,trade,aluminum_volume,1,cubic_meters,Sell listing,J107-R001 frame 39,Direct display; single branch observation
+107,trade,fuel_volume,13.4,cubic_meters,Sell listing,J107-R001 frame 39,Direct display; single branch observation
+107,trade,molybdenum_purchase_debit,832,MU,Frames6 and31,J107-R001 frame 31,Calculated from balances; partial liquidation of previously owned inventory
+107,trade,molybdenum_sale_credit,416,MU,Frames31 and48,J107-R001 frame 48,Calculated from balances; partial liquidation of previously owned inventory
+107,trade,molybdenum_roundtrip_loss,416,MU,Frames6 and48,J107-R001 frame 48,Calculated from balances; partial liquidation of previously owned inventory
+107,trade,promethium_sale_credit,150,MU,Frames48 and56,J107-R001 frame 56,Calculated from balances; partial liquidation of previously owned inventory
+107,trade,net_cash_change,-266,MU,Frames6 and56,J107-R001 frame 56,Calculated from balances; partial liquidation of previously owned inventory
+107,trade,molybdenum_roundtrip_loss_fraction,0.5,fraction,"Frames6,31,48",J107-R001 frame 48,Calculated loss divided by purchase debit; single realized round trip
+107,crew,human_assigned_roles,4,count,Assignment listing,J107-R002 frame 66,Direct display; single branch observation
+107,crew,plant_assigned_roles,2,count,Assignment listing,J107-R002 frame 66,Direct display; single branch observation
+107,crew,staffed_roles,6,count,Assignment listing,J107-R002 frame 66,Direct display; single branch observation
+107,crew,human_assigned_roles,3,count,Assignment listing,J107-R002 frame 107,Direct display; single branch observation
+107,crew,plant_assigned_roles,3,count,Assignment listing,J107-R002 frame 107,Direct display; single branch observation
+107,crew,staffed_roles,6,count,Assignment listing,J107-R002 frame 107,Direct display; single branch observation
+107,crew,human_assigned_roles,3,count,Assignment listing,J107-R002 frame 140,Direct display; single branch observation
+107,crew,plant_assigned_roles,3,count,Assignment listing,J107-R002 frame 140,Direct display; single branch observation
+107,crew,staffed_roles,6,count,Assignment listing,J107-R002 frame 140,Direct display; single branch observation
+107,crew,empty_record_assignment_refused,1,boolean,Empty file selected for captain; original captain unchanged,J107-R002 frame 73,Direct display; single branch observation
+107,crew,captain_plant,1,boolean,All six roles confirmed,J107-R002 frame 107,Direct display; single branch observation
+107,crew,communication_skill,250,skill_points,Plant personnel display,J107-R002 frame 107,Direct display; single branch observation
+107,crew,medicine_skill,70,skill_points,Plant personnel display,J107-R002 frame 107,Direct display; single branch observation
+107,crew,vitality,100,percent,Plant personnel display,J107-R002 frame 107,Direct display; single branch observation
+107,crew,durability,2,displayed_units,Plant personnel display,J107-R002 frame 107,Direct display; single branch observation
+107,surface,vehicle_energy,100,percent,Matched-source immediate clear return,J107-R003 frame 21,Direct display; single branch observation
+107,surface,vehicle_efficiency,14,percent,Matched-source immediate clear return,J107-R003 frame 21,Direct display; single branch observation
+107,surface,ship_distance,1,km,Matched-source immediate clear return,J107-R003 frame 21,Direct display; single branch observation
+107,surface,crew_vitality,100,percent,Matched-source immediate clear return,J107-R003 frame 21,Direct display; single branch observation
+107,surface,vehicle_cargo_fullness,0,percent,Matched-source immediate clear return,J107-R003 frame 21,Direct display; single branch observation
+107,surface,tracking_available,1,boolean,Matched-source immediate clear return,J107-R003 frame 21,Direct display; single branch observation
+107,surface,vehicle_energy,96,percent,Matched-source immediate clear return,J107-R003 frame 35,Direct display; single branch observation
+107,surface,vehicle_efficiency,99,percent,Matched-source immediate clear return,J107-R003 frame 35,Direct display; single branch observation
+107,surface,ship_distance,9,km,Matched-source immediate clear return,J107-R003 frame 35,Direct display; single branch observation
+107,surface,crew_vitality,100,percent,Matched-source immediate clear return,J107-R003 frame 35,Direct display; single branch observation
+107,surface,vehicle_cargo_fullness,0,percent,Matched-source immediate clear return,J107-R003 frame 35,Direct display; single branch observation
+107,surface,tracking_available,1,boolean,Matched-source immediate clear return,J107-R003 frame 35,Direct display; single branch observation
+107,surface,vehicle_energy,93,percent,Matched-source immediate clear return,J107-R003 frame 37,Direct display; single branch observation
+107,surface,vehicle_efficiency,14,percent,Matched-source immediate clear return,J107-R003 frame 37,Direct display; single branch observation
+107,surface,ship_distance,5,km,Matched-source immediate clear return,J107-R003 frame 37,Direct display; single branch observation
+107,surface,crew_vitality,100,percent,Matched-source immediate clear return,J107-R003 frame 37,Direct display; single branch observation
+107,surface,vehicle_cargo_fullness,0,percent,Matched-source immediate clear return,J107-R003 frame 37,Direct display; single branch observation
+107,surface,tracking_available,1,boolean,Matched-source immediate clear return,J107-R003 frame 37,Direct display; single branch observation
+107,surface,vehicle_energy,91,percent,Matched-source immediate clear return,J107-R003 frame 39,Direct display; single branch observation
+107,surface,vehicle_efficiency,14,percent,Matched-source immediate clear return,J107-R003 frame 39,Direct display; single branch observation
+107,surface,ship_distance,1,km,Matched-source immediate clear return,J107-R003 frame 39,Direct display; single branch observation
+107,surface,crew_vitality,100,percent,Matched-source immediate clear return,J107-R003 frame 39,Direct display; single branch observation
+107,surface,vehicle_cargo_fullness,0,percent,Matched-source immediate clear return,J107-R003 frame 39,Direct display; single branch observation
+107,surface,tracking_available,1,boolean,Matched-source immediate clear return,J107-R003 frame 39,Direct display; single branch observation
+107,surface,vehicle_energy,91,percent,Matched-source immediate clear return,J107-R003 frame 41,Direct display; single branch observation
+107,surface,vehicle_efficiency,14,percent,Matched-source immediate clear return,J107-R003 frame 41,Direct display; single branch observation
+107,surface,ship_distance,0,km,Matched-source immediate clear return,J107-R003 frame 41,Direct display; single branch observation
+107,surface,crew_vitality,100,percent,Matched-source immediate clear return,J107-R003 frame 41,Direct display; single branch observation
+107,surface,vehicle_cargo_fullness,0,percent,Matched-source immediate clear return,J107-R003 frame 41,Direct display; single branch observation
+107,surface,tracking_available,1,boolean,Matched-source immediate clear return,J107-R003 frame 41,Direct display; single branch observation
+107,surface,weather,clear,category,Southbound endpoint matched J106-R003 frame36,J107-R003 frame 35,Direct display; single branch observation
+107,surface,weather,clear,category,Final vehicle reading,J107-R003 frame 41,Direct display; single branch observation
+107,surface,energy_difference_vs_storm_trial,5,percentage_points,Compared J106-R003 frame120,J107-R003 frame 41,"Calculated 91 minus 86; waits and actions differ, not causal estimate"
+107,surface,vitality_difference_vs_storm_trial,6,percentage_points,Compared J106-R003 frame120,J107-R003 frame 41,"Calculated 100 minus 94; waits and actions differ, not causal estimate"
+107,surface,reboard_confirmed,1,boolean,Clear immediate return,J107-R003 frame 52,Direct display; single branch observation
+107,cargo,fuel_volume,12.1,cubic_meters,Post-return existing inventory,J107-R003 frame 61,Direct display; single branch observation
+107,cargo,specimen_volume,16.3,cubic_meters,Post-return existing inventory,J107-R003 frame 61,Direct display; single branch observation
+107,exploration,position_x,145,displayed_coordinate,Bounded east/north excursion,J107-R004 frame 6,Direct display; single branch observation
+107,exploration,position_y,107,displayed_coordinate,Bounded east/north excursion,J107-R004 frame 6,Direct display; single branch observation
+107,exploration,ship_energy,26.14,displayed_units,Bounded east/north excursion,J107-R004 frame 6,Direct display; single branch observation
+107,exploration,damage_reported,0,boolean,Bounded east/north excursion,J107-R004 frame 6,Direct display; single branch observation
+107,exploration,position_x,145,displayed_coordinate,Bounded east/north excursion,J107-R004 frame 48,Direct display; single branch observation
+107,exploration,position_y,107,displayed_coordinate,Bounded east/north excursion,J107-R004 frame 48,Direct display; single branch observation
+107,exploration,ship_energy,25.74,displayed_units,Bounded east/north excursion,J107-R004 frame 48,Direct display; single branch observation
+107,exploration,damage_reported,0,boolean,Bounded east/north excursion,J107-R004 frame 48,Direct display; single branch observation
+107,exploration,position_x,145,displayed_coordinate,Bounded east/north excursion,J107-R004 frame 69,Direct display; single branch observation
+107,exploration,position_y,106,displayed_coordinate,Bounded east/north excursion,J107-R004 frame 69,Direct display; single branch observation
+107,exploration,ship_energy,25.3,displayed_units,Bounded east/north excursion,J107-R004 frame 69,Direct display; single branch observation
+107,exploration,damage_reported,0,boolean,Bounded east/north excursion,J107-R004 frame 69,Direct display; single branch observation
+107,exploration,position_x,163,displayed_coordinate,Bounded east/north excursion,J107-R004 frame 85,Direct display; single branch observation
+107,exploration,position_y,106,displayed_coordinate,Bounded east/north excursion,J107-R004 frame 85,Direct display; single branch observation
+107,exploration,ship_energy,16.3,displayed_units,Bounded east/north excursion,J107-R004 frame 85,Direct display; single branch observation
+107,exploration,damage_reported,0,boolean,Bounded east/north excursion,J107-R004 frame 85,Direct display; single branch observation
+107,exploration,position_x,163,displayed_coordinate,Bounded east/north excursion,J107-R004 frame 133,Direct display; single branch observation
+107,exploration,position_y,112,displayed_coordinate,Bounded east/north excursion,J107-R004 frame 133,Direct display; single branch observation
+107,exploration,ship_energy,13.2,displayed_units,Bounded east/north excursion,J107-R004 frame 133,Direct display; single branch observation
+107,exploration,damage_reported,0,boolean,Bounded east/north excursion,J107-R004 frame 133,Direct display; single branch observation
+107,exploration,position_x,163,displayed_coordinate,Bounded east/north excursion,J107-R004 frame 154,Direct display; single branch observation
+107,exploration,position_y,120,displayed_coordinate,Bounded east/north excursion,J107-R004 frame 154,Direct display; single branch observation
+107,exploration,ship_energy,9.5,displayed_units,Bounded east/north excursion,J107-R004 frame 154,Direct display; single branch observation
+107,exploration,damage_reported,0,boolean,Bounded east/north excursion,J107-R004 frame 154,Direct display; single branch observation
+107,exploration,position_x,163,displayed_coordinate,Bounded east/north excursion,J107-R004 frame 202,Direct display; single branch observation
+107,exploration,position_y,119,displayed_coordinate,Bounded east/north excursion,J107-R004 frame 202,Direct display; single branch observation
+107,exploration,ship_energy,9.2,displayed_units,Bounded east/north excursion,J107-R004 frame 202,Direct display; single branch observation
+107,exploration,damage_reported,0,boolean,Bounded east/north excursion,J107-R004 frame 202,Direct display; single branch observation
+107,navigation,map_distance_estimate,34,displayed_units,Remote cursor map estimate,J107-R004 frame 139,"Estimates, not actual journey"
+107,navigation,map_fuel_estimate,16,displayed_units,Remote cursor map estimate,J107-R004 frame 139,"Estimates, not actual journey"
+107,exploration,position_x,163,displayed_coordinate,New stellar entry,J107-R004 frame 158,Direct display; single branch observation
+107,exploration,position_y,119,displayed_coordinate,New stellar entry,J107-R004 frame 158,Direct display; single branch observation
+107,exploration,spectral_class,G,category,New stellar entry,J107-R004 frame 158,Direct display; single branch observation
+107,exploration,ecosphere_lower,3,displayed_orbit,New stellar entry,J107-R004 frame 158,Direct display; single branch observation
+107,exploration,ecosphere_upper,5,displayed_orbit,New stellar entry,J107-R004 frame 158,Direct display; single branch observation
+107,exploration,stellar_state,slightly unstable,category,New stellar entry,J107-R004 frame 158,Direct display; single branch observation
+107,communications,hail_unavailable,1,boolean,Negative trial; not proof species absent,J107-R004 frame 106,Direct display; single branch observation
+107,communications,hail_unavailable,1,boolean,Negative trial; not proof species absent,J107-R004 frame 182,Direct display; single branch observation
+107,combat,ship_energy,12.94,displayed_units,Already-outbound equipped branch,J107-R005 frame 6,Direct display; single branch observation
+107,combat,shields_up,0,boolean,Already-outbound equipped branch,J107-R005 frame 6,Direct display; single branch observation
+107,combat,weapons_armed,1,boolean,Already-outbound equipped branch,J107-R005 frame 6,Direct display; single branch observation
+107,combat,damage_reported,0,boolean,Already-outbound equipped branch,J107-R005 frame 6,Direct display; single branch observation
+107,combat,ship_energy,12.9,displayed_units,Already-outbound equipped branch,J107-R005 frame 13,Direct display; single branch observation
+107,combat,shields_up,1,boolean,Already-outbound equipped branch,J107-R005 frame 13,Direct display; single branch observation
+107,combat,weapons_armed,1,boolean,Already-outbound equipped branch,J107-R005 frame 13,Direct display; single branch observation
+107,combat,damage_reported,0,boolean,Already-outbound equipped branch,J107-R005 frame 13,Direct display; single branch observation
+107,combat,ship_energy,11.5,displayed_units,Already-outbound equipped branch,J107-R005 frame 44,Direct display; single branch observation
+107,combat,shields_up,1,boolean,Already-outbound equipped branch,J107-R005 frame 44,Direct display; single branch observation
+107,combat,weapons_armed,1,boolean,Already-outbound equipped branch,J107-R005 frame 44,Direct display; single branch observation
+107,combat,damage_reported,0,boolean,Already-outbound equipped branch,J107-R005 frame 44,Direct display; single branch observation
+107,combat,combat_activity_observed,0,boolean,Menu tried without confirmed contact,J107-R005 frame 24,No shots or effectiveness measured
+107,communications,hail_unavailable,1,boolean,No target at sampled time,J107-R005 frame 75,Direct display; single branch observation
+107,cargo,specimen_volume,16.3,cubic_meters,Independent clear-coast reload,J107-R006 frame 11,Direct display; single branch observation
+107,cargo,latitude_north,44,displayed_degrees,Independent clear-coast reload,J107-R006 frame 11,Direct display; single branch observation
+107,cargo,longitude_west,2,displayed_degrees,Independent clear-coast reload,J107-R006 frame 11,Direct display; single branch observation
+107,cargo,fuel_volume,12.1,cubic_meters,Independent reload,J107-R006 frame 6,Direct display; single branch observation
+107,trade,account_balance,11036,MU,Independent reload sell listing,J107-R007 frame 6,Direct display; single branch observation
+107,trade,promethium_owned_volume,0.7,cubic_meters,Independent reload sell listing,J107-R007 frame 6,Direct display; single branch observation
+107,trade,molybdenum_owned_volume,0,cubic_meters,Independent reload sell listing,J107-R007 frame 6,Direct display; single branch observation
+107,trade,aluminum_volume,1,cubic_meters,Independent reload sell listing,J107-R007 frame 6,Direct display; single branch observation
+107,trade,fuel_volume,13.4,cubic_meters,Independent reload sell listing,J107-R007 frame 6,Direct display; single branch observation
+107,combat,position_x,123,displayed_coordinate,Independent equipped reload,J107-R008 frame 6,Direct display; single branch observation
+107,combat,position_y,109,displayed_coordinate,Independent equipped reload,J107-R008 frame 6,Direct display; single branch observation
+107,combat,ship_energy,11.5,displayed_units,Independent equipped reload,J107-R008 frame 6,Direct display; single branch observation
+107,combat,shields_up,1,boolean,Independent equipped reload,J107-R008 frame 6,Direct display; single branch observation
+107,combat,weapons_armed,1,boolean,Independent equipped reload,J107-R008 frame 6,Direct display; single branch observation
+107,combat,damage_reported,0,boolean,Independent equipped reload,J107-R008 frame 6,Direct display; single branch observation
+107,crew,human_assigned_roles,3,count,Independent assignment reload,J107-R009 frame 6,Direct display; single branch observation
+107,crew,plant_assigned_roles,3,count,Independent assignment reload,J107-R009 frame 6,Direct display; single branch observation
+107,crew,staffed_roles,6,count,Independent assignment reload,J107-R009 frame 6,Direct display; single branch observation
+107,crew,captain_plant,1,boolean,Independent assignment reload,J107-R009 frame 6,Direct display; single branch observation
+107,crew,communication_skill,250,skill_points,Independent assignment reload,J107-R009 frame 6,Direct display; single branch observation
+107,crew,medicine_skill,70,skill_points,Independent assignment reload,J107-R009 frame 6,Direct display; single branch observation
+107,exploration,position_x,163,displayed_coordinate,Independent stellar-system reload,J107-R010 frame 6,Direct display; single branch observation
+107,exploration,position_y,119,displayed_coordinate,Independent stellar-system reload,J107-R010 frame 6,Direct display; single branch observation
+107,exploration,ship_energy,9.2,displayed_units,Independent stellar-system reload,J107-R010 frame 6,Direct display; single branch observation
+107,exploration,damage_reported,0,boolean,Independent stellar-system reload,J107-R010 frame 6,Direct display; single branch observation
