@@ -1,0 +1,2 @@
+journal,archive_filename,research_title,archive_bytes,archive_sha256,zip_crc,run_logs,capture_records,hash_match,hash_mismatch,file_missing,key_attempts,first_utc,last_utc,archive_crc32
+117,Starflight_Journal_117.zip,"Mixed cargo capacity, varied repeated-topic replies, and local motion",2645605,b69a236d22bd9d004e77ec33c39e19473c99250fba55fe27f014425d9e400da6,pass,6,479,479,0,0,407,2026-12-20T12:30:04.904582+00:00,2026-12-20T12:37:59.117856+00:00,7d29c375

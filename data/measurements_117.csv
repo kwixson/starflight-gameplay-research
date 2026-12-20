@@ -1,0 +1,96 @@
+journal,category,metric,value,unit,context,source_reference,qualification
+117,navigation,system_x,158,sector,Refreshed initial status after entry,J117-R001 frame 42,Direct display; single branch observation
+117,navigation,system_y,95,sector,Refreshed initial status after entry,J117-R001 frame 42,Direct display; single branch observation
+117,navigation,energy,20,display_unit,Refreshed initial status after entry,J117-R001 frame 42,Direct display; single branch observation
+117,navigation,cargo,20,percent,Refreshed initial status after entry,J117-R001 frame 42,Direct display; single branch observation
+117,equipment,shield_raise_refused,1,boolean,Shield raising attempted without installed shield equipment,J117-R001 frame 20,Direct display; single branch observation
+117,navigation,marker_x,340,px,"Isolated white marker in system diagram, upper-left pixel",J117-R001 frame 62,"Measured on capture; apparent own-ship marker, not world coordinates"
+117,navigation,marker_y,76,px,"Isolated white marker in system diagram, upper-left pixel",J117-R001 frame 62,"Measured on capture; apparent own-ship marker, not world coordinates"
+117,navigation,marker_x,372,px,"Moved diagram marker, upper-left pixel",J117-R001 frame 76,"Measured on capture; apparent own-ship marker, not world coordinates"
+117,navigation,marker_y,76,px,"Moved diagram marker, upper-left pixel",J117-R001 frame 76,"Measured on capture; apparent own-ship marker, not world coordinates"
+117,navigation,marker_x,376,px,"Later diagram marker, upper-left pixel",J117-R001 frame 103,"Measured on capture; apparent own-ship marker, not world coordinates"
+117,navigation,marker_y,74,px,"Later diagram marker, upper-left pixel",J117-R001 frame 103,"Measured on capture; apparent own-ship marker, not world coordinates"
+117,navigation,system_x,158,sector,Refreshed after local movement attempts,J117-R001 frame 135,No change at displayed precision; not an orbital fuel-rate estimate
+117,navigation,system_y,95,sector,Refreshed after local movement attempts,J117-R001 frame 135,No change at displayed precision; not an orbital fuel-rate estimate
+117,navigation,energy,20,display_unit,Refreshed after local movement attempts,J117-R001 frame 135,No change at displayed precision; not an orbital fuel-rate estimate
+117,navigation,cargo,20,percent,Refreshed after local movement attempts,J117-R001 frame 135,No change at displayed precision; not an orbital fuel-rate estimate
+117,navigation,new_orbit_confirmed,0,boolean,Refreshed after local movement attempts,J117-R001 frame 135,No change at displayed precision; not an orbital fuel-rate estimate
+117,trade,cobalt_volume,36.6,m3,Initial inventory,J117-R002 frame 9,Direct display; single branch observation
+117,trade,fuel_volume,13.4,m3,Initial inventory,J117-R002 frame 9,Direct display; single branch observation
+117,trade,balance,7872,MU,Initial inventory,J117-R002 frame 9,Direct display; single branch observation
+117,trade,cobalt_sell_unit_price,80,MU/m3,Initial inventory,J117-R002 frame 9,Direct display; single branch observation
+117,trade,cobalt_volume,26.6,m3,After sale to create space,J117-R002 frame 21,Direct display; single branch observation
+117,trade,fuel_volume,13.4,m3,After sale to create space,J117-R002 frame 21,Direct display; single branch observation
+117,trade,balance,8672,MU,After sale to create space,J117-R002 frame 21,Direct display; single branch observation
+117,trade,cobalt_sold,10,m3,Derived sale and capacity freed,J117-R002 frame 21,Derived from displayed inventory and cash
+117,trade,sale_credit,800,MU,Derived sale and capacity freed,J117-R002 frame 21,Derived from displayed inventory and cash
+117,trade,remaining_volume,40,m3,Derived sale and capacity freed,J117-R002 frame 21,Derived from displayed inventory and cash
+117,trade,artifact_volume,0.2,m3,Artifact buy listing,J117-R002 frame 27,Direct display; single branch observation
+117,trade,artifact_buy_price,6000,MU/item,Artifact buy listing,J117-R002 frame 27,Direct display; single branch observation
+117,trade,cobalt_buy_unit_price,160,MU/m3,Artifact buy listing,J117-R002 frame 27,Direct display; single branch observation
+117,trade,maximum_cobalt_buy,9.8,m3,"After artifact purchase, maximum mineral offer",J117-R002 frame 53,Direct display; single branch observation
+117,trade,balance,2672,MU,"After artifact purchase, maximum mineral offer",J117-R002 frame 53,Direct display; single branch observation
+117,trade,artifact_purchase_debit,6000,MU,Difference from prior balance,J117-R002 frame 53,Derived from f27 and f53
+117,trade,cobalt_volume,36.4,m3,After purchased maximum,J117-R002 frame 58,Direct display; single branch observation
+117,trade,balance,1104,MU,After purchased maximum,J117-R002 frame 58,Direct display; single branch observation
+117,trade,extra_purchase_refused,1,boolean,Additional cobalt refused due to capacity,J117-R002 frame 60,Direct display; single branch observation
+117,trade,cobalt_volume,36.4,m3,Full mixed load confirmed by sell listing,J117-R002 frame 66,Direct display; single branch observation
+117,trade,fuel_volume,13.4,m3,Full mixed load confirmed by sell listing,J117-R002 frame 66,Direct display; single branch observation
+117,trade,artifact_volume,0.2,m3,Full mixed load confirmed by sell listing,J117-R002 frame 66,Direct display; single branch observation
+117,trade,artifact_sell_price,3000,MU/item,Full mixed load confirmed by sell listing,J117-R002 frame 66,Direct display; single branch observation
+117,trade,balance,1104,MU,Full mixed load confirmed by sell listing,J117-R002 frame 66,Direct display; single branch observation
+117,trade,total_mixed_load,50,m3,Sum of displayed volumes,J117-R002 frame 66,Derived arithmetic
+117,trade,balance,4104,MU,After whole-item artifact sale,J117-R002 frame 75,Direct display; single branch observation
+117,trade,artifact_sale_credit,3000,MU,Difference from f66,J117-R002 frame 75,Derived actual credit
+117,trade,maximum_cobalt_buy,0.2,m3,Reopened capacity after artifact sale,J117-R002 frame 87,Direct display; single branch observation
+117,trade,balance,4104,MU,Reopened capacity after artifact sale,J117-R002 frame 87,Direct display; single branch observation
+117,trade,cobalt_volume,36.6,m3,After 0.2 mineral purchase,J117-R002 frame 98,Direct display; single branch observation
+117,trade,fuel_volume,13.4,m3,After 0.2 mineral purchase,J117-R002 frame 98,Direct display; single branch observation
+117,trade,balance,4072,MU,After 0.2 mineral purchase,J117-R002 frame 98,Direct display; single branch observation
+117,trade,total_net_debit,3800,MU,Cost of complete cycle,J117-R002 frame 98,Derived from actual transactions and unchanged final mineral volume
+117,trade,artifact_round_trip_loss,3000,MU,Cost of complete cycle,J117-R002 frame 98,Derived from actual transactions and unchanged final mineral volume
+117,trade,mineral_round_trip_loss,800,MU,Cost of complete cycle,J117-R002 frame 98,Derived from actual transactions and unchanged final mineral volume
+117,mining,promethium_volume,5.1,m3,Initial ship inventory,J117-R003 frame 6,Direct display; single branch observation
+117,mining,chromium_volume,3.7,m3,Initial ship inventory,J117-R003 frame 6,Direct display; single branch observation
+117,mining,titanium_volume,1.1,m3,Initial ship inventory,J117-R003 frame 6,Direct display; single branch observation
+117,mining,fuel_volume,13.4,m3,Initial ship inventory,J117-R003 frame 6,Direct display; single branch observation
+117,surface,vehicle_energy,100,percent,Fresh disembark,J117-R003 frame 14,Direct display; single branch observation
+117,surface,efficiency,17,percent,Fresh disembark,J117-R003 frame 14,Direct display; single branch observation
+117,surface,ship_distance,1,km,Fresh disembark,J117-R003 frame 14,Direct display; single branch observation
+117,surface,vitality,100,percent,Fresh disembark,J117-R003 frame 14,Direct display; single branch observation
+117,surface,vehicle_cargo,0,percent,Fresh disembark,J117-R003 frame 14,Direct display; single branch observation
+117,surface,vehicle_energy,97,percent,Northeast route,J117-R003 frame 22,Direct display; single branch observation
+117,surface,efficiency,16,percent,Northeast route,J117-R003 frame 22,Direct display; single branch observation
+117,surface,ship_distance,5,km,Northeast route,J117-R003 frame 22,Direct display; single branch observation
+117,surface,vitality,100,percent,Northeast route,J117-R003 frame 22,Direct display; single branch observation
+117,surface,vehicle_energy,96,percent,Eastern extent reached,J117-R003 frame 42,Direct display; single branch observation
+117,surface,efficiency,18,percent,Eastern extent reached,J117-R003 frame 42,Direct display; single branch observation
+117,surface,ship_distance,8,km,Eastern extent reached,J117-R003 frame 42,Direct display; single branch observation
+117,surface,vitality,100,percent,Eastern extent reached,J117-R003 frame 42,Direct display; single branch observation
+117,surface,vehicle_cargo,0,percent,Eastern extent reached,J117-R003 frame 42,Direct display; single branch observation
+117,surface,vehicle_energy,91,percent,Overshot south on return,J117-R003 frame 53,Direct display; single branch observation
+117,surface,ship_distance,5,km,Overshot south on return,J117-R003 frame 53,Direct display; single branch observation
+117,surface,efficiency,15,percent,Overshot south on return,J117-R003 frame 53,Direct display; single branch observation
+117,surface,vehicle_energy,89,percent,Return to ship,J117-R003 frame 60,Direct display; single branch observation
+117,surface,ship_distance,0,km,Return to ship,J117-R003 frame 60,Direct display; single branch observation
+117,surface,vitality,100,percent,Return to ship,J117-R003 frame 60,Direct display; single branch observation
+117,surface,vehicle_cargo,0,percent,Return to ship,J117-R003 frame 60,Direct display; single branch observation
+117,mining,promethium_volume,5.1,m3,Reboarded unchanged load,J117-R003 frame 73,Direct display; single branch observation
+117,mining,chromium_volume,3.7,m3,Reboarded unchanged load,J117-R003 frame 73,Direct display; single branch observation
+117,mining,titanium_volume,1.1,m3,Reboarded unchanged load,J117-R003 frame 73,Direct display; single branch observation
+117,mining,fuel_volume,13.4,m3,Reboarded unchanged load,J117-R003 frame 73,Direct display; single branch observation
+117,communication,energy,15.4,display_unit,Known-contact checkpoint,J117-R004 frame 6,Direct display; single branch observation
+117,communication,cargo,15,percent,Known-contact checkpoint,J117-R004 frame 6,Direct display; single branch observation
+117,communication,substantive_topic_reply,0,boolean,Question about ancient history,J117-R004 frame 27,"Explicit insufficient information from speaker, not absence of story content"
+117,communication,substantive_topic_reply,1,boolean,First question about other groups,J117-R004 frame 57,"In-game speaker claim, not independently verified event"
+117,communication,distinct_replies_same_topic,2,count,Repeated same question about other groups,J117-R004 frame 78,"Two distinct substantive responses at f57 and f78, same dialogue branch"
+117,communication,energy,15.4,display_unit,Normal termination,J117-R004 frame 88,Direct display; single branch observation
+117,communication,cargo,15,percent,Normal termination,J117-R004 frame 88,Direct display; single branch observation
+117,communication,termination_confirmed,1,boolean,Normal termination,J117-R004 frame 88,Direct display; single branch observation
+117,communication,system_x,150,sector,Independent post-termination reload,J117-R005 frame 6,Direct display; single branch observation
+117,communication,system_y,98,sector,Independent post-termination reload,J117-R005 frame 6,Direct display; single branch observation
+117,communication,energy,15.4,display_unit,Independent post-termination reload,J117-R005 frame 6,Direct display; single branch observation
+117,communication,cargo,15,percent,Independent post-termination reload,J117-R005 frame 6,Direct display; single branch observation
+117,trade,cobalt_volume,36.6,m3,Independent reloaded final cargo and balance,J117-R006 frame 10,Direct display; single branch observation
+117,trade,fuel_volume,13.4,m3,Independent reloaded final cargo and balance,J117-R006 frame 10,Direct display; single branch observation
+117,trade,balance,4072,MU,Independent reloaded final cargo and balance,J117-R006 frame 10,Direct display; single branch observation

@@ -1,5 +1,10 @@
 # Changelog
 
+## Journal 117 — 2026-12-20
+
+- Added one archive, 6 runs, 479 matching captures, 407 attempted inputs and 95 curated measurements; no new exceptions.
+- Measured mixed cargo capacity with a 0.2 m³ artifact, reversible by sale. Two different replies to the same question and normal termination. Safe surface return without new resources; bounded local movement with no new orbit. Two independently verified saves.
+
 ## Journal 116 — 2026-12-20
 
 - Added one archive, 5 runs, 315 matching captures, 328 attempted inputs and 66 curated measurements; no new exceptions.
