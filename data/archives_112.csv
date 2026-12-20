@@ -1,0 +1,2 @@
+journal,archive_filename,research_title,archive_bytes,archive_sha256,zip_crc,run_logs,capture_records,hash_match,hash_mismatch,file_missing,key_attempts,first_utc,last_utc,archive_crc32
+112,Starflight_Journal_112.zip,"Southeastern departure, hazard-aborted site, medical roster and comparative medicine training",2970652,79f58a834cae7818452f04bcbfca14c997d1e291317fac9ef35db1391708f755,pass,8,475,475,0,0,1325,2026-12-20T07:24:01.828841+00:00,2026-12-20T07:33:12.670407+00:00,9e28ae4f

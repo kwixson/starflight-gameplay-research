@@ -1,5 +1,12 @@
 # Changelog
 
+## Journal 112 — 2026-12-20
+
+- Added one archive, eight runs, 475 matching captures, 1,325 attempted inputs and 108 measurement rows; no new exceptions.
+- Confirmed southeastern system departure and low-reserve route, no identified new contact.
+- New high-gravity site with electrical storm and severe injury; aborted without saving.
+- Observed three distinct medical selector entries despite six roles, all three healthy. Two successful same-skill training purchases with different gains; restart confirmed both and account debit.
+
 ## Journal 111 — 2026-12-20
 
 - Added one archive, six runs, 388 matching captures, 539 attempted inputs and 108 measurement rows; no new exceptions.

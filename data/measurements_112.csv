@@ -1,0 +1,109 @@
+journal,category,metric,value,unit,context,source_reference,qualification
+112,navigation,position_x,175,displayed_coordinate,Independent southeastern route,J112-R001 frame 6,Displayed readings; mid-maneuver status can lag
+112,navigation,position_y,94,displayed_coordinate,Independent southeastern route,J112-R001 frame 6,Displayed readings; mid-maneuver status can lag
+112,navigation,ship_energy,15.2,displayed_units,Independent southeastern route,J112-R001 frame 6,Displayed readings; mid-maneuver status can lag
+112,navigation,cargo_percent,15,percent,Independent southeastern route,J112-R001 frame 6,Displayed readings; mid-maneuver status can lag
+112,navigation,damage_reported,0,boolean,Independent southeastern route,J112-R001 frame 6,Displayed readings; mid-maneuver status can lag
+112,navigation,shields_up,0,boolean,Independent southeastern route,J112-R001 frame 6,Displayed readings; mid-maneuver status can lag
+112,navigation,weapons_armed,0,boolean,Independent southeastern route,J112-R001 frame 6,Displayed readings; mid-maneuver status can lag
+112,navigation,position_x,184,displayed_coordinate,Independent southeastern route,J112-R001 frame 102,Displayed readings; mid-maneuver status can lag
+112,navigation,position_y,85,displayed_coordinate,Independent southeastern route,J112-R001 frame 102,Displayed readings; mid-maneuver status can lag
+112,navigation,ship_energy,15.2,displayed_units,Independent southeastern route,J112-R001 frame 102,Displayed readings; mid-maneuver status can lag
+112,navigation,cargo_percent,15,percent,Independent southeastern route,J112-R001 frame 102,Displayed readings; mid-maneuver status can lag
+112,navigation,damage_reported,0,boolean,Independent southeastern route,J112-R001 frame 102,Displayed readings; mid-maneuver status can lag
+112,navigation,shields_up,0,boolean,Independent southeastern route,J112-R001 frame 102,Displayed readings; mid-maneuver status can lag
+112,navigation,weapons_armed,0,boolean,Independent southeastern route,J112-R001 frame 102,Displayed readings; mid-maneuver status can lag
+112,navigation,position_x,187,displayed_coordinate,Independent southeastern route,J112-R001 frame 108,Displayed readings; mid-maneuver status can lag
+112,navigation,position_y,84,displayed_coordinate,Independent southeastern route,J112-R001 frame 108,Displayed readings; mid-maneuver status can lag
+112,navigation,ship_energy,10.56,displayed_units,Independent southeastern route,J112-R001 frame 108,Displayed readings; mid-maneuver status can lag
+112,navigation,cargo_percent,10,percent,Independent southeastern route,J112-R001 frame 108,Displayed readings; mid-maneuver status can lag
+112,navigation,damage_reported,0,boolean,Independent southeastern route,J112-R001 frame 108,Displayed readings; mid-maneuver status can lag
+112,navigation,shields_up,0,boolean,Independent southeastern route,J112-R001 frame 108,Displayed readings; mid-maneuver status can lag
+112,navigation,weapons_armed,0,boolean,Independent southeastern route,J112-R001 frame 108,Displayed readings; mid-maneuver status can lag
+112,navigation,position_x,189,displayed_coordinate,Independent southeastern route,J112-R001 frame 112,Displayed readings; mid-maneuver status can lag
+112,navigation,position_y,84,displayed_coordinate,Independent southeastern route,J112-R001 frame 112,Displayed readings; mid-maneuver status can lag
+112,navigation,ship_energy,9.02,displayed_units,Independent southeastern route,J112-R001 frame 112,Displayed readings; mid-maneuver status can lag
+112,navigation,cargo_percent,9,percent,Independent southeastern route,J112-R001 frame 112,Displayed readings; mid-maneuver status can lag
+112,navigation,damage_reported,0,boolean,Independent southeastern route,J112-R001 frame 112,Displayed readings; mid-maneuver status can lag
+112,navigation,shields_up,0,boolean,Independent southeastern route,J112-R001 frame 112,Displayed readings; mid-maneuver status can lag
+112,navigation,weapons_armed,0,boolean,Independent southeastern route,J112-R001 frame 112,Displayed readings; mid-maneuver status can lag
+112,navigation,position_x,189,displayed_coordinate,Independent southeastern route,J112-R007 frame 6,Displayed readings; mid-maneuver status can lag
+112,navigation,position_y,84,displayed_coordinate,Independent southeastern route,J112-R007 frame 6,Displayed readings; mid-maneuver status can lag
+112,navigation,ship_energy,8.54,displayed_units,Independent southeastern route,J112-R007 frame 6,Displayed readings; mid-maneuver status can lag
+112,navigation,cargo_percent,8,percent,Independent southeastern route,J112-R007 frame 6,Displayed readings; mid-maneuver status can lag
+112,navigation,damage_reported,0,boolean,Independent southeastern route,J112-R007 frame 6,Displayed readings; mid-maneuver status can lag
+112,navigation,shields_up,0,boolean,Independent southeastern route,J112-R007 frame 6,Displayed readings; mid-maneuver status can lag
+112,navigation,weapons_armed,0,boolean,Independent southeastern route,J112-R007 frame 6,Displayed readings; mid-maneuver status can lag
+112,navigation,system_departure_confirmed,1,boolean,Explicit departure notification,J112-R001 frame 102,Direct display; single branch observation
+112,communications,motion_notification,1,boolean,No identified vessel or interaction,J112-R001 frame 108,Direct display; single branch observation
+112,navigation,low_fuel_warning,1,boolean,Stopped long travel,J112-R001 frame 112,Direct display; single branch observation
+112,navigation,nominal_energy_change_from_source,-6.66,displayed_units,Source frame6 to restart,J112-R007 frame 6,Calculated aggregate difference; not an isolated rate
+112,survey,bio_index,34,displayed_units,Prior sensor report,J112-R002 frame 6,Prior panel; current scan not performed
+112,survey,mineral_index,20,displayed_units,Prior sensor report,J112-R002 frame 6,Prior panel; current scan not performed
+112,surface,latitude_south,41,displayed_degrees,High-gravity ocean-border site,J112-R002 frame 30,Direct display; single branch observation
+112,surface,longitude_east,15,displayed_degrees,High-gravity ocean-border site,J112-R002 frame 30,Direct display; single branch observation
+112,surface,latitude_south,41,displayed_degrees,High-gravity ocean-border site,J112-R002 frame 38,Direct display; single branch observation
+112,surface,longitude_east,15,displayed_degrees,High-gravity ocean-border site,J112-R002 frame 38,Direct display; single branch observation
+112,surface,safe_landing_report,1,boolean,Actual descent,J112-R002 frame 38,Direct display; single branch observation
+112,surface,vehicle_energy,100,percent,Hazard-aborted visit,J112-R002 frame 48,Observed; causes of injury not controlled
+112,surface,vehicle_efficiency,7,percent,Hazard-aborted visit,J112-R002 frame 48,Observed; causes of injury not controlled
+112,surface,crew_vitality,41,percent,Hazard-aborted visit,J112-R002 frame 48,Observed; causes of injury not controlled
+112,surface,vehicle_cargo,0,percent,Hazard-aborted visit,J112-R002 frame 48,Observed; causes of injury not controlled
+112,surface,tracking_lost,1,boolean,Hazard-aborted visit,J112-R002 frame 48,Observed; causes of injury not controlled
+112,surface,electrical_storm_reported,1,boolean,Hazard-aborted visit,J112-R002 frame 48,Observed; causes of injury not controlled
+112,surface,vehicle_energy,100,percent,Hazard-aborted visit,J112-R002 frame 57,Observed; causes of injury not controlled
+112,surface,vehicle_efficiency,7,percent,Hazard-aborted visit,J112-R002 frame 57,Observed; causes of injury not controlled
+112,surface,crew_vitality,21,percent,Hazard-aborted visit,J112-R002 frame 57,Observed; causes of injury not controlled
+112,surface,vehicle_cargo,0,percent,Hazard-aborted visit,J112-R002 frame 57,Observed; causes of injury not controlled
+112,surface,tracking_lost,1,boolean,Hazard-aborted visit,J112-R002 frame 57,Observed; causes of injury not controlled
+112,surface,electrical_storm_reported,1,boolean,Hazard-aborted visit,J112-R002 frame 57,Observed; causes of injury not controlled
+112,surface,gravity,2.5,G,Local environment report,J112-R002 frame 57,Direct display; single branch observation
+112,surface,vitality_change,-20,percentage_points,Frame48 to57,J112-R002 frame 57,"Calculated; stopped unsaved, return not confirmed"
+112,trade,account_balance,9022,MU,Analysis listing only,J112-R003 frame 11,No new appraisal activated or transaction confirmed
+112,trade,listed_artifact_count,2,count,Analysis listing only,J112-R003 frame 11,No new appraisal activated or transaction confirmed
+112,navigation,starmap_not_in_hyperspace_refusal,1,boolean,Docked context,J112-R004 frame 19,Direct display; single branch observation
+112,crew,crew_vitality,100,percent,Doctor exam of file 3,J112-R004 frame 61,Direct display; single branch observation
+112,crew,durability,2,displayed_units,Doctor exam of file 3,J112-R004 frame 61,Direct display; single branch observation
+112,crew,wounded,0,boolean,Doctor exam of file 3,J112-R004 frame 61,Direct display; single branch observation
+112,crew,crew_vitality,100,percent,Doctor exam of file 2,J112-R004 frame 70,Direct display; single branch observation
+112,crew,durability,8,displayed_units,Doctor exam of file 2,J112-R004 frame 70,Direct display; single branch observation
+112,crew,wounded,0,boolean,Doctor exam of file 2,J112-R004 frame 70,Direct display; single branch observation
+112,crew,crew_vitality,100,percent,Doctor exam of file 1,J112-R004 frame 87,Direct display; single branch observation
+112,crew,durability,6,displayed_units,Doctor exam of file 1,J112-R004 frame 87,Direct display; single branch observation
+112,crew,wounded,0,boolean,Doctor exam of file 1,J112-R004 frame 87,Direct display; single branch observation
+112,crew,crew_vitality,100,percent,Doctor exam of file 2,J112-R004 frame 95,Direct display; single branch observation
+112,crew,durability,8,displayed_units,Doctor exam of file 2,J112-R004 frame 95,Direct display; single branch observation
+112,crew,wounded,0,boolean,Doctor exam of file 2,J112-R004 frame 95,Direct display; single branch observation
+112,crew,crew_vitality,100,percent,Doctor exam of file 2,J112-R006 frame 12,Direct display; single branch observation
+112,crew,durability,8,displayed_units,Doctor exam of file 2,J112-R006 frame 12,Direct display; single branch observation
+112,crew,wounded,0,boolean,Doctor exam of file 2,J112-R006 frame 12,Direct display; single branch observation
+112,crew,distinct_roster_selector_entries,3,count,Cycle frames74–80 repeats first,J112-R004 frame 80,"Six role assignments from J110; three observed distinct names, unused files not tested"
+112,crew,medicine_skill,30,displayed_units,Personnel file 1,J112-R005 frame 39,Direct display; single branch observation
+112,crew,learning_rate,9,displayed_units,Personnel file 1,J112-R005 frame 39,Direct display; single branch observation
+112,crew,crew_vitality,100,percent,Personnel file 1,J112-R005 frame 39,Direct display; single branch observation
+112,crew,medicine_skill,39,displayed_units,Personnel file 1,J112-R005 frame 63,Direct display; single branch observation
+112,crew,learning_rate,9,displayed_units,Personnel file 1,J112-R005 frame 63,Direct display; single branch observation
+112,crew,crew_vitality,100,percent,Personnel file 1,J112-R005 frame 63,Direct display; single branch observation
+112,crew,medicine_skill,0,displayed_units,Personnel file 2,J112-R005 frame 72,Direct display; single branch observation
+112,crew,learning_rate,6,displayed_units,Personnel file 2,J112-R005 frame 72,Direct display; single branch observation
+112,crew,crew_vitality,100,percent,Personnel file 2,J112-R005 frame 72,Direct display; single branch observation
+112,crew,medicine_skill,6,displayed_units,Personnel file 2,J112-R005 frame 80,Direct display; single branch observation
+112,crew,learning_rate,6,displayed_units,Personnel file 2,J112-R005 frame 80,Direct display; single branch observation
+112,crew,crew_vitality,100,percent,Personnel file 2,J112-R005 frame 80,Direct display; single branch observation
+112,crew,medicine_skill,6,displayed_units,Personnel file 2,J112-R008 frame 6,Direct display; single branch observation
+112,crew,learning_rate,6,displayed_units,Personnel file 2,J112-R008 frame 6,Direct display; single branch observation
+112,crew,crew_vitality,100,percent,Personnel file 2,J112-R008 frame 6,Direct display; single branch observation
+112,crew,medicine_skill,39,displayed_units,Personnel file 1,J112-R008 frame 24,Direct display; single branch observation
+112,crew,learning_rate,9,displayed_units,Personnel file 1,J112-R008 frame 24,Direct display; single branch observation
+112,crew,crew_vitality,100,percent,Personnel file 1,J112-R008 frame 24,Direct display; single branch observation
+112,training,account_balance,26245,MU,Medicine session quote,J112-R005 frame 58,Direct display; single branch observation
+112,training,training_cost_per_session,300,MU,Medicine session quote,J112-R005 frame 58,Direct display; single branch observation
+112,training,account_balance,25945,MU,Medicine session quote,J112-R005 frame 75,Direct display; single branch observation
+112,training,training_cost_per_session,300,MU,Medicine session quote,J112-R005 frame 75,Direct display; single branch observation
+112,training,account_balance,25645,MU,Medicine session quote,J112-R005 frame 89,Direct display; single branch observation
+112,training,training_cost_per_session,300,MU,Medicine session quote,J112-R005 frame 89,Direct display; single branch observation
+112,training,account_balance,25645,MU,Medicine session quote,J112-R008 frame 17,Direct display; single branch observation
+112,training,training_cost_per_session,300,MU,Medicine session quote,J112-R008 frame 17,Direct display; single branch observation
+112,training,medicine_skill_gain,9,displayed_units,Human one session,J112-R005 frame 63,Calculated from frame39
+112,training,medicine_skill_gain,6,displayed_units,Recruit one session starting 0,J112-R005 frame 80,Calculated from frame72
+112,training,total_training_debit,600,MU,Two separate one-session purchases,J112-R005 frame 89,Calculated from frames58/89; gains match learning displays but not a causal racial rule

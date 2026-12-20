@@ -1,0 +1,11 @@
+# Journal 112: southeastern departure, hazard-aborted landing, medical roster and training
+
+Eight independent boots including three verification boots; 475 matching capture records. Key attempts are not necessarily accepted; UTC is host capture time.
+
+- **Route (R001):** orbital departure from sector 175 × 94, energy 15.20 (6), confirmed system exit (102). Continued to 187 × 84, energy 10.56, motion notification without identified contact (108). Low-fuel warning at 189 × 84, 9.02 displayed energy (112). R007 frame 6 restored same coordinate and warning, 8.54 energy. No damage displayed; the lower restart reading may reflect elapsed activity or display refresh. No new species identified, and no general fuel formula inferred.
+- **Surface (R002):** prior sensor panel indices bio 34/mineral 20 (6), not a new scan. Safe landing 41°S 15°E (38), followed by electrical storm, lost tracking, vitality 41%, vehicle energy 100%, efficiency 7% (48). Later vitality 21% and local gravity 2.50 G (57); return not confirmed, stopped unsaved. The 20-point decline was observed, not attributed separately to weather, gravity or timing. No harvest or inference of global mineral absence.
+- **Station (R003):** two items in an analysis listing and 9,022 MU displayed (11); no new appraisal or transaction confirmed. Bounded unsuccessful trial, not a claim that appraisal is unavailable.
+- **Medical roster (R004):** docked starmap refused (19). Three distinct names cycled twice in the doctor selector (74–84) despite six assigned roles from J110. Three examined characters had vitality 100 and durability 2, 8, and 6 respectively (61, 70, 87); recruit verified on independent restart R006 frame 12. No treatment or operational skill-effect estimate.
+- **Training (R005):** one paid medicine session changed one character's skill 30→39 (39,63), and one other character 0→6 (72,80). Quotes 26,245→25,945→25,645 MU (58,75,89), 300 MU/session. Gains match displayed learning factors 9 and 6 for these individual cases; starting skill differs, no general species-effect rule. R008 frames 6,17,24 verified both skills and final account.
+
+References identify private evidence without reproducing the original images or dialogue. All measurements are qualified observations; historical corrections remain intact.
