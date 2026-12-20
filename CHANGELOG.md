@@ -1,5 +1,10 @@
 # Changelog
 
+## Journal 124 — 2026-12-20
+
+- Added one archive, 8 runs, 472 matching captures, 285 attempted inputs and 136 curated measurements; no new exceptions.
+- Fresh sensor, stellar, surface and medical experiments. See findings for verified outcomes and limitations.
+
 ## Journal 123 — 2026-12-20
 
 - Added one archive, 8 runs, 659 matching captures, 465 attempted inputs and 158 curated measurements; no new exceptions.

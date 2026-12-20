@@ -1,0 +1,137 @@
+journal,category,metric,value,unit,context,source_reference,qualification
+124,exploration,sector_x,166,sector,Restored stellar context,J124-R001 frame 6,Direct display; single branch observation
+124,exploration,sector_y,121,sector,Restored stellar context,J124-R001 frame 6,Direct display; single branch observation
+124,exploration,ecosphere_lower,4,displayed index,Restored stellar context,J124-R001 frame 6,Direct display; single branch observation
+124,exploration,ecosphere_upper,6,displayed index,Restored stellar context,J124-R001 frame 6,Direct display; single branch observation
+124,exploration,visible_orbit_rings,1,count,Restored stellar context,J124-R001 frame 6,Direct display; single branch observation
+124,navigation,sector_x,166,sector,Explicitly refreshed science status,J124-R001 frame 37,Direct display; single branch observation
+124,navigation,sector_y,121,sector,Explicitly refreshed science status,J124-R001 frame 37,Direct display; single branch observation
+124,navigation,energy,13.8,displayed units,Explicitly refreshed science status,J124-R001 frame 37,Direct display; single branch observation
+124,navigation,cargo,13,%,Explicitly refreshed science status,J124-R001 frame 37,Direct display; single branch observation
+124,navigation,damage_present,0,boolean,Explicitly refreshed science status,J124-R001 frame 37,Direct display; single branch observation
+124,navigation,armed,0,boolean,Explicitly refreshed science status,J124-R001 frame 37,Direct display; single branch observation
+124,navigation,shields_up,0,boolean,Explicitly refreshed science status,J124-R001 frame 37,Direct display; single branch observation
+124,science,scan_object_found,0,boolean,Bounded aimed scan at apparent dot; explicit no-object result,J124-R001 frame 56,No confirmed object or orbit; cannot infer system absence
+124,science,mass,300,displayed tons,Restored stale sensor display,J124-R002 frame 6,"Prior display, not a live scan"
+124,science,bio,100,displayed index,Restored stale sensor display,J124-R002 frame 6,"Prior display, not a live scan"
+124,science,energy,100,displayed index,Restored stale sensor display,J124-R002 frame 6,"Prior display, not a live scan"
+124,science,current_readout_required,1,boolean,Restored stale sensor display,J124-R002 frame 6,"Prior display, not a live scan"
+124,science,marker_in_reticle,1,boolean,Visible green marker within reticle before activation,J124-R002 frame 19,Direct display; single branch observation
+124,science,mass,300,displayed tons,Fresh scan following cleared panel,J124-R002 frame 21,"Matches J123-R001 frame128; same source encounter, not independent species identification"
+124,science,bio,100,displayed index,Fresh scan following cleared panel,J124-R002 frame 21,"Matches J123-R001 frame128; same source encounter, not independent species identification"
+124,science,energy,100,displayed index,Fresh scan following cleared panel,J124-R002 frame 21,"Matches J123-R001 frame128; same source encounter, not independent species identification"
+124,science,constituent_count,3,count,Fresh scan following cleared panel,J124-R002 frame 21,"Matches J123-R001 frame128; same source encounter, not independent species identification"
+124,science,fresh_scan_success,1,boolean,Fresh scan following cleared panel,J124-R002 frame 21,"Matches J123-R001 frame128; same source encounter, not independent species identification"
+124,contact,sector_x,126,sector,Encounter ended during passive captures following fresh scan,J124-R002 frame 25,"Observed sequence, no causal attribution to scan"
+124,contact,sector_y,108,sector,Encounter ended during passive captures following fresh scan,J124-R002 frame 25,"Observed sequence, no causal attribution to scan"
+124,contact,energy,10.3,displayed units,Encounter ended during passive captures following fresh scan,J124-R002 frame 25,"Observed sequence, no causal attribution to scan"
+124,contact,cargo,11,%,Encounter ended during passive captures following fresh scan,J124-R002 frame 25,"Observed sequence, no causal attribution to scan"
+124,contact,damage_present,0,boolean,Encounter ended during passive captures following fresh scan,J124-R002 frame 25,"Observed sequence, no causal attribution to scan"
+124,contact,armed,0,boolean,Encounter ended during passive captures following fresh scan,J124-R002 frame 25,"Observed sequence, no causal attribution to scan"
+124,contact,shields_up,0,boolean,Encounter ended during passive captures following fresh scan,J124-R002 frame 25,"Observed sequence, no causal attribution to scan"
+124,contact,encounter_terminated,1,boolean,Encounter ended during passive captures following fresh scan,J124-R002 frame 25,"Observed sequence, no causal attribution to scan"
+124,science,current_readout_required,1,boolean,Post-encounter analysis explicit fresh reading requirement,J124-R002 frame 31,Direct display; single branch observation
+124,medical,vitality,71,displayed points,Landed initial exam,J124-R003 frame 11,Moderate wound category remained; no treatment rate inferred
+124,medical,durability,6,displayed points,Landed initial exam,J124-R003 frame 11,Moderate wound category remained; no treatment rate inferred
+124,medical,active_treatment,1,boolean,Landed initial exam,J124-R003 frame 11,Moderate wound category remained; no treatment rate inferred
+124,medical,vitality,71,displayed points,Repeat landed exam,J124-R003 frame 22,Moderate wound category remained; no treatment rate inferred
+124,medical,durability,6,displayed points,Repeat landed exam,J124-R003 frame 22,Moderate wound category remained; no treatment rate inferred
+124,medical,active_treatment,1,boolean,Repeat landed exam,J124-R003 frame 22,Moderate wound category remained; no treatment rate inferred
+124,medical,vitality,73,displayed points,Fresh exam after actual orbital launch,J124-R003 frame 79,Moderate wound category remained; no treatment rate inferred
+124,medical,durability,6,displayed points,Fresh exam after actual orbital launch,J124-R003 frame 79,Moderate wound category remained; no treatment rate inferred
+124,medical,active_treatment,1,boolean,Fresh exam after actual orbital launch,J124-R003 frame 79,Moderate wound category remained; no treatment rate inferred
+124,medical,vitality,73,displayed points,Fresh orbital exam after six passive five-second waits,J124-R003 frame 92,Moderate wound category remained; no treatment rate inferred
+124,medical,durability,6,displayed points,Fresh orbital exam after six passive five-second waits,J124-R003 frame 92,Moderate wound category remained; no treatment rate inferred
+124,medical,active_treatment,1,boolean,Fresh orbital exam after six passive five-second waits,J124-R003 frame 92,Moderate wound category remained; no treatment rate inferred
+124,medical,vitality,73,displayed points,Fresh exam after declining treatment interruption,J124-R003 frame 107,Moderate wound category remained; no treatment rate inferred
+124,medical,durability,6,displayed points,Fresh exam after declining treatment interruption,J124-R003 frame 107,Moderate wound category remained; no treatment rate inferred
+124,medical,active_treatment,1,boolean,Fresh exam after declining treatment interruption,J124-R003 frame 107,Moderate wound category remained; no treatment rate inferred
+124,medical,vitality,71,displayed points,Independent same-pair landed control initial exam,J124-R005 frame 11,Moderate wound category remained; no treatment rate inferred
+124,medical,durability,6,displayed points,Independent same-pair landed control initial exam,J124-R005 frame 11,Moderate wound category remained; no treatment rate inferred
+124,medical,active_treatment,1,boolean,Independent same-pair landed control initial exam,J124-R005 frame 11,Moderate wound category remained; no treatment rate inferred
+124,medical,vitality,71,displayed points,Independent landed control after six passive five-second waits,J124-R005 frame 24,Moderate wound category remained; no treatment rate inferred
+124,medical,durability,6,displayed points,Independent landed control after six passive five-second waits,J124-R005 frame 24,Moderate wound category remained; no treatment rate inferred
+124,medical,active_treatment,1,boolean,Independent landed control after six passive five-second waits,J124-R005 frame 24,Moderate wound category remained; no treatment rate inferred
+124,medical,vitality,73,displayed points,Independent orbit reload fresh exam,J124-R007 frame 11,Moderate wound category remained; no treatment rate inferred
+124,medical,durability,6,displayed points,Independent orbit reload fresh exam,J124-R007 frame 11,Moderate wound category remained; no treatment rate inferred
+124,medical,active_treatment,1,boolean,Independent orbit reload fresh exam,J124-R007 frame 11,Moderate wound category remained; no treatment rate inferred
+124,exploration,orbital_launch_success,1,boolean,Visible orbital state,J124-R003 frame 57,Direct display; single branch observation
+124,medical,stop_treatment_confirmation_present,1,boolean,New treatment command while treatment active prompts confirmation,J124-R003 frame 97,Direct display; single branch observation
+124,mining,latitude,25,deg N,Initial landed inventory,J124-R004 frame 6,Direct display; single branch observation
+124,mining,longitude,20,deg W,Initial landed inventory,J124-R004 frame 6,Direct display; single branch observation
+124,mining,chromium,2.5,m3,Initial landed inventory,J124-R004 frame 6,Direct display; single branch observation
+124,mining,tungsten,6.7,m3,Initial landed inventory,J124-R004 frame 6,Direct display; single branch observation
+124,mining,titanium,1.1,m3,Initial landed inventory,J124-R004 frame 6,Direct display; single branch observation
+124,mining,fuel,13.4,m3,Initial landed inventory,J124-R004 frame 6,Direct display; single branch observation
+124,exploration,latitude,90,displayed deg N,Actual safe polar descent,J124-R004 frame 73,Direct display; single branch observation
+124,exploration,longitude,179,displayed deg E,Actual safe polar descent,J124-R004 frame 73,Direct display; single branch observation
+124,exploration,landing_success,1,boolean,Actual safe polar descent,J124-R004 frame 73,Direct display; single branch observation
+124,surface,latitude,90,displayed deg N,Polar route / vehicle departure sample,J124-R004 frame 81,"Coordinates reproduced as shown, not normalized geographic coordinates"
+124,surface,longitude,179,displayed deg E,Polar route / vehicle departure sample,J124-R004 frame 81,"Coordinates reproduced as shown, not normalized geographic coordinates"
+124,surface,vehicle_energy,100,%,Polar route / vehicle departure sample,J124-R004 frame 81,"Coordinates reproduced as shown, not normalized geographic coordinates"
+124,surface,vehicle_efficiency,14,%,Polar route / vehicle departure sample,J124-R004 frame 81,"Coordinates reproduced as shown, not normalized geographic coordinates"
+124,surface,ship_distance,1,displayed km,Polar route / vehicle departure sample,J124-R004 frame 81,"Coordinates reproduced as shown, not normalized geographic coordinates"
+124,surface,vehicle_cargo,0,%,Polar route / vehicle departure sample,J124-R004 frame 81,"Coordinates reproduced as shown, not normalized geographic coordinates"
+124,surface,crew_vitality,100,%,Polar route / vehicle departure sample,J124-R004 frame 81,"Coordinates reproduced as shown, not normalized geographic coordinates"
+124,surface,latitude,90,displayed deg N,Polar route / vehicle departure sample,J124-R004 frame 87,"Coordinates reproduced as shown, not normalized geographic coordinates"
+124,surface,longitude,180,displayed deg E,Polar route / vehicle departure sample,J124-R004 frame 87,"Coordinates reproduced as shown, not normalized geographic coordinates"
+124,surface,vehicle_energy,97,%,Polar route / vehicle departure sample,J124-R004 frame 87,"Coordinates reproduced as shown, not normalized geographic coordinates"
+124,surface,vehicle_efficiency,14,%,Polar route / vehicle departure sample,J124-R004 frame 87,"Coordinates reproduced as shown, not normalized geographic coordinates"
+124,surface,ship_distance,4,displayed km,Polar route / vehicle departure sample,J124-R004 frame 87,"Coordinates reproduced as shown, not normalized geographic coordinates"
+124,surface,vehicle_cargo,0,%,Polar route / vehicle departure sample,J124-R004 frame 87,"Coordinates reproduced as shown, not normalized geographic coordinates"
+124,surface,crew_vitality,100,%,Polar route / vehicle departure sample,J124-R004 frame 87,"Coordinates reproduced as shown, not normalized geographic coordinates"
+124,surface,latitude,90,displayed deg N,Polar route / vehicle departure sample,J124-R004 frame 94,"Coordinates reproduced as shown, not normalized geographic coordinates"
+124,surface,longitude,181,displayed deg E,Polar route / vehicle departure sample,J124-R004 frame 94,"Coordinates reproduced as shown, not normalized geographic coordinates"
+124,surface,vehicle_energy,93,%,Polar route / vehicle departure sample,J124-R004 frame 94,"Coordinates reproduced as shown, not normalized geographic coordinates"
+124,surface,vehicle_efficiency,14,%,Polar route / vehicle departure sample,J124-R004 frame 94,"Coordinates reproduced as shown, not normalized geographic coordinates"
+124,surface,ship_distance,11,displayed km,Polar route / vehicle departure sample,J124-R004 frame 94,"Coordinates reproduced as shown, not normalized geographic coordinates"
+124,surface,vehicle_cargo,0,%,Polar route / vehicle departure sample,J124-R004 frame 94,"Coordinates reproduced as shown, not normalized geographic coordinates"
+124,surface,crew_vitality,100,%,Polar route / vehicle departure sample,J124-R004 frame 94,"Coordinates reproduced as shown, not normalized geographic coordinates"
+124,surface,latitude,90,displayed deg N,Polar route / vehicle departure sample,J124-R004 frame 112,"Coordinates reproduced as shown, not normalized geographic coordinates"
+124,surface,longitude,180,displayed deg E,Polar route / vehicle departure sample,J124-R004 frame 112,"Coordinates reproduced as shown, not normalized geographic coordinates"
+124,surface,vehicle_energy,88,%,Polar route / vehicle departure sample,J124-R004 frame 112,"Coordinates reproduced as shown, not normalized geographic coordinates"
+124,surface,vehicle_efficiency,14,%,Polar route / vehicle departure sample,J124-R004 frame 112,"Coordinates reproduced as shown, not normalized geographic coordinates"
+124,surface,ship_distance,1,displayed km,Polar route / vehicle departure sample,J124-R004 frame 112,"Coordinates reproduced as shown, not normalized geographic coordinates"
+124,surface,vehicle_cargo,0,%,Polar route / vehicle departure sample,J124-R004 frame 112,"Coordinates reproduced as shown, not normalized geographic coordinates"
+124,surface,crew_vitality,100,%,Polar route / vehicle departure sample,J124-R004 frame 112,"Coordinates reproduced as shown, not normalized geographic coordinates"
+124,surface,latitude,90,displayed deg N,Polar route / vehicle departure sample,J124-R004 frame 120,"Coordinates reproduced as shown, not normalized geographic coordinates"
+124,surface,longitude,179,displayed deg E,Polar route / vehicle departure sample,J124-R004 frame 120,"Coordinates reproduced as shown, not normalized geographic coordinates"
+124,surface,vehicle_energy,87,%,Polar route / vehicle departure sample,J124-R004 frame 120,"Coordinates reproduced as shown, not normalized geographic coordinates"
+124,surface,vehicle_efficiency,14,%,Polar route / vehicle departure sample,J124-R004 frame 120,"Coordinates reproduced as shown, not normalized geographic coordinates"
+124,surface,ship_distance,0,displayed km,Polar route / vehicle departure sample,J124-R004 frame 120,"Coordinates reproduced as shown, not normalized geographic coordinates"
+124,surface,vehicle_cargo,0,%,Polar route / vehicle departure sample,J124-R004 frame 120,"Coordinates reproduced as shown, not normalized geographic coordinates"
+124,surface,crew_vitality,100,%,Polar route / vehicle departure sample,J124-R004 frame 120,"Coordinates reproduced as shown, not normalized geographic coordinates"
+124,surface,latitude,90,displayed deg N,Polar route / vehicle departure sample,J124-R004 frame 148,"Coordinates reproduced as shown, not normalized geographic coordinates"
+124,surface,longitude,179,displayed deg E,Polar route / vehicle departure sample,J124-R004 frame 148,"Coordinates reproduced as shown, not normalized geographic coordinates"
+124,surface,vehicle_energy,100,%,Polar route / vehicle departure sample,J124-R004 frame 148,"Coordinates reproduced as shown, not normalized geographic coordinates"
+124,surface,vehicle_efficiency,14,%,Polar route / vehicle departure sample,J124-R004 frame 148,"Coordinates reproduced as shown, not normalized geographic coordinates"
+124,surface,ship_distance,1,displayed km,Polar route / vehicle departure sample,J124-R004 frame 148,"Coordinates reproduced as shown, not normalized geographic coordinates"
+124,surface,vehicle_cargo,0,%,Polar route / vehicle departure sample,J124-R004 frame 148,"Coordinates reproduced as shown, not normalized geographic coordinates"
+124,surface,crew_vitality,100,%,Polar route / vehicle departure sample,J124-R004 frame 148,"Coordinates reproduced as shown, not normalized geographic coordinates"
+124,mining,visible_ground_item_count,0,count,No listed ground items at 181E sample,J124-R004 frame 104,"Bounded negative trial, no collection"
+124,mining,latitude,90,displayed deg N,Reboarded cargo at relocated site,J124-R004 frame 138,Direct display; single branch observation
+124,mining,longitude,179,displayed deg E,Reboarded cargo at relocated site,J124-R004 frame 138,Direct display; single branch observation
+124,mining,chromium,2.5,m3,Reboarded cargo at relocated site,J124-R004 frame 138,Direct display; single branch observation
+124,mining,tungsten,6.7,m3,Reboarded cargo at relocated site,J124-R004 frame 138,Direct display; single branch observation
+124,mining,titanium,1.1,m3,Reboarded cargo at relocated site,J124-R004 frame 138,Direct display; single branch observation
+124,mining,fuel,13.4,m3,Reboarded cargo at relocated site,J124-R004 frame 138,Direct display; single branch observation
+124,mining,latitude,90,displayed deg N,Reboarded cargo at relocated site,J124-R004 frame 170,Direct display; single branch observation
+124,mining,longitude,179,displayed deg E,Reboarded cargo at relocated site,J124-R004 frame 170,Direct display; single branch observation
+124,mining,chromium,2.5,m3,Reboarded cargo at relocated site,J124-R004 frame 170,Direct display; single branch observation
+124,mining,tungsten,6.7,m3,Reboarded cargo at relocated site,J124-R004 frame 170,Direct display; single branch observation
+124,mining,titanium,1.1,m3,Reboarded cargo at relocated site,J124-R004 frame 170,Direct display; single branch observation
+124,mining,fuel,13.4,m3,Reboarded cargo at relocated site,J124-R004 frame 170,Direct display; single branch observation
+124,surface,vehicle_energy_restored,13,percentage points,Second departure versus f120 after return; energy 87 to 100,J124-R004 frame 148,Computed from visible displays; no fuel change at display precision
+124,contact,sector_x,126,sector,Verified post-encounter reload,J124-R006 frame 6,Direct display; single branch observation
+124,contact,sector_y,108,sector,Verified post-encounter reload,J124-R006 frame 6,Direct display; single branch observation
+124,contact,energy,10.3,displayed units,Verified post-encounter reload,J124-R006 frame 6,Direct display; single branch observation
+124,contact,cargo,11,%,Verified post-encounter reload,J124-R006 frame 6,Direct display; single branch observation
+124,contact,damage_present,0,boolean,Verified post-encounter reload,J124-R006 frame 6,Direct display; single branch observation
+124,contact,armed,0,boolean,Verified post-encounter reload,J124-R006 frame 6,Direct display; single branch observation
+124,contact,shields_up,0,boolean,Verified post-encounter reload,J124-R006 frame 6,Direct display; single branch observation
+124,mining,latitude,90,displayed deg N,Verified polar checkpoint inventory,J124-R008 frame 6,Direct display; single branch observation
+124,mining,longitude,179,displayed deg E,Verified polar checkpoint inventory,J124-R008 frame 6,Direct display; single branch observation
+124,mining,chromium,2.5,m3,Verified polar checkpoint inventory,J124-R008 frame 6,Direct display; single branch observation
+124,mining,tungsten,6.7,m3,Verified polar checkpoint inventory,J124-R008 frame 6,Direct display; single branch observation
+124,mining,titanium,1.1,m3,Verified polar checkpoint inventory,J124-R008 frame 6,Direct display; single branch observation
+124,mining,fuel,13.4,m3,Verified polar checkpoint inventory,J124-R008 frame 6,Direct display; single branch observation

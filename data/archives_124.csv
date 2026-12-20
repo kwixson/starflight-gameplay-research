@@ -1,0 +1,2 @@
+journal,archive_filename,research_title,archive_bytes,archive_sha256,zip_crc,run_logs,capture_records,hash_match,hash_mismatch,file_missing,key_attempts,first_utc,last_utc,archive_crc32
+124,Starflight_Journal_124.zip,"Fresh sensor confirmation, polar vehicle recharge and treated vitality comparison",2716948,2f7b7a3a52b8072f04820d43f958e8d617833692ca9ffbf8348eb32d41dee01a,pass,8,472,472,0,0,285,2026-12-20T19:25:44.546518+00:00,2026-12-20T19:33:12.464868+00:00,8405e974
