@@ -1,0 +1,2 @@
+journal,archive_filename,research_title,archive_bytes,archive_sha256,zip_crc,run_logs,capture_records,hash_match,hash_mismatch,file_missing,key_attempts,first_utc,last_utc,archive_crc32
+105,Starflight_Journal_105.zip,"Tungsten recovery, new stellar systems, protective outfitting and coastal field trial",4068291,3775d0b53dc7b21ba8a454a1c1755e49ef8804f79f9b430114acd0c062a876f2,pass,8,720,720,0,0,941,2026-12-20T00:28:35.485134+00:00,2026-12-20T00:37:40.295374+00:00,4892d05a

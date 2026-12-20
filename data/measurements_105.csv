@@ -1,0 +1,165 @@
+journal,category,metric,value,unit,context,source_reference,qualification
+105,surface,latitude_north,25,displayed_degrees,Bounded tungsten excursion,J105-R001 frame 103,Direct display; single branch observation
+105,surface,longitude_west,20,displayed_degrees,Bounded tungsten excursion,J105-R001 frame 103,Direct display; single branch observation
+105,surface,vehicle_energy,100,percent,Bounded tungsten excursion,J105-R001 frame 103,Direct display; single branch observation
+105,surface,vehicle_efficiency,14,percent,Bounded tungsten excursion,J105-R001 frame 103,Direct display; single branch observation
+105,surface,crew_vitality,100,percent,Bounded tungsten excursion,J105-R001 frame 103,Direct display; single branch observation
+105,surface,vehicle_cargo_fullness,0,percent,Bounded tungsten excursion,J105-R001 frame 103,Direct display; single branch observation
+105,surface,ship_distance,1,km,Bounded tungsten excursion,J105-R001 frame 103,Direct display; single branch observation
+105,surface,latitude_north,25,displayed_degrees,Bounded tungsten excursion,J105-R001 frame 122,Direct display; single branch observation
+105,surface,longitude_west,22,displayed_degrees,Bounded tungsten excursion,J105-R001 frame 122,Direct display; single branch observation
+105,surface,vehicle_energy,95,percent,Bounded tungsten excursion,J105-R001 frame 122,Direct display; single branch observation
+105,surface,vehicle_efficiency,13,percent,Bounded tungsten excursion,J105-R001 frame 122,Direct display; single branch observation
+105,surface,crew_vitality,100,percent,Bounded tungsten excursion,J105-R001 frame 122,Direct display; single branch observation
+105,surface,vehicle_cargo_fullness,0,percent,Bounded tungsten excursion,J105-R001 frame 122,Direct display; single branch observation
+105,surface,ship_distance,8,km,Bounded tungsten excursion,J105-R001 frame 122,Direct display; single branch observation
+105,surface,latitude_north,25,displayed_degrees,Bounded tungsten excursion,J105-R001 frame 132,Direct display; single branch observation
+105,surface,longitude_west,21,displayed_degrees,Bounded tungsten excursion,J105-R001 frame 132,Direct display; single branch observation
+105,surface,vehicle_energy,92,percent,Bounded tungsten excursion,J105-R001 frame 132,Direct display; single branch observation
+105,surface,vehicle_efficiency,13,percent,Bounded tungsten excursion,J105-R001 frame 132,Direct display; single branch observation
+105,surface,crew_vitality,100,percent,Bounded tungsten excursion,J105-R001 frame 132,Direct display; single branch observation
+105,surface,vehicle_cargo_fullness,0,percent,Bounded tungsten excursion,J105-R001 frame 132,Direct display; single branch observation
+105,surface,ship_distance,4,km,Bounded tungsten excursion,J105-R001 frame 132,Direct display; single branch observation
+105,surface,latitude_north,25,displayed_degrees,Bounded tungsten excursion,J105-R001 frame 143,Direct display; single branch observation
+105,surface,longitude_west,21,displayed_degrees,Bounded tungsten excursion,J105-R001 frame 143,Direct display; single branch observation
+105,surface,vehicle_energy,92,percent,Bounded tungsten excursion,J105-R001 frame 143,Direct display; single branch observation
+105,surface,vehicle_efficiency,13,percent,Bounded tungsten excursion,J105-R001 frame 143,Direct display; single branch observation
+105,surface,crew_vitality,100,percent,Bounded tungsten excursion,J105-R001 frame 143,Direct display; single branch observation
+105,surface,vehicle_cargo_fullness,13,percent,Bounded tungsten excursion,J105-R001 frame 143,Direct display; single branch observation
+105,surface,ship_distance,4,km,Bounded tungsten excursion,J105-R001 frame 143,Direct display; single branch observation
+105,surface,latitude_north,25,displayed_degrees,Bounded tungsten excursion,J105-R001 frame 153,Direct display; single branch observation
+105,surface,longitude_west,20,displayed_degrees,Bounded tungsten excursion,J105-R001 frame 153,Direct display; single branch observation
+105,surface,vehicle_energy,90,percent,Bounded tungsten excursion,J105-R001 frame 153,Direct display; single branch observation
+105,surface,vehicle_efficiency,14,percent,Bounded tungsten excursion,J105-R001 frame 153,Direct display; single branch observation
+105,surface,crew_vitality,100,percent,Bounded tungsten excursion,J105-R001 frame 153,Direct display; single branch observation
+105,surface,vehicle_cargo_fullness,13,percent,Bounded tungsten excursion,J105-R001 frame 153,Direct display; single branch observation
+105,surface,ship_distance,1,km,Bounded tungsten excursion,J105-R001 frame 153,Direct display; single branch observation
+105,surface,safe_landing_confirmed,1,boolean,New distinct site,J105-R001 frame 85,Direct display; single branch observation
+105,surface,gravity,0.04,G,Local maps,J105-R001 frame 114,Direct display; single branch observation
+105,surface,temperature,furnace,category,Local maps,J105-R001 frame 114,Direct display; single branch observation
+105,mining,tungsten_surface_volume,6.7,cubic_meters,Available deposit listing,J105-R001 frame 132,Direct display; single branch observation
+105,mining,tungsten_listed_value,340,MU,Deposit listing; not a sale,J105-R001 frame 132,Direct display; single branch observation
+105,mining,tungsten_vehicle_volume,6.7,cubic_meters,After transfer,J105-R001 frame 143,Direct display; single branch observation
+105,cargo,tungsten_volume,6.7,cubic_meters,Ship cargo after reboarding,J105-R001 frame 171,Direct display; single branch observation
+105,cargo,titanium_volume,1.1,cubic_meters,Ship cargo after reboarding,J105-R001 frame 171,Direct display; single branch observation
+105,cargo,fuel_volume,13.4,cubic_meters,Ship cargo after reboarding,J105-R001 frame 171,Direct display; single branch observation
+105,surface,vehicle_energy_decline,10,percentage_points,Last field status before boarding,J105-R001 frame 171,Calculated frames103 and153
+105,exploration,position_x,145,displayed_coordinate,Outbound branch; display,J105-R002 frame 6,Direct display; single branch observation
+105,exploration,position_y,107,displayed_coordinate,Outbound branch; display,J105-R002 frame 6,Direct display; single branch observation
+105,exploration,ship_energy,26.14,displayed_units,Outbound branch; display,J105-R002 frame 6,Direct display; single branch observation
+105,exploration,position_x,145,displayed_coordinate,Outbound branch; display,J105-R002 frame 11,Direct display; single branch observation
+105,exploration,position_y,107,displayed_coordinate,Outbound branch; display,J105-R002 frame 11,Direct display; single branch observation
+105,exploration,ship_energy,26,displayed_units,Outbound branch; display,J105-R002 frame 11,Direct display; single branch observation
+105,exploration,position_x,144,displayed_coordinate,Outbound branch; display,J105-R002 frame 28,Direct display; single branch observation
+105,exploration,position_y,108,displayed_coordinate,Outbound branch; display,J105-R002 frame 28,Direct display; single branch observation
+105,exploration,ship_energy,25.94,displayed_units,Outbound branch; display,J105-R002 frame 28,Direct display; single branch observation
+105,exploration,position_x,144,displayed_coordinate,Outbound branch; display,J105-R002 frame 35,Direct display; single branch observation
+105,exploration,position_y,119,displayed_coordinate,Outbound branch; display,J105-R002 frame 35,Direct display; single branch observation
+105,exploration,ship_energy,22.16,displayed_units,Outbound branch; display,J105-R002 frame 35,Direct display; single branch observation
+105,exploration,position_x,137,displayed_coordinate,Outbound branch; display,J105-R002 frame 54,Direct display; single branch observation
+105,exploration,position_y,121,displayed_coordinate,Outbound branch; display,J105-R002 frame 54,Direct display; single branch observation
+105,exploration,ship_energy,18.4,displayed_units,Outbound branch; display,J105-R002 frame 54,Direct display; single branch observation
+105,exploration,position_x,133,displayed_coordinate,Outbound branch; display,J105-R002 frame 72,Direct display; single branch observation
+105,exploration,position_y,118,displayed_coordinate,Outbound branch; display,J105-R002 frame 72,Direct display; single branch observation
+105,exploration,ship_energy,15.54,displayed_units,Outbound branch; display,J105-R002 frame 72,Direct display; single branch observation
+105,exploration,position_x,133,displayed_coordinate,Outbound branch; display,J105-R002 frame 96,Direct display; single branch observation
+105,exploration,position_y,118,displayed_coordinate,Outbound branch; display,J105-R002 frame 96,Direct display; single branch observation
+105,exploration,ship_energy,13.7,displayed_units,Outbound branch; display,J105-R002 frame 96,Direct display; single branch observation
+105,exploration,position_x,131,displayed_coordinate,Outbound branch; display,J105-R002 frame 163,Direct display; single branch observation
+105,exploration,position_y,116,displayed_coordinate,Outbound branch; display,J105-R002 frame 163,Direct display; single branch observation
+105,exploration,ship_energy,13,displayed_units,Outbound branch; display,J105-R002 frame 163,Direct display; single branch observation
+105,exploration,system_x,143,displayed_coordinate,System entry readout,J105-R002 frame 40,Direct display; single branch observation
+105,exploration,system_y,115,displayed_coordinate,System entry readout,J105-R002 frame 40,Direct display; single branch observation
+105,exploration,spectral_class,G,category,System entry readout,J105-R002 frame 40,Direct display; single branch observation
+105,exploration,ecosphere_lower,3,displayed_orbit,System entry readout,J105-R002 frame 40,Direct display; single branch observation
+105,exploration,ecosphere_upper,5,displayed_orbit,System entry readout,J105-R002 frame 40,Direct display; single branch observation
+105,exploration,stellar_state,slightly unstable,category,System entry readout,J105-R002 frame 40,Direct display; single branch observation
+105,exploration,system_x,131,displayed_coordinate,System entry readout,J105-R002 frame 113,Direct display; single branch observation
+105,exploration,system_y,116,displayed_coordinate,System entry readout,J105-R002 frame 113,Direct display; single branch observation
+105,exploration,spectral_class,F,category,System entry readout,J105-R002 frame 113,Direct display; single branch observation
+105,exploration,ecosphere_lower,4,displayed_orbit,System entry readout,J105-R002 frame 113,Direct display; single branch observation
+105,exploration,ecosphere_upper,6,displayed_orbit,System entry readout,J105-R002 frame 113,Direct display; single branch observation
+105,exploration,stellar_state,slightly unstable,category,System entry readout,J105-R002 frame 113,Direct display; single branch observation
+105,navigation,map_distance_estimate,53,displayed_units,Unchanged distant cursor,J105-R002 frame 17,Direct display; single branch observation
+105,navigation,map_fuel_estimate,25,displayed_units,"Estimate, not actual consumption",J105-R002 frame 17,Direct display; single branch observation
+105,navigation,map_distance_estimate,62,displayed_units,After detour,J105-R002 frame 64,Direct display; single branch observation
+105,navigation,map_fuel_estimate,29,displayed_units,"Estimate, not actual consumption",J105-R002 frame 64,Direct display; single branch observation
+105,communications,hail_unavailable,1,boolean,No available target,J105-R002 frame 96,Negative trial; not proof species absent
+105,combat,arming_refused_no_weapon,1,boolean,Menu focus instead of orbit maneuver,J105-R002 frame 149,Direct display; single branch observation
+105,exploration,planet_orbit_confirmed,0,boolean,Bounded unsuccessful approach,J105-R002 frame 163,Direct display; single branch observation
+105,exploration,damage_reported,0,boolean,Fresh final status,J105-R002 frame 163,Direct display; single branch observation
+105,equipment,account_balance,17728,MU,Configuration purchase branch,J105-R003 frame 10,Direct display; single branch observation
+105,equipment,ship_mass,181,tons,Configuration purchase branch,J105-R003 frame 10,Direct display; single branch observation
+105,equipment,missile_class,0,class,Configuration purchase branch,J105-R003 frame 10,Direct display; single branch observation
+105,equipment,shield_class,0,class,Configuration purchase branch,J105-R003 frame 10,Direct display; single branch observation
+105,equipment,engine_class,2,class,Configuration purchase branch,J105-R003 frame 10,Direct display; single branch observation
+105,equipment,armor_class,3,class,Configuration purchase branch,J105-R003 frame 10,Direct display; single branch observation
+105,equipment,acceleration,5,G,Configuration purchase branch,J105-R003 frame 10,Direct display; single branch observation
+105,equipment,account_balance,5728,MU,Configuration purchase branch,J105-R003 frame 23,Direct display; single branch observation
+105,equipment,ship_mass,186,tons,Configuration purchase branch,J105-R003 frame 23,Direct display; single branch observation
+105,equipment,missile_class,1,class,Configuration purchase branch,J105-R003 frame 23,Direct display; single branch observation
+105,equipment,shield_class,0,class,Configuration purchase branch,J105-R003 frame 23,Direct display; single branch observation
+105,equipment,engine_class,2,class,Configuration purchase branch,J105-R003 frame 23,Direct display; single branch observation
+105,equipment,armor_class,3,class,Configuration purchase branch,J105-R003 frame 23,Direct display; single branch observation
+105,equipment,acceleration,5,G,Configuration purchase branch,J105-R003 frame 23,Direct display; single branch observation
+105,equipment,account_balance,1728,MU,Configuration purchase branch,J105-R003 frame 33,Direct display; single branch observation
+105,equipment,ship_mass,191,tons,Configuration purchase branch,J105-R003 frame 33,Direct display; single branch observation
+105,equipment,missile_class,1,class,Configuration purchase branch,J105-R003 frame 33,Direct display; single branch observation
+105,equipment,shield_class,1,class,Configuration purchase branch,J105-R003 frame 33,Direct display; single branch observation
+105,equipment,engine_class,2,class,Configuration purchase branch,J105-R003 frame 33,Direct display; single branch observation
+105,equipment,armor_class,3,class,Configuration purchase branch,J105-R003 frame 33,Direct display; single branch observation
+105,equipment,acceleration,5,G,Configuration purchase branch,J105-R003 frame 33,Direct display; single branch observation
+105,equipment,missile_class1_quote,12000,MU,Displayed quote,J105-R003 frame 19,Direct display; single branch observation
+105,equipment,shield_class1_quote,4000,MU,Displayed quote,J105-R003 frame 29,Direct display; single branch observation
+105,equipment,total_purchase_debit,16000,MU,Calculated frames10 and33,J105-R003 frame 33,Both successful purchases
+105,equipment,mass_increase,10,tons,Calculated frames10 and33,J105-R003 frame 33,Both successful purchases
+105,combat,shields_up,0,boolean,Pre-save docked status,J105-R003 frame 51,Direct display; single branch observation
+105,combat,weapons_armed,0,boolean,Pre-save docked status,J105-R003 frame 51,Direct display; single branch observation
+105,combat,shields_up,1,boolean,Pre-save docked status,J105-R003 frame 71,Direct display; single branch observation
+105,combat,weapons_armed,1,boolean,Pre-save docked status,J105-R003 frame 71,Direct display; single branch observation
+105,equipment,missile_efficiency,100,percent,Engineer inspection,J105-R003 frame 114,Direct display; single branch observation
+105,equipment,missile_operative,1,boolean,Engineer inspection,J105-R003 frame 114,Direct display; single branch observation
+105,equipment,laser_installed,0,boolean,Engineer inspection,J105-R003 frame 121,Direct display; single branch observation
+105,surface,safe_landing_confirmed,1,boolean,Coastal site,J105-R004 frame 79,Direct display; single branch observation
+105,surface,latitude_north,44,displayed_degrees,Bounded coastal excursion,J105-R004 frame 97,Direct display; single branch observation
+105,surface,longitude_west,2,displayed_degrees,Bounded coastal excursion,J105-R004 frame 97,Direct display; single branch observation
+105,surface,vehicle_energy,100,percent,Bounded coastal excursion,J105-R004 frame 97,Direct display; single branch observation
+105,surface,crew_vitality,98,percent,Bounded coastal excursion,J105-R004 frame 97,Direct display; single branch observation
+105,surface,vehicle_cargo_fullness,0,percent,Bounded coastal excursion,J105-R004 frame 97,Direct display; single branch observation
+105,surface,ship_distance,1,km,Bounded coastal excursion,J105-R004 frame 97,Direct display; single branch observation
+105,surface,latitude_north,44,displayed_degrees,Bounded coastal excursion,J105-R004 frame 116,Direct display; single branch observation
+105,surface,longitude_west,1,displayed_degrees,Bounded coastal excursion,J105-R004 frame 116,Direct display; single branch observation
+105,surface,vehicle_energy,98,percent,Bounded coastal excursion,J105-R004 frame 116,Direct display; single branch observation
+105,surface,crew_vitality,98,percent,Bounded coastal excursion,J105-R004 frame 116,Direct display; single branch observation
+105,surface,vehicle_cargo_fullness,0,percent,Bounded coastal excursion,J105-R004 frame 116,Direct display; single branch observation
+105,surface,ship_distance,4,km,Bounded coastal excursion,J105-R004 frame 116,Direct display; single branch observation
+105,surface,latitude_north,44,displayed_degrees,Bounded coastal excursion,J105-R004 frame 122,Direct display; single branch observation
+105,surface,longitude_west,0,displayed_degrees,Bounded coastal excursion,J105-R004 frame 122,Direct display; single branch observation
+105,surface,vehicle_energy,96,percent,Bounded coastal excursion,J105-R004 frame 122,Direct display; single branch observation
+105,surface,crew_vitality,99,percent,Bounded coastal excursion,J105-R004 frame 122,Direct display; single branch observation
+105,surface,vehicle_cargo_fullness,0,percent,Bounded coastal excursion,J105-R004 frame 122,Direct display; single branch observation
+105,surface,ship_distance,8,km,Bounded coastal excursion,J105-R004 frame 122,Direct display; single branch observation
+105,surface,latitude_north,44,displayed_degrees,Bounded coastal excursion,J105-R004 frame 133,Direct display; single branch observation
+105,surface,longitude_west,2,displayed_degrees,Bounded coastal excursion,J105-R004 frame 133,Direct display; single branch observation
+105,surface,vehicle_energy,93,percent,Bounded coastal excursion,J105-R004 frame 133,Direct display; single branch observation
+105,surface,crew_vitality,99,percent,Bounded coastal excursion,J105-R004 frame 133,Direct display; single branch observation
+105,surface,vehicle_cargo_fullness,0,percent,Bounded coastal excursion,J105-R004 frame 133,Direct display; single branch observation
+105,surface,ship_distance,1,km,Bounded coastal excursion,J105-R004 frame 133,Direct display; single branch observation
+105,surface,gravity,1.05,G,Local maps,J105-R004 frame 108,Direct display; single branch observation
+105,surface,temperature,temperate,category,Local maps,J105-R004 frame 108,Direct display; single branch observation
+105,surface,new_specimens_collected,0,count,No discrete collection in recorded path,J105-R004 frame 133,Negative trial; no inference about absence elsewhere
+105,cargo,fuel_volume,12.5,cubic_meters,Before flight,J105-R004 frame 6,Direct display; single branch observation
+105,cargo,fuel_volume,12.1,cubic_meters,After reboarding,J105-R004 frame 151,Direct display; single branch observation
+105,crew,vitality_gain,1,percentage_points,Calculated field frames97 and133,J105-R004 frame 151,No causal assignment
+105,cargo,tungsten_volume,6.7,cubic_meters,Fresh reload landed,J105-R005 frame 6,Direct display; single branch observation
+105,cargo,titanium_volume,1.1,cubic_meters,Fresh reload landed,J105-R005 frame 6,Direct display; single branch observation
+105,cargo,fuel_volume,13.4,cubic_meters,Fresh reload landed,J105-R005 frame 6,Direct display; single branch observation
+105,equipment,missile_efficiency,100,percent,Fresh reload inspection,J105-R006 frame 12,Direct display; single branch observation
+105,equipment,missile_operative,1,boolean,Fresh reload inspection; readiness flags not independently rechecked,J105-R006 frame 12,Direct display; single branch observation
+105,cargo,fuel_volume,12.1,cubic_meters,Fresh reload landed,J105-R007 frame 6,Direct display; single branch observation
+105,cargo,specimen_volume,16.3,cubic_meters,Fresh reload specimen listing,J105-R007 frame 10,Baseline specimen quantity not independently displayed in this run
+105,cargo,specimen_listed_value,1017,MU,Fresh reload specimen listing; not a sale,J105-R007 frame 10,Direct display; single branch observation
+105,exploration,position_x,131,displayed_coordinate,Fresh reload status,J105-R008 frame 6,Direct display; single branch observation
+105,exploration,position_y,116,displayed_coordinate,Fresh reload status,J105-R008 frame 6,Direct display; single branch observation
+105,exploration,ship_energy,13,displayed_units,Fresh reload status,J105-R008 frame 6,Direct display; single branch observation
+105,exploration,damage_reported,0,boolean,Fresh reload status,J105-R008 frame 6,Direct display; single branch observation
