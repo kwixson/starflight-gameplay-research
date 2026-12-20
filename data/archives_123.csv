@@ -1,0 +1,2 @@
+journal,archive_filename,research_title,archive_bytes,archive_sha256,zip_crc,run_logs,capture_records,hash_match,hash_mismatch,file_missing,key_attempts,first_utc,last_utc,archive_crc32
+123,Starflight_Journal_123.zip,"Targeted vessel sensing, fuel trade, surface return and stellar survey",3659381,4ce4f6626d6c4d2463fbac934c5cd2fa569260b40143d2d562012dbbadc38650,pass,8,659,659,0,0,465,2026-12-20T18:24:36.490112+00:00,2026-12-20T18:32:13.197960+00:00,03246c30

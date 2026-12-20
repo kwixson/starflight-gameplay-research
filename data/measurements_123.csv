@@ -1,0 +1,159 @@
+journal,category,metric,value,unit,context,source_reference,qualification
+123,contact,sector_x,126,sector,Initial encounter,J123-R001 frame 6,Direct display; single branch observation
+123,contact,sector_y,109,sector,Initial encounter,J123-R001 frame 6,Direct display; single branch observation
+123,contact,energy,10.3,displayed units,Initial encounter,J123-R001 frame 6,Direct display; single branch observation
+123,contact,cargo,11,%,Initial encounter,J123-R001 frame 6,Direct display; single branch observation
+123,contact,own_damage_present,0,boolean,Initial encounter,J123-R001 frame 6,Direct display; single branch observation
+123,contact,own_armed,0,boolean,Initial encounter,J123-R001 frame 6,Direct display; single branch observation
+123,contact,own_shields_up,0,boolean,Initial encounter,J123-R001 frame 6,Direct display; single branch observation
+123,contact,unsolicited_message_present,1,boolean,"Partly translated incoming communication, before sensor selection",J123-R001 frame 99,Direct display; single branch observation
+123,science,target_marker_in_reticle,1,boolean,Visible alignment before sensor activation,J123-R001 frame 118,Direct display; single branch observation
+123,science,target_mass,300,displayed tons,Successful contact readout,J123-R001 frame 128,"Instrument display, not independently confirmed physical quantities"
+123,science,bio,100,displayed index,Successful contact readout,J123-R001 frame 128,"Instrument display, not independently confirmed physical quantities"
+123,science,energy,100,displayed index,Successful contact readout,J123-R001 frame 128,"Instrument display, not independently confirmed physical quantities"
+123,science,constituent_count,3,count,Successful contact readout,J123-R001 frame 128,"Instrument display, not independently confirmed physical quantities"
+123,science,relative_ship_size,2,ratio,Vessel analysis,J123-R001 frame 137,Reported by science analysis; no engagement or independent identification
+123,science,target_shield_class,3,displayed equivalent class,Vessel analysis,J123-R001 frame 137,Reported by science analysis; no engagement or independent identification
+123,science,target_shields_up,1,boolean,Vessel analysis,J123-R001 frame 137,Reported by science analysis; no engagement or independent identification
+123,science,target_armed,0,boolean,Vessel analysis,J123-R001 frame 137,Reported by science analysis; no engagement or independent identification
+123,science,type_identified,0,boolean,Vessel analysis,J123-R001 frame 137,Reported by science analysis; no engagement or independent identification
+123,mining,latitude,31,deg N,Initial landed inventory,J123-R002 frame 6,Direct display; single branch observation
+123,mining,longitude,31,deg W,Initial landed inventory,J123-R002 frame 6,Direct display; single branch observation
+123,mining,chromium,3.7,m3,Initial landed inventory,J123-R002 frame 6,Direct display; single branch observation
+123,mining,titanium,1.1,m3,Initial landed inventory,J123-R002 frame 6,Direct display; single branch observation
+123,mining,fuel,13.4,m3,Initial landed inventory,J123-R002 frame 6,Direct display; single branch observation
+123,mining,latitude,31,deg N,Surface route sample,J123-R002 frame 19,Direct display; single branch observation
+123,mining,longitude,31,deg W,Surface route sample,J123-R002 frame 19,Direct display; single branch observation
+123,mining,vehicle_energy,100,%,Surface route sample,J123-R002 frame 19,Direct display; single branch observation
+123,mining,vehicle_efficiency,17,%,Surface route sample,J123-R002 frame 19,Direct display; single branch observation
+123,mining,ship_distance,1,displayed km,Surface route sample,J123-R002 frame 19,Direct display; single branch observation
+123,mining,vehicle_cargo,0,%,Surface route sample,J123-R002 frame 19,Direct display; single branch observation
+123,mining,crew_vitality,100,%,Surface route sample,J123-R002 frame 19,Direct display; single branch observation
+123,mining,latitude,31,deg N,Surface route sample,J123-R002 frame 30,Direct display; single branch observation
+123,mining,longitude,30,deg W,Surface route sample,J123-R002 frame 30,Direct display; single branch observation
+123,mining,vehicle_energy,98,%,Surface route sample,J123-R002 frame 30,Direct display; single branch observation
+123,mining,vehicle_efficiency,16,%,Surface route sample,J123-R002 frame 30,Direct display; single branch observation
+123,mining,ship_distance,3,displayed km,Surface route sample,J123-R002 frame 30,Direct display; single branch observation
+123,mining,vehicle_cargo,0,%,Surface route sample,J123-R002 frame 30,Direct display; single branch observation
+123,mining,crew_vitality,100,%,Surface route sample,J123-R002 frame 30,Direct display; single branch observation
+123,mining,latitude,32,deg N,Surface route sample,J123-R002 frame 43,Direct display; single branch observation
+123,mining,longitude,30,deg W,Surface route sample,J123-R002 frame 43,Direct display; single branch observation
+123,mining,vehicle_energy,96,%,Surface route sample,J123-R002 frame 43,Direct display; single branch observation
+123,mining,vehicle_efficiency,17,%,Surface route sample,J123-R002 frame 43,Direct display; single branch observation
+123,mining,ship_distance,8,displayed km,Surface route sample,J123-R002 frame 43,Direct display; single branch observation
+123,mining,vehicle_cargo,0,%,Surface route sample,J123-R002 frame 43,Direct display; single branch observation
+123,mining,crew_vitality,100,%,Surface route sample,J123-R002 frame 43,Direct display; single branch observation
+123,mining,latitude,32,deg N,Surface route sample,J123-R002 frame 65,Direct display; single branch observation
+123,mining,longitude,29,deg W,Surface route sample,J123-R002 frame 65,Direct display; single branch observation
+123,mining,vehicle_energy,95,%,Surface route sample,J123-R002 frame 65,Direct display; single branch observation
+123,mining,vehicle_efficiency,17,%,Surface route sample,J123-R002 frame 65,Direct display; single branch observation
+123,mining,ship_distance,11,displayed km,Surface route sample,J123-R002 frame 65,Direct display; single branch observation
+123,mining,vehicle_cargo,0,%,Surface route sample,J123-R002 frame 65,Direct display; single branch observation
+123,mining,crew_vitality,100,%,Surface route sample,J123-R002 frame 65,Direct display; single branch observation
+123,mining,latitude,32,deg N,Surface route sample,J123-R002 frame 86,Direct display; single branch observation
+123,mining,longitude,29,deg W,Surface route sample,J123-R002 frame 86,Direct display; single branch observation
+123,mining,vehicle_energy,93,%,Surface route sample,J123-R002 frame 86,Direct display; single branch observation
+123,mining,vehicle_efficiency,16,%,Surface route sample,J123-R002 frame 86,Direct display; single branch observation
+123,mining,ship_distance,12,displayed km,Surface route sample,J123-R002 frame 86,Direct display; single branch observation
+123,mining,vehicle_cargo,0,%,Surface route sample,J123-R002 frame 86,Direct display; single branch observation
+123,mining,crew_vitality,100,%,Surface route sample,J123-R002 frame 86,Direct display; single branch observation
+123,mining,latitude,31,deg N,Surface route sample,J123-R002 frame 111,Direct display; single branch observation
+123,mining,longitude,30,deg W,Surface route sample,J123-R002 frame 111,Direct display; single branch observation
+123,mining,vehicle_energy,91,%,Surface route sample,J123-R002 frame 111,Direct display; single branch observation
+123,mining,vehicle_efficiency,16,%,Surface route sample,J123-R002 frame 111,Direct display; single branch observation
+123,mining,ship_distance,5,displayed km,Surface route sample,J123-R002 frame 111,Direct display; single branch observation
+123,mining,vehicle_cargo,0,%,Surface route sample,J123-R002 frame 111,Direct display; single branch observation
+123,mining,crew_vitality,100,%,Surface route sample,J123-R002 frame 111,Direct display; single branch observation
+123,mining,latitude,31,deg N,Surface route sample,J123-R002 frame 118,Direct display; single branch observation
+123,mining,longitude,30,deg W,Surface route sample,J123-R002 frame 118,Direct display; single branch observation
+123,mining,vehicle_energy,89,%,Surface route sample,J123-R002 frame 118,Direct display; single branch observation
+123,mining,vehicle_efficiency,15,%,Surface route sample,J123-R002 frame 118,Direct display; single branch observation
+123,mining,ship_distance,2,displayed km,Surface route sample,J123-R002 frame 118,Direct display; single branch observation
+123,mining,vehicle_cargo,0,%,Surface route sample,J123-R002 frame 118,Direct display; single branch observation
+123,mining,crew_vitality,100,%,Surface route sample,J123-R002 frame 118,Direct display; single branch observation
+123,mining,latitude,31,deg N,Surface route sample,J123-R002 frame 123,Direct display; single branch observation
+123,mining,longitude,31,deg W,Surface route sample,J123-R002 frame 123,Direct display; single branch observation
+123,mining,vehicle_energy,88,%,Surface route sample,J123-R002 frame 123,Direct display; single branch observation
+123,mining,vehicle_efficiency,17,%,Surface route sample,J123-R002 frame 123,Direct display; single branch observation
+123,mining,ship_distance,0,displayed km,Surface route sample,J123-R002 frame 123,Direct display; single branch observation
+123,mining,vehicle_cargo,0,%,Surface route sample,J123-R002 frame 123,Direct display; single branch observation
+123,mining,crew_vitality,100,%,Surface route sample,J123-R002 frame 123,Direct display; single branch observation
+123,mining,visible_ground_item_count,0,count,No listed ground items at tested spot,J123-R002 frame 73,Bounded negative observation; not proof of no regional resources
+123,mining,visible_ground_item_count,0,count,No listed ground items at tested spot,J123-R002 frame 94,Bounded negative observation; not proof of no regional resources
+123,mining,latitude,31,deg N,Returned to initial ship inventory,J123-R002 frame 141,Direct display; single branch observation
+123,mining,longitude,31,deg W,Returned to initial ship inventory,J123-R002 frame 141,Direct display; single branch observation
+123,mining,chromium,3.7,m3,Returned to initial ship inventory,J123-R002 frame 141,Direct display; single branch observation
+123,mining,titanium,1.1,m3,Returned to initial ship inventory,J123-R002 frame 141,Direct display; single branch observation
+123,mining,fuel,13.4,m3,Returned to initial ship inventory,J123-R002 frame 141,Direct display; single branch observation
+123,trade,balance,8670,MU,Initial fuel sale listing,J123-R003 frame 6,Direct display; single branch observation
+123,trade,fuel,13.4,m3,Initial fuel sale listing,J123-R003 frame 6,Direct display; single branch observation
+123,trade,fuel_unit_sale,1000,MU/m3,Initial fuel sale listing,J123-R003 frame 6,Direct display; single branch observation
+123,trade,molybdenum,1,m3,Initial fuel sale listing,J123-R003 frame 6,Direct display; single branch observation
+123,trade,aluminum,1,m3,Initial fuel sale listing,J123-R003 frame 6,Direct display; single branch observation
+123,trade,sale_maximum,13.4,m3,Visible maximum,J123-R003 frame 35,Direct display; single branch observation
+123,trade,fuel,13,m3,After sale,J123-R003 frame 41,Direct display; single branch observation
+123,trade,balance,9070,MU,After sale,J123-R003 frame 41,Direct display; single branch observation
+123,trade,fuel_unit_purchase,1000,MU/m3,Buy listing,J123-R003 frame 51,Direct display; single branch observation
+123,trade,fuel,13.9,m3,After purchase,J123-R003 frame 73,Direct display; single branch observation
+123,trade,balance,8170,MU,After purchase,J123-R003 frame 73,Direct display; single branch observation
+123,trade,fuel_sold,0.4,m3,"Computed net from frames 6, 41, 51, 73",J123-R003 frame 73,"Arithmetic from displayed amounts, one trade session only"
+123,trade,fuel_purchased,0.9,m3,"Computed net from frames 6, 41, 51, 73",J123-R003 frame 73,"Arithmetic from displayed amounts, one trade session only"
+123,trade,fuel_net,0.5,m3,"Computed net from frames 6, 41, 51, 73",J123-R003 frame 73,"Arithmetic from displayed amounts, one trade session only"
+123,trade,balance_net,-500,MU,"Computed net from frames 6, 41, 51, 73",J123-R003 frame 73,"Arithmetic from displayed amounts, one trade session only"
+123,trade,fuel_price_spread,0,MU/m3,"Computed net from frames 6, 41, 51, 73",J123-R003 frame 73,"Arithmetic from displayed amounts, one trade session only"
+123,trade,energy,13.9,displayed units,Bridge after transaction,J123-R003 frame 103,Direct display; single branch observation
+123,trade,cargo,16,%,Bridge after transaction,J123-R003 frame 103,Direct display; single branch observation
+123,trade,damage_present,0,boolean,Bridge after transaction,J123-R003 frame 103,Direct display; single branch observation
+123,navigation,sector_x,154,sector,Travel display sample; readout can lag,J123-R004 frame 6,Direct display; single branch observation
+123,navigation,sector_y,115,sector,Travel display sample; readout can lag,J123-R004 frame 6,Direct display; single branch observation
+123,navigation,energy,20.5,displayed units,Travel display sample; readout can lag,J123-R004 frame 6,Direct display; single branch observation
+123,navigation,sector_x,155,sector,Travel display sample; readout can lag,J123-R004 frame 27,Direct display; single branch observation
+123,navigation,sector_y,115,sector,Travel display sample; readout can lag,J123-R004 frame 27,Direct display; single branch observation
+123,navigation,energy,20.34,displayed units,Travel display sample; readout can lag,J123-R004 frame 27,Direct display; single branch observation
+123,navigation,sector_x,155,sector,Travel display sample; readout can lag,J123-R004 frame 38,Direct display; single branch observation
+123,navigation,sector_y,116,sector,Travel display sample; readout can lag,J123-R004 frame 38,Direct display; single branch observation
+123,navigation,energy,19.7,displayed units,Travel display sample; readout can lag,J123-R004 frame 38,Direct display; single branch observation
+123,navigation,sector_x,161,sector,Travel display sample; readout can lag,J123-R004 frame 54,Direct display; single branch observation
+123,navigation,sector_y,116,sector,Travel display sample; readout can lag,J123-R004 frame 54,Direct display; single branch observation
+123,navigation,energy,17.0,displayed units,Travel display sample; readout can lag,J123-R004 frame 54,Direct display; single branch observation
+123,navigation,sector_x,164,sector,Travel display sample; readout can lag,J123-R004 frame 65,Direct display; single branch observation
+123,navigation,sector_y,118,sector,Travel display sample; readout can lag,J123-R004 frame 65,Direct display; single branch observation
+123,navigation,energy,15.32,displayed units,Travel display sample; readout can lag,J123-R004 frame 65,Direct display; single branch observation
+123,navigation,sector_x,164,sector,Travel display sample; readout can lag,J123-R004 frame 81,Direct display; single branch observation
+123,navigation,sector_y,118,sector,Travel display sample; readout can lag,J123-R004 frame 81,Direct display; single branch observation
+123,navigation,energy,15.3,displayed units,Travel display sample; readout can lag,J123-R004 frame 81,Direct display; single branch observation
+123,navigation,sector_x,166,sector,Travel display sample; readout can lag,J123-R004 frame 89,Direct display; single branch observation
+123,navigation,sector_y,119,sector,Travel display sample; readout can lag,J123-R004 frame 89,Direct display; single branch observation
+123,navigation,energy,15.24,displayed units,Travel display sample; readout can lag,J123-R004 frame 89,Direct display; single branch observation
+123,navigation,sector_x,167,sector,Travel display sample; readout can lag,J123-R004 frame 95,Direct display; single branch observation
+123,navigation,sector_y,120,sector,Travel display sample; readout can lag,J123-R004 frame 95,Direct display; single branch observation
+123,navigation,energy,14.04,displayed units,Travel display sample; readout can lag,J123-R004 frame 95,Direct display; single branch observation
+123,navigation,destination_x,198,sector,Unexecuted map destination,J123-R004 frame 76,"Estimate for map cursor, not travel result"
+123,navigation,destination_y,107,sector,Unexecuted map destination,J123-R004 frame 76,"Estimate for map cursor, not travel result"
+123,navigation,displayed_distance,34,displayed units,Unexecuted map destination,J123-R004 frame 76,"Estimate for map cursor, not travel result"
+123,navigation,estimated_fuel,16,displayed units,Unexecuted map destination,J123-R004 frame 76,"Estimate for map cursor, not travel result"
+123,exploration,sector_x,166,sector,New stellar-system arrival,J123-R004 frame 100,"Observed spectral class F, mildly unstable; no planet count inference"
+123,exploration,sector_y,121,sector,New stellar-system arrival,J123-R004 frame 100,"Observed spectral class F, mildly unstable; no planet count inference"
+123,exploration,ecosphere_lower,4,displayed index,New stellar-system arrival,J123-R004 frame 100,"Observed spectral class F, mildly unstable; no planet count inference"
+123,exploration,ecosphere_upper,6,displayed index,New stellar-system arrival,J123-R004 frame 100,"Observed spectral class F, mildly unstable; no planet count inference"
+123,exploration,visible_orbit_rings,1,count,New stellar-system arrival,J123-R004 frame 100,"Observed spectral class F, mildly unstable; no planet count inference"
+123,exploration,orbit_success,0,boolean,No orbit reached during bounded local approach,J123-R004 frame 150,No confirmed orbital-range test; movement state uncertain
+123,trade,energy,13.9,displayed units,Independent reload,J123-R005 frame 14,Direct display; single branch observation
+123,trade,cargo,16,%,Independent reload,J123-R005 frame 14,Direct display; single branch observation
+123,trade,fuel,13.9,m3,Independent reload,J123-R005 frame 14,Direct display; single branch observation
+123,trade,molybdenum,1,m3,Independent reload,J123-R005 frame 14,Direct display; single branch observation
+123,trade,aluminum,1,m3,Independent reload,J123-R005 frame 14,Direct display; single branch observation
+123,science,target_mass,300,displayed tons,Reloaded previous sensor panel,J123-R006 frame 6,Old numbers visible but current reading explicitly required; not a new scan
+123,science,bio,100,displayed index,Reloaded previous sensor panel,J123-R006 frame 6,Old numbers visible but current reading explicitly required; not a new scan
+123,science,energy,100,displayed index,Reloaded previous sensor panel,J123-R006 frame 6,Old numbers visible but current reading explicitly required; not a new scan
+123,science,current_readout_required,1,boolean,Reloaded previous sensor panel,J123-R006 frame 6,Old numbers visible but current reading explicitly required; not a new scan
+123,mining,latitude,31,deg N,Independent reload of returned landed cargo,J123-R007 frame 6,Direct display; single branch observation
+123,mining,longitude,31,deg W,Independent reload of returned landed cargo,J123-R007 frame 6,Direct display; single branch observation
+123,mining,chromium,3.7,m3,Independent reload of returned landed cargo,J123-R007 frame 6,Direct display; single branch observation
+123,mining,titanium,1.1,m3,Independent reload of returned landed cargo,J123-R007 frame 6,Direct display; single branch observation
+123,mining,fuel,13.4,m3,Independent reload of returned landed cargo,J123-R007 frame 6,Direct display; single branch observation
+123,exploration,sector_x,166,sector,Reloaded stellar system,J123-R008 frame 6,Direct display; single branch observation
+123,exploration,sector_y,121,sector,Reloaded stellar system,J123-R008 frame 6,Direct display; single branch observation
+123,exploration,ecosphere_lower,4,displayed index,Reloaded stellar system,J123-R008 frame 6,Direct display; single branch observation
+123,exploration,ecosphere_upper,6,displayed index,Reloaded stellar system,J123-R008 frame 6,Direct display; single branch observation
+123,exploration,visible_orbit_rings,1,count,Reloaded stellar system,J123-R008 frame 6,Direct display; single branch observation

@@ -1,5 +1,10 @@
 # Changelog
 
+## Journal 123 — 2026-12-20
+
+- Added one archive, 8 runs, 659 matching captures, 465 attempted inputs and 158 curated measurements; no new exceptions.
+- Targeted sensor, resource, trade and navigation experiments. See findings for verified outcomes and limitations.
+
 ## Journal 122 — 2026-12-20
 
 - Added one archive, 6 runs, 502 matching captures, 459 attempted inputs and 66 curated measurements; no new exceptions.
