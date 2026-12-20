@@ -1,0 +1,2 @@
+journal,archive_filename,research_title,archive_bytes,archive_sha256,zip_crc,run_logs,capture_records,hash_match,hash_mismatch,file_missing,key_attempts,first_utc,last_utc,archive_crc32
+106,Starflight_Journal_106.zip,"Defense readiness, bounded orbit and landing, storm effects, crew training",3880785,77b334e9f487c3a9a3f1db008178ea74d65b065a24cee5912ef0453faae3f1c5,pass,8,668,668,0,0,365,2026-12-20T01:21:23.841185+00:00,2026-12-20T01:30:55.462495+00:00,f0e83115

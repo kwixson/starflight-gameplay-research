@@ -1,0 +1,152 @@
+journal,category,metric,value,unit,context,source_reference,qualification
+106,combat,ship_energy,13.4,displayed_units,Fresh docked status,J106-R001 frame 42,Direct display; single branch observation
+106,combat,cargo_fullness,26,percent,Fresh docked status,J106-R001 frame 42,Direct display; single branch observation
+106,combat,damage_reported,0,boolean,Fresh docked status,J106-R001 frame 42,Direct display; single branch observation
+106,combat,shields_up,1,boolean,Fresh docked status,J106-R001 frame 42,Direct display; single branch observation
+106,combat,weapons_armed,1,boolean,Fresh docked status,J106-R001 frame 42,Direct display; single branch observation
+106,combat,combat_activity_observed,0,boolean,Docked menu trial,J106-R001 frame 29,Negative trial; combat effectiveness not measured
+106,combat,launch_completed,0,boolean,Launch challenge reached; stopped,J106-R001 frame 65,No challenge response attempted
+106,navigation,marker_x,500,capture_px,Local marker measurement,J106-R002 frame 16,"Screen coordinate, not physical distance"
+106,navigation,marker_y,40,capture_px,Local marker measurement,J106-R002 frame 16,"Screen coordinate, not physical distance"
+106,navigation,marker_x,500,capture_px,Local marker measurement,J106-R002 frame 18,"Screen coordinate, not physical distance"
+106,navigation,marker_y,42,capture_px,Local marker measurement,J106-R002 frame 18,"Screen coordinate, not physical distance"
+106,navigation,marker_x,500,capture_px,Local marker measurement,J106-R002 frame 52,"Screen coordinate, not physical distance"
+106,navigation,marker_y,44,capture_px,Local marker measurement,J106-R002 frame 52,"Screen coordinate, not physical distance"
+106,navigation,marker_x,500,capture_px,Local marker measurement,J106-R002 frame 70,"Screen coordinate, not physical distance"
+106,navigation,marker_y,46,capture_px,Local marker measurement,J106-R002 frame 70,"Screen coordinate, not physical distance"
+106,navigation,orbit_confirmed,1,boolean,Bounded local approach,J106-R002 frame 84,Direct display; single branch observation
+106,exploration,planet_mass,1e+21,displayed_tons,Sensor display,J106-R002 frame 105,Direct display; single branch observation
+106,exploration,bio_reading,0,displayed_units,Sensor display,J106-R002 frame 105,Direct display; single branch observation
+106,exploration,mineral_reading,9,displayed_units,Sensor display,J106-R002 frame 105,Direct display; single branch observation
+106,exploration,orbit_number,4,displayed_orbit,Analysis display,J106-R002 frame 110,Direct display; single branch observation
+106,exploration,gravity,0.24,G,Analysis display,J106-R002 frame 110,Direct display; single branch observation
+106,exploration,atmosphere_present,0,boolean,Analysis display,J106-R002 frame 110,Direct display; single branch observation
+106,exploration,global_weather,none,category,Analysis display,J106-R002 frame 110,Direct display; single branch observation
+106,navigation,position_x,131,displayed_coordinate,After orbit,J106-R002 frame 115,Direct display; single branch observation
+106,navigation,position_y,116,displayed_coordinate,After orbit,J106-R002 frame 115,Direct display; single branch observation
+106,navigation,ship_energy,13,displayed_units,After orbit,J106-R002 frame 115,Direct display; single branch observation
+106,navigation,cargo_fullness,13,percent,After orbit,J106-R002 frame 115,Direct display; single branch observation
+106,navigation,damage_reported,0,boolean,After orbit,J106-R002 frame 115,Direct display; single branch observation
+106,navigation,shields_up,0,boolean,After orbit,J106-R002 frame 115,Direct display; single branch observation
+106,navigation,weapons_armed,0,boolean,After orbit,J106-R002 frame 115,Direct display; single branch observation
+106,surface,vehicle_energy,100,percent,Coastal storm excursion,J106-R003 frame 28,Direct display; single branch observation
+106,surface,vehicle_efficiency,14,percent,Coastal storm excursion,J106-R003 frame 28,Direct display; single branch observation
+106,surface,crew_vitality,100,percent,Coastal storm excursion,J106-R003 frame 28,Direct display; single branch observation
+106,surface,vehicle_cargo_fullness,0,percent,Coastal storm excursion,J106-R003 frame 28,Direct display; single branch observation
+106,surface,tracking_available,1,boolean,Coastal storm excursion,J106-R003 frame 28,Direct display; single branch observation
+106,surface,ship_distance,1,km,Coastal storm excursion,J106-R003 frame 28,Direct display; single branch observation
+106,surface,vehicle_energy,96,percent,Coastal storm excursion,J106-R003 frame 36,Direct display; single branch observation
+106,surface,vehicle_efficiency,99,percent,Coastal storm excursion,J106-R003 frame 36,Direct display; single branch observation
+106,surface,crew_vitality,100,percent,Coastal storm excursion,J106-R003 frame 36,Direct display; single branch observation
+106,surface,vehicle_cargo_fullness,0,percent,Coastal storm excursion,J106-R003 frame 36,Direct display; single branch observation
+106,surface,tracking_available,1,boolean,Coastal storm excursion,J106-R003 frame 36,Direct display; single branch observation
+106,surface,ship_distance,9,km,Coastal storm excursion,J106-R003 frame 36,Direct display; single branch observation
+106,surface,vehicle_energy,96,percent,Coastal storm excursion,J106-R003 frame 47,Direct display; single branch observation
+106,surface,vehicle_efficiency,50,percent,Coastal storm excursion,J106-R003 frame 47,Direct display; single branch observation
+106,surface,crew_vitality,98,percent,Coastal storm excursion,J106-R003 frame 47,Direct display; single branch observation
+106,surface,vehicle_cargo_fullness,0,percent,Coastal storm excursion,J106-R003 frame 47,Direct display; single branch observation
+106,surface,tracking_available,0,boolean,Coastal storm excursion,J106-R003 frame 47,Direct display; single branch observation
+106,surface,vehicle_energy,96,percent,Coastal storm excursion,J106-R003 frame 59,Direct display; single branch observation
+106,surface,vehicle_efficiency,50,percent,Coastal storm excursion,J106-R003 frame 59,Direct display; single branch observation
+106,surface,crew_vitality,99,percent,Coastal storm excursion,J106-R003 frame 59,Direct display; single branch observation
+106,surface,vehicle_cargo_fullness,0,percent,Coastal storm excursion,J106-R003 frame 59,Direct display; single branch observation
+106,surface,tracking_available,0,boolean,Coastal storm excursion,J106-R003 frame 59,Direct display; single branch observation
+106,surface,vehicle_energy,96,percent,Coastal storm excursion,J106-R003 frame 71,Direct display; single branch observation
+106,surface,vehicle_efficiency,50,percent,Coastal storm excursion,J106-R003 frame 71,Direct display; single branch observation
+106,surface,crew_vitality,99,percent,Coastal storm excursion,J106-R003 frame 71,Direct display; single branch observation
+106,surface,vehicle_cargo_fullness,0,percent,Coastal storm excursion,J106-R003 frame 71,Direct display; single branch observation
+106,surface,tracking_available,0,boolean,Coastal storm excursion,J106-R003 frame 71,Direct display; single branch observation
+106,surface,vehicle_energy,96,percent,Coastal storm excursion,J106-R003 frame 86,Direct display; single branch observation
+106,surface,vehicle_efficiency,50,percent,Coastal storm excursion,J106-R003 frame 86,Direct display; single branch observation
+106,surface,crew_vitality,99,percent,Coastal storm excursion,J106-R003 frame 86,Direct display; single branch observation
+106,surface,vehicle_cargo_fullness,0,percent,Coastal storm excursion,J106-R003 frame 86,Direct display; single branch observation
+106,surface,tracking_available,0,boolean,Coastal storm excursion,J106-R003 frame 86,Direct display; single branch observation
+106,surface,vehicle_energy,96,percent,Coastal storm excursion,J106-R003 frame 107,Direct display; single branch observation
+106,surface,vehicle_efficiency,50,percent,Coastal storm excursion,J106-R003 frame 107,Direct display; single branch observation
+106,surface,crew_vitality,97,percent,Coastal storm excursion,J106-R003 frame 107,Direct display; single branch observation
+106,surface,vehicle_cargo_fullness,0,percent,Coastal storm excursion,J106-R003 frame 107,Direct display; single branch observation
+106,surface,tracking_available,0,boolean,Coastal storm excursion,J106-R003 frame 107,Direct display; single branch observation
+106,surface,vehicle_energy,90,percent,Coastal storm excursion,J106-R003 frame 118,Direct display; single branch observation
+106,surface,vehicle_efficiency,7,percent,Coastal storm excursion,J106-R003 frame 118,Direct display; single branch observation
+106,surface,crew_vitality,94,percent,Coastal storm excursion,J106-R003 frame 118,Direct display; single branch observation
+106,surface,vehicle_cargo_fullness,0,percent,Coastal storm excursion,J106-R003 frame 118,Direct display; single branch observation
+106,surface,tracking_available,0,boolean,Coastal storm excursion,J106-R003 frame 118,Direct display; single branch observation
+106,surface,vehicle_energy,86,percent,Coastal storm excursion,J106-R003 frame 120,Direct display; single branch observation
+106,surface,vehicle_efficiency,7,percent,Coastal storm excursion,J106-R003 frame 120,Direct display; single branch observation
+106,surface,crew_vitality,94,percent,Coastal storm excursion,J106-R003 frame 120,Direct display; single branch observation
+106,surface,vehicle_cargo_fullness,0,percent,Coastal storm excursion,J106-R003 frame 120,Direct display; single branch observation
+106,surface,tracking_available,0,boolean,Coastal storm excursion,J106-R003 frame 120,Direct display; single branch observation
+106,surface,weather,thunderstorm,category,Passive portion,J106-R003 frame 59,Direct display; single branch observation
+106,surface,weather,electrical storm,category,Passive portion,J106-R003 frame 71,Direct display; single branch observation
+106,surface,injury_reported,1,boolean,Return during lost tracking,J106-R003 frame 118,Direct display; single branch observation
+106,surface,reboard_confirmed,1,boolean,Reboard despite lost tracking,J106-R003 frame 128,Direct display; single branch observation
+106,cargo,specimen_volume,16.3,cubic_meters,Before/after coastal excursion,J106-R003 frame 10,Direct display; single branch observation
+106,cargo,specimen_volume,16.3,cubic_meters,Before/after coastal excursion,J106-R003 frame 138,Direct display; single branch observation
+106,cargo,specimen_listed_value,1017,MU,"Listing, not sale",J106-R003 frame 10,Direct display; single branch observation
+106,cargo,fuel_volume,12.1,cubic_meters,After return,J106-R003 frame 134,Direct display; single branch observation
+106,crew,vitality,95,percent,Doctor exam,J106-R003 frame 165,Direct display; single branch observation
+106,crew,durability,6,displayed_units,Doctor exam,J106-R003 frame 165,Direct display; single branch observation
+106,crew,communication_skill,50,skill_points,Plant crew training,J106-R004 frame 13,Direct display; single branch observation
+106,crew,medicine_skill,60,skill_points,Plant crew training,J106-R004 frame 13,Direct display; single branch observation
+106,crew,communication_skill,80,skill_points,Plant crew training,J106-R004 frame 30,Direct display; single branch observation
+106,crew,medicine_skill,60,skill_points,Plant crew training,J106-R004 frame 30,Direct display; single branch observation
+106,crew,communication_skill,250,skill_points,Plant crew training,J106-R004 frame 46,Direct display; single branch observation
+106,crew,medicine_skill,60,skill_points,Plant crew training,J106-R004 frame 46,Direct display; single branch observation
+106,crew,communication_skill,250,skill_points,Plant crew training,J106-R004 frame 74,Direct display; single branch observation
+106,crew,medicine_skill,70,skill_points,Plant crew training,J106-R004 frame 74,Direct display; single branch observation
+106,crew,learning_rate,10,displayed_units,Plant crew,J106-R004 frame 13,Direct display; single branch observation
+106,crew,account_balance,32845,MU,Training prompt,J106-R004 frame 23,Direct display; single branch observation
+106,crew,available_sessions,20,count,Training prompt,J106-R004 frame 23,Direct display; single branch observation
+106,crew,session_cost,300,MU,Training prompt,J106-R004 frame 23,Direct display; single branch observation
+106,crew,account_balance,31945,MU,Training prompt,J106-R004 frame 37,Direct display; single branch observation
+106,crew,available_sessions,17,count,Training prompt,J106-R004 frame 37,Direct display; single branch observation
+106,crew,session_cost,300,MU,Training prompt,J106-R004 frame 37,Direct display; single branch observation
+106,crew,account_balance,26845,MU,Training prompt,J106-R004 frame 67,Direct display; single branch observation
+106,crew,available_sessions,19,count,Training prompt,J106-R004 frame 67,Direct display; single branch observation
+106,crew,session_cost,300,MU,Training prompt,J106-R004 frame 67,Direct display; single branch observation
+106,crew,account_balance,26545,MU,Training prompt,J106-R004 frame 82,Direct display; single branch observation
+106,crew,available_sessions,18,count,Training prompt,J106-R004 frame 82,Direct display; single branch observation
+106,crew,session_cost,300,MU,Training prompt,J106-R004 frame 82,Direct display; single branch observation
+106,crew,training_at_cap_refused,1,boolean,Communication 250,J106-R004 frame 52,Direct display; single branch observation
+106,crew,empty_record_training_refused,1,boolean,Empty crew file,J106-R004 frame 56,Direct display; single branch observation
+106,crew,total_debit,6300,MU,Training branch,J106-R004 frame 82,Calculated from frames23 and82; 21 paid sessions
+106,crew,communication_skill,250,skill_points,Independent reload,J106-R005 frame 6,Direct display; single branch observation
+106,crew,medicine_skill,70,skill_points,Independent reload,J106-R005 frame 6,Direct display; single branch observation
+106,crew,account_balance,26545,MU,Independent training prompt,J106-R005 frame 13,Direct display; single branch observation
+106,crew,available_sessions,18,count,Independent training prompt,J106-R005 frame 13,Direct display; single branch observation
+106,crew,session_cost,300,MU,Independent training prompt,J106-R005 frame 13,Direct display; single branch observation
+106,navigation,orbit_confirmed,1,boolean,Independent reload,J106-R006 frame 6,Direct display; single branch observation
+106,surface,safe_landing_confirmed,1,boolean,New northern site,J106-R006 frame 60,Direct display; single branch observation
+106,surface,vehicle_energy,100,percent,Bounded northern landing excursion,J106-R006 frame 88,Direct display; single branch observation
+106,surface,vehicle_efficiency,89,percent,Bounded northern landing excursion,J106-R006 frame 88,Direct display; single branch observation
+106,surface,ship_distance,1,km,Bounded northern landing excursion,J106-R006 frame 88,Direct display; single branch observation
+106,surface,crew_vitality,100,percent,Bounded northern landing excursion,J106-R006 frame 88,Direct display; single branch observation
+106,surface,vehicle_cargo_fullness,0,percent,Bounded northern landing excursion,J106-R006 frame 88,Direct display; single branch observation
+106,surface,vehicle_energy,99,percent,Bounded northern landing excursion,J106-R006 frame 101,Direct display; single branch observation
+106,surface,vehicle_efficiency,64,percent,Bounded northern landing excursion,J106-R006 frame 101,Direct display; single branch observation
+106,surface,ship_distance,4,km,Bounded northern landing excursion,J106-R006 frame 101,Direct display; single branch observation
+106,surface,crew_vitality,100,percent,Bounded northern landing excursion,J106-R006 frame 101,Direct display; single branch observation
+106,surface,vehicle_cargo_fullness,0,percent,Bounded northern landing excursion,J106-R006 frame 101,Direct display; single branch observation
+106,surface,vehicle_energy,98,percent,Bounded northern landing excursion,J106-R006 frame 111,Direct display; single branch observation
+106,surface,vehicle_efficiency,46,percent,Bounded northern landing excursion,J106-R006 frame 111,Direct display; single branch observation
+106,surface,ship_distance,8,km,Bounded northern landing excursion,J106-R006 frame 111,Direct display; single branch observation
+106,surface,crew_vitality,100,percent,Bounded northern landing excursion,J106-R006 frame 111,Direct display; single branch observation
+106,surface,vehicle_cargo_fullness,0,percent,Bounded northern landing excursion,J106-R006 frame 111,Direct display; single branch observation
+106,surface,vehicle_energy,97,percent,Bounded northern landing excursion,J106-R006 frame 122,Direct display; single branch observation
+106,surface,vehicle_efficiency,89,percent,Bounded northern landing excursion,J106-R006 frame 122,Direct display; single branch observation
+106,surface,ship_distance,1,km,Bounded northern landing excursion,J106-R006 frame 122,Direct display; single branch observation
+106,surface,crew_vitality,100,percent,Bounded northern landing excursion,J106-R006 frame 122,Direct display; single branch observation
+106,surface,vehicle_cargo_fullness,0,percent,Bounded northern landing excursion,J106-R006 frame 122,Direct display; single branch observation
+106,surface,vehicle_energy,97,percent,Bounded northern landing excursion,J106-R006 frame 123,Direct display; single branch observation
+106,surface,vehicle_efficiency,73,percent,Bounded northern landing excursion,J106-R006 frame 123,Direct display; single branch observation
+106,surface,ship_distance,0,km,Bounded northern landing excursion,J106-R006 frame 123,Direct display; single branch observation
+106,surface,crew_vitality,100,percent,Bounded northern landing excursion,J106-R006 frame 123,Direct display; single branch observation
+106,surface,vehicle_cargo_fullness,0,percent,Bounded northern landing excursion,J106-R006 frame 123,Direct display; single branch observation
+106,surface,gravity,0.24,G,Local maps,J106-R006 frame 91,Direct display; single branch observation
+106,surface,new_samples_collected,0,count,Observed empty cargo,J106-R006 frame 111,Negative trial; not planet-wide absence
+106,cargo,fuel_volume,13,cubic_meters,After return; display precision only,J106-R006 frame 138,Direct display; single branch observation
+106,crew,vitality,95,percent,Independent post-storm exam,J106-R007 frame 10,Direct display; single branch observation
+106,crew,durability,6,displayed_units,Independent post-storm exam,J106-R007 frame 10,Direct display; single branch observation
+106,surface,latitude_north,60,displayed_degrees,Independent landed reload,J106-R008 frame 6,Direct display; single branch observation
+106,surface,longitude_west,0,displayed_degrees,Independent landed reload,J106-R008 frame 6,Direct display; single branch observation
+106,surface,fuel_volume,13,cubic_meters,Independent landed reload,J106-R008 frame 6,Direct display; single branch observation
