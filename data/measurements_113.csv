@@ -1,0 +1,135 @@
+journal,category,metric,value,unit,context,source_reference,qualification
+113,navigation,position_x,145,displayed_coordinate,Independent southwestern transit,J113-R001 frame 6,Direct display; status may lag in transit
+113,navigation,position_y,107,displayed_coordinate,Independent southwestern transit,J113-R001 frame 6,Direct display; status may lag in transit
+113,navigation,ship_energy,26.14,displayed_units,Independent southwestern transit,J113-R001 frame 6,Direct display; status may lag in transit
+113,navigation,cargo_percent,26,percent,Independent southwestern transit,J113-R001 frame 6,Direct display; status may lag in transit
+113,navigation,damage_reported,0,boolean,Independent southwestern transit,J113-R001 frame 6,Direct display; status may lag in transit
+113,navigation,position_x,142,displayed_coordinate,Independent southwestern transit,J113-R001 frame 38,Direct display; status may lag in transit
+113,navigation,position_y,107,displayed_coordinate,Independent southwestern transit,J113-R001 frame 38,Direct display; status may lag in transit
+113,navigation,ship_energy,25.94,displayed_units,Independent southwestern transit,J113-R001 frame 38,Direct display; status may lag in transit
+113,navigation,cargo_percent,26,percent,Independent southwestern transit,J113-R001 frame 38,Direct display; status may lag in transit
+113,navigation,damage_reported,0,boolean,Independent southwestern transit,J113-R001 frame 38,Direct display; status may lag in transit
+113,navigation,position_x,137,displayed_coordinate,Independent southwestern transit,J113-R001 frame 42,Direct display; status may lag in transit
+113,navigation,position_y,104,displayed_coordinate,Independent southwestern transit,J113-R001 frame 42,Direct display; status may lag in transit
+113,navigation,ship_energy,25.94,displayed_units,Independent southwestern transit,J113-R001 frame 42,Direct display; status may lag in transit
+113,navigation,cargo_percent,26,percent,Independent southwestern transit,J113-R001 frame 42,Direct display; status may lag in transit
+113,navigation,damage_reported,0,boolean,Independent southwestern transit,J113-R001 frame 42,Direct display; status may lag in transit
+113,navigation,position_x,134,displayed_coordinate,Independent southwestern transit,J113-R001 frame 58,Direct display; status may lag in transit
+113,navigation,position_y,102,displayed_coordinate,Independent southwestern transit,J113-R001 frame 58,Direct display; status may lag in transit
+113,navigation,ship_energy,22.04,displayed_units,Independent southwestern transit,J113-R001 frame 58,Direct display; status may lag in transit
+113,navigation,cargo_percent,22,percent,Independent southwestern transit,J113-R001 frame 58,Direct display; status may lag in transit
+113,navigation,damage_reported,0,boolean,Independent southwestern transit,J113-R001 frame 58,Direct display; status may lag in transit
+113,navigation,position_x,132,displayed_coordinate,Independent southwestern transit,J113-R001 frame 67,Direct display; status may lag in transit
+113,navigation,position_y,99,displayed_coordinate,Independent southwestern transit,J113-R001 frame 67,Direct display; status may lag in transit
+113,navigation,ship_energy,19.64,displayed_units,Independent southwestern transit,J113-R001 frame 67,Direct display; status may lag in transit
+113,navigation,cargo_percent,19,percent,Independent southwestern transit,J113-R001 frame 67,Direct display; status may lag in transit
+113,navigation,damage_reported,0,boolean,Independent southwestern transit,J113-R001 frame 67,Direct display; status may lag in transit
+113,navigation,position_x,130,displayed_coordinate,Independent southwestern transit,J113-R001 frame 73,Direct display; status may lag in transit
+113,navigation,position_y,99,displayed_coordinate,Independent southwestern transit,J113-R001 frame 73,Direct display; status may lag in transit
+113,navigation,ship_energy,18.6,displayed_units,Independent southwestern transit,J113-R001 frame 73,Direct display; status may lag in transit
+113,navigation,cargo_percent,18,percent,Independent southwestern transit,J113-R001 frame 73,Direct display; status may lag in transit
+113,navigation,damage_reported,0,boolean,Independent southwestern transit,J113-R001 frame 73,Direct display; status may lag in transit
+113,navigation,position_x,130,displayed_coordinate,Independent southwestern transit,J113-R001 frame 93,Direct display; status may lag in transit
+113,navigation,position_y,100,displayed_coordinate,Independent southwestern transit,J113-R001 frame 93,Direct display; status may lag in transit
+113,navigation,ship_energy,18.0,displayed_units,Independent southwestern transit,J113-R001 frame 93,Direct display; status may lag in transit
+113,navigation,cargo_percent,18,percent,Independent southwestern transit,J113-R001 frame 93,Direct display; status may lag in transit
+113,navigation,damage_reported,0,boolean,Independent southwestern transit,J113-R001 frame 93,Direct display; status may lag in transit
+113,navigation,position_x,130,displayed_coordinate,Independent southwestern transit,J113-R007 frame 6,Direct display; status may lag in transit
+113,navigation,position_y,100,displayed_coordinate,Independent southwestern transit,J113-R007 frame 6,Direct display; status may lag in transit
+113,navigation,ship_energy,18.0,displayed_units,Independent southwestern transit,J113-R007 frame 6,Direct display; status may lag in transit
+113,navigation,cargo_percent,18,percent,Independent southwestern transit,J113-R007 frame 6,Direct display; status may lag in transit
+113,navigation,damage_reported,0,boolean,Independent southwestern transit,J113-R007 frame 6,Direct display; status may lag in transit
+113,navigation,destination_x,198,displayed_coordinate,Starmap cursor separate from ship,J113-R001 frame 49,Direct display; single branch observation
+113,navigation,destination_y,107,displayed_coordinate,Starmap cursor separate from ship,J113-R001 frame 49,Direct display; single branch observation
+113,navigation,destination_distance,61,displayed_units,Starmap cursor separate from ship,J113-R001 frame 49,Direct display; single branch observation
+113,navigation,destination_fuel_estimate,29,displayed_units,Starmap cursor separate from ship,J113-R001 frame 49,Direct display; single branch observation
+113,communications,motion_notification,1,boolean,No identified vessel,J113-R001 frame 83,Direct display; single branch observation
+113,communications,hail_contact_available,0,boolean,Explicit no-contact result at sampled time,J113-R001 frame 123,Direct display; single branch observation
+113,navigation,nominal_energy_change,-8.14,displayed_units,Source to restart,J113-R007 frame 6,Calculated aggregate; not an isolated rate
+113,surface,latitude_north,31,displayed_degrees,New site descent,J113-R002 frame 72,Direct display; single branch observation
+113,surface,longitude_west,31,displayed_degrees,New site descent,J113-R002 frame 72,Direct display; single branch observation
+113,surface,safe_landing,1,boolean,New site descent,J113-R002 frame 72,Direct display; single branch observation
+113,surface,gravity,0.04,G,Local maps report,J113-R002 frame 91,Direct display; single branch observation
+113,surface,vehicle_energy,100,percent,Bounded mineral recovery route,J113-R002 frame 79,Direct display; single branch observation
+113,surface,vehicle_efficiency,17,percent,Bounded mineral recovery route,J113-R002 frame 79,Direct display; single branch observation
+113,surface,crew_vitality,100,percent,Bounded mineral recovery route,J113-R002 frame 79,Direct display; single branch observation
+113,surface,distance_to_ship,1,km,Bounded mineral recovery route,J113-R002 frame 79,Direct display; single branch observation
+113,surface,vehicle_cargo,0,percent,Bounded mineral recovery route,J113-R002 frame 79,Direct display; single branch observation
+113,surface,vehicle_energy,98,percent,Bounded mineral recovery route,J113-R002 frame 140,Direct display; single branch observation
+113,surface,vehicle_efficiency,15,percent,Bounded mineral recovery route,J113-R002 frame 140,Direct display; single branch observation
+113,surface,crew_vitality,100,percent,Bounded mineral recovery route,J113-R002 frame 140,Direct display; single branch observation
+113,surface,distance_to_ship,4,km,Bounded mineral recovery route,J113-R002 frame 140,Direct display; single branch observation
+113,surface,vehicle_cargo,0,percent,Bounded mineral recovery route,J113-R002 frame 140,Direct display; single branch observation
+113,surface,vehicle_energy,93,percent,Bounded mineral recovery route,J113-R002 frame 161,Direct display; single branch observation
+113,surface,vehicle_efficiency,14,percent,Bounded mineral recovery route,J113-R002 frame 161,Direct display; single branch observation
+113,surface,crew_vitality,100,percent,Bounded mineral recovery route,J113-R002 frame 161,Direct display; single branch observation
+113,surface,distance_to_ship,8,km,Bounded mineral recovery route,J113-R002 frame 161,Direct display; single branch observation
+113,surface,vehicle_cargo,0,percent,Bounded mineral recovery route,J113-R002 frame 161,Direct display; single branch observation
+113,surface,vehicle_energy,91,percent,Bounded mineral recovery route,J113-R002 frame 175,Direct display; single branch observation
+113,surface,vehicle_efficiency,16,percent,Bounded mineral recovery route,J113-R002 frame 175,Direct display; single branch observation
+113,surface,crew_vitality,100,percent,Bounded mineral recovery route,J113-R002 frame 175,Direct display; single branch observation
+113,surface,distance_to_ship,11,km,Bounded mineral recovery route,J113-R002 frame 175,Direct display; single branch observation
+113,surface,vehicle_cargo,0,percent,Bounded mineral recovery route,J113-R002 frame 175,Direct display; single branch observation
+113,surface,vehicle_energy,89,percent,Bounded mineral recovery route,J113-R002 frame 191,Direct display; single branch observation
+113,surface,vehicle_efficiency,15,percent,Bounded mineral recovery route,J113-R002 frame 191,Direct display; single branch observation
+113,surface,crew_vitality,100,percent,Bounded mineral recovery route,J113-R002 frame 191,Direct display; single branch observation
+113,surface,distance_to_ship,10,km,Bounded mineral recovery route,J113-R002 frame 191,Direct display; single branch observation
+113,surface,vehicle_cargo,0,percent,Bounded mineral recovery route,J113-R002 frame 191,Direct display; single branch observation
+113,surface,vehicle_energy,89,percent,Bounded mineral recovery route,J113-R002 frame 201,Direct display; single branch observation
+113,surface,vehicle_efficiency,15,percent,Bounded mineral recovery route,J113-R002 frame 201,Direct display; single branch observation
+113,surface,crew_vitality,100,percent,Bounded mineral recovery route,J113-R002 frame 201,Direct display; single branch observation
+113,surface,distance_to_ship,10,km,Bounded mineral recovery route,J113-R002 frame 201,Direct display; single branch observation
+113,surface,vehicle_cargo,7,percent,Bounded mineral recovery route,J113-R002 frame 201,Direct display; single branch observation
+113,surface,vehicle_energy,86,percent,Bounded mineral recovery route,J113-R002 frame 210,Direct display; single branch observation
+113,surface,vehicle_efficiency,16,percent,Bounded mineral recovery route,J113-R002 frame 210,Direct display; single branch observation
+113,surface,crew_vitality,100,percent,Bounded mineral recovery route,J113-R002 frame 210,Direct display; single branch observation
+113,surface,distance_to_ship,5,km,Bounded mineral recovery route,J113-R002 frame 210,Direct display; single branch observation
+113,surface,vehicle_cargo,7,percent,Bounded mineral recovery route,J113-R002 frame 210,Direct display; single branch observation
+113,surface,vehicle_energy,85,percent,Bounded mineral recovery route,J113-R002 frame 213,Direct display; single branch observation
+113,surface,vehicle_efficiency,17,percent,Bounded mineral recovery route,J113-R002 frame 213,Direct display; single branch observation
+113,surface,crew_vitality,100,percent,Bounded mineral recovery route,J113-R002 frame 213,Direct display; single branch observation
+113,surface,distance_to_ship,0,km,Bounded mineral recovery route,J113-R002 frame 213,Direct display; single branch observation
+113,surface,vehicle_cargo,7,percent,Bounded mineral recovery route,J113-R002 frame 213,Direct display; single branch observation
+113,mining,surface_chromium,3.7,m3,Ground deposit at 33N31W,J113-R002 frame 191,Direct display; single branch observation
+113,mining,chromium_unit_value,260,MU,Displayed value; no sale,J113-R002 frame 191,Direct display; single branch observation
+113,mining,vehicle_chromium,3.7,m3,Transfer confirmed,J113-R002 frame 201,Direct display; single branch observation
+113,mining,ship_chromium,3.7,m3,Returned ship cargo,J113-R002 frame 230,Direct display; single branch observation
+113,mining,ship_titanium,1.1,m3,Returned ship cargo,J113-R002 frame 230,Direct display; single branch observation
+113,mining,ship_fuel,13.4,m3,Returned ship cargo,J113-R002 frame 230,Direct display; single branch observation
+113,mining,ship_chromium,3.7,m3,Returned ship cargo,J113-R008 frame 6,Direct display; single branch observation
+113,mining,ship_titanium,1.1,m3,Returned ship cargo,J113-R008 frame 6,Direct display; single branch observation
+113,mining,ship_fuel,13.4,m3,Returned ship cargo,J113-R008 frame 6,Direct display; single branch observation
+113,equipment,pod_count,0,count,Cargo pod installation,J113-R003 frame 6,Direct display; single branch observation
+113,equipment,mass,181,tons,Cargo pod installation,J113-R003 frame 6,Direct display; single branch observation
+113,equipment,acceleration,5,G,Cargo pod installation,J113-R003 frame 6,Direct display; single branch observation
+113,equipment,ship_fuel,13.4,m3,Cargo pod installation,J113-R003 frame 6,Direct display; single branch observation
+113,equipment,pod_count,1,count,Cargo pod installation,J113-R003 frame 10,Direct display; single branch observation
+113,equipment,mass,191,tons,Cargo pod installation,J113-R003 frame 10,Direct display; single branch observation
+113,equipment,acceleration,5,G,Cargo pod installation,J113-R003 frame 10,Direct display; single branch observation
+113,equipment,ship_fuel,13.4,m3,Cargo pod installation,J113-R003 frame 10,Direct display; single branch observation
+113,equipment,pod_count,1,count,Cargo pod installation,J113-R005 frame 6,Direct display; single branch observation
+113,equipment,mass,191,tons,Cargo pod installation,J113-R005 frame 6,Direct display; single branch observation
+113,equipment,acceleration,5,G,Cargo pod installation,J113-R005 frame 6,Direct display; single branch observation
+113,equipment,ship_fuel,13.4,m3,Cargo pod installation,J113-R005 frame 6,Direct display; single branch observation
+113,equipment,pod_price,500,MU,Purchase quote,J113-R003 frame 8,Direct display; single branch observation
+113,equipment,account_balance,17728,MU,Before,J113-R003 frame 6,Direct display; single branch observation
+113,equipment,account_balance,17228,MU,After,J113-R003 frame 10,Direct display; single branch observation
+113,equipment,pod_mass_increment,10,tons,Calculated from frames6 and10,J113-R003 frame 10,Direct display; single branch observation
+113,equipment,player_name_persisted,1,boolean,Original research test name visible after reload,J113-R005 frame 6,Direct display; single branch observation
+113,trade,cobalt_volume,0,m3,Cobalt buy and two sale transactions,J113-R004 frame 6,Observed; zero denotes absent cargo row
+113,trade,account_balance,11036,MU,Cobalt buy and two sale transactions,J113-R004 frame 6,Observed; zero denotes absent cargo row
+113,trade,cobalt_volume,1.3,m3,Cobalt buy and two sale transactions,J113-R004 frame 81,Observed; zero denotes absent cargo row
+113,trade,account_balance,10828,MU,Cobalt buy and two sale transactions,J113-R004 frame 81,Observed; zero denotes absent cargo row
+113,trade,cobalt_volume,0.9,m3,Cobalt buy and two sale transactions,J113-R004 frame 107,Observed; zero denotes absent cargo row
+113,trade,account_balance,10860,MU,Cobalt buy and two sale transactions,J113-R004 frame 107,Observed; zero denotes absent cargo row
+113,trade,cobalt_volume,0,m3,Cobalt buy and two sale transactions,J113-R004 frame 112,Observed; zero denotes absent cargo row
+113,trade,account_balance,10932,MU,Cobalt buy and two sale transactions,J113-R004 frame 112,Observed; zero denotes absent cargo row
+113,trade,cobalt_volume,0,m3,Cobalt buy and two sale transactions,J113-R006 frame 6,Observed; zero denotes absent cargo row
+113,trade,account_balance,10932,MU,Cobalt buy and two sale transactions,J113-R006 frame 6,Observed; zero denotes absent cargo row
+113,trade,cobalt_purchase_max,68.9,m3,Quoted; capacity not independently controlled,J113-R004 frame 76,Direct display; single branch observation
+113,trade,cobalt_buy_price,160,MU/m3,Purchase list,J113-R004 frame 81,Direct display; single branch observation
+113,trade,purchase_debit,208,MU,Calculated,J113-R004 frame 81,Direct display; single branch observation
+113,trade,cobalt_sell_price,80,MU/m3,Sale list,J113-R004 frame 94,Direct display; single branch observation
+113,trade,partial_sale_credit,32,MU,Calculated for 0.4 m3,J113-R004 frame 107,Direct display; single branch observation
+113,trade,remaining_sale_credit,72,MU,Calculated for 0.9 m3,J113-R004 frame 112,Direct display; single branch observation
+113,trade,round_trip_loss,104,MU,Calculated from account change,J113-R004 frame 112,Direct display; single branch observation
