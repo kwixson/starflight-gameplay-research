@@ -1,0 +1,2 @@
+journal,archive_filename,research_title,archive_bytes,archive_sha256,zip_crc,run_logs,capture_records,hash_match,hash_mismatch,file_missing,key_attempts,first_utc,last_utc,archive_crc32
+126,Starflight_Journal_126.zip,"Zinc recovery, zero-fuel preflight gate, market spread and terminated diplomacy",2957280,4c74de141952f20bdeac2a7de2e1d6d6f00d7e95d0916b18843b2456bb92fc08,pass,8,451,451,0,0,463,2026-12-20T21:25:16.723991+00:00,2026-12-20T21:34:52.624187+00:00,a1a10f72

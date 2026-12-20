@@ -1,5 +1,10 @@
 # Changelog
 
+## Journal 126 — 2026-12-20
+
+- Added one archive, 8 runs, 451 matching captures, 463 attempted inputs and 91 curated measurements; no new exceptions.
+- Fuel readiness, resource and contact tests. See findings for verified outcomes and limitations.
+
 ## Journal 125 — 2026-12-20
 
 - Added one archive, 8 runs, 633 matching captures, 350 attempted inputs and 115 curated measurements; no new exceptions.

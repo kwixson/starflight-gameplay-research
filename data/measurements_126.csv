@@ -1,0 +1,92 @@
+journal,category,metric,value,unit,context,source_reference,qualification
+126,exploration,new_colony_recommendations,0,count,Station evaluation,J126-R001 frame 66,Direct: no new recommendations reported; not historical total
+126,ship,energy,13.4,display units,"Positive preflight, different ship history",J126-R001 frame 84,Direct display; single branch observation
+126,ship,cargo,26,%,"Positive preflight, different ship history",J126-R001 frame 84,Direct display; single branch observation
+126,ship,preflight_complete,1,boolean,"Positive preflight, different ship history",J126-R001 frame 84,Direct display; single branch observation
+126,ship,damage_present,0,boolean,"Positive preflight, different ship history",J126-R001 frame 84,Direct display; single branch observation
+126,resource,titanium,1.1,m3,Landed starting inventory,J126-R002 frame 7,Direct display; single branch observation
+126,resource,fuel,13.4,m3,Landed starting inventory,J126-R002 frame 7,Direct display; single branch observation
+126,resource,vehicle_energy,100,%,Fresh surface deployment,J126-R002 frame 16,Direct display; single branch observation
+126,resource,efficiency,17,%,Fresh surface deployment,J126-R002 frame 16,Direct display; single branch observation
+126,resource,vehicle_cargo,0,%,Fresh surface deployment,J126-R002 frame 16,Direct display; single branch observation
+126,resource,vitality,100,%,Fresh surface deployment,J126-R002 frame 16,Direct display; single branch observation
+126,resource,ship_distance,1,km,Fresh surface deployment,J126-R002 frame 16,Direct display; single branch observation
+126,exploration,vehicle_energy,97,%,Approach discrete marker,J126-R002 frame 21,Direct display; single branch observation
+126,exploration,efficiency,19,%,Approach discrete marker,J126-R002 frame 21,Direct display; single branch observation
+126,exploration,ship_distance,6,km,Approach discrete marker,J126-R002 frame 21,Direct display; single branch observation
+126,exploration,vehicle_energy,95,%,Overshot marker,J126-R002 frame 24,Direct display; single branch observation
+126,exploration,efficiency,17,%,Overshot marker,J126-R002 frame 24,Direct display; single branch observation
+126,exploration,ship_distance,10,km,Overshot marker,J126-R002 frame 24,Direct display; single branch observation
+126,resource,vehicle_energy,94,%,Ground list before collection,J126-R002 frame 32,Direct display; single branch observation
+126,resource,efficiency,17,%,Ground list before collection,J126-R002 frame 32,Direct display; single branch observation
+126,resource,ship_distance,7,km,Ground list before collection,J126-R002 frame 32,Direct display; single branch observation
+126,resource,zinc_ground,9.0,m3,Ground list before collection,J126-R002 frame 32,Direct display; single branch observation
+126,resource,listed_zinc_value,140,MU/m3,Ground list before collection,J126-R002 frame 32,Direct display; single branch observation
+126,resource,vehicle_cargo,0,%,Ground list before collection,J126-R002 frame 32,Direct display; single branch observation
+126,resource,vitality,100,%,Ground list before collection,J126-R002 frame 32,Direct display; single branch observation
+126,resource,zinc_vehicle,9.0,m3,After pickup,J126-R002 frame 42,Direct display; single branch observation
+126,resource,vehicle_cargo,18,%,After pickup,J126-R002 frame 42,Direct display; single branch observation
+126,resource,vehicle_energy,94,%,After pickup,J126-R002 frame 42,Direct display; single branch observation
+126,resource,vitality,100,%,After pickup,J126-R002 frame 42,Direct display; single branch observation
+126,exploration,ship_distance,2,km,Return approach,J126-R002 frame 48,Direct display; single branch observation
+126,exploration,vehicle_energy,91,%,Return approach,J126-R002 frame 48,Direct display; single branch observation
+126,exploration,efficiency,18,%,Return approach,J126-R002 frame 48,Direct display; single branch observation
+126,resource,ship_distance,0,km,Return to ship,J126-R002 frame 52,Direct display; single branch observation
+126,resource,vehicle_energy,91,%,Return to ship,J126-R002 frame 52,Direct display; single branch observation
+126,resource,vitality,100,%,Return to ship,J126-R002 frame 52,Direct display; single branch observation
+126,resource,vehicle_cargo,18,%,Return to ship,J126-R002 frame 52,Direct display; single branch observation
+126,resource,efficiency,17,%,Return to ship,J126-R002 frame 52,Direct display; single branch observation
+126,resource,vehicle_energy_delta,-9,percentage points,Return vs f16,J126-R002 frame 52,Calculated difference from display endpoints
+126,resource,zinc,9.0,m3,Reboarded ship cargo,J126-R002 frame 68,Direct display; single branch observation
+126,resource,titanium,1.1,m3,Reboarded ship cargo,J126-R002 frame 68,Direct display; single branch observation
+126,resource,fuel,13.4,m3,Reboarded ship cargo,J126-R002 frame 68,Direct display; single branch observation
+126,communication,sector_x,126,coordinate,Matched source before greeting,J126-R003 frame 6,Direct display; single branch observation
+126,communication,sector_y,109,coordinate,Matched source before greeting,J126-R003 frame 6,Direct display; single branch observation
+126,communication,energy,10.3,display units,Matched source before greeting,J126-R003 frame 6,Direct display; single branch observation
+126,communication,cargo,11,%,Matched source before greeting,J126-R003 frame 6,Direct display; single branch observation
+126,communication,damage_present,0,boolean,Matched source before greeting,J126-R003 frame 6,Direct display; single branch observation
+126,communication,greeting_transmitted,1,boolean,Deferential greeting,J126-R003 frame 40,Direct display; single branch observation
+126,communication,energy,10.3,display units,Deferential greeting,J126-R003 frame 40,Direct display; single branch observation
+126,communication,demand_prompt,1,boolean,Partially translated demand,J126-R003 frame 51,No confirmed complete translation
+126,communication,termination_reported,1,boolean,Explicit termination response,J126-R003 frame 57,Direct display; single branch observation
+126,communication,opponent_armed_report,1,boolean,After termination,J126-R003 frame 63,Direct reported readiness and own display; no damage attributed
+126,communication,energy,10.3,display units,After termination,J126-R003 frame 63,Direct reported readiness and own display; no damage attributed
+126,communication,cargo,11,%,After termination,J126-R003 frame 63,Direct reported readiness and own display; no damage attributed
+126,communication,damage_present,0,boolean,After termination,J126-R003 frame 63,Direct reported readiness and own display; no damage attributed
+126,trade,account_balance,728,MU,Original quote,J126-R004 frame 20,Direct display; single branch observation
+126,trade,promethium_buy_price,600,MU/m3,Original quote,J126-R004 frame 20,Direct display; single branch observation
+126,trade,promethium_owned,0,m3,Original quote,J126-R004 frame 20,Direct display; single branch observation
+126,trade,promethium_max_buy,1.2,m3,Quantity prompt with 728 MU,J126-R004 frame 34,Direct display; single branch observation
+126,trade,promethium_owned,1.2,m3,Bought promethium,J126-R004 frame 40,Direct display; single branch observation
+126,trade,account_balance,8,MU,Bought promethium,J126-R004 frame 40,Direct display; single branch observation
+126,trade,purchase_debit,720,MU,Promethium purchase,J126-R004 frame 40,Calculated balance change
+126,trade,promethium_sell_price,300,MU/m3,Resale offer,J126-R004 frame 45,Direct display; single branch observation
+126,trade,fuel_owned,13.4,m3,Resale offer,J126-R004 frame 45,Direct display; single branch observation
+126,trade,account_balance,368,MU,Resale paid,J126-R004 frame 53,Balance directly observed; credit and loss calculated
+126,trade,sale_credit,360,MU,Resale paid,J126-R004 frame 53,Balance directly observed; credit and loss calculated
+126,trade,realized_loss,360,MU,Resale paid,J126-R004 frame 53,Balance directly observed; credit and loss calculated
+126,trade,account_balance,13768,MU,After total fuel sale,J126-R004 frame 61,Balance direct; credit calculated
+126,trade,fuel_sale_credit,13400,MU,After total fuel sale,J126-R004 frame 61,Balance direct; credit calculated
+126,ship,preflight_blocked,1,boolean,"Zero fuel; explicit fuel requirement, no actual launch",J126-R004 frame 90,Direct display; single branch observation
+126,trade,fuel_owned,0,m3,Before fuel restoration,J126-R004 frame 112,Direct display; single branch observation
+126,trade,fuel_buy_price,1000,MU/m3,Before fuel restoration,J126-R004 frame 112,Direct display; single branch observation
+126,trade,fuel_max_buy,13.7,m3,Before fuel restoration,J126-R004 frame 112,Direct display; single branch observation
+126,trade,fuel_owned,13.4,m3,After fuel restoration,J126-R004 frame 117,Direct display; single branch observation
+126,trade,account_balance,368,MU,After fuel restoration,J126-R004 frame 117,Direct display; single branch observation
+126,trade,fuel_cycle_net_cash,0,MU,After restore vs before fuel sale,J126-R004 frame 117,Calculated balance difference
+126,ship,preflight_complete,1,boolean,Same ship after restoring fuel,J126-R004 frame 148,Direct display; single branch observation
+126,ship,energy,13.4,display units,Same ship after restoring fuel,J126-R004 frame 148,Direct display; single branch observation
+126,ship,cargo,13,%,Same ship after restoring fuel,J126-R004 frame 148,Direct display; single branch observation
+126,ship,damage_present,0,boolean,Same ship after restoring fuel,J126-R004 frame 148,Direct display; single branch observation
+126,validation,energy,10.3,display units,Restored terminated contact,J126-R005 frame 8,Direct display; single branch observation
+126,validation,cargo,11,%,Restored terminated contact,J126-R005 frame 8,Direct display; single branch observation
+126,validation,damage_present,0,boolean,Restored terminated contact,J126-R005 frame 8,Direct display; single branch observation
+126,validation,visible_resumed_state_verified,0,boolean,Interrupted verifier load; repeat in R007,J126-R006 frame 5,Failed trial; no claim of corrupt save
+126,validation,zinc,9.0,m3,Fresh verified zinc checkpoint,J126-R007 frame 6,Direct display; single branch observation
+126,validation,titanium,1.1,m3,Fresh verified zinc checkpoint,J126-R007 frame 6,Direct display; single branch observation
+126,validation,fuel,13.4,m3,Fresh verified zinc checkpoint,J126-R007 frame 6,Direct display; single branch observation
+126,validation,energy,13.4,display units,Restored fueled bridge,J126-R008 frame 6,Direct display; single branch observation
+126,validation,cargo,13,%,Restored fueled bridge,J126-R008 frame 6,Direct display; single branch observation
+126,validation,damage_present,0,boolean,Restored fueled bridge,J126-R008 frame 6,Direct display; single branch observation
+126,validation,fuel,13.4,m3,Restored cargo,J126-R008 frame 11,Direct display; single branch observation
+126,validation,retained_artifact_volume,0.3,m3,Restored cargo,J126-R008 frame 11,Direct display; single branch observation
