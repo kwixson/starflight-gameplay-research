@@ -1,5 +1,10 @@
 # Changelog
 
+## Journal 128 — 2026-12-20
+
+- Added one archive, 7 runs, 752 matching captures, 705 attempted inputs and 104 curated measurements; no new exceptions.
+- New exploration, personnel and trade tests. See findings for verified outcomes and limitations.
+
 ## Journal 127 — 2026-12-20
 
 - Added one archive, 7 runs, 461 matching captures, 243 attempted inputs and 69 curated measurements; no new exceptions.

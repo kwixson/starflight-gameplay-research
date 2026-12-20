@@ -1,0 +1,105 @@
+journal,category,metric,value,unit,context,source_reference,qualification
+128,cargo,zinc,7.5,m3,Initial landed inventory,J128-R001 frame 6,Direct display; single branch observation
+128,cargo,titanium,1.1,m3,Initial landed inventory,J128-R001 frame 6,Direct display; single branch observation
+128,cargo,fuel,13.4,m3,Initial landed inventory,J128-R001 frame 6,Direct display; single branch observation
+128,surface,vehicle energy,100,%,Initial disembark,J128-R001 frame 16,Direct display; single branch observation
+128,surface,efficiency,17,%,Initial disembark,J128-R001 frame 16,Direct display; single branch observation
+128,surface,vitality,100,%,Initial disembark,J128-R001 frame 16,Direct display; single branch observation
+128,surface,distance to ship,1,km,Initial disembark,J128-R001 frame 16,Direct display; single branch observation
+128,surface,vehicle cargo,0,%,Initial disembark,J128-R001 frame 16,Direct display; single branch observation
+128,surface,vehicle energy,97,%,Southwest transect,J128-R001 frame 23,Direct display; single branch observation
+128,surface,distance to ship,12,km,Southwest transect,J128-R001 frame 23,Direct display; single branch observation
+128,surface,vehicle energy,95,%,Southern sample,J128-R001 frame 34,Direct display; single branch observation
+128,surface,distance to ship,13,km,Southern sample,J128-R001 frame 34,Direct display; single branch observation
+128,surface,efficiency,26,%,Southern sample,J128-R001 frame 34,Direct display; single branch observation
+128,science,gravity,0.04,G,Local map display,J128-R001 frame 43,Direct display; single branch observation
+128,surface,chromium,6.0,m3,New chromium deposit,J128-R001 frame 86,Direct display; single branch observation
+128,surface,unit value,260,MU/m3,New chromium deposit,J128-R001 frame 86,Direct display; single branch observation
+128,surface,vehicle energy,93,%,New chromium deposit,J128-R001 frame 86,Direct display; single branch observation
+128,surface,distance to ship,14,km,New chromium deposit,J128-R001 frame 86,Direct display; single branch observation
+128,surface,vitality,100,%,New chromium deposit,J128-R001 frame 86,Direct display; single branch observation
+128,surface,vehicle chromium,6.0,m3,After pickup,J128-R001 frame 96,Direct display; single branch observation
+128,surface,vehicle cargo,12,%,After pickup,J128-R001 frame 96,Direct display; single branch observation
+128,surface,vehicle energy,93,%,After pickup,J128-R001 frame 96,Direct display; single branch observation
+128,surface,vitality,100,%,After pickup,J128-R001 frame 96,Direct display; single branch observation
+128,surface,vehicle energy,88,%,Returned to ship,J128-R001 frame 112,Direct display; single branch observation
+128,surface,distance to ship,0,km,Returned to ship,J128-R001 frame 112,Direct display; single branch observation
+128,surface,vitality,100,%,Returned to ship,J128-R001 frame 112,Direct display; single branch observation
+128,surface,vehicle cargo,12,%,Returned to ship,J128-R001 frame 112,Direct display; single branch observation
+128,surface,vehicle energy decrease,12,percentage points,Disembark to return,J128-R001 frame 112,Calculated f16 to f112
+128,cargo,chromium,6.0,m3,Reboarded landed ship,J128-R001 frame 127,Direct display; single branch observation
+128,cargo,zinc,7.5,m3,Reboarded landed ship,J128-R001 frame 127,Direct display; single branch observation
+128,cargo,titanium,1.1,m3,Reboarded landed ship,J128-R001 frame 127,Direct display; single branch observation
+128,cargo,fuel,13.4,m3,Reboarded landed ship,J128-R001 frame 127,Direct display; single branch observation
+128,trade,listed chromium gross value,1560,MU,6.0 multiplied by 260,J128-R001 frame 86,Calculated listed value; no sale
+128,crew,engineering,48,skill,Personnel file 1 before course,J128-R002 frame 36,Direct display; single branch observation
+128,crew,learning rate,9,display units,Personnel file 1 before course,J128-R002 frame 36,Direct display; single branch observation
+128,crew,balance,16945,MU,First training quote,J128-R002 frame 47,Direct display; single branch observation
+128,crew,price,300,MU/session,First training quote,J128-R002 frame 47,Direct display; single branch observation
+128,crew,maximum sessions,17,sessions,First training quote,J128-R002 frame 47,Direct display; single branch observation
+128,crew,engineering,57,skill,File 1 after one session,J128-R002 frame 52,Direct display; single branch observation
+128,crew,skill gain,9,skill,File 1,J128-R002 frame 52,Calculated f36 to f52
+128,crew,engineering,50,skill,Personnel file 2 before course,J128-R002 frame 60,Direct display; single branch observation
+128,crew,learning rate,6,display units,Personnel file 2 before course,J128-R002 frame 60,Direct display; single branch observation
+128,crew,science,200,skill,Personnel file 2 before course,J128-R002 frame 60,Direct display; single branch observation
+128,crew,balance,16645,MU,Second training quote,J128-R002 frame 69,Direct display; single branch observation
+128,crew,price,300,MU/session,Second training quote,J128-R002 frame 69,Direct display; single branch observation
+128,crew,maximum sessions,34,sessions,Second training quote,J128-R002 frame 69,Direct display; single branch observation
+128,crew,engineering,56,skill,File 2 after one session,J128-R002 frame 74,Direct display; single branch observation
+128,crew,skill gain,6,skill,File 2,J128-R002 frame 74,Calculated f60 to f74
+128,crew,balance,16345,MU,After second session,J128-R002 frame 83,Direct display; single branch observation
+128,crew,maximum sessions,33,sessions,After second session,J128-R002 frame 83,Direct display; single branch observation
+128,crew,engineering,10,skill,Personnel file 3 before course,J128-R002 frame 91,Direct display; single branch observation
+128,crew,learning rate,10,display units,Personnel file 3 before course,J128-R002 frame 91,Direct display; single branch observation
+128,crew,communications,250,skill,Personnel file 3 before course,J128-R002 frame 91,Direct display; single branch observation
+128,crew,balance,16345,MU,Third training quote,J128-R002 frame 100,Direct display; single branch observation
+128,crew,price,300,MU/session,Third training quote,J128-R002 frame 100,Direct display; single branch observation
+128,crew,maximum sessions,14,sessions,Third training quote,J128-R002 frame 100,Direct display; single branch observation
+128,crew,engineering,20,skill,After third session,J128-R002 frame 114,Direct display; single branch observation
+128,crew,balance,16045,MU,After third session,J128-R002 frame 114,Direct display; single branch observation
+128,crew,maximum sessions,13,sessions,After third session,J128-R002 frame 114,Direct display; single branch observation
+128,crew,skill gain,10,skill,File 3 after one session,J128-R002 frame 114,Calculated f91 to f114
+128,crew,total cost,900,MU,Three individual courses,J128-R002 frame 114,Calculated f47 to f114; no flight performance measured
+128,trade,balance,528,MU,Initial aluminum quote,J128-R003 frame 48,Direct display; single branch observation
+128,trade,volume,0.0,m3,Initial aluminum quote,J128-R003 frame 48,Direct display; single branch observation
+128,trade,unit cost,440,MU/m3,Initial aluminum quote,J128-R003 frame 48,Direct display; single branch observation
+128,trade,maximum purchase,1.2,m3,Cash-bound quote,J128-R003 frame 72,Direct display; single branch observation
+128,trade,balance,0,MU,After buying maximum,J128-R003 frame 77,Direct display; single branch observation
+128,trade,aluminum,1.2,m3,After buying maximum,J128-R003 frame 77,Direct display; single branch observation
+128,trade,purchase rejected,1,boolean,Zero balance,J128-R003 frame 81,Explicit insufficient funds; single attempt
+128,trade,aluminum,1.2,m3,Resale quote,J128-R003 frame 87,Direct display; single branch observation
+128,trade,unit value,220,MU/m3,Resale quote,J128-R003 frame 87,Direct display; single branch observation
+128,trade,balance,44,MU,After partial sale,J128-R003 frame 97,Direct display; single branch observation
+128,trade,aluminum,1.0,m3,After partial sale,J128-R003 frame 97,Direct display; single branch observation
+128,trade,fuel,13.4,m3,After partial sale,J128-R003 frame 97,Direct display; single branch observation
+128,trade,net expense,484,MU,Initial to final account,J128-R003 frame 97,Calculated f48 to f97
+128,trade,realized loss on resale fraction,44,MU,0.2 m3 bought at 440 and sold at 220,J128-R003 frame 97,Calculated; remainder retained
+128,ship,energy,13.4,display units,Reboarded,J128-R003 frame 152,Direct display; single branch observation
+128,ship,cargo,28,%,Reboarded,J128-R003 frame 152,Direct display; single branch observation
+128,ship,damage,0,reported damage,Reboarded,J128-R003 frame 152,Direct display; single branch observation
+128,navigation,system x,158,coordinate,Initial system,J128-R004 frame 6,Direct display; single branch observation
+128,navigation,system y,95,coordinate,Initial system,J128-R004 frame 6,Direct display; single branch observation
+128,navigation,ecosphere min,2,orbit,Initial system,J128-R004 frame 6,Direct display; single branch observation
+128,navigation,ecosphere max,4,orbit,Initial system,J128-R004 frame 6,Direct display; single branch observation
+128,ship,energy,20.0,display units,Fresh status after local maneuver attempts,J128-R004 frame 51,Direct display; single branch observation
+128,ship,cargo,20,%,Fresh status after local maneuver attempts,J128-R004 frame 51,Direct display; single branch observation
+128,ship,damage,0,reported damage,Fresh status after local maneuver attempts,J128-R004 frame 51,Direct display; single branch observation
+128,navigation,star map refused,1,boolean,In stellar system,J128-R004 frame 63,Explicit context message; not proof of no departure
+128,navigation,new orbit verified,0,boolean,Bounded local navigation trial,J128-R004 frame 152,No new orbit or hyperspace entry confirmed
+128,cargo,chromium,6.0,m3,Independent reboot,J128-R005 frame 6,Fresh boot from R001 saved pair
+128,cargo,zinc,7.5,m3,Independent reboot,J128-R005 frame 6,Fresh boot from R001 saved pair
+128,cargo,titanium,1.1,m3,Independent reboot,J128-R005 frame 6,Fresh boot from R001 saved pair
+128,cargo,fuel,13.4,m3,Independent reboot,J128-R005 frame 6,Fresh boot from R001 saved pair
+128,crew,engineering,57,skill,Verified file 1,J128-R006 frame 31,Fresh boot from R002 pair
+128,crew,learning rate,9,display units,Verified file 1,J128-R006 frame 31,Fresh boot from R002 pair
+128,crew,engineering,56,skill,Verified file 2,J128-R006 frame 34,Fresh boot from R002 pair
+128,crew,learning rate,6,display units,Verified file 2,J128-R006 frame 34,Fresh boot from R002 pair
+128,crew,engineering,20,skill,Verified file 3,J128-R006 frame 37,Fresh boot from R002 pair
+128,crew,learning rate,10,display units,Verified file 3,J128-R006 frame 37,Fresh boot from R002 pair
+128,crew,balance,16045,MU,Verified after reload,J128-R006 frame 47,Fresh boot; quote only
+128,cargo,aluminum,1.0,m3,Verified cargo,J128-R007 frame 17,Fresh boot from R003 pair
+128,cargo,fuel,13.4,m3,Verified cargo,J128-R007 frame 17,Fresh boot from R003 pair
+128,engineering,engine class,3,class,Verified configuration,J128-R007 frame 41,Fresh boot; displayed configuration not flight acceleration
+128,engineering,mass,186,tons,Verified configuration,J128-R007 frame 41,Fresh boot; displayed configuration not flight acceleration
+128,engineering,acceleration,8,G,Verified configuration,J128-R007 frame 41,Fresh boot; displayed configuration not flight acceleration
+128,engineering,balance,44,MU,Verified configuration,J128-R007 frame 41,Fresh boot; displayed configuration not flight acceleration
