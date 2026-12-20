@@ -1,5 +1,11 @@
 # Changelog
 
+## Journal 114 — 2026-12-20
+
+- Added one archive, seven runs, 519 matching captures, 1,552 attempted inputs and 65 curated measurements; no new exceptions.
+- Matched zero- and one-pod cargo loads confirmed 50.0 and 100.0 cubic meters of effective capacity with actual purchases, additional-purchase refusal and independent reloads.
+- Northwestern transit and saved position; bounded failed orbit and sensor trials explicitly qualified. Three independent normal-save reloads.
+
 ## Journal 113 — 2026-12-20
 
 - Added one archive, eight runs, 634 matching captures, 539 attempted inputs and 134 curated measurements; no new exceptions.

@@ -1,0 +1,66 @@
+journal,category,metric,value,unit,context,source_reference,qualification
+114,equipment,cargo_pods,0,count,Matched configuration ancestry,J114-R001 frame 6,Direct display; single branch observation
+114,equipment,ship_mass,181,t,Matched configuration ancestry,J114-R001 frame 6,Direct display; single branch observation
+114,equipment,engine_class,2,class,Matched configuration ancestry,J114-R001 frame 6,Direct display; single branch observation
+114,equipment,armor_class,3,class,Matched configuration ancestry,J114-R001 frame 6,Direct display; single branch observation
+114,equipment,acceleration,5,G,Matched configuration ancestry,J114-R001 frame 6,Direct display; single branch observation
+114,equipment,fuel_volume,13.4,m3,Matched configuration ancestry,J114-R001 frame 6,Direct display; single branch observation
+114,trade,cobalt_volume,0,m3,Before purchase,J114-R001 frame 79,Direct display; single branch observation
+114,trade,aluminum_volume,0,m3,Before purchase,J114-R001 frame 79,Direct display; single branch observation
+114,trade,fuel_volume,13.4,m3,Before purchase,J114-R001 frame 79,Direct display; single branch observation
+114,trade,cobalt_price,160,MU/m3,Before purchase,J114-R001 frame 79,Direct display; single branch observation
+114,trade,max_cobalt_volume,36.6,m3,Maximum allowable purchase,J114-R001 frame 94,Direct display; single branch observation
+114,trade,balance,17728,MU,Maximum allowable purchase,J114-R001 frame 94,Direct display; single branch observation
+114,trade,cobalt_volume,36.6,m3,Completed purchase,J114-R001 frame 100,Direct display; single branch observation
+114,trade,balance,11872,MU,Completed purchase,J114-R001 frame 100,Direct display; single branch observation
+114,trade,purchase_debit,5856,MU,Calculated from pre and post purchase,J114-R001 frame 100,Derived from visible quantities; effective limit of sampled load
+114,trade,fuel_plus_cobalt,50.0,m3,Calculated from pre and post purchase,J114-R001 frame 100,Derived from visible quantities; effective limit of sampled load
+114,trade,additional_purchase_rejected,1,boolean,Additional purchase refused with positive funds,J114-R001 frame 104,Direct observed refusal at full cargo
+114,equipment,cargo_pods,1,count,Matched configuration ancestry,J114-R002 frame 6,Direct display; single branch observation
+114,equipment,ship_mass,191,t,Matched configuration ancestry,J114-R002 frame 6,Direct display; single branch observation
+114,equipment,engine_class,2,class,Matched configuration ancestry,J114-R002 frame 6,Direct display; single branch observation
+114,equipment,armor_class,3,class,Matched configuration ancestry,J114-R002 frame 6,Direct display; single branch observation
+114,equipment,acceleration,5,G,Matched configuration ancestry,J114-R002 frame 6,Direct display; single branch observation
+114,equipment,fuel_volume,13.4,m3,Matched configuration ancestry,J114-R002 frame 6,Direct display; single branch observation
+114,trade,cobalt_volume,0,m3,Before purchase,J114-R002 frame 78,Direct display; single branch observation
+114,trade,aluminum_volume,0,m3,Before purchase,J114-R002 frame 78,Direct display; single branch observation
+114,trade,fuel_volume,13.4,m3,Before purchase,J114-R002 frame 78,Direct display; single branch observation
+114,trade,cobalt_price,160,MU/m3,Before purchase,J114-R002 frame 78,Direct display; single branch observation
+114,trade,max_cobalt_volume,86.6,m3,Maximum allowable purchase,J114-R002 frame 93,Direct display; single branch observation
+114,trade,balance,17228,MU,Maximum allowable purchase,J114-R002 frame 93,Direct display; single branch observation
+114,trade,cobalt_volume,86.6,m3,Completed purchase,J114-R002 frame 99,Direct display; single branch observation
+114,trade,balance,3372,MU,Completed purchase,J114-R002 frame 99,Direct display; single branch observation
+114,trade,purchase_debit,13856,MU,Calculated from pre and post purchase,J114-R002 frame 99,Derived from visible quantities; effective limit of sampled load
+114,trade,fuel_plus_cobalt,100.0,m3,Calculated from pre and post purchase,J114-R002 frame 99,Derived from visible quantities; effective limit of sampled load
+114,trade,additional_purchase_rejected,1,boolean,Additional purchase refused with positive funds,J114-R002 frame 103,Direct observed refusal at full cargo
+114,trade,effective_capacity_difference,50,m3,Compared to R001 f100,J114-R002 frame 99,"Derived matched-load comparison, not arbitrary pod formula"
+114,exploration,x,130,sector,Start,J114-R003 frame 6,Direct display; single branch observation
+114,exploration,y,100,sector,Start,J114-R003 frame 6,Direct display; single branch observation
+114,exploration,energy,18,display_unit,Start,J114-R003 frame 6,Direct display; single branch observation
+114,exploration,x,123,sector,Entered system,J114-R003 frame 36,Direct display; single branch observation
+114,exploration,y,107,sector,Entered system,J114-R003 frame 36,Direct display; single branch observation
+114,exploration,ecosphere_lower,7,orbit,Entered system,J114-R003 frame 36,Direct display; single branch observation
+114,exploration,ecosphere_upper,8,orbit,Entered system,J114-R003 frame 36,Direct display; single branch observation
+114,navigation,x,118,sector,Map position versus cursor,J114-R003 frame 70,Direct display; single branch observation
+114,navigation,y,113,sector,Map position versus cursor,J114-R003 frame 70,Direct display; single branch observation
+114,navigation,cursor_x,198,sector,Map position versus cursor,J114-R003 frame 70,Direct display; single branch observation
+114,navigation,cursor_y,107,sector,Map position versus cursor,J114-R003 frame 70,Direct display; single branch observation
+114,navigation,distance_estimate,79,display_unit,Map position versus cursor,J114-R003 frame 70,Direct display; single branch observation
+114,navigation,fuel_estimate,37,display_unit,Map position versus cursor,J114-R003 frame 70,Direct display; single branch observation
+114,exploration,energy,11.14,display_unit,Refreshed status,J114-R003 frame 80,Direct display; single branch observation
+114,exploration,cargo,11,percent,Refreshed status,J114-R003 frame 80,Direct display; single branch observation
+114,exploration,damage_present,0,boolean,Refreshed status,J114-R003 frame 80,Direct display; single branch observation
+114,exploration,x,118,sector,Independent reload,J114-R005 frame 6,Direct display; single branch observation
+114,exploration,y,113,sector,Independent reload,J114-R005 frame 6,Direct display; single branch observation
+114,exploration,energy,11.1,display_unit,Independent reload,J114-R005 frame 6,Direct display; single branch observation
+114,exploration,cargo,11,percent,Independent reload,J114-R005 frame 6,Direct display; single branch observation
+114,exploration,damage_present,0,boolean,Independent reload,J114-R005 frame 6,Direct display; single branch observation
+114,sensors,target_identified,0,boolean,Reticle over player craft,J114-R004 frame 93,Observed unsuccessful scan
+114,sensors,prior_report_reused,0,boolean,Analysis after unsuccessful scan,J114-R004 frame 99,No prior report in sampled trial
+114,sensors,target_identified,0,boolean,Reticle near small viewport point,J114-R004 frame 129,Observed unsuccessful scan; point identity unknown
+114,trade,cobalt_volume,36.6,m3,Independent save reload,J114-R006 frame 8,Direct display; single branch observation
+114,trade,fuel_volume,13.4,m3,Independent save reload,J114-R006 frame 8,Direct display; single branch observation
+114,trade,balance,11872,MU,Independent save reload,J114-R006 frame 8,Direct display; single branch observation
+114,trade,cobalt_volume,86.6,m3,Independent save reload,J114-R007 frame 8,Direct display; single branch observation
+114,trade,fuel_volume,13.4,m3,Independent save reload,J114-R007 frame 8,Direct display; single branch observation
+114,trade,balance,3372,MU,Independent save reload,J114-R007 frame 8,Direct display; single branch observation

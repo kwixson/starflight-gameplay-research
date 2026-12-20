@@ -1,0 +1,2 @@
+journal,archive_filename,research_title,archive_bytes,archive_sha256,zip_crc,run_logs,capture_records,hash_match,hash_mismatch,file_missing,key_attempts,first_utc,last_utc,archive_crc32
+114,Starflight_Journal_114.zip,"Controlled cargo-capacity limit, northwestern transit, and sensor negative controls",3117825,6c066845bd0e0ddd20563cc42703d5ed6a976579baaf7ef2250923b743d5c74c,pass,7,519,519,0,0,1552,2026-12-20T09:21:04.233159+00:00,2026-12-20T09:29:32.081338+00:00,4f234909
