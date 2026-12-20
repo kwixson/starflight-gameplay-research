@@ -1,0 +1,2 @@
+journal,archive_filename,research_title,archive_bytes,archive_sha256,zip_crc,run_logs,capture_records,hash_match,hash_mismatch,file_missing,key_attempts,first_utc,last_utc,archive_crc32
+120,Starflight_Journal_120.zip,"Lifeform attack at a new landing, truncated training gain, and terrain and transit checks",3060854,84d68e65c989f87d92dba100e9c7cf7ca3acc00dd7790bbe397e1eb86956be43,pass,7,544,544,0,0,428,2026-12-20T15:25:25.052182+00:00,2026-12-20T15:32:05.956210+00:00,dde39daf

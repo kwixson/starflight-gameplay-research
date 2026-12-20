@@ -1,5 +1,10 @@
 # Changelog
 
+## Journal 120 — 2026-12-20
+
+- Added one archive, 7 runs, 544 matching captures, 428 attempted inputs and 117 curated measurements; no new exceptions.
+- New landing with explicit animal attack and successful retreat, paid final science session clipped to ceiling, two bounded surface transects and northeastern transit. Three independently verified saves.
+
 ## Journal 119 — 2026-12-20
 
 - Added one archive, 8 runs, 502 matching captures, 306 attempted inputs and 97 curated measurements; no new exceptions.

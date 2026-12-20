@@ -1,0 +1,118 @@
+journal,category,metric,value,unit,context,source_reference,qualification
+120,biology,latitude_n,30,degree,Initial scrolled specimen and fuel,J120-R001 frame 9,Direct display; single branch observation
+120,biology,longitude_w,22,degree,Initial scrolled specimen and fuel,J120-R001 frame 9,Direct display; single branch observation
+120,biology,specimen_volume,16.3,m3,Initial scrolled specimen and fuel,J120-R001 frame 9,Direct display; single branch observation
+120,biology,specimen_display_value,1017,display,Initial scrolled specimen and fuel,J120-R001 frame 9,Direct display; single branch observation
+120,biology,fuel,12.5,m3,Initial scrolled specimen and fuel,J120-R001 frame 9,Direct display; single branch observation
+120,surface,vehicle_energy,100,%,Immediate thunderstorm at original site,J120-R001 frame 16,Direct display; single branch observation
+120,surface,efficiency,11,%,Immediate thunderstorm at original site,J120-R001 frame 16,Direct display; single branch observation
+120,surface,vitality,98,%,Immediate thunderstorm at original site,J120-R001 frame 16,Direct display; single branch observation
+120,surface,cargo,0,%,Immediate thunderstorm at original site,J120-R001 frame 16,Direct display; single branch observation
+120,surface,ship_tracking,0,boolean,Immediate thunderstorm at original site,J120-R001 frame 16,Direct display; single branch observation
+120,surface,reboard_transfer_notification,1,boolean,Immediate retreat from storm,J120-R001 frame 20,Transfer notice; ship landed confirmed f24
+120,surface,latitude_n,30,degree,Distinct successful landing,J120-R001 frame 86,Direct display; single branch observation
+120,surface,longitude_e,179,degree,Distinct successful landing,J120-R001 frame 86,Direct display; single branch observation
+120,biology,vehicle_energy,100,%,Windstorm and discrete lifeform near ship,J120-R001 frame 90,Direct display; single branch observation
+120,biology,efficiency,14,%,Windstorm and discrete lifeform near ship,J120-R001 frame 90,Direct display; single branch observation
+120,biology,vitality,100,%,Windstorm and discrete lifeform near ship,J120-R001 frame 90,Direct display; single branch observation
+120,biology,cargo,0,%,Windstorm and discrete lifeform near ship,J120-R001 frame 90,Direct display; single branch observation
+120,biology,ship_tracking,0,boolean,Windstorm and discrete lifeform near ship,J120-R001 frame 90,Direct display; single branch observation
+120,biology,lifeform_attack_reported,1,boolean,Reptilian attack notification before intended outbound travel,J120-R001 frame 91,Direct display; single branch observation
+120,biology,vitality,90,%,Attack-associated reading,J120-R001 frame 92,Direct display; single branch observation
+120,biology,vitality,80,%,Attack-associated reading,J120-R001 frame 94,Direct display; single branch observation
+120,biology,vitality,70,%,Immediate retreat during attack,J120-R001 frame 97,Direct display; single branch observation
+120,biology,vehicle_energy,99,%,Immediate retreat during attack,J120-R001 frame 97,Direct display; single branch observation
+120,biology,efficiency,16,%,Immediate retreat during attack,J120-R001 frame 97,Direct display; single branch observation
+120,biology,cargo,0,%,Immediate retreat during attack,J120-R001 frame 97,Direct display; single branch observation
+120,biology,vitality_decline,30,percentage points,F90 to f97,J120-R001 frame 97,Difference; concurrent windstorm and elapsed time not isolated
+120,biology,specimen_volume,16.3,m3,Prior specimen unchanged on return,J120-R001 frame 116,No successful collection
+120,surface,fuel,12.1,m3,After two site visits and relocation,J120-R001 frame 119,Direct display; single branch observation
+120,medical,vitality,71,%,Fresh examination after return,J120-R001 frame 144,Direct display; single branch observation
+120,medical,durability,6,display,Fresh examination after return,J120-R001 frame 144,Direct display; single branch observation
+120,medical,treatment_started,1,boolean,New treatment initiation confirmed,J120-R001 frame 152,Direct display; single branch observation
+120,medical,vitality,71,%,Fresh examination after treatment initiation,J120-R001 frame 160,Direct display; single branch observation
+120,medical,treatment_active,1,boolean,Fresh examination after treatment initiation,J120-R001 frame 160,Direct display; single branch observation
+120,surface,latitude_n,60,degree,Start of two transects,J120-R002 frame 13,Direct display; single branch observation
+120,surface,vehicle_energy,100,%,Start of two transects,J120-R002 frame 13,Direct display; single branch observation
+120,surface,efficiency,89,%,Start of two transects,J120-R002 frame 13,Direct display; single branch observation
+120,surface,vitality,100,%,Start of two transects,J120-R002 frame 13,Direct display; single branch observation
+120,surface,ship_distance,1,km,Start of two transects,J120-R002 frame 13,Direct display; single branch observation
+120,surface,cargo,0,%,Start of two transects,J120-R002 frame 13,Direct display; single branch observation
+120,surface,latitude_n,59,degree,Southeast endpoint,J120-R002 frame 22,Direct display; single branch observation
+120,surface,longitude,0,degree,Southeast endpoint,J120-R002 frame 22,Direct display; single branch observation
+120,surface,vehicle_energy,99,%,Southeast endpoint,J120-R002 frame 22,Direct display; single branch observation
+120,surface,efficiency,54,%,Southeast endpoint,J120-R002 frame 22,Direct display; single branch observation
+120,surface,vitality,100,%,Southeast endpoint,J120-R002 frame 22,Direct display; single branch observation
+120,surface,ship_distance,9,km,Southeast endpoint,J120-R002 frame 22,Direct display; single branch observation
+120,science,vehicle_identified,1,boolean,Look identified own terrain vehicle,J120-R002 frame 29,Description persisted through f35 Scan attempt; no independent scan result
+120,surface,latitude_n,60,degree,First return,J120-R002 frame 51,Direct display; single branch observation
+120,surface,vehicle_energy,98,%,First return,J120-R002 frame 51,Direct display; single branch observation
+120,surface,efficiency,89,%,First return,J120-R002 frame 51,Direct display; single branch observation
+120,surface,ship_distance,1,km,First return,J120-R002 frame 51,Direct display; single branch observation
+120,mining,latitude_n,61,degree,Northeast endpoint empty inventories,J120-R002 frame 64,Bounded negative trial
+120,mining,longitude_e,1,degree,Northeast endpoint empty inventories,J120-R002 frame 64,Bounded negative trial
+120,mining,vehicle_energy,97,%,Northeast endpoint empty inventories,J120-R002 frame 64,Bounded negative trial
+120,mining,efficiency,54,%,Northeast endpoint empty inventories,J120-R002 frame 64,Bounded negative trial
+120,mining,ship_distance,10,km,Northeast endpoint empty inventories,J120-R002 frame 64,Bounded negative trial
+120,mining,ground_items_visible,0,count,Northeast endpoint empty inventories,J120-R002 frame 64,Bounded negative trial
+120,mining,cargo,0,%,Northeast endpoint empty inventories,J120-R002 frame 64,Bounded negative trial
+120,mining,vitality,100,%,Northeast endpoint empty inventories,J120-R002 frame 64,Bounded negative trial
+120,surface,ship_distance,0,km,Boarding at zero displayed distance,J120-R002 frame 79,Direct display; single branch observation
+120,surface,vehicle_energy,96,%,Boarding at zero displayed distance,J120-R002 frame 79,Direct display; single branch observation
+120,surface,efficiency,73,%,Boarding at zero displayed distance,J120-R002 frame 79,Direct display; single branch observation
+120,surface,vitality,100,%,Boarding at zero displayed distance,J120-R002 frame 79,Direct display; single branch observation
+120,surface,cargo,0,%,Boarding at zero displayed distance,J120-R002 frame 79,Direct display; single branch observation
+120,mining,fuel,13.0,m3,Same start and final cargo; no collection,J120-R002 frame 89,Direct display; single branch observation
+120,crew,science_skill,30,display,Science training baseline,J120-R003 frame 6,Direct display; single branch observation
+120,crew,learning_rate,6,display,Science training baseline,J120-R003 frame 6,Direct display; single branch observation
+120,crew,navigation_skill,50,display,Science training baseline,J120-R003 frame 6,Direct display; single branch observation
+120,crew,engineering_skill,50,display,Science training baseline,J120-R003 frame 6,Direct display; single branch observation
+120,crew,communications_skill,6,display,Science training baseline,J120-R003 frame 6,Direct display; single branch observation
+120,crew,medicine_skill,6,display,Science training baseline,J120-R003 frame 6,Direct display; single branch observation
+120,crew,cash,25645,MU,Science quote after zero-session trial,J120-R003 frame 28,Direct display; single branch observation
+120,crew,training_unit_cost,300,MU/session,Science quote after zero-session trial,J120-R003 frame 28,Direct display; single branch observation
+120,crew,max_sessions,29,count,Science quote after zero-session trial,J120-R003 frame 28,Direct display; single branch observation
+120,crew,science_skill,198,display,28 sessions purchased,J120-R003 frame 34,Direct display; single branch observation
+120,crew,cash,17245,MU,Reopened quote after 28 sessions,J120-R003 frame 39,Direct display; single branch observation
+120,crew,max_sessions,1,count,Reopened quote after 28 sessions,J120-R003 frame 39,Direct display; single branch observation
+120,crew,training_unit_cost,300,MU/session,Reopened quote after 28 sessions,J120-R003 frame 39,Direct display; single branch observation
+120,crew,science_skill,200,display,Final single session,J120-R003 frame 42,Gain derived f34 vs f42; learning6
+120,crew,last_session_gain,2,skill points,Final single session,J120-R003 frame 42,Gain derived f34 vs f42; learning6
+120,crew,additional_training_accepted,0,boolean,Explicit skill maximum reached,J120-R003 frame 49,Refusal despite sufficient funds
+120,crew,navigation_skill,50,display,Other skill quote after refusal,J120-R003 frame 55,"Debit and gain derived f28,39,42,55; no navigation purchase"
+120,crew,cash,16945,MU,Other skill quote after refusal,J120-R003 frame 55,"Debit and gain derived f28,39,42,55; no navigation purchase"
+120,crew,last_session_debit,300,MU,Other skill quote after refusal,J120-R003 frame 55,"Debit and gain derived f28,39,42,55; no navigation purchase"
+120,crew,total_science_debit,8700,MU,Other skill quote after refusal,J120-R003 frame 55,"Debit and gain derived f28,39,42,55; no navigation purchase"
+120,crew,total_science_gain,170,skill points,Other skill quote after refusal,J120-R003 frame 55,"Debit and gain derived f28,39,42,55; no navigation purchase"
+120,navigation,sector_x,145,sector,Northeast transit start,J120-R004 frame 6,Direct display; single branch observation
+120,navigation,sector_y,107,sector,Northeast transit start,J120-R004 frame 6,Direct display; single branch observation
+120,navigation,energy,26.14,display,Northeast transit start,J120-R004 frame 6,Direct display; single branch observation
+120,navigation,cargo,26,%,Northeast transit start,J120-R004 frame 6,Direct display; single branch observation
+120,navigation,sector_x,150,sector,First new hail locality,J120-R004 frame 65,Direct display; single branch observation
+120,navigation,sector_y,112,sector,First new hail locality,J120-R004 frame 65,Direct display; single branch observation
+120,navigation,energy,23.4,display,First new hail locality,J120-R004 frame 65,Direct display; single branch observation
+120,communications,hail_target_confirmed,0,boolean,Fresh hail at 150x112,J120-R004 frame 95,"Explicit negative, no species absence inferred"
+120,navigation,sector_x,152,sector,Continued northeast,J120-R004 frame 125,Direct display; single branch observation
+120,navigation,sector_y,114,sector,Continued northeast,J120-R004 frame 125,Direct display; single branch observation
+120,navigation,energy,22.0,display,Continued northeast,J120-R004 frame 125,Direct display; single branch observation
+120,navigation,sector_x,154,sector,Last northeast reading,J120-R004 frame 135,Direct display; single branch observation
+120,navigation,sector_y,116,sector,Last northeast reading,J120-R004 frame 135,Direct display; single branch observation
+120,navigation,energy,21.34,display,Last northeast reading,J120-R004 frame 135,Direct display; single branch observation
+120,navigation,sector_x,154,sector,Last status after menu and movement attempts,J120-R004 frame 148,Direct display; single branch observation
+120,navigation,sector_y,115,sector,Last status after menu and movement attempts,J120-R004 frame 148,Direct display; single branch observation
+120,navigation,energy,20.5,display,Last status after menu and movement attempts,J120-R004 frame 148,Direct display; single branch observation
+120,navigation,cargo,20,%,Last status after menu and movement attempts,J120-R004 frame 148,Direct display; single branch observation
+120,navigation,shields_up,0,boolean,Last status after menu and movement attempts,J120-R004 frame 148,Direct display; single branch observation
+120,navigation,weapons_armed,0,boolean,Last status after menu and movement attempts,J120-R004 frame 148,Direct display; single branch observation
+120,navigation,energy_decline,5.64,display,F6 to f148,J120-R004 frame 148,"Aggregate difference, not travel cost formula"
+120,crew,science_skill,200,display,Independent verification,J120-R005 frame 10,Direct display; single branch observation
+120,crew,cash,16945,MU,Independent verification,J120-R005 frame 10,Direct display; single branch observation
+120,crew,navigation_skill,50,display,Independent verification,J120-R005 frame 10,Direct display; single branch observation
+120,navigation,sector_x,154,sector,Independent verification,J120-R006 frame 6,Direct display; single branch observation
+120,navigation,sector_y,115,sector,Independent verification,J120-R006 frame 6,Direct display; single branch observation
+120,navigation,energy,20.5,display,Independent verification,J120-R006 frame 6,Direct display; single branch observation
+120,navigation,shields_up,0,boolean,Independent verification,J120-R006 frame 6,Direct display; single branch observation
+120,navigation,weapons_armed,0,boolean,Independent verification,J120-R006 frame 6,Direct display; single branch observation
+120,medical,vitality,71,%,Independent verification after attack,J120-R007 frame 10,Direct display; single branch observation
+120,medical,durability,6,display,Independent verification after attack,J120-R007 frame 10,Direct display; single branch observation
+120,medical,treatment_active,1,boolean,Independent verification after attack,J120-R007 frame 10,Direct display; single branch observation
