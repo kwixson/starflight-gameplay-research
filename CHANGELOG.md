@@ -1,5 +1,10 @@
 # Changelog
 
+## Journal 122 — 2026-12-20
+
+- Added one archive, 6 runs, 502 matching captures, 459 attempted inputs and 66 curated measurements; no new exceptions.
+- Contact follow-up, boarding and crew experiments. See findings for verified outcomes and limitations.
+
 ## Journal 121 — 2026-12-20
 
 - Added one archive, 8 runs, 614 matching captures, 341 attempted inputs and 102 curated measurements; no new exceptions.

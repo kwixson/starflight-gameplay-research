@@ -1,0 +1,67 @@
+journal,category,metric,value,unit,context,source_reference,qualification
+122,contact,sector_x,126,sector,Peaceful unarmed start,J122-R001 frame 6,Direct display; single branch observation
+122,contact,sector_y,109,sector,Peaceful unarmed start,J122-R001 frame 6,Direct display; single branch observation
+122,contact,energy,10.3,displayed units,Peaceful unarmed start,J122-R001 frame 6,Direct display; single branch observation
+122,contact,cargo,11,%,Peaceful unarmed start,J122-R001 frame 6,Direct display; single branch observation
+122,contact,armed,0,boolean,Peaceful unarmed start,J122-R001 frame 6,Direct display; single branch observation
+122,contact,shields_up,0,boolean,Peaceful unarmed start,J122-R001 frame 6,Direct display; single branch observation
+122,contact,outgoing_friendly_greeting,1,boolean,Friendly greeting visibly transmitted,J122-R001 frame 40,Direct display; single branch observation
+122,contact,reply_options,3,count,Tribute demand with incomplete translation,J122-R001 frame 50,Direct display; single branch observation
+122,contact,negative_reply_selected,1,boolean,Negative response highlighted,J122-R001 frame 52,Direct display; single branch observation
+122,contact,negative_reply_transmitted,1,boolean,Visible negative reply,J122-R001 frame 54,Direct display; single branch observation
+122,contact,contact_terminated,1,boolean,After refusal; contact terminated and hostile arming announced,J122-R001 frame 62,Direct displayed outcome; no subsequent combat or universal causal claim
+122,contact,opponent_armed_report,1,boolean,After refusal; contact terminated and hostile arming announced,J122-R001 frame 62,Direct displayed outcome; no subsequent combat or universal causal claim
+122,contact,energy,10.3,displayed units,After refusal; contact terminated and hostile arming announced,J122-R001 frame 62,Direct displayed outcome; no subsequent combat or universal causal claim
+122,contact,cargo,11,%,After refusal; contact terminated and hostile arming announced,J122-R001 frame 62,Direct displayed outcome; no subsequent combat or universal causal claim
+122,contact,own_damage_present,0,boolean,After refusal; contact terminated and hostile arming announced,J122-R001 frame 62,Direct displayed outcome; no subsequent combat or universal causal claim
+122,contact,armed,0,boolean,After refusal; contact terminated and hostile arming announced,J122-R001 frame 62,Direct displayed outcome; no subsequent combat or universal causal claim
+122,contact,shields_up,0,boolean,After refusal; contact terminated and hostile arming announced,J122-R001 frame 62,Direct displayed outcome; no subsequent combat or universal causal claim
+122,mining,latitude,25,deg N,Initial landed cargo,J122-R002 frame 6,Direct display; single branch observation
+122,mining,longitude,20,deg W,Initial landed cargo,J122-R002 frame 6,Direct display; single branch observation
+122,mining,chromium,2.5,m3,Initial landed cargo,J122-R002 frame 6,Direct display; single branch observation
+122,mining,tungsten,6.7,m3,Initial landed cargo,J122-R002 frame 6,Direct display; single branch observation
+122,mining,titanium,1.1,m3,Initial landed cargo,J122-R002 frame 6,Direct display; single branch observation
+122,mining,fuel,13.4,m3,Initial landed cargo,J122-R002 frame 6,Direct display; single branch observation
+122,exploration,departure_success,1,boolean,Surface launch into orbit,J122-R002 frame 32,Direct display; single branch observation
+122,exploration,sector_x,125,sector,Home system information,J122-R002 frame 53,Direct display; single branch observation
+122,exploration,sector_y,100,sector,Home system information,J122-R002 frame 53,Direct display; single branch observation
+122,exploration,ecosphere_lower,3,displayed index,Home system information,J122-R002 frame 53,Direct display; single branch observation
+122,exploration,ecosphere_upper,5,displayed index,Home system information,J122-R002 frame 53,Direct display; single branch observation
+122,exploration,orbit_success,0,boolean,"Explicit outside-orbital-range result; failed bounded return, not a station docking result",J122-R002 frame 84,Direct display; single branch observation
+122,crew,energy,13.4,displayed units,Docked source,J122-R003 frame 6,Direct display; single branch observation
+122,crew,cargo,14,%,Docked source,J122-R003 frame 6,Direct display; single branch observation
+122,crew,damage_present,0,boolean,Docked source,J122-R003 frame 6,Direct display; single branch observation
+122,crew,navigation_skill,150,skill points,Navigation and engineering record before deletion,J122-R003 frame 61,Direct display; single branch observation
+122,crew,engineering_skill,100,skill points,Navigation and engineering record before deletion,J122-R003 frame 61,Direct display; single branch observation
+122,crew,vitality,100,%,Navigation and engineering record before deletion,J122-R003 frame 61,Direct display; single branch observation
+122,crew,file_occupied,0,boolean,Deleted file2 empty,J122-R003 frame 68,Direct display; single branch observation
+122,crew,preflight_pass,0,boolean,Explicit assignment-related refusal at docking bay,J122-R003 frame 112,Direct display; single branch observation
+122,crew,vacant_roles,2,count,Navigation and engineering blank,J122-R003 frame 126,Direct display; single branch observation
+122,crew,vacant_roles,0,count,Reassignment finished,J122-R003 frame 142,Direct display; single branch observation
+122,crew,assigned_roles,6,count,Reassignment finished,J122-R003 frame 142,Direct display; single branch observation
+122,crew,distinct_assignees,2,count,Reassignment finished,J122-R003 frame 142,Direct display; single branch observation
+122,crew,preflight_pass,1,boolean,Bridge admission after filling two vacancies,J122-R003 frame 161,Direct display after restoration; individual role requirement not isolated
+122,crew,energy,13.4,displayed units,Bridge admission after filling two vacancies,J122-R003 frame 161,Direct display after restoration; individual role requirement not isolated
+122,crew,cargo,14,%,Bridge admission after filling two vacancies,J122-R003 frame 161,Direct display after restoration; individual role requirement not isolated
+122,crew,damage_present,0,boolean,Bridge admission after filling two vacancies,J122-R003 frame 161,Direct display after restoration; individual role requirement not isolated
+122,crew,restored_navigator_selected,1,boolean,Actual navigator VI selected,J122-R003 frame 169,Direct display; single branch observation
+122,crew,science_skill,59,skill points,Previously assigned science officer,J122-R004 frame 63,Direct display; single branch observation
+122,crew,science_skill,200,skill points,Trained replacement available,J122-R004 frame 66,Direct display; single branch observation
+122,crew,navigation_skill,50,skill points,Trained replacement available,J122-R004 frame 66,Direct display; single branch observation
+122,crew,engineering_skill,50,skill points,Trained replacement available,J122-R004 frame 66,Direct display; single branch observation
+122,crew,vitality,100,%,Trained replacement available,J122-R004 frame 66,Direct display; single branch observation
+122,crew,assigned_roles,6,count,Science assignment changed; other roles retained,J122-R004 frame 79,Direct display; single branch observation
+122,crew,distinct_assignees,2,count,Science assignment changed; other roles retained,J122-R004 frame 79,Direct display; single branch observation
+122,crew,preflight_pass,1,boolean,Boarded with trained replacement,J122-R004 frame 126,Direct display; single branch observation
+122,crew,energy,13.4,displayed units,Boarded with trained replacement,J122-R004 frame 126,Direct display; single branch observation
+122,crew,cargo,14,%,Boarded with trained replacement,J122-R004 frame 126,Direct display; single branch observation
+122,crew,damage_present,0,boolean,Boarded with trained replacement,J122-R004 frame 126,Direct display; single branch observation
+122,crew,trained_science_officer_selected,1,boolean,Actual science officer VEX selected; no sensor performance test,J122-R004 frame 133,Direct display; single branch observation
+122,crew,restored_navigator_selected,1,boolean,Verified restored navigator checkpoint,J122-R005 frame 6,Direct display; single branch observation
+122,crew,energy,13.4,displayed units,Verified restored navigator checkpoint,J122-R005 frame 6,Direct display; single branch observation
+122,crew,cargo,14,%,Verified restored navigator checkpoint,J122-R005 frame 6,Direct display; single branch observation
+122,crew,damage_present,0,boolean,Verified restored navigator checkpoint,J122-R005 frame 6,Direct display; single branch observation
+122,crew,trained_science_officer_selected,1,boolean,Verified trained science officer checkpoint,J122-R006 frame 6,Actual role persisted; skill value not reexamined
+122,crew,energy,13.4,displayed units,Verified trained science officer checkpoint,J122-R006 frame 6,Actual role persisted; skill value not reexamined
+122,crew,cargo,14,%,Verified trained science officer checkpoint,J122-R006 frame 6,Actual role persisted; skill value not reexamined
+122,crew,damage_present,0,boolean,Verified trained science officer checkpoint,J122-R006 frame 6,Actual role persisted; skill value not reexamined

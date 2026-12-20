@@ -1,0 +1,2 @@
+journal,archive_filename,research_title,archive_bytes,archive_sha256,zip_crc,run_logs,capture_records,hash_match,hash_mismatch,file_missing,key_attempts,first_utc,last_utc,archive_crc32
+122,Starflight_Journal_122.zip,"Tribute refusal, local return trial, crew preflight and science assignment",3192390,286810ae950cb406711c52b7ed840a7e76be6c042fbebcabd14c6f796069c40c,pass,6,502,502,0,0,459,2026-12-20T17:30:37.211892+00:00,2026-12-20T17:43:05.896218+00:00,72aa5de3
