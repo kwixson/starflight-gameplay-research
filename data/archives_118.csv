@@ -1,0 +1,2 @@
+journal,archive_filename,research_title,archive_bytes,archive_sha256,zip_crc,run_logs,capture_records,hash_match,hash_mismatch,file_missing,key_attempts,first_utc,last_utc,archive_crc32
+118,Starflight_Journal_118.zip,"Repair-material provisioning, immediate storm injury, and orbital sensor limits",1771271,f85de79719a41bdc62544302fdbde89ea147241ed18eefb646701eb2799650e6,pass,7,283,283,0,0,170,2026-12-20T13:25:45.052895+00:00,2026-12-20T13:30:59.203300+00:00,eb859b1b

@@ -1,5 +1,10 @@
 # Changelog
 
+## Journal 118 — 2026-12-20
+
+- Added one archive, 7 runs, 283 matching captures, 170 attempted inputs and 68 curated measurements; no new exceptions.
+- Purchased six cubic meters of aluminum and verified stock. Immediate storm-associated injury without confirmed travel, orbital departure and empty scan, and a bounded westward transit with no contact. Two independently verified saves.
+
 ## Journal 117 — 2026-12-20
 
 - Added one archive, 6 runs, 479 matching captures, 407 attempted inputs and 95 curated measurements; no new exceptions.

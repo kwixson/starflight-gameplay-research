@@ -1,0 +1,69 @@
+journal,category,metric,value,unit,context,source_reference,qualification
+118,navigation,sector_x,123,sector,Equipped outbound start,J118-R001 frame 6,Direct display; single branch observation
+118,navigation,sector_y,109,sector,Equipped outbound start,J118-R001 frame 6,Direct display; single branch observation
+118,navigation,energy,11.5,display,Equipped outbound start,J118-R001 frame 6,Direct display; single branch observation
+118,navigation,cargo,12,%,Equipped outbound start,J118-R001 frame 6,Direct display; single branch observation
+118,navigation,shields_up,1,boolean,Equipped outbound start,J118-R001 frame 6,Direct display; single branch observation
+118,navigation,weapons_armed,1,boolean,Equipped outbound start,J118-R001 frame 6,Direct display; single branch observation
+118,navigation,sector_x,122,sector,Intermediate westward status,J118-R001 frame 35,Potential intermediate status during attempted motion
+118,navigation,sector_y,109,sector,Intermediate westward status,J118-R001 frame 35,Potential intermediate status during attempted motion
+118,navigation,energy,11.24,display,Intermediate westward status,J118-R001 frame 35,Potential intermediate status during attempted motion
+118,navigation,sector_x,122,sector,Bounded westward transit and fresh negative hail,J118-R001 frame 56,"No damage displayed, no firing or combat; no isolated fuel rate"
+118,navigation,sector_y,109,sector,Bounded westward transit and fresh negative hail,J118-R001 frame 56,"No damage displayed, no firing or combat; no isolated fuel rate"
+118,navigation,energy,10.6,display,Bounded westward transit and fresh negative hail,J118-R001 frame 56,"No damage displayed, no firing or combat; no isolated fuel rate"
+118,navigation,cargo,11,%,Bounded westward transit and fresh negative hail,J118-R001 frame 56,"No damage displayed, no firing or combat; no isolated fuel rate"
+118,navigation,shields_up,1,boolean,Bounded westward transit and fresh negative hail,J118-R001 frame 56,"No damage displayed, no firing or combat; no isolated fuel rate"
+118,navigation,weapons_armed,1,boolean,Bounded westward transit and fresh negative hail,J118-R001 frame 56,"No damage displayed, no firing or combat; no isolated fuel rate"
+118,navigation,contact_confirmed,0,boolean,Bounded westward transit and fresh negative hail,J118-R001 frame 56,"No damage displayed, no firing or combat; no isolated fuel rate"
+118,navigation,energy_decline,0.9,display,Start 11.50 to 10.60 over all attempts,J118-R001 frame 56,"Difference of displayed readings f6 and f56, not attributed to a single action"
+118,exploration,recommendation_confirmed,0,boolean,Modal not exited or submission established,J118-R002 frame 28,Failed trial; no save
+118,trade,owned_volume,1.0,m3,Aluminum before purchase,J118-R003 frame 16,Direct display; single branch observation
+118,trade,unit_buy_price,440,MU/m3,Aluminum before purchase,J118-R003 frame 16,Direct display; single branch observation
+118,trade,cash,11302,MU,Aluminum before purchase,J118-R003 frame 16,Direct display; single branch observation
+118,trade,maximum_purchase_volume,25.6,m3,Aluminum before purchase,J118-R003 frame 16,Direct display; single branch observation
+118,trade,owned_volume,7.0,m3,Aluminum actual purchase,J118-R003 frame 20,Purchase volume and debit derived from displayed before/after readings
+118,trade,cash,8662,MU,Aluminum actual purchase,J118-R003 frame 20,Purchase volume and debit derived from displayed before/after readings
+118,trade,purchased_volume,6.0,m3,Aluminum actual purchase,J118-R003 frame 20,Purchase volume and debit derived from displayed before/after readings
+118,trade,debit,2640,MU,Aluminum actual purchase,J118-R003 frame 20,Purchase volume and debit derived from displayed before/after readings
+118,trade,maximum_purchase_volume,19.6,m3,Reopened purchase limit,J118-R003 frame 22,Consistent with cash-limited tenths; no universal rounding law
+118,trade,cash,8662,MU,Reopened purchase limit,J118-R003 frame 22,Consistent with cash-limited tenths; no universal rounding law
+118,science,display_mass,1e+22,tons,Fresh orbital sensor panel,J118-R004 frame 14,Indicator units not independently established; not actual collected resources
+118,science,bio_indicator,34,display,Fresh orbital sensor panel,J118-R004 frame 14,Indicator units not independently established; not actual collected resources
+118,science,mineral_indicator,20,display,Fresh orbital sensor panel,J118-R004 frame 14,Indicator units not independently established; not actual collected resources
+118,science,orbit_number,2,display,Fresh orbital analysis,J118-R004 frame 19,"Predominantly liquid, moderate weather; no landing"
+118,science,surface_gravity,2.5,G,Fresh orbital analysis,J118-R004 frame 19,"Predominantly liquid, moderate weather; no landing"
+118,science,sector_x,123,sector,Orbital status,J118-R004 frame 23,Direct display; single branch observation
+118,science,sector_y,101,sector,Orbital status,J118-R004 frame 23,Direct display; single branch observation
+118,science,energy,12.9,display,Orbital status,J118-R004 frame 23,Direct display; single branch observation
+118,science,cargo,13,%,Orbital status,J118-R004 frame 23,Direct display; single branch observation
+118,science,shields_up,0,boolean,Orbital status,J118-R004 frame 23,Direct display; single branch observation
+118,science,weapons_armed,0,boolean,Orbital status,J118-R004 frame 23,Direct display; single branch observation
+118,science,ecosphere_min_orbit,2,display,Local stellar parameters after departure,J118-R004 frame 39,Direct display; single branch observation
+118,science,ecosphere_max_orbit,4,display,Local stellar parameters after departure,J118-R004 frame 39,Direct display; single branch observation
+118,equipment,raise_shield_accepted,0,boolean,Explicit no installed shielding,J118-R004 frame 59,Refusal; no combat
+118,science,new_sensor_target_confirmed,0,boolean,Empty scan then follow-up analysis attempt,J118-R004 frame 81,"Negative bounded trial, not absence of nearby objects"
+118,surface,vehicle_energy,100,%,Immediate disembark,J118-R005 frame 11,Direct display; single branch observation
+118,surface,efficiency,14,%,Immediate disembark,J118-R005 frame 11,Direct display; single branch observation
+118,surface,cargo,0,%,Immediate disembark,J118-R005 frame 11,Direct display; single branch observation
+118,surface,vitality,100,%,Immediate disembark,J118-R005 frame 11,Direct display; single branch observation
+118,surface,ship_distance,1,km,Immediate disembark,J118-R005 frame 11,Direct display; single branch observation
+118,surface,vehicle_energy,100,%,Thunderstorm-associated injury,J118-R005 frame 15,Storm notification f12; no confirmed outbound movement
+118,surface,efficiency,7,%,Thunderstorm-associated injury,J118-R005 frame 15,Storm notification f12; no confirmed outbound movement
+118,surface,cargo,0,%,Thunderstorm-associated injury,J118-R005 frame 15,Storm notification f12; no confirmed outbound movement
+118,surface,vitality,90,%,Thunderstorm-associated injury,J118-R005 frame 15,Storm notification f12; no confirmed outbound movement
+118,surface,vehicle_energy,100,%,Last reading before halt,J118-R005 frame 21,"No confirmed movement, no save; no isolated causal estimate"
+118,surface,efficiency,7,%,Last reading before halt,J118-R005 frame 21,"No confirmed movement, no save; no isolated causal estimate"
+118,surface,vitality,80,%,Last reading before halt,J118-R005 frame 21,"No confirmed movement, no save; no isolated causal estimate"
+118,surface,cargo,0,%,Last reading before halt,J118-R005 frame 21,"No confirmed movement, no save; no isolated causal estimate"
+118,surface,ship_tracking,0,boolean,Last reading before halt,J118-R005 frame 21,"No confirmed movement, no save; no isolated causal estimate"
+118,surface,vitality_decline,20,percentage points,Immediate-disembark storm branch,J118-R005 frame 21,Difference f11 minus f21; timing and weather not controlled
+118,verification,sector_x,122,sector,Fresh normal save restart,J118-R006 frame 6,Direct display; single branch observation
+118,verification,sector_y,109,sector,Fresh normal save restart,J118-R006 frame 6,Direct display; single branch observation
+118,verification,energy,10.6,display,Fresh normal save restart,J118-R006 frame 6,Direct display; single branch observation
+118,verification,shields_up,1,boolean,Fresh normal save restart,J118-R006 frame 6,Direct display; single branch observation
+118,verification,weapons_armed,1,boolean,Fresh normal save restart,J118-R006 frame 6,Direct display; single branch observation
+118,verification,aluminum,7.0,m3,Fresh trade restart,J118-R007 frame 10,Direct display; single branch observation
+118,verification,promethium,1.2,m3,Fresh trade restart,J118-R007 frame 10,Direct display; single branch observation
+118,verification,fuel,13.4,m3,Fresh trade restart,J118-R007 frame 10,Direct display; single branch observation
+118,verification,aluminum_resale_price,220,MU/m3,Fresh trade restart,J118-R007 frame 10,Direct display; single branch observation
+118,verification,cash,8662,MU,Fresh trade restart,J118-R007 frame 10,Direct display; single branch observation
