@@ -1,0 +1,98 @@
+journal,category,metric,value,unit,context,source_reference,qualification
+119,surface,latitude_n,31,degree,Landed harvested-site source,J119-R001 frame 6,Direct display; single branch observation
+119,surface,longitude_w,31,degree,Landed harvested-site source,J119-R001 frame 6,Direct display; single branch observation
+119,surface,fuel,13.4,m3,Landed harvested-site source,J119-R001 frame 6,Direct display; single branch observation
+119,surface,promethium,5.1,m3,Landed harvested-site source,J119-R001 frame 6,Direct display; single branch observation
+119,surface,chromium,3.7,m3,Landed harvested-site source,J119-R001 frame 6,Direct display; single branch observation
+119,surface,titanium,1.1,m3,Landed harvested-site source,J119-R001 frame 6,Direct display; single branch observation
+119,surface,vehicle_energy,100,%,Disembark on harvested-site source,J119-R001 frame 13,Direct display; single branch observation
+119,surface,efficiency,17,%,Disembark on harvested-site source,J119-R001 frame 13,Direct display; single branch observation
+119,surface,vitality,100,%,Disembark on harvested-site source,J119-R001 frame 13,Direct display; single branch observation
+119,surface,cargo,0,%,Disembark on harvested-site source,J119-R001 frame 13,Direct display; single branch observation
+119,surface,ship_distance,1,km,Disembark on harvested-site source,J119-R001 frame 13,Direct display; single branch observation
+119,mining,latitude_n,29,degree,Matched route to previous harvest site,J119-R001 frame 50,"Prior J115 R003 f50 had 5.1 m3 promethium; displayed route endpoint matched, hidden position not verified"
+119,mining,longitude_w,30,degree,Matched route to previous harvest site,J119-R001 frame 50,"Prior J115 R003 f50 had 5.1 m3 promethium; displayed route endpoint matched, hidden position not verified"
+119,mining,vehicle_energy,91,%,Matched route to previous harvest site,J119-R001 frame 50,"Prior J115 R003 f50 had 5.1 m3 promethium; displayed route endpoint matched, hidden position not verified"
+119,mining,efficiency,16,%,Matched route to previous harvest site,J119-R001 frame 50,"Prior J115 R003 f50 had 5.1 m3 promethium; displayed route endpoint matched, hidden position not verified"
+119,mining,ship_distance,9,km,Matched route to previous harvest site,J119-R001 frame 50,"Prior J115 R003 f50 had 5.1 m3 promethium; displayed route endpoint matched, hidden position not verified"
+119,mining,vitality,100,%,Matched route to previous harvest site,J119-R001 frame 50,"Prior J115 R003 f50 had 5.1 m3 promethium; displayed route endpoint matched, hidden position not verified"
+119,mining,cargo,0,%,Matched route to previous harvest site,J119-R001 frame 50,"Prior J115 R003 f50 had 5.1 m3 promethium; displayed route endpoint matched, hidden position not verified"
+119,mining,ground_items_visible,0,count,Matched route to previous harvest site,J119-R001 frame 50,"Prior J115 R003 f50 had 5.1 m3 promethium; displayed route endpoint matched, hidden position not verified"
+119,mining,ground_items_visible,0,count,Bounded adjacent check at same displayed coordinates,J119-R001 frame 59,Negative trial; cannot infer permanent depletion
+119,surface,ship_distance,0,km,Returned within displayed ship distance,J119-R001 frame 70,Direct display; single branch observation
+119,surface,vehicle_energy,86,%,Returned within displayed ship distance,J119-R001 frame 70,Direct display; single branch observation
+119,surface,vitality,100,%,Returned within displayed ship distance,J119-R001 frame 70,Direct display; single branch observation
+119,surface,cargo,0,%,Returned within displayed ship distance,J119-R001 frame 70,Direct display; single branch observation
+119,mining,promethium,5.1,m3,No change in recovered ship inventory,J119-R001 frame 85,Direct display; single branch observation
+119,mining,chromium,3.7,m3,No change in recovered ship inventory,J119-R001 frame 85,Direct display; single branch observation
+119,mining,titanium,1.1,m3,No change in recovered ship inventory,J119-R001 frame 85,Direct display; single branch observation
+119,mining,fuel,13.4,m3,No change in recovered ship inventory,J119-R001 frame 85,Direct display; single branch observation
+119,communications,sector_x,150,sector,Established contact before statement,J119-R002 frame 6,Direct display; single branch observation
+119,communications,sector_y,98,sector,Established contact before statement,J119-R002 frame 6,Direct display; single branch observation
+119,communications,energy,15.4,display,Established contact before statement,J119-R002 frame 6,Direct display; single branch observation
+119,communications,cargo,15,%,Established contact before statement,J119-R002 frame 6,Direct display; single branch observation
+119,communications,distinct_outgoing_statements,2,count,"Same posture, two statement actions",J119-R002 frame 33,Observed distinct outgoing wording f9 and f33; no transcript
+119,communications,repeated_inbound_themes,2,count,Acknowledgement and offer of information after each statement,J119-R002 frame 46,"Categorized from f17,23,41,46; causal timing not isolated"
+119,equipment,engine_class,1,display,Engine installed before sale,J119-R003 frame 27,Direct display; single branch observation
+119,equipment,pods,1,count,Engine installed before sale,J119-R003 frame 27,Direct display; single branch observation
+119,equipment,mass,110,tons,Engine installed before sale,J119-R003 frame 27,Direct display; single branch observation
+119,equipment,acceleration,4,G,Engine installed before sale,J119-R003 frame 27,Direct display; single branch observation
+119,equipment,cash,8662,MU,Engine installed before sale,J119-R003 frame 27,Direct display; single branch observation
+119,equipment,fuel,13.4,m3,Engine installed before sale,J119-R003 frame 27,Direct display; single branch observation
+119,trade,engine_sale_quote,900,MU,Class 1 engine,J119-R003 frame 33,Direct display; single branch observation
+119,equipment,engine_installed,0,boolean,Engine sold,J119-R003 frame 36,Direct display; single branch observation
+119,equipment,mass,60,tons,Engine sold,J119-R003 frame 36,Direct display; single branch observation
+119,equipment,acceleration,0,G,Engine sold,J119-R003 frame 36,Direct display; single branch observation
+119,equipment,cash,9562,MU,Engine sold,J119-R003 frame 36,Direct display; single branch observation
+119,equipment,fuel,13.4,m3,Engine sold,J119-R003 frame 36,Direct display; single branch observation
+119,equipment,preflight_completed,0,boolean,Boarding attempt with no engine,J119-R003 frame 59,"Explicit engine-related refusal, no launch"
+119,trade,engine_purchase_quote,1000,MU,Class 1 engine repurchase,J119-R003 frame 78,Direct display; single branch observation
+119,equipment,engine_class,1,display,Engine restored,J119-R003 frame 81,Direct display; single branch observation
+119,equipment,mass,110,tons,Engine restored,J119-R003 frame 81,Direct display; single branch observation
+119,equipment,acceleration,4,G,Engine restored,J119-R003 frame 81,Direct display; single branch observation
+119,equipment,cash,8562,MU,Engine restored,J119-R003 frame 81,Direct display; single branch observation
+119,equipment,fuel,13.4,m3,Engine restored,J119-R003 frame 81,Direct display; single branch observation
+119,trade,net_engine_cycle_cost,100,MU,Same-session sale and repurchase,J119-R003 frame 81,Derived f27 versus f81
+119,equipment,preflight_completed,1,boolean,Boarding after engine replacement,J119-R003 frame 99,Positive matched branch observation; no launch
+119,equipment,missile_class,1,display,Before last weapon sale,J119-R004 frame 44,Direct display; single branch observation
+119,equipment,shield_class,1,display,Before last weapon sale,J119-R004 frame 44,Direct display; single branch observation
+119,equipment,engine_class,2,display,Before last weapon sale,J119-R004 frame 44,Direct display; single branch observation
+119,equipment,armor_class,3,display,Before last weapon sale,J119-R004 frame 44,Direct display; single branch observation
+119,equipment,mass,191,tons,Before last weapon sale,J119-R004 frame 44,Direct display; single branch observation
+119,equipment,acceleration,5,G,Before last weapon sale,J119-R004 frame 44,Direct display; single branch observation
+119,equipment,cash,1728,MU,Before last weapon sale,J119-R004 frame 44,Direct display; single branch observation
+119,equipment,fuel,13.4,m3,Before last weapon sale,J119-R004 frame 44,Direct display; single branch observation
+119,trade,missile_sale_quote,11400,MU,Class 1 missile launcher,J119-R004 frame 53,Direct display; single branch observation
+119,equipment,missile_installed,0,boolean,After last weapon sale,J119-R004 frame 56,Direct display; single branch observation
+119,equipment,mass,186,tons,After last weapon sale,J119-R004 frame 56,Direct display; single branch observation
+119,equipment,acceleration,5,G,After last weapon sale,J119-R004 frame 56,Direct display; single branch observation
+119,equipment,cash,13128,MU,After last weapon sale,J119-R004 frame 56,Direct display; single branch observation
+119,equipment,fuel,13.4,m3,After last weapon sale,J119-R004 frame 56,Direct display; single branch observation
+119,trade,sale_credit,11400,MU,Sale outcomes,J119-R004 frame 56,Derived f44 and f56
+119,trade,mass_reduction,5,tons,Sale outcomes,J119-R004 frame 56,Derived f44 and f56
+119,equipment,shields_up,1,boolean,"Shield accepted, weapon arming refused",J119-R004 frame 90,Explicit hardware absence refusal; no combat
+119,equipment,weapons_armed,0,boolean,"Shield accepted, weapon arming refused",J119-R004 frame 90,Explicit hardware absence refusal; no combat
+119,equipment,arm_accepted,0,boolean,"Shield accepted, weapon arming refused",J119-R004 frame 90,Explicit hardware absence refusal; no combat
+119,equipment,energy,13.4,display,"Shield accepted, weapon arming refused",J119-R004 frame 90,Explicit hardware absence refusal; no combat
+119,mining,promethium,5.1,m3,Independent restart inventory,J119-R005 frame 6,Verified pair; no additional collection
+119,mining,chromium,3.7,m3,Independent restart inventory,J119-R005 frame 6,Verified pair; no additional collection
+119,mining,titanium,1.1,m3,Independent restart inventory,J119-R005 frame 6,Verified pair; no additional collection
+119,mining,fuel,13.4,m3,Independent restart inventory,J119-R005 frame 6,Verified pair; no additional collection
+119,communications,sector_x,150,sector,Independent restart location and energy,J119-R006 frame 6,Contact portrait/menu did not persist identically
+119,communications,sector_y,98,sector,Independent restart location and energy,J119-R006 frame 6,Contact portrait/menu did not persist identically
+119,communications,energy,15.4,display,Independent restart location and energy,J119-R006 frame 6,Contact portrait/menu did not persist identically
+119,equipment,engine_class,1,display,Independent restart restored engine,J119-R007 frame 24,Direct display; single branch observation
+119,equipment,mass,110,tons,Independent restart restored engine,J119-R007 frame 24,Direct display; single branch observation
+119,equipment,acceleration,4,G,Independent restart restored engine,J119-R007 frame 24,Direct display; single branch observation
+119,equipment,cash,8562,MU,Independent restart restored engine,J119-R007 frame 24,Direct display; single branch observation
+119,equipment,pods,1,count,Independent restart restored engine,J119-R007 frame 24,Direct display; single branch observation
+119,equipment,fuel,13.4,m3,Independent restart restored engine,J119-R007 frame 24,Direct display; single branch observation
+119,equipment,shields_up,1,boolean,Independent restart repeats arming refusal,J119-R008 frame 10,Direct display; single branch observation
+119,equipment,weapons_armed,0,boolean,Independent restart repeats arming refusal,J119-R008 frame 10,Direct display; single branch observation
+119,equipment,arm_accepted,0,boolean,Independent restart repeats arming refusal,J119-R008 frame 10,Direct display; single branch observation
+119,equipment,missile_installed,0,boolean,Independent restart confirms sale,J119-R008 frame 39,Direct display; single branch observation
+119,equipment,shield_class,1,display,Independent restart confirms sale,J119-R008 frame 39,Direct display; single branch observation
+119,equipment,mass,186,tons,Independent restart confirms sale,J119-R008 frame 39,Direct display; single branch observation
+119,equipment,acceleration,5,G,Independent restart confirms sale,J119-R008 frame 39,Direct display; single branch observation
+119,equipment,cash,13128,MU,Independent restart confirms sale,J119-R008 frame 39,Direct display; single branch observation
+119,equipment,fuel,13.4,m3,Independent restart confirms sale,J119-R008 frame 39,Direct display; single branch observation

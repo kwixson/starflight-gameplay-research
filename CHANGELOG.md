@@ -1,5 +1,10 @@
 # Changelog
 
+## Journal 119 — 2026-12-20
+
+- Added one archive, 8 runs, 502 matching captures, 306 attempted inputs and 97 curated measurements; no new exceptions.
+- Matched harvested-site negative revisit, two distinct unsolicited contact statements, engine-removal preflight refusal and reinstatement, and last-weapon sale with arming refusal. Four independently verified saves.
+
 ## Journal 118 — 2026-12-20
 
 - Added one archive, 7 runs, 283 matching captures, 170 attempted inputs and 68 curated measurements; no new exceptions.
