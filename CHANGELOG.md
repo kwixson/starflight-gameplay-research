@@ -1,5 +1,10 @@
 # Changelog
 
+## Journal 121 — 2026-12-20
+
+- Added one archive, 8 runs, 614 matching captures, 341 attempted inputs and 102 curated measurements; no new exceptions.
+- New chromium recovery, readiness and bounded comparison trials. See findings for verified outcomes and limitations.
+
 ## Journal 120 — 2026-12-20
 
 - Added one archive, 7 runs, 544 matching captures, 428 attempted inputs and 117 curated measurements; no new exceptions.

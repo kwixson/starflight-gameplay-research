@@ -1,0 +1,103 @@
+journal,category,metric,value,unit,context,source_reference,qualification
+121,mining,tungsten,6.7,m3,Initial ship cargo,J121-R001 frame 6,Direct display; single branch observation
+121,mining,titanium,1.1,m3,Initial ship cargo,J121-R001 frame 6,Direct display; single branch observation
+121,mining,fuel,13.4,m3,Initial ship cargo,J121-R001 frame 6,Direct display; single branch observation
+121,mining,vehicle_energy,100,%,Disembarked,J121-R001 frame 13,Direct display; single branch observation
+121,mining,efficiency,14,%,Disembarked,J121-R001 frame 13,Direct display; single branch observation
+121,mining,vitality,100,%,Disembarked,J121-R001 frame 13,Direct display; single branch observation
+121,mining,cargo,0,%,Disembarked,J121-R001 frame 13,Direct display; single branch observation
+121,mining,ship_distance,1,km,Disembarked,J121-R001 frame 13,Direct display; single branch observation
+121,mining,vehicle_energy,98,%,Eastward marker approach,J121-R001 frame 19,Direct display; single branch observation
+121,mining,efficiency,14,%,Eastward marker approach,J121-R001 frame 19,Direct display; single branch observation
+121,mining,vitality,100,%,Eastward marker approach,J121-R001 frame 19,Direct display; single branch observation
+121,mining,ship_distance,3,km,Eastward marker approach,J121-R001 frame 19,Direct display; single branch observation
+121,mining,latitude,24,deg N,Marker overlap,J121-R001 frame 28,Direct display; single branch observation
+121,mining,longitude,20,deg W,Marker overlap,J121-R001 frame 28,Direct display; single branch observation
+121,mining,vehicle_energy,93,%,Marker overlap,J121-R001 frame 28,Direct display; single branch observation
+121,mining,efficiency,14,%,Marker overlap,J121-R001 frame 28,Direct display; single branch observation
+121,mining,vitality,100,%,Marker overlap,J121-R001 frame 28,Direct display; single branch observation
+121,mining,ship_distance,10,km,Marker overlap,J121-R001 frame 28,Direct display; single branch observation
+121,mining,chromium,2.5,m3,Ground chromium,J121-R001 frame 34,Direct display; single branch observation
+121,mining,displayed_value,260,displayed MU,Ground chromium,J121-R001 frame 34,Direct display; single branch observation
+121,mining,chromium,2.5,m3,Transferred to vehicle,J121-R001 frame 43,Direct display; single branch observation
+121,mining,vehicle_cargo,5,%,Transferred to vehicle,J121-R001 frame 43,Direct display; single branch observation
+121,mining,vehicle_energy,93,%,Transferred to vehicle,J121-R001 frame 43,Direct display; single branch observation
+121,mining,vitality,100,%,Transferred to vehicle,J121-R001 frame 43,Direct display; single branch observation
+121,mining,vehicle_energy,90,%,Return near ship,J121-R001 frame 53,Direct display; single branch observation
+121,mining,efficiency,13,%,Return near ship,J121-R001 frame 53,Direct display; single branch observation
+121,mining,vitality,100,%,Return near ship,J121-R001 frame 53,Direct display; single branch observation
+121,mining,ship_distance,3,km,Return near ship,J121-R001 frame 53,Direct display; single branch observation
+121,mining,chromium,2.5,m3,Reboarded cargo,J121-R001 frame 71,Direct display; single branch observation
+121,mining,tungsten,6.7,m3,Reboarded cargo,J121-R001 frame 71,Direct display; single branch observation
+121,mining,fuel,13.4,m3,Reboarded cargo,J121-R001 frame 71,Direct display; single branch observation
+121,contact,sector_x,126,sector,Prior greeting ended; armed and shielded,J121-R002 frame 6,Direct display; single branch observation
+121,contact,sector_y,109,sector,Prior greeting ended; armed and shielded,J121-R002 frame 6,Direct display; single branch observation
+121,contact,energy,10.1,displayed units,Prior greeting ended; armed and shielded,J121-R002 frame 6,Direct display; single branch observation
+121,contact,cargo,11,%,Prior greeting ended; armed and shielded,J121-R002 frame 6,Direct display; single branch observation
+121,contact,hail_success,0,boolean,No target; negative result,J121-R002 frame 14,Direct display; single branch observation
+121,combat,energy,9.9,displayed units,After shield lowered,J121-R002 frame 44,Direct display; single branch observation
+121,combat,sector_x,127,sector,After disarming and maneuver,J121-R002 frame 54,Direct display; single branch observation
+121,combat,sector_y,109,sector,After disarming and maneuver,J121-R002 frame 54,Direct display; single branch observation
+121,combat,energy,9.84,displayed units,After disarming and maneuver,J121-R002 frame 54,Direct display; single branch observation
+121,contact,sector_x,127,sector,Bounded transit after termination,J121-R002 frame 75,Direct display; single branch observation
+121,contact,sector_y,109,sector,Bounded transit after termination,J121-R002 frame 75,Direct display; single branch observation
+121,contact,energy,9.5,displayed units,Bounded transit after termination,J121-R002 frame 75,Direct display; single branch observation
+121,contact,cargo,10,%,Bounded transit after termination,J121-R002 frame 75,Direct display; single branch observation
+121,trade,account,9022,MU,Initial buy table,J121-R003 frame 11,Direct display; single branch observation
+121,trade,molybdenum,0,m3,Initial buy table,J121-R003 frame 11,Direct display; single branch observation
+121,trade,buy_quote,320,MU/m3,Initial buy table,J121-R003 frame 11,Direct display; single branch observation
+121,trade,aluminum,1,m3,Initial buy table,J121-R003 frame 11,Direct display; single branch observation
+121,trade,fuel,13.4,m3,Initial buy table,J121-R003 frame 11,Direct display; single branch observation
+121,trade,buy_max,28.1,m3,Molybdenum initial maximum,J121-R003 frame 99,"Displayed; matches budget floored to tenths, capacity not independently isolated"
+121,trade,account,8638,MU,Actual purchase,J121-R003 frame 104,Account and volume direct; debit calculated against frame 11
+121,trade,molybdenum,1.2,m3,Actual purchase,J121-R003 frame 104,Account and volume direct; debit calculated against frame 11
+121,trade,purchase_debit,384,MU,Actual purchase,J121-R003 frame 104,Account and volume direct; debit calculated against frame 11
+121,trade,buy_max,26.9,m3,Molybdenum after purchase,J121-R003 frame 107,Displayed; matches budget floored to tenths
+121,trade,account,8638,MU,Sell list after zero purchase,J121-R003 frame 117,Direct display; single branch observation
+121,trade,molybdenum,1.2,m3,Sell list after zero purchase,J121-R003 frame 117,Direct display; single branch observation
+121,trade,sell_quote,160,MU/m3,Sell list after zero purchase,J121-R003 frame 117,Direct display; single branch observation
+121,trade,sell_max,1.2,m3,Maximum shown for owned molybdenum,J121-R003 frame 121,Direct display; single branch observation
+121,trade,account,8670,MU,After partial resale,J121-R003 frame 126,"Account and inventory direct; volume, proceeds and realized loss calculated against frames 104/117"
+121,trade,molybdenum,1,m3,After partial resale,J121-R003 frame 126,"Account and inventory direct; volume, proceeds and realized loss calculated against frames 104/117"
+121,trade,sell_volume,0.2,m3,After partial resale,J121-R003 frame 126,"Account and inventory direct; volume, proceeds and realized loss calculated against frames 104/117"
+121,trade,proceeds,32,MU,After partial resale,J121-R003 frame 126,"Account and inventory direct; volume, proceeds and realized loss calculated against frames 104/117"
+121,trade,realized_loss,32,MU,After partial resale,J121-R003 frame 126,"Account and inventory direct; volume, proceeds and realized loss calculated against frames 104/117"
+121,exploration,sector_x,143,sector,Initial southern system,J121-R004 frame 6,Direct display; single branch observation
+121,exploration,sector_y,82,sector,Initial southern system,J121-R004 frame 6,Direct display; single branch observation
+121,exploration,energy,13.8,displayed units,Initial southern system,J121-R004 frame 6,Direct display; single branch observation
+121,exploration,target_scan_success,0,boolean,Explicit no object scan; negative trial,J121-R004 frame 19,Direct display; single branch observation
+121,contact,sector_x,123,sector,Same J107 armedOutbound start as J108 R002,J121-R005 frame 6,Direct display; single branch observation
+121,contact,sector_y,109,sector,Same J107 armedOutbound start as J108 R002,J121-R005 frame 6,Direct display; single branch observation
+121,contact,energy,11.5,displayed units,Same J107 armedOutbound start as J108 R002,J121-R005 frame 6,Direct display; single branch observation
+121,contact,shields_up,0,boolean,Shields lowered and weapons disarmed before transit,J121-R005 frame 32,Direct display; single branch observation
+121,contact,armed,0,boolean,Shields lowered and weapons disarmed before transit,J121-R005 frame 32,Direct display; single branch observation
+121,contact,energy,11.3,displayed units,Shields lowered and weapons disarmed before transit,J121-R005 frame 32,Direct display; single branch observation
+121,contact,sector_x,124,sector,First sector east,J121-R005 frame 40,Direct display; single branch observation
+121,contact,energy,11.24,displayed units,First sector east,J121-R005 frame 40,Direct display; single branch observation
+121,contact,sector_x,125,sector,Second sector east,J121-R005 frame 43,Direct display; single branch observation
+121,contact,energy,11.24,displayed units,Second sector east,J121-R005 frame 43,Direct display; single branch observation
+121,contact,sector_x,126,sector,Unidentified contact after third east movement,J121-R005 frame 47,Direct display; single branch observation
+121,contact,sector_y,109,sector,Unidentified contact after third east movement,J121-R005 frame 47,Direct display; single branch observation
+121,contact,energy,10.22,displayed units,Unidentified contact after third east movement,J121-R005 frame 47,Direct display; single branch observation
+121,contact,cargo,11,%,Unidentified contact after third east movement,J121-R005 frame 47,Direct display; single branch observation
+121,contact,incoming_greeting,1,boolean,Greeting references Veloxi; also occurred with weapons/shields on in J108 R002,J121-R005 frame 55,"Direct; comparison single branch each, not causal"
+121,contact,scan_notification,1,boolean,"Explicit ship-being-scanned report, no damage shown",J121-R005 frame 90,Direct display; single branch observation
+121,contact,incoming_messages_observed,2,count,"Second, longer incoming message",J121-R005 frame 122,"Direct display, count across frames 55 and 122; no established reply or exact relationship effect"
+121,contact,energy,10.3,displayed units,"Second, longer incoming message",J121-R005 frame 122,"Direct display, count across frames 55 and 122; no established reply or exact relationship effect"
+121,contact,armed,0,boolean,"Second, longer incoming message",J121-R005 frame 122,"Direct display, count across frames 55 and 122; no established reply or exact relationship effect"
+121,contact,shields_up,0,boolean,"Second, longer incoming message",J121-R005 frame 122,"Direct display, count across frames 55 and 122; no established reply or exact relationship effect"
+121,mining,chromium,2.5,m3,Restart verification,J121-R006 frame 6,Direct display; single branch observation
+121,mining,tungsten,6.7,m3,Restart verification,J121-R006 frame 6,Direct display; single branch observation
+121,mining,titanium,1.1,m3,Restart verification,J121-R006 frame 6,Direct display; single branch observation
+121,mining,fuel,13.4,m3,Restart verification,J121-R006 frame 6,Direct display; single branch observation
+121,trade,molybdenum,1,m3,Restart verification,J121-R007 frame 6,Direct display; single branch observation
+121,trade,account,8670,MU,Restart verification,J121-R007 frame 6,Direct display; single branch observation
+121,trade,sell_quote,160,MU/m3,Restart verification,J121-R007 frame 6,Direct display; single branch observation
+121,trade,aluminum,1,m3,Restart verification,J121-R007 frame 6,Direct display; single branch observation
+121,trade,fuel,13.4,m3,Restart verification,J121-R007 frame 6,Direct display; single branch observation
+121,contact,sector_x,126,sector,Restart verified unarmed extended-contact checkpoint,J121-R008 frame 6,"Direct restart; green icon and latest message visible, not guaranteed reply availability"
+121,contact,sector_y,109,sector,Restart verified unarmed extended-contact checkpoint,J121-R008 frame 6,"Direct restart; green icon and latest message visible, not guaranteed reply availability"
+121,contact,energy,10.3,displayed units,Restart verified unarmed extended-contact checkpoint,J121-R008 frame 6,"Direct restart; green icon and latest message visible, not guaranteed reply availability"
+121,contact,armed,0,boolean,Restart verified unarmed extended-contact checkpoint,J121-R008 frame 6,"Direct restart; green icon and latest message visible, not guaranteed reply availability"
+121,contact,shields_up,0,boolean,Restart verified unarmed extended-contact checkpoint,J121-R008 frame 6,"Direct restart; green icon and latest message visible, not guaranteed reply availability"
+121,contact,visible_contact,1,boolean,Restart verified unarmed extended-contact checkpoint,J121-R008 frame 6,"Direct restart; green icon and latest message visible, not guaranteed reply availability"
