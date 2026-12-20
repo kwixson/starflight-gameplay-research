@@ -1,5 +1,13 @@
 # Changelog
 
+## Journal 110 — 2026-12-20
+
+- Added one archive, nine runs, 555 matching captures, 388 attempted inputs and 186 measurement rows; no new exceptions.
+- Deliberate refusal contrasted with earlier affirmative response; subsequent adverse notifications and damage display, unsaved.
+- Observed maximum commodity purchase clamp and insufficient-funds response; verified account and cargo.
+- Assigned new recruit to two positions and confirmed persistence; bounded mineral route negative, player-authored log edit persisted. Four independent normal-save reloads.
+- Existing records, corrections and machine-readable documentation preserved.
+
 ## Journal 109 — 2026-12-19
 
 - Added one archive, eight runs, 529 matching captures, 456 attempted inputs and 135 measurement rows; no new exceptions.

@@ -1,0 +1,187 @@
+journal,category,metric,value,unit,context,source_reference,qualification
+110,communications,position_x,123,displayed_coordinate,Refusal branch status,J110-R001 frame 6,Direct display; single branch observation
+110,communications,position_y,109,displayed_coordinate,Refusal branch status,J110-R001 frame 6,Direct display; single branch observation
+110,communications,ship_energy,11.5,displayed_units,Refusal branch status,J110-R001 frame 6,Direct display; single branch observation
+110,communications,cargo_percent,12,percent,Refusal branch status,J110-R001 frame 6,Direct display; single branch observation
+110,communications,shields_up,1,boolean,Refusal branch status,J110-R001 frame 6,Direct display; single branch observation
+110,communications,weapons_armed,1,boolean,Refusal branch status,J110-R001 frame 6,Direct display; single branch observation
+110,communications,damage_reported,0,boolean,Refusal branch status,J110-R001 frame 6,Direct display; single branch observation
+110,communications,position_x,123,displayed_coordinate,Refusal branch status,J110-R001 frame 23,Direct display; single branch observation
+110,communications,position_y,109,displayed_coordinate,Refusal branch status,J110-R001 frame 23,Direct display; single branch observation
+110,communications,ship_energy,11.3,displayed_units,Refusal branch status,J110-R001 frame 23,Direct display; single branch observation
+110,communications,cargo_percent,12,percent,Refusal branch status,J110-R001 frame 23,Direct display; single branch observation
+110,communications,shields_up,1,boolean,Refusal branch status,J110-R001 frame 23,Direct display; single branch observation
+110,communications,weapons_armed,0,boolean,Refusal branch status,J110-R001 frame 23,Direct display; single branch observation
+110,communications,damage_reported,0,boolean,Refusal branch status,J110-R001 frame 23,Direct display; single branch observation
+110,communications,position_x,125,displayed_coordinate,Refusal branch status,J110-R001 frame 36,Direct display; single branch observation
+110,communications,position_y,109,displayed_coordinate,Refusal branch status,J110-R001 frame 36,Direct display; single branch observation
+110,communications,ship_energy,11.24,displayed_units,Refusal branch status,J110-R001 frame 36,Direct display; single branch observation
+110,communications,cargo_percent,12,percent,Refusal branch status,J110-R001 frame 36,Direct display; single branch observation
+110,communications,shields_up,1,boolean,Refusal branch status,J110-R001 frame 36,Direct display; single branch observation
+110,communications,weapons_armed,0,boolean,Refusal branch status,J110-R001 frame 36,Direct display; single branch observation
+110,communications,damage_reported,0,boolean,Refusal branch status,J110-R001 frame 36,Direct display; single branch observation
+110,communications,position_x,126,displayed_coordinate,Refusal branch status,J110-R001 frame 42,Direct display; single branch observation
+110,communications,position_y,109,displayed_coordinate,Refusal branch status,J110-R001 frame 42,Direct display; single branch observation
+110,communications,ship_energy,10.2,displayed_units,Refusal branch status,J110-R001 frame 42,Direct display; single branch observation
+110,communications,cargo_percent,11,percent,Refusal branch status,J110-R001 frame 42,Direct display; single branch observation
+110,communications,shields_up,1,boolean,Refusal branch status,J110-R001 frame 42,Direct display; single branch observation
+110,communications,weapons_armed,0,boolean,Refusal branch status,J110-R001 frame 42,Direct display; single branch observation
+110,communications,damage_reported,0,boolean,Refusal branch status,J110-R001 frame 42,Direct display; single branch observation
+110,communications,position_x,126,displayed_coordinate,Refusal branch status,J110-R001 frame 77,Direct display; single branch observation
+110,communications,position_y,109,displayed_coordinate,Refusal branch status,J110-R001 frame 77,Direct display; single branch observation
+110,communications,ship_energy,10.1,displayed_units,Refusal branch status,J110-R001 frame 77,Direct display; single branch observation
+110,communications,cargo_percent,11,percent,Refusal branch status,J110-R001 frame 77,Direct display; single branch observation
+110,communications,shields_up,1,boolean,Refusal branch status,J110-R001 frame 77,Direct display; single branch observation
+110,communications,weapons_armed,0,boolean,Refusal branch status,J110-R001 frame 77,Direct display; single branch observation
+110,communications,damage_reported,0,boolean,Refusal branch status,J110-R001 frame 77,Direct display; single branch observation
+110,communications,position_x,126,displayed_coordinate,Refusal branch status,J110-R001 frame 82,Direct display; single branch observation
+110,communications,position_y,109,displayed_coordinate,Refusal branch status,J110-R001 frame 82,Direct display; single branch observation
+110,communications,ship_energy,10.1,displayed_units,Refusal branch status,J110-R001 frame 82,Direct display; single branch observation
+110,communications,cargo_percent,11,percent,Refusal branch status,J110-R001 frame 82,Direct display; single branch observation
+110,communications,shields_up,1,boolean,Refusal branch status,J110-R001 frame 82,Direct display; single branch observation
+110,communications,weapons_armed,0,boolean,Refusal branch status,J110-R001 frame 82,Direct display; single branch observation
+110,communications,damage_reported,0,boolean,Refusal branch status,J110-R001 frame 82,Direct display; single branch observation
+110,communications,position_x,126,displayed_coordinate,Refusal branch status,J110-R001 frame 88,Direct display; single branch observation
+110,communications,position_y,109,displayed_coordinate,Refusal branch status,J110-R001 frame 88,Direct display; single branch observation
+110,communications,ship_energy,10.0,displayed_units,Refusal branch status,J110-R001 frame 88,Direct display; single branch observation
+110,communications,cargo_percent,11,percent,Refusal branch status,J110-R001 frame 88,Direct display; single branch observation
+110,communications,shields_up,1,boolean,Refusal branch status,J110-R001 frame 88,Direct display; single branch observation
+110,communications,weapons_armed,0,boolean,Refusal branch status,J110-R001 frame 88,Direct display; single branch observation
+110,communications,damage_reported,0,boolean,Refusal branch status,J110-R001 frame 88,Direct display; single branch observation
+110,communications,outgoing_friendly_statement,1,boolean,Actual outgoing greeting,J110-R001 frame 68,Direct display; single branch observation
+110,communications,incoming_tribute_request,1,boolean,Partly translated request and response options,J110-R001 frame 75,Observed text supports interpretation; exact request amount unknown
+110,communications,explicit_refusal_transmitted,1,boolean,Verified negative response,J110-R001 frame 82,Direct display; single branch observation
+110,communications,nominal_energy_change,0,displayed_units,Frame77 to82,J110-R001 frame 82,Calculated from displayed energy; no immediate tribute-sized loss
+110,communications,encounter_terminated,1,boolean,Explicit communication termination,J110-R001 frame 82,Direct display; single branch observation
+110,combat,opponent_armed_report,1,boolean,After communication ended,J110-R001 frame 88,"Observed notification, not isolated causal rule"
+110,combat,missile_class_notification,2,displayed_class,Repeated notification,J110-R001 frame 88,Ownership and hit attribution not established
+110,combat,component_damage_panel_observed,1,boolean,Tiny red segment of engine bar,J110-R001 frame 98,Visual observation; no exact component efficiency measured
+110,combat,withdrawal_confirmed,0,boolean,Attempted maneuver still same displayed position,J110-R001 frame 104,Stopped unsaved; no confirmed escape
+110,cargo,latitude_north,43,displayed_degrees,Landed inventory,J110-R002 frame 6,Direct display; single branch observation
+110,cargo,longitude_west,19,displayed_degrees,Landed inventory,J110-R002 frame 6,Direct display; single branch observation
+110,cargo,chromium_volume,8.9,cubic_meters,Landed inventory,J110-R002 frame 6,Direct display; single branch observation
+110,cargo,promethium_volume,4.3,cubic_meters,Landed inventory,J110-R002 frame 6,Direct display; single branch observation
+110,cargo,fuel_volume,13.4,cubic_meters,Landed inventory,J110-R002 frame 6,Direct display; single branch observation
+110,cargo,latitude_north,43,displayed_degrees,Landed inventory,J110-R002 frame 119,Direct display; single branch observation
+110,cargo,longitude_west,19,displayed_degrees,Landed inventory,J110-R002 frame 119,Direct display; single branch observation
+110,cargo,chromium_volume,8.9,cubic_meters,Landed inventory,J110-R002 frame 119,Direct display; single branch observation
+110,cargo,promethium_volume,4.3,cubic_meters,Landed inventory,J110-R002 frame 119,Direct display; single branch observation
+110,cargo,fuel_volume,13.4,cubic_meters,Landed inventory,J110-R002 frame 119,Direct display; single branch observation
+110,cargo,latitude_north,43,displayed_degrees,Landed inventory,J110-R006 frame 10,Direct display; single branch observation
+110,cargo,longitude_west,19,displayed_degrees,Landed inventory,J110-R006 frame 10,Direct display; single branch observation
+110,cargo,chromium_volume,8.9,cubic_meters,Landed inventory,J110-R006 frame 10,Direct display; single branch observation
+110,cargo,promethium_volume,4.3,cubic_meters,Landed inventory,J110-R006 frame 10,Direct display; single branch observation
+110,cargo,fuel_volume,13.4,cubic_meters,Landed inventory,J110-R006 frame 10,Direct display; single branch observation
+110,surface,latitude_north,43,displayed_degrees,West and south prospecting route,J110-R002 frame 19,Direct display; single branch observation
+110,surface,longitude_west,19,displayed_degrees,West and south prospecting route,J110-R002 frame 19,Direct display; single branch observation
+110,surface,vehicle_energy,100,percent,West and south prospecting route,J110-R002 frame 19,Direct display; single branch observation
+110,surface,vehicle_efficiency,16,percent,West and south prospecting route,J110-R002 frame 19,Direct display; single branch observation
+110,surface,ship_distance,1,km,West and south prospecting route,J110-R002 frame 19,Direct display; single branch observation
+110,surface,vehicle_cargo,0,percent,West and south prospecting route,J110-R002 frame 19,Direct display; single branch observation
+110,surface,crew_vitality,100,percent,West and south prospecting route,J110-R002 frame 19,Direct display; single branch observation
+110,surface,latitude_north,43,displayed_degrees,West and south prospecting route,J110-R002 frame 28,Direct display; single branch observation
+110,surface,longitude_west,19,displayed_degrees,West and south prospecting route,J110-R002 frame 28,Direct display; single branch observation
+110,surface,vehicle_energy,97,percent,West and south prospecting route,J110-R002 frame 28,Direct display; single branch observation
+110,surface,vehicle_efficiency,15,percent,West and south prospecting route,J110-R002 frame 28,Direct display; single branch observation
+110,surface,ship_distance,4,km,West and south prospecting route,J110-R002 frame 28,Direct display; single branch observation
+110,surface,vehicle_cargo,0,percent,West and south prospecting route,J110-R002 frame 28,Direct display; single branch observation
+110,surface,crew_vitality,100,percent,West and south prospecting route,J110-R002 frame 28,Direct display; single branch observation
+110,surface,latitude_north,43,displayed_degrees,West and south prospecting route,J110-R002 frame 40,Direct display; single branch observation
+110,surface,longitude_west,20,displayed_degrees,West and south prospecting route,J110-R002 frame 40,Direct display; single branch observation
+110,surface,vehicle_energy,95,percent,West and south prospecting route,J110-R002 frame 40,Direct display; single branch observation
+110,surface,vehicle_efficiency,14,percent,West and south prospecting route,J110-R002 frame 40,Direct display; single branch observation
+110,surface,ship_distance,7,km,West and south prospecting route,J110-R002 frame 40,Direct display; single branch observation
+110,surface,vehicle_cargo,0,percent,West and south prospecting route,J110-R002 frame 40,Direct display; single branch observation
+110,surface,crew_vitality,100,percent,West and south prospecting route,J110-R002 frame 40,Direct display; single branch observation
+110,surface,latitude_north,42,displayed_degrees,West and south prospecting route,J110-R002 frame 56,Direct display; single branch observation
+110,surface,longitude_west,20,displayed_degrees,West and south prospecting route,J110-R002 frame 56,Direct display; single branch observation
+110,surface,vehicle_energy,93,percent,West and south prospecting route,J110-R002 frame 56,Direct display; single branch observation
+110,surface,vehicle_efficiency,15,percent,West and south prospecting route,J110-R002 frame 56,Direct display; single branch observation
+110,surface,ship_distance,9,km,West and south prospecting route,J110-R002 frame 56,Direct display; single branch observation
+110,surface,vehicle_cargo,0,percent,West and south prospecting route,J110-R002 frame 56,Direct display; single branch observation
+110,surface,crew_vitality,100,percent,West and south prospecting route,J110-R002 frame 56,Direct display; single branch observation
+110,surface,latitude_north,42,displayed_degrees,West and south prospecting route,J110-R002 frame 73,Direct display; single branch observation
+110,surface,longitude_west,19,displayed_degrees,West and south prospecting route,J110-R002 frame 73,Direct display; single branch observation
+110,surface,vehicle_energy,90,percent,West and south prospecting route,J110-R002 frame 73,Direct display; single branch observation
+110,surface,vehicle_efficiency,14,percent,West and south prospecting route,J110-R002 frame 73,Direct display; single branch observation
+110,surface,ship_distance,7,km,West and south prospecting route,J110-R002 frame 73,Direct display; single branch observation
+110,surface,vehicle_cargo,0,percent,West and south prospecting route,J110-R002 frame 73,Direct display; single branch observation
+110,surface,crew_vitality,100,percent,West and south prospecting route,J110-R002 frame 73,Direct display; single branch observation
+110,surface,latitude_north,43,displayed_degrees,West and south prospecting route,J110-R002 frame 88,Direct display; single branch observation
+110,surface,longitude_west,19,displayed_degrees,West and south prospecting route,J110-R002 frame 88,Direct display; single branch observation
+110,surface,vehicle_energy,89,percent,West and south prospecting route,J110-R002 frame 88,Direct display; single branch observation
+110,surface,vehicle_efficiency,15,percent,West and south prospecting route,J110-R002 frame 88,Direct display; single branch observation
+110,surface,ship_distance,4,km,West and south prospecting route,J110-R002 frame 88,Direct display; single branch observation
+110,surface,vehicle_cargo,0,percent,West and south prospecting route,J110-R002 frame 88,Direct display; single branch observation
+110,surface,crew_vitality,100,percent,West and south prospecting route,J110-R002 frame 88,Direct display; single branch observation
+110,surface,latitude_north,43,displayed_degrees,West and south prospecting route,J110-R002 frame 98,Direct display; single branch observation
+110,surface,longitude_west,19,displayed_degrees,West and south prospecting route,J110-R002 frame 98,Direct display; single branch observation
+110,surface,vehicle_energy,87,percent,West and south prospecting route,J110-R002 frame 98,Direct display; single branch observation
+110,surface,vehicle_efficiency,16,percent,West and south prospecting route,J110-R002 frame 98,Direct display; single branch observation
+110,surface,ship_distance,1,km,West and south prospecting route,J110-R002 frame 98,Direct display; single branch observation
+110,surface,vehicle_cargo,0,percent,West and south prospecting route,J110-R002 frame 98,Direct display; single branch observation
+110,surface,crew_vitality,100,percent,West and south prospecting route,J110-R002 frame 98,Direct display; single branch observation
+110,surface,latitude_north,43,displayed_degrees,West and south prospecting route,J110-R002 frame 103,Direct display; single branch observation
+110,surface,longitude_west,19,displayed_degrees,West and south prospecting route,J110-R002 frame 103,Direct display; single branch observation
+110,surface,vehicle_energy,86,percent,West and south prospecting route,J110-R002 frame 103,Direct display; single branch observation
+110,surface,vehicle_efficiency,15,percent,West and south prospecting route,J110-R002 frame 103,Direct display; single branch observation
+110,surface,ship_distance,0,km,West and south prospecting route,J110-R002 frame 103,Direct display; single branch observation
+110,surface,vehicle_cargo,0,percent,West and south prospecting route,J110-R002 frame 103,Direct display; single branch observation
+110,surface,crew_vitality,100,percent,West and south prospecting route,J110-R002 frame 103,Direct display; single branch observation
+110,mining,available_surface_deposit_observed,0,boolean,Empty listing,J110-R002 frame 40,Bounded local negative
+110,mining,available_surface_deposit_observed,0,boolean,Empty listing,J110-R002 frame 56,Bounded local negative
+110,mining,available_surface_deposit_observed,0,boolean,Empty listing,J110-R002 frame 73,Bounded local negative
+110,mining,available_surface_deposit_observed,0,boolean,Empty listing,J110-R002 frame 88,Bounded local negative
+110,crew,navigation_skill,30,displayed_units,Personnel skill and assigned role display,J110-R003 frame 72,"Selected file skill, not necessarily assigned to both positions at this frame"
+110,crew,engineering_skill,48,displayed_units,Personnel skill and assigned role display,J110-R003 frame 72,"Selected file skill, not necessarily assigned to both positions at this frame"
+110,crew,distinct_assigned_characters,2,count,Personnel skill and assigned role display,J110-R003 frame 72,"Selected file skill, not necessarily assigned to both positions at this frame"
+110,crew,navigation_skill,50,displayed_units,Personnel skill and assigned role display,J110-R003 frame 78,"Selected file skill, not necessarily assigned to both positions at this frame"
+110,crew,engineering_skill,50,displayed_units,Personnel skill and assigned role display,J110-R003 frame 78,"Selected file skill, not necessarily assigned to both positions at this frame"
+110,crew,distinct_assigned_characters,2,count,Personnel skill and assigned role display,J110-R003 frame 78,"Selected file skill, not necessarily assigned to both positions at this frame"
+110,crew,navigation_skill,50,displayed_units,Personnel skill and assigned role display,J110-R007 frame 9,"Selected file skill, not necessarily assigned to both positions at this frame"
+110,crew,engineering_skill,50,displayed_units,Personnel skill and assigned role display,J110-R007 frame 9,"Selected file skill, not necessarily assigned to both positions at this frame"
+110,crew,distinct_assigned_characters,3,count,Personnel skill and assigned role display,J110-R007 frame 9,"Selected file skill, not necessarily assigned to both positions at this frame"
+110,crew,staffed_roles,6,count,Role assignment status,J110-R003 frame 69,Direct display; single branch observation
+110,crew,distinct_assigned_characters,2,count,Role assignment status,J110-R003 frame 69,Direct display; single branch observation
+110,crew,staffed_roles,6,count,Role assignment status,J110-R003 frame 95,Direct display; single branch observation
+110,crew,distinct_assigned_characters,3,count,Role assignment status,J110-R003 frame 95,Direct display; single branch observation
+110,crew,staffed_roles,6,count,Role assignment status,J110-R007 frame 6,Direct display; single branch observation
+110,crew,distinct_assigned_characters,3,count,Role assignment status,J110-R007 frame 6,Direct display; single branch observation
+110,crew,changed_roles,2,count,Navigation and engineering newly assigned,J110-R003 frame 95,"Compared with frame69, not operational performance"
+110,crew,assigned_navigation_skill_change,20,displayed_units,File1 to file2,J110-R003 frame 95,Calculated from frames72 and78; not a flight test
+110,crew,assigned_engineering_skill_change,2,displayed_units,File1 to file2,J110-R003 frame 95,Calculated from frames72 and78; not a repair test
+110,trade,molybdenum_volume,0,cubic_meters,Molybdenum buy listing,J110-R004 frame 42,Direct display; single branch observation
+110,trade,account_balance,11036,MU,Molybdenum buy listing,J110-R004 frame 42,Direct display; single branch observation
+110,trade,molybdenum_unit_purchase_price,320,MU_per_cubic_meter,Molybdenum buy listing,J110-R004 frame 42,Direct display; single branch observation
+110,trade,molybdenum_volume,0,cubic_meters,Molybdenum buy listing,J110-R004 frame 47,Direct display; single branch observation
+110,trade,account_balance,11036,MU,Molybdenum buy listing,J110-R004 frame 47,Direct display; single branch observation
+110,trade,molybdenum_unit_purchase_price,320,MU_per_cubic_meter,Molybdenum buy listing,J110-R004 frame 47,Direct display; single branch observation
+110,trade,molybdenum_volume,0,cubic_meters,Molybdenum buy listing,J110-R004 frame 50,Direct display; single branch observation
+110,trade,account_balance,11036,MU,Molybdenum buy listing,J110-R004 frame 50,Direct display; single branch observation
+110,trade,molybdenum_unit_purchase_price,320,MU_per_cubic_meter,Molybdenum buy listing,J110-R004 frame 50,Direct display; single branch observation
+110,trade,molybdenum_volume,34.4,cubic_meters,Molybdenum buy listing,J110-R004 frame 56,Direct display; single branch observation
+110,trade,account_balance,28,MU,Molybdenum buy listing,J110-R004 frame 56,Direct display; single branch observation
+110,trade,molybdenum_unit_purchase_price,320,MU_per_cubic_meter,Molybdenum buy listing,J110-R004 frame 56,Direct display; single branch observation
+110,trade,molybdenum_volume,34.4,cubic_meters,Molybdenum buy listing,J110-R004 frame 60,Direct display; single branch observation
+110,trade,account_balance,28,MU,Molybdenum buy listing,J110-R004 frame 60,Direct display; single branch observation
+110,trade,molybdenum_unit_purchase_price,320,MU_per_cubic_meter,Molybdenum buy listing,J110-R004 frame 60,Direct display; single branch observation
+110,trade,molybdenum_volume,34.4,cubic_meters,Molybdenum buy listing,J110-R008 frame 6,Direct display; single branch observation
+110,trade,account_balance,28,MU,Molybdenum buy listing,J110-R008 frame 6,Direct display; single branch observation
+110,trade,molybdenum_unit_purchase_price,320,MU_per_cubic_meter,Molybdenum buy listing,J110-R008 frame 6,Direct display; single branch observation
+110,trade,maximum_purchase_volume_quote,34.4,cubic_meters,Displayed allowable volume,J110-R004 frame 42,Cash limit consistent with observed arithmetic; capacity not controlled
+110,trade,maximum_purchase_volume_quote,34.4,cubic_meters,Displayed allowable volume,J110-R004 frame 50,Cash limit consistent with observed arithmetic; capacity not controlled
+110,trade,requested_purchase_volume,0,cubic_meters,Zero input,J110-R004 frame 47,"Attempted purchase, no change observed"
+110,trade,requested_purchase_volume,34.5,cubic_meters,Above quoted volume,J110-R004 frame 56,Attempted purchase; actual amount 34.4
+110,trade,actual_purchase_volume,34.4,cubic_meters,Clamped purchase,J110-R004 frame 56,Difference in displayed amounts
+110,trade,actual_purchase_debit,11008,MU,Balance before/after,J110-R004 frame 56,Calculated difference; equals 34.4 times quoted price
+110,trade,insufficient_funds_report,1,boolean,Subsequent attempt after balance28,J110-R004 frame 60,No additional debit or inventory change
+110,story,first_line_character_count,6,count,Player-authored log editing,J110-R005 frame 6,Count of visible original test characters; not recovered dialogue
+110,story,second_line_character_count,4,count,Player-authored log editing,J110-R005 frame 6,Count of visible original test characters; not recovered dialogue
+110,story,first_line_character_count,6,count,Player-authored log editing,J110-R005 frame 21,Count of visible original test characters; not recovered dialogue
+110,story,second_line_character_count,3,count,Player-authored log editing,J110-R005 frame 21,Count of visible original test characters; not recovered dialogue
+110,story,first_line_character_count,6,count,Player-authored log editing,J110-R005 frame 24,Count of visible original test characters; not recovered dialogue
+110,story,second_line_character_count,0,count,Player-authored log editing,J110-R005 frame 24,Count of visible original test characters; not recovered dialogue
+110,story,first_line_character_count,6,count,Player-authored log editing,J110-R005 frame 29,Count of visible original test characters; not recovered dialogue
+110,story,second_line_character_count,6,count,Player-authored log editing,J110-R005 frame 29,Count of visible original test characters; not recovered dialogue
+110,story,first_line_character_count,6,count,Player-authored log editing,J110-R009 frame 6,Count of visible original test characters; not recovered dialogue
+110,story,second_line_character_count,6,count,Player-authored log editing,J110-R009 frame 6,Count of visible original test characters; not recovered dialogue
