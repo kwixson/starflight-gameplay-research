@@ -1,0 +1,2 @@
+journal,archive_filename,research_title,archive_bytes,archive_sha256,zip_crc,run_logs,capture_records,hash_match,hash_mismatch,file_missing,key_attempts,first_utc,last_utc,archive_crc32
+116,Starflight_Journal_116.zip,"Regional weather, polar transect and new stellar arrival",1598278,4bb9f770f7b93258843a3b4b3e254f18c02e1fbf56e5c0cb9e829c28b43e3737,pass,5,315,315,0,0,328,2026-12-20T11:28:19.611031+00:00,2026-12-20T11:34:51.205778+00:00,21ae65d1

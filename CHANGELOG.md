@@ -1,5 +1,10 @@
 # Changelog
 
+## Journal 116 — 2026-12-20
+
+- Added one archive, 5 runs, 315 matching captures, 328 attempted inputs and 66 curated measurements; no new exceptions.
+- Brief high-gravity landing with locally heavy snow and loss of tracking but no vitality reduction; west/southwest polar transect yielded no cargo and safely returned. Reached a new system and independently verified the normal save. Limited launch and map-focus trials explicitly qualified.
+
 ## Journal 115 — 2026-12-20
 
 - Added one archive, 6 runs, 452 matching captures, 363 attempted inputs and 87 curated measurements; no new exceptions.

@@ -1,0 +1,67 @@
+journal,category,metric,value,unit,context,source_reference,qualification
+116,navigation,energy,38.4,display_unit,Restored docked ship,J116-R001 frame 6,Direct display; single branch observation
+116,navigation,cargo,38,percent,Restored docked ship,J116-R001 frame 6,Direct display; single branch observation
+116,navigation,launch_completed,0,boolean,Launch trial stopped before confirmation,J116-R001 frame 40,Bounded failed trial; not a claim of general launch failure
+116,exploration,system_x,175,sector,Restored orbit scan; prior sensor reading,J116-R002 frame 6,"Displayed earlier sensor reading, not refreshed measurement"
+116,exploration,system_y,94,sector,Restored orbit scan; prior sensor reading,J116-R002 frame 6,"Displayed earlier sensor reading, not refreshed measurement"
+116,exploration,orbit,3,index,Restored orbit scan; prior sensor reading,J116-R002 frame 6,"Displayed earlier sensor reading, not refreshed measurement"
+116,exploration,gravity,1.8,G,Restored orbit scan; prior sensor reading,J116-R002 frame 6,"Displayed earlier sensor reading, not refreshed measurement"
+116,exploration,energy,12,display_unit,Restored orbit scan; prior sensor reading,J116-R002 frame 6,"Displayed earlier sensor reading, not refreshed measurement"
+116,exploration,cargo,12,percent,Restored orbit scan; prior sensor reading,J116-R002 frame 6,"Displayed earlier sensor reading, not refreshed measurement"
+116,exploration,latitude,-32,degree,Safe landing at selected site,J116-R002 frame 39,Direct display; single branch observation
+116,exploration,longitude,37,degree,Safe landing at selected site,J116-R002 frame 39,Direct display; single branch observation
+116,exploration,landing_success,1,boolean,Safe landing at selected site,J116-R002 frame 39,Direct display; single branch observation
+116,surface,vehicle_energy,100,percent,Heavy snowfall immediately after disembarking,J116-R002 frame 51,Direct display; single branch observation
+116,surface,efficiency,13,percent,Heavy snowfall immediately after disembarking,J116-R002 frame 51,Direct display; single branch observation
+116,surface,vitality,100,percent,Heavy snowfall immediately after disembarking,J116-R002 frame 51,Direct display; single branch observation
+116,surface,vehicle_cargo,0,percent,Heavy snowfall immediately after disembarking,J116-R002 frame 51,Direct display; single branch observation
+116,surface,ship_tracking_lost,1,boolean,Heavy snowfall immediately after disembarking,J116-R002 frame 51,Direct display; single branch observation
+116,surface,gravity,1.8,G,Local map and environmental readout,J116-R002 frame 66,Direct display; single branch observation
+116,surface,vehicle_energy,100,percent,Local map and environmental readout,J116-R002 frame 66,Direct display; single branch observation
+116,surface,vitality,100,percent,Local map and environmental readout,J116-R002 frame 66,Direct display; single branch observation
+116,surface,ship_tracking_lost,1,boolean,Local map and environmental readout,J116-R002 frame 66,Direct display; single branch observation
+116,surface,pickup_confirmed,0,boolean,Map-focus exit attempts unsuccessful,J116-R002 frame 86,Bounded trial; no movement or pickup verified
+116,exploration,fuel_volume,17.8,m3,Initial landed inventory,J116-R003 frame 6,Direct display; single branch observation
+116,surface,latitude,64,degree,West transect,J116-R003 frame 23,Direct display; single branch observation
+116,surface,longitude,148,degree,West transect,J116-R003 frame 23,Direct display; single branch observation
+116,surface,vehicle_energy,97,percent,West transect,J116-R003 frame 23,Direct display; single branch observation
+116,surface,efficiency,14,percent,West transect,J116-R003 frame 23,Direct display; single branch observation
+116,surface,vitality,100,percent,West transect,J116-R003 frame 23,Direct display; single branch observation
+116,surface,cargo,0,percent,West transect,J116-R003 frame 23,Direct display; single branch observation
+116,surface,ship_distance,4,km,West transect,J116-R003 frame 23,Direct display; single branch observation
+116,surface,latitude,63,degree,Southwest transect,J116-R003 frame 33,Direct display; single branch observation
+116,surface,longitude,147,degree,Southwest transect,J116-R003 frame 33,Direct display; single branch observation
+116,surface,vehicle_energy,93,percent,Southwest transect,J116-R003 frame 33,Direct display; single branch observation
+116,surface,vitality,100,percent,Southwest transect,J116-R003 frame 33,Direct display; single branch observation
+116,surface,cargo,0,percent,Southwest transect,J116-R003 frame 33,Direct display; single branch observation
+116,surface,ship_distance,13,km,Southwest transect,J116-R003 frame 33,Direct display; single branch observation
+116,surface,vehicle_energy,90,percent,Northeast return,J116-R003 frame 38,Direct display; single branch observation
+116,surface,vitality,100,percent,Northeast return,J116-R003 frame 38,Direct display; single branch observation
+116,surface,ship_distance,4,km,Northeast return,J116-R003 frame 38,Direct display; single branch observation
+116,surface,vehicle_energy,88,percent,Near ship,J116-R003 frame 52,Direct display; single branch observation
+116,surface,vitality,100,percent,Near ship,J116-R003 frame 52,Direct display; single branch observation
+116,surface,ship_distance,1,km,Near ship,J116-R003 frame 52,Direct display; single branch observation
+116,exploration,latitude,64,degree,Reboarded at original landing site,J116-R003 frame 95,Direct display; single branch observation
+116,exploration,longitude,149,degree,Reboarded at original landing site,J116-R003 frame 95,Direct display; single branch observation
+116,exploration,reboard_success,1,boolean,Reboarded at original landing site,J116-R003 frame 95,Direct display; single branch observation
+116,exploration,fuel_volume,17.8,m3,Post-return inventory unchanged at display precision,J116-R003 frame 100,Direct display; single branch observation
+116,exploration,recommendation_prompt_visible,1,boolean,Planet log opened recommendation prompt,J116-R003 frame 108,No recommendation submission verified
+116,navigation,system_x,145,sector,Initial outbound waypoint,J116-R004 frame 6,Direct display; single branch observation
+116,navigation,system_y,107,sector,Initial outbound waypoint,J116-R004 frame 6,Direct display; single branch observation
+116,navigation,energy,26.14,display_unit,Initial outbound waypoint,J116-R004 frame 6,Direct display; single branch observation
+116,navigation,cargo,26,percent,Initial outbound waypoint,J116-R004 frame 6,Direct display; single branch observation
+116,navigation,system_x,148,sector,Southeast transit; energy may be stale,J116-R004 frame 21,Displayed during transit; freshness uncertain
+116,navigation,system_y,104,sector,Southeast transit; energy may be stale,J116-R004 frame 21,Displayed during transit; freshness uncertain
+116,navigation,energy,26.04,display_unit,Southeast transit; energy may be stale,J116-R004 frame 21,Displayed during transit; freshness uncertain
+116,navigation,system_x,157,sector,Later southeast waypoint,J116-R004 frame 27,Direct display; single branch observation
+116,navigation,system_y,95,sector,Later southeast waypoint,J116-R004 frame 27,Direct display; single branch observation
+116,navigation,energy,20.28,display_unit,Later southeast waypoint,J116-R004 frame 27,Direct display; single branch observation
+116,navigation,cargo,20,percent,Later southeast waypoint,J116-R004 frame 27,Direct display; single branch observation
+116,exploration,system_x,158,sector,Stellar system arrival,J116-R004 frame 32,Direct display; single branch observation
+116,exploration,system_y,95,sector,Stellar system arrival,J116-R004 frame 32,Direct display; single branch observation
+116,exploration,ecosphere_lower,2,orbit_index,Stellar system arrival,J116-R004 frame 32,Direct display; single branch observation
+116,exploration,ecosphere_upper,4,orbit_index,Stellar system arrival,J116-R004 frame 32,Direct display; single branch observation
+116,exploration,system_x,158,sector,Independent reloaded arrival,J116-R005 frame 6,Direct display; single branch observation
+116,exploration,system_y,95,sector,Independent reloaded arrival,J116-R005 frame 6,Direct display; single branch observation
+116,exploration,ecosphere_lower,2,orbit_index,Independent reloaded arrival,J116-R005 frame 6,Direct display; single branch observation
+116,exploration,ecosphere_upper,4,orbit_index,Independent reloaded arrival,J116-R005 frame 6,Direct display; single branch observation
