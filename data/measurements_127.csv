@@ -1,0 +1,70 @@
+journal,category,metric,value,unit,context,source_reference,qualification
+127,cargo,zinc,9.0,m3,Baseline surface cargo,J127-R001 frame 6,Direct display; single branch observation
+127,cargo,titanium,1.1,m3,Baseline surface cargo,J127-R001 frame 6,Direct display; single branch observation
+127,cargo,fuel,13.4,m3,Baseline surface cargo,J127-R001 frame 6,Direct display; single branch observation
+127,cargo,jettison maximum,9.0,m3,Zinc quantity selector,J127-R001 frame 13,Direct display; single branch observation
+127,cargo,zinc,7.5,m3,After discarding zinc,J127-R001 frame 18,Direct display; single branch observation
+127,cargo,titanium,1.1,m3,After discarding zinc,J127-R001 frame 18,Direct display; single branch observation
+127,cargo,fuel,13.4,m3,After discarding zinc,J127-R001 frame 18,Direct display; single branch observation
+127,cargo,zinc discarded,1.5,m3,Before/after calculation,J127-R001 frame 18,Calculated from f6 and f18
+127,surface,vehicle energy,100,%,Disembarked at harvested site,J127-R001 frame 28,Direct display; single branch observation
+127,surface,vehicle efficiency,17,%,Disembarked at harvested site,J127-R001 frame 28,Direct display; single branch observation
+127,surface,vitality,100,%,Disembarked at harvested site,J127-R001 frame 28,Direct display; single branch observation
+127,surface,distance from ship,1,km,Disembarked at harvested site,J127-R001 frame 28,Direct display; single branch observation
+127,surface,nearby recoverable entries,0,count,Local inventory inspection,J127-R001 frame 34,Single bounded inspection; not global absence
+127,cargo,zinc,7.5,m3,After reboarding,J127-R001 frame 55,Direct display; single branch observation
+127,cargo,titanium,1.1,m3,After reboarding,J127-R001 frame 55,Direct display; single branch observation
+127,cargo,fuel,13.4,m3,After reboarding,J127-R001 frame 55,Direct display; single branch observation
+127,science,mass,2e+20,tons,Fresh sensor report,J127-R002 frame 69,Direct display; single branch observation
+127,science,biology rating,0,display units,Fresh sensor report,J127-R002 frame 69,Direct display; single branch observation
+127,science,mineral rating,23,display units,Fresh sensor report,J127-R002 frame 69,Direct display; single branch observation
+127,science,orbit,1,index,Planet analysis,J127-R002 frame 75,Direct display; single branch observation
+127,science,gravity,0.04,G,Planet analysis,J127-R002 frame 75,Direct display; single branch observation
+127,ship,energy,13.4,display units,Orbital status,J127-R002 frame 80,Direct display; single branch observation
+127,ship,cargo,23,%,Orbital status,J127-R002 frame 80,Direct display; single branch observation
+127,ship,damage,0,reported damage,Orbital status,J127-R002 frame 80,Direct display; single branch observation
+127,navigation,system x,125,coordinate,System position and ecosphere,J127-R002 frame 115,Direct display; single branch observation
+127,navigation,system y,100,coordinate,System position and ecosphere,J127-R002 frame 115,Direct display; single branch observation
+127,navigation,ecosphere min,3,orbit,System position and ecosphere,J127-R002 frame 115,Direct display; single branch observation
+127,navigation,ecosphere max,5,orbit,System position and ecosphere,J127-R002 frame 115,Direct display; single branch observation
+127,navigation,docking verified,0,boolean,Bounded transit trial,J127-R002 frame 132,Not reached; no sale confirmed
+127,contact,energy,10.3,display units,Baseline contact status,J127-R003 frame 6,Direct display; single branch observation
+127,contact,cargo,11,%,Baseline contact status,J127-R003 frame 6,Direct display; single branch observation
+127,contact,damage,0,reported damage,Baseline contact status,J127-R003 frame 6,Direct display; single branch observation
+127,contact,energy,10.3,display units,After hostile greeting then refusal,J127-R003 frame 64,Single branch; notification does not confirm continuing readiness
+127,contact,cargo,11,%,After hostile greeting then refusal,J127-R003 frame 64,Single branch; notification does not confirm continuing readiness
+127,contact,damage,0,reported damage,After hostile greeting then refusal,J127-R003 frame 64,Single branch; notification does not confirm continuing readiness
+127,contact,contact terminated,1,boolean,After hostile greeting then refusal,J127-R003 frame 64,Single branch; notification does not confirm continuing readiness
+127,contact,opponent arming notification,1,boolean,After hostile greeting then refusal,J127-R003 frame 64,Single branch; notification does not confirm continuing readiness
+127,engineering,engine class,2,class,Before engine transaction,J127-R004 frame 58,Direct display; single branch observation
+127,engineering,mass,186,tons,Before engine transaction,J127-R004 frame 58,Direct display; single branch observation
+127,engineering,acceleration,5,G,Before engine transaction,J127-R004 frame 58,Direct display; single branch observation
+127,engineering,balance,12928,MU,Before engine transaction,J127-R004 frame 58,Direct display; single branch observation
+127,engineering,fuel,13.4,m3,Before engine transaction,J127-R004 frame 58,Direct display; single branch observation
+127,engineering,class 3 quote,20000,MU,Direct replacement refused,J127-R004 frame 65,Direct display; single branch observation
+127,engineering,engine installed,0,boolean,After engine removed,J127-R004 frame 73,Direct display; single branch observation
+127,engineering,mass,136,tons,After engine removed,J127-R004 frame 73,Direct display; single branch observation
+127,engineering,acceleration,0,G,After engine removed,J127-R004 frame 73,Direct display; single branch observation
+127,engineering,balance,20528,MU,After engine removed,J127-R004 frame 73,Direct display; single branch observation
+127,engineering,class 2 resale,7600,MU,Calculated balance increase,J127-R004 frame 73,Calculated f58 to f73
+127,engineering,engine class,3,class,After class 3 installed,J127-R004 frame 87,Direct display; single branch observation
+127,engineering,mass,186,tons,After class 3 installed,J127-R004 frame 87,Direct display; single branch observation
+127,engineering,acceleration,8,G,After class 3 installed,J127-R004 frame 87,Direct display; single branch observation
+127,engineering,balance,528,MU,After class 3 installed,J127-R004 frame 87,Direct display; single branch observation
+127,engineering,shield class,1,class,After class 3 installed,J127-R004 frame 87,Direct display; single branch observation
+127,engineering,armor class,3,class,After class 3 installed,J127-R004 frame 87,Direct display; single branch observation
+127,engineering,fuel,13.4,m3,After class 3 installed,J127-R004 frame 87,Direct display; single branch observation
+127,engineering,net upgrade expense,12400,MU,Calculated difference,J127-R004 frame 87,Calculated f58 to f87; display acceleration is not a thrust measurement
+127,cargo,zinc,7.5,m3,Verified reboot after disposal,J127-R005 frame 6,Fresh boot from R001 pair
+127,cargo,titanium,1.1,m3,Verified reboot after disposal,J127-R005 frame 6,Fresh boot from R001 pair
+127,cargo,fuel,13.4,m3,Verified reboot after disposal,J127-R005 frame 6,Fresh boot from R001 pair
+127,contact,energy,10.3,display units,Verified reboot after refusal,J127-R006 frame 6,Fresh boot from R003 pair; no new opponent readiness check
+127,contact,cargo,11,%,Verified reboot after refusal,J127-R006 frame 6,Fresh boot from R003 pair; no new opponent readiness check
+127,contact,damage,0,reported damage,Verified reboot after refusal,J127-R006 frame 6,Fresh boot from R003 pair; no new opponent readiness check
+127,engineering,engine class,3,class,Verified reboot configuration,J127-R007 frame 29,Fresh boot from R004 pair
+127,engineering,mass,186,tons,Verified reboot configuration,J127-R007 frame 29,Fresh boot from R004 pair
+127,engineering,acceleration,8,G,Verified reboot configuration,J127-R007 frame 29,Fresh boot from R004 pair
+127,engineering,balance,528,MU,Verified reboot configuration,J127-R007 frame 29,Fresh boot from R004 pair
+127,engineering,fuel,13.4,m3,Verified reboot configuration,J127-R007 frame 29,Fresh boot from R004 pair
+127,engineering,shield class,1,class,Verified reboot configuration,J127-R007 frame 29,Fresh boot from R004 pair
+127,engineering,armor class,3,class,Verified reboot configuration,J127-R007 frame 29,Fresh boot from R004 pair

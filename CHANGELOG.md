@@ -1,5 +1,10 @@
 # Changelog
 
+## Journal 127 — 2026-12-20
+
+- Added one archive, 7 runs, 461 matching captures, 243 attempted inputs and 69 curated measurements; no new exceptions.
+- Cargo disposal, candidate screening, contact and engine tests. See findings for verified outcomes and limitations.
+
 ## Journal 126 — 2026-12-20
 
 - Added one archive, 8 runs, 451 matching captures, 463 attempted inputs and 91 curated measurements; no new exceptions.

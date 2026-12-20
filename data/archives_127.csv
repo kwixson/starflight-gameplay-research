@@ -1,0 +1,2 @@
+journal,archive_filename,research_title,archive_bytes,archive_sha256,zip_crc,run_logs,capture_records,hash_match,hash_mismatch,file_missing,key_attempts,first_utc,last_utc,archive_crc32
+127,Starflight_Journal_127.zip,"Cargo disposal, candidate screening, contact posture and engine upgrade",3044227,daddaceb06d1358549f5d3a73541f322636026772ecd945b8b5706a04727064e,pass,7,461,461,0,0,243,2026-12-20T22:30:52.226980+00:00,2026-12-20T22:36:18.100630+00:00,68b9178c
