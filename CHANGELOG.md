@@ -1,5 +1,11 @@
 # Changelog
 
+## Journal 115 — 2026-12-20
+
+- Added one archive, 6 runs, 452 matching captures, 363 attempted inputs and 87 curated measurements; no new exceptions.
+- Full pod removal refused; successful removal at 50.0 m³ remaining load with 500 MU credit and unchanged retained goods.
+- Two medicine sessions increased 30 to 48 for 600 MU; recovered 5.1 m³ promethium on a new surface route. 3 independently verified normal saves.
+
 ## Journal 114 — 2026-12-20
 
 - Added one archive, seven runs, 519 matching captures, 1,552 attempted inputs and 65 curated measurements; no new exceptions.

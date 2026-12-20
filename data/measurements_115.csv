@@ -1,0 +1,88 @@
+journal,category,metric,value,unit,context,source_reference,qualification
+115,equipment,cargo_pods,1,count,Full-load configuration,J115-R001 frame 20,Direct display; single branch observation
+115,equipment,ship_mass,191,t,Full-load configuration,J115-R001 frame 20,Direct display; single branch observation
+115,equipment,acceleration,5,G,Full-load configuration,J115-R001 frame 20,Direct display; single branch observation
+115,equipment,balance,3372,MU,Full-load configuration,J115-R001 frame 20,Direct display; single branch observation
+115,equipment,fuel_volume,13.4,m3,Full-load configuration,J115-R001 frame 20,Direct display; single branch observation
+115,equipment,engine_class,2,class,Full-load configuration,J115-R001 frame 20,Direct display; single branch observation
+115,equipment,armor_class,3,class,Full-load configuration,J115-R001 frame 20,Direct display; single branch observation
+115,equipment,pod_sale_rejected,1,boolean,Full-load pod sale rejected,J115-R001 frame 27,Direct display; single branch observation
+115,equipment,cargo_pods,1,count,Full-load pod sale rejected,J115-R001 frame 27,Direct display; single branch observation
+115,equipment,balance,3372,MU,Full-load pod sale rejected,J115-R001 frame 27,Direct display; single branch observation
+115,trade,cobalt_volume,86.6,m3,Before actual commodity sale,J115-R001 frame 46,Direct display; single branch observation
+115,trade,fuel_volume,13.4,m3,Before actual commodity sale,J115-R001 frame 46,Direct display; single branch observation
+115,trade,unit_resale_value,80,MU/m3,Before actual commodity sale,J115-R001 frame 46,Direct display; single branch observation
+115,trade,balance,3372,MU,Before actual commodity sale,J115-R001 frame 46,Direct display; single branch observation
+115,trade,cobalt_volume,36.6,m3,Actual sale and remaining load,J115-R001 frame 63,Direct display; single branch observation
+115,trade,fuel_volume,13.4,m3,Actual sale and remaining load,J115-R001 frame 63,Direct display; single branch observation
+115,trade,balance,7372,MU,Actual sale and remaining load,J115-R001 frame 63,Direct display; single branch observation
+115,trade,cobalt_sold,50,m3,Calculated sale and load,J115-R001 frame 63,Derived from visible quantities and balances
+115,trade,sale_credit,4000,MU,Calculated sale and load,J115-R001 frame 63,Derived from visible quantities and balances
+115,trade,remaining_total,50,m3,Calculated sale and load,J115-R001 frame 63,Derived from visible quantities and balances
+115,equipment,cargo_pods,0,count,Successful pod sale at reduced load,J115-R001 frame 83,Direct display; single branch observation
+115,equipment,ship_mass,181,t,Successful pod sale at reduced load,J115-R001 frame 83,Direct display; single branch observation
+115,equipment,acceleration,5,G,Successful pod sale at reduced load,J115-R001 frame 83,Direct display; single branch observation
+115,equipment,balance,7872,MU,Successful pod sale at reduced load,J115-R001 frame 83,Direct display; single branch observation
+115,equipment,fuel_volume,13.4,m3,Successful pod sale at reduced load,J115-R001 frame 83,Direct display; single branch observation
+115,equipment,pod_sale_credit,500,MU,Compared with f77,J115-R001 frame 83,Derived arithmetic
+115,equipment,mass_change,-10,t,Compared with f77,J115-R001 frame 83,Derived arithmetic
+115,crew,medicine,30,skill,Initial personnel,J115-R002 frame 21,Direct display; single branch observation
+115,crew,science,212,skill,Initial personnel,J115-R002 frame 21,Direct display; single branch observation
+115,crew,navigation,30,skill,Initial personnel,J115-R002 frame 21,Direct display; single branch observation
+115,crew,engineering,30,skill,Initial personnel,J115-R002 frame 21,Direct display; single branch observation
+115,crew,communications,30,skill,Initial personnel,J115-R002 frame 21,Direct display; single branch observation
+115,crew,learning_rate,9,display_unit,Initial personnel,J115-R002 frame 21,Direct display; single branch observation
+115,crew,vitality,100,percent,Initial personnel,J115-R002 frame 21,Direct display; single branch observation
+115,crew,balance,11872,MU,Training quote,J115-R002 frame 31,Direct display; single branch observation
+115,crew,unit_training_cost,300,MU/session,Training quote,J115-R002 frame 31,Direct display; single branch observation
+115,crew,maximum_sessions,19,count,Training quote,J115-R002 frame 31,Direct display; single branch observation
+115,crew,medicine,48,skill,After two-session training,J115-R002 frame 36,Direct display; single branch observation
+115,crew,science,212,skill,After two-session training,J115-R002 frame 36,Direct display; single branch observation
+115,crew,navigation,30,skill,After two-session training,J115-R002 frame 36,Direct display; single branch observation
+115,crew,engineering,30,skill,After two-session training,J115-R002 frame 36,Direct display; single branch observation
+115,crew,communications,30,skill,After two-session training,J115-R002 frame 36,Direct display; single branch observation
+115,crew,balance,11272,MU,Reopened quote,J115-R002 frame 43,Direct display; single branch observation
+115,crew,maximum_sessions,17,count,Reopened quote,J115-R002 frame 43,Direct display; single branch observation
+115,crew,training_debit,600,MU,Training debit and gain,J115-R002 frame 43,Derived arithmetic; no healing performance demonstrated
+115,crew,medicine_gain,18,skill,Training debit and gain,J115-R002 frame 43,Derived arithmetic; no healing performance demonstrated
+115,crew,mean_gain_per_session,9,skill/session,Training debit and gain,J115-R002 frame 43,Derived arithmetic; no healing performance demonstrated
+115,mining,chromium_volume,3.7,m3,Initial ship cargo,J115-R003 frame 6,Direct display; single branch observation
+115,mining,titanium_volume,1.1,m3,Initial ship cargo,J115-R003 frame 6,Direct display; single branch observation
+115,mining,fuel_volume,13.4,m3,Initial ship cargo,J115-R003 frame 6,Direct display; single branch observation
+115,surface,vehicle_energy,100,percent,Disembark,J115-R003 frame 13,Direct display; single branch observation
+115,surface,efficiency,17,percent,Disembark,J115-R003 frame 13,Direct display; single branch observation
+115,surface,vitality,100,percent,Disembark,J115-R003 frame 13,Direct display; single branch observation
+115,surface,vehicle_cargo,0,percent,Disembark,J115-R003 frame 13,Direct display; single branch observation
+115,mining,promethium_volume,5.1,m3,New ground deposit,J115-R003 frame 50,Direct display; single branch observation
+115,mining,display_unit_value,300,MU/m3,New ground deposit,J115-R003 frame 50,Direct display; single branch observation
+115,mining,vehicle_energy,91,percent,New ground deposit,J115-R003 frame 50,Direct display; single branch observation
+115,mining,ship_distance,9,km,New ground deposit,J115-R003 frame 50,Direct display; single branch observation
+115,mining,promethium_vehicle_volume,5.1,m3,Completed pickup,J115-R003 frame 57,Direct display; single branch observation
+115,mining,vehicle_cargo,10,percent,Completed pickup,J115-R003 frame 57,Direct display; single branch observation
+115,mining,vitality,100,percent,Completed pickup,J115-R003 frame 57,Direct display; single branch observation
+115,surface,ship_distance,0,km,Returned to ship,J115-R003 frame 98,Direct display; single branch observation
+115,surface,vehicle_energy,87,percent,Returned to ship,J115-R003 frame 98,Direct display; single branch observation
+115,surface,vitality,100,percent,Returned to ship,J115-R003 frame 98,Direct display; single branch observation
+115,mining,promethium_volume,5.1,m3,Reboarded ship cargo,J115-R003 frame 119,Direct display; single branch observation
+115,mining,chromium_volume,3.7,m3,Reboarded ship cargo,J115-R003 frame 119,Direct display; single branch observation
+115,mining,titanium_volume,1.1,m3,Reboarded ship cargo,J115-R003 frame 119,Direct display; single branch observation
+115,mining,fuel_volume,13.4,m3,Reboarded ship cargo,J115-R003 frame 119,Direct display; single branch observation
+115,mining,gross_promethium_value,1530,MU,Volume times displayed unit value,J115-R003 frame 119,"Derived, not actual sale"
+115,trade,cobalt_volume,36.6,m3,Post-removal cargo,J115-R001 frame 100,Direct display; single branch observation
+115,trade,fuel_volume,13.4,m3,Post-removal cargo,J115-R001 frame 100,Direct display; single branch observation
+115,trade,balance,7872,MU,Post-removal cargo,J115-R001 frame 100,Direct display; single branch observation
+115,trade,cobalt_volume,36.6,m3,Independent reload cargo,J115-R004 frame 9,Direct display; single branch observation
+115,trade,fuel_volume,13.4,m3,Independent reload cargo,J115-R004 frame 9,Direct display; single branch observation
+115,trade,balance,7872,MU,Independent reload cargo,J115-R004 frame 9,Direct display; single branch observation
+115,equipment,cargo_pods,0,count,Independent reload configuration,J115-R004 frame 28,Direct display; single branch observation
+115,equipment,ship_mass,181,t,Independent reload configuration,J115-R004 frame 28,Direct display; single branch observation
+115,equipment,acceleration,5,G,Independent reload configuration,J115-R004 frame 28,Direct display; single branch observation
+115,equipment,fuel_volume,13.4,m3,Independent reload configuration,J115-R004 frame 28,Direct display; single branch observation
+115,equipment,balance,7872,MU,Independent reload configuration,J115-R004 frame 28,Direct display; single branch observation
+115,crew,medicine,48,skill,Independent reload quote,J115-R005 frame 14,Direct display; single branch observation
+115,crew,balance,11272,MU,Independent reload quote,J115-R005 frame 14,Direct display; single branch observation
+115,crew,maximum_sessions,17,count,Independent reload quote,J115-R005 frame 14,Direct display; single branch observation
+115,mining,promethium_volume,5.1,m3,Independent reload cargo,J115-R006 frame 6,Direct display; single branch observation
+115,mining,chromium_volume,3.7,m3,Independent reload cargo,J115-R006 frame 6,Direct display; single branch observation
+115,mining,titanium_volume,1.1,m3,Independent reload cargo,J115-R006 frame 6,Direct display; single branch observation
+115,mining,fuel_volume,13.4,m3,Independent reload cargo,J115-R006 frame 6,Direct display; single branch observation

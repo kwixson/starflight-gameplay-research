@@ -1,0 +1,2 @@
+journal,archive_filename,research_title,archive_bytes,archive_sha256,zip_crc,run_logs,capture_records,hash_match,hash_mismatch,file_missing,key_attempts,first_utc,last_utc,archive_crc32
+115,Starflight_Journal_115.zip,"Loaded pod removal boundary, batch medical training, new promethium recovery",2698264,16bc6508c178b41207d7421c7789504323dd0472b64092a48ea1af5c8ab08399,pass,6,452,452,0,0,363,2026-12-20T10:27:06.045070+00:00,2026-12-20T10:33:02.270785+00:00,28fbb252
