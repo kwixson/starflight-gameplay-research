@@ -1,0 +1,2 @@
+journal,archive_filename,research_title,archive_bytes,archive_sha256,zip_crc,run_logs,capture_records,hash_match,hash_mismatch,file_missing,key_attempts,first_utc,last_utc,archive_crc32
+111,Starflight_Journal_111.zip,"New contact locality, polar prospecting, operating crew labels and recovered recording",2368626,9239c165211c946d8ff06aa24f28b495d47e75afd758a73deaa9e760a652ee3a,pass,6,388,388,0,0,539,2026-12-20T06:22:48.980053+00:00,2026-12-20T06:29:35.723780+00:00,f90ea739

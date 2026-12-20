@@ -1,0 +1,109 @@
+journal,category,metric,value,unit,context,source_reference,qualification
+111,navigation,position_x,145,displayed_coordinate,Northwestern independent route,J111-R001 frame 6,Direct display; single branch observation
+111,navigation,position_y,107,displayed_coordinate,Northwestern independent route,J111-R001 frame 6,Direct display; single branch observation
+111,navigation,ship_energy,26.14,displayed_units,Northwestern independent route,J111-R001 frame 6,Direct display; single branch observation
+111,navigation,damage_reported,0,boolean,Northwestern independent route,J111-R001 frame 6,Direct display; single branch observation
+111,navigation,shields_up,0,boolean,Northwestern independent route,J111-R001 frame 6,Direct display; single branch observation
+111,navigation,weapons_armed,0,boolean,Northwestern independent route,J111-R001 frame 6,Direct display; single branch observation
+111,navigation,position_x,144,displayed_coordinate,Northwestern independent route,J111-R001 frame 13,Direct display; single branch observation
+111,navigation,position_y,108,displayed_coordinate,Northwestern independent route,J111-R001 frame 13,Direct display; single branch observation
+111,navigation,ship_energy,26.04,displayed_units,Northwestern independent route,J111-R001 frame 13,Direct display; single branch observation
+111,navigation,damage_reported,0,boolean,Northwestern independent route,J111-R001 frame 13,Direct display; single branch observation
+111,navigation,shields_up,0,boolean,Northwestern independent route,J111-R001 frame 13,Direct display; single branch observation
+111,navigation,weapons_armed,0,boolean,Northwestern independent route,J111-R001 frame 13,Direct display; single branch observation
+111,navigation,position_x,141,displayed_coordinate,Northwestern independent route,J111-R001 frame 17,Direct display; single branch observation
+111,navigation,position_y,111,displayed_coordinate,Northwestern independent route,J111-R001 frame 17,Direct display; single branch observation
+111,navigation,ship_energy,24.12,displayed_units,Northwestern independent route,J111-R001 frame 17,Direct display; single branch observation
+111,navigation,damage_reported,0,boolean,Northwestern independent route,J111-R001 frame 17,Direct display; single branch observation
+111,navigation,shields_up,0,boolean,Northwestern independent route,J111-R001 frame 17,Direct display; single branch observation
+111,navigation,weapons_armed,0,boolean,Northwestern independent route,J111-R001 frame 17,Direct display; single branch observation
+111,navigation,position_x,136,displayed_coordinate,Northwestern independent route,J111-R001 frame 25,Direct display; single branch observation
+111,navigation,position_y,117,displayed_coordinate,Northwestern independent route,J111-R001 frame 25,Direct display; single branch observation
+111,navigation,ship_energy,21.96,displayed_units,Northwestern independent route,J111-R001 frame 25,Direct display; single branch observation
+111,navigation,damage_reported,0,boolean,Northwestern independent route,J111-R001 frame 25,Direct display; single branch observation
+111,navigation,shields_up,0,boolean,Northwestern independent route,J111-R001 frame 25,Direct display; single branch observation
+111,navigation,weapons_armed,0,boolean,Northwestern independent route,J111-R001 frame 25,Direct display; single branch observation
+111,navigation,position_x,133,displayed_coordinate,Northwestern independent route,J111-R001 frame 29,Direct display; single branch observation
+111,navigation,position_y,119,displayed_coordinate,Northwestern independent route,J111-R001 frame 29,Direct display; single branch observation
+111,navigation,ship_energy,19.98,displayed_units,Northwestern independent route,J111-R001 frame 29,Direct display; single branch observation
+111,navigation,damage_reported,0,boolean,Northwestern independent route,J111-R001 frame 29,Direct display; single branch observation
+111,navigation,shields_up,0,boolean,Northwestern independent route,J111-R001 frame 29,Direct display; single branch observation
+111,navigation,weapons_armed,0,boolean,Northwestern independent route,J111-R001 frame 29,Direct display; single branch observation
+111,navigation,position_x,131,displayed_coordinate,Northwestern independent route,J111-R001 frame 48,Direct display; single branch observation
+111,navigation,position_y,120,displayed_coordinate,Northwestern independent route,J111-R001 frame 48,Direct display; single branch observation
+111,navigation,ship_energy,19.64,displayed_units,Northwestern independent route,J111-R001 frame 48,Direct display; single branch observation
+111,navigation,damage_reported,0,boolean,Northwestern independent route,J111-R001 frame 48,Direct display; single branch observation
+111,navigation,shields_up,0,boolean,Northwestern independent route,J111-R001 frame 48,Direct display; single branch observation
+111,navigation,weapons_armed,0,boolean,Northwestern independent route,J111-R001 frame 48,Direct display; single branch observation
+111,navigation,position_x,131,displayed_coordinate,Northwestern independent route,J111-R001 frame 67,Direct display; single branch observation
+111,navigation,position_y,120,displayed_coordinate,Northwestern independent route,J111-R001 frame 67,Direct display; single branch observation
+111,navigation,ship_energy,18.8,displayed_units,Northwestern independent route,J111-R001 frame 67,Direct display; single branch observation
+111,navigation,damage_reported,0,boolean,Northwestern independent route,J111-R001 frame 67,Direct display; single branch observation
+111,navigation,shields_up,0,boolean,Northwestern independent route,J111-R001 frame 67,Direct display; single branch observation
+111,navigation,weapons_armed,0,boolean,Northwestern independent route,J111-R001 frame 67,Direct display; single branch observation
+111,navigation,position_x,131,displayed_coordinate,Northwestern independent route,J111-R001 frame 88,Direct display; single branch observation
+111,navigation,position_y,120,displayed_coordinate,Northwestern independent route,J111-R001 frame 88,Direct display; single branch observation
+111,navigation,ship_energy,18.8,displayed_units,Northwestern independent route,J111-R001 frame 88,Direct display; single branch observation
+111,navigation,damage_reported,0,boolean,Northwestern independent route,J111-R001 frame 88,Direct display; single branch observation
+111,navigation,shields_up,0,boolean,Northwestern independent route,J111-R001 frame 88,Direct display; single branch observation
+111,navigation,weapons_armed,0,boolean,Northwestern independent route,J111-R001 frame 88,Direct display; single branch observation
+111,navigation,position_x,131,displayed_coordinate,Northwestern independent route,J111-R001 frame 98,Direct display; single branch observation
+111,navigation,position_y,120,displayed_coordinate,Northwestern independent route,J111-R001 frame 98,Direct display; single branch observation
+111,navigation,ship_energy,15.8,displayed_units,Northwestern independent route,J111-R001 frame 98,Direct display; single branch observation
+111,navigation,damage_reported,0,boolean,Northwestern independent route,J111-R001 frame 98,Direct display; single branch observation
+111,navigation,shields_up,0,boolean,Northwestern independent route,J111-R001 frame 98,Direct display; single branch observation
+111,navigation,weapons_armed,0,boolean,Northwestern independent route,J111-R001 frame 98,Direct display; single branch observation
+111,communications,unidentified_object_notification,1,boolean,New location,J111-R001 frame 48,Direct display; single branch observation
+111,communications,incoming_veloxi_greeting,1,boolean,Partially understood greeting; same species as earlier encounters,J111-R001 frame 67,Direct display; single branch observation
+111,communications,obsequious_greeting_transmitted,1,boolean,Actual outgoing statement,J111-R001 frame 88,Direct display; single branch observation
+111,communications,unintended_affirmative_response,1,boolean,Scripted prompt interrupted attempted question,J111-R001 frame 93,Actual affirmative transmission; not intended experiment
+111,communications,nominal_energy_change,-3.0,displayed_units,Frame88 versus98,J111-R001 frame 98,"Calculated from displayed energy, alternative source and posture; not a controlled comparison"
+111,surface,latitude_north,64,displayed_degrees,Polar locality,J111-R002 frame 34,Direct display; single branch observation
+111,surface,longitude_east,149,displayed_degrees,Polar locality,J111-R002 frame 34,Direct display; single branch observation
+111,surface,latitude_north,64,displayed_degrees,Polar locality,J111-R002 frame 42,Direct display; single branch observation
+111,surface,longitude_east,149,displayed_degrees,Polar locality,J111-R002 frame 42,Direct display; single branch observation
+111,surface,latitude_north,64,displayed_degrees,Polar locality,J111-R002 frame 59,Direct display; single branch observation
+111,surface,longitude_east,149,displayed_degrees,Polar locality,J111-R002 frame 59,Direct display; single branch observation
+111,surface,latitude_north,64,displayed_degrees,Polar locality,J111-R002 frame 78,Direct display; single branch observation
+111,surface,longitude_east,149,displayed_degrees,Polar locality,J111-R002 frame 78,Direct display; single branch observation
+111,surface,latitude_north,64,displayed_degrees,Polar locality,J111-R002 frame 86,Direct display; single branch observation
+111,surface,longitude_east,150,displayed_degrees,Polar locality,J111-R002 frame 86,Direct display; single branch observation
+111,surface,latitude_north,64,displayed_degrees,Polar locality,J111-R002 frame 99,Direct display; single branch observation
+111,surface,longitude_east,149,displayed_degrees,Polar locality,J111-R002 frame 99,Direct display; single branch observation
+111,surface,latitude_north,64,displayed_degrees,Polar locality,J111-R002 frame 111,Direct display; single branch observation
+111,surface,longitude_east,149,displayed_degrees,Polar locality,J111-R002 frame 111,Direct display; single branch observation
+111,surface,latitude_north,64,displayed_degrees,Polar locality,J111-R005 frame 6,Direct display; single branch observation
+111,surface,longitude_east,149,displayed_degrees,Polar locality,J111-R005 frame 6,Direct display; single branch observation
+111,surface,safe_landing_report,1,boolean,Actual descent,J111-R002 frame 42,Direct display; single branch observation
+111,surface,gravity,1.07,G,Local environment display,J111-R002 frame 69,Direct display; single branch observation
+111,surface,vehicle_energy,100,percent,Short eastwards and return route,J111-R002 frame 59,Direct display; single branch observation
+111,surface,ship_distance,1,km,Short eastwards and return route,J111-R002 frame 59,Direct display; single branch observation
+111,surface,vehicle_efficiency,14,percent,Short eastwards and return route,J111-R002 frame 59,Direct display; single branch observation
+111,surface,crew_vitality,100,percent,Short eastwards and return route,J111-R002 frame 59,Direct display; single branch observation
+111,surface,vehicle_cargo,0,percent,Short eastwards and return route,J111-R002 frame 59,Direct display; single branch observation
+111,surface,vehicle_energy,97,percent,Short eastwards and return route,J111-R002 frame 78,Direct display; single branch observation
+111,surface,ship_distance,4,km,Short eastwards and return route,J111-R002 frame 78,Direct display; single branch observation
+111,surface,vehicle_efficiency,14,percent,Short eastwards and return route,J111-R002 frame 78,Direct display; single branch observation
+111,surface,crew_vitality,100,percent,Short eastwards and return route,J111-R002 frame 78,Direct display; single branch observation
+111,surface,vehicle_cargo,0,percent,Short eastwards and return route,J111-R002 frame 78,Direct display; single branch observation
+111,surface,vehicle_energy,95,percent,Short eastwards and return route,J111-R002 frame 86,Direct display; single branch observation
+111,surface,ship_distance,8,km,Short eastwards and return route,J111-R002 frame 86,Direct display; single branch observation
+111,surface,vehicle_efficiency,14,percent,Short eastwards and return route,J111-R002 frame 86,Direct display; single branch observation
+111,surface,crew_vitality,100,percent,Short eastwards and return route,J111-R002 frame 86,Direct display; single branch observation
+111,surface,vehicle_cargo,0,percent,Short eastwards and return route,J111-R002 frame 86,Direct display; single branch observation
+111,surface,vehicle_energy,91,percent,Short eastwards and return route,J111-R002 frame 99,Direct display; single branch observation
+111,surface,ship_distance,1,km,Short eastwards and return route,J111-R002 frame 99,Direct display; single branch observation
+111,surface,vehicle_efficiency,14,percent,Short eastwards and return route,J111-R002 frame 99,Direct display; single branch observation
+111,surface,crew_vitality,100,percent,Short eastwards and return route,J111-R002 frame 99,Direct display; single branch observation
+111,surface,vehicle_cargo,0,percent,Short eastwards and return route,J111-R002 frame 99,Direct display; single branch observation
+111,mining,available_deposit_observed,0,boolean,Empty local listing,J111-R002 frame 86,Limited negative search; not global absence
+111,cargo,fuel_volume,17.8,cubic_meters,Returned landed ship cargo,J111-R002 frame 111,Direct display; single branch observation
+111,cargo,fuel_volume,17.8,cubic_meters,Returned landed ship cargo,J111-R005 frame 6,Direct display; single branch observation
+111,crew,staffed_roles,6,count,Initial assignment display,J111-R003 frame 6,Direct display; single branch observation
+111,crew,ship_boarded,1,boolean,Prelaunch readiness displayed,J111-R003 frame 65,Direct display; single branch observation
+111,crew,assigned_recruit_label_at_navigation,1,boolean,Live navigation menu,J111-R003 frame 74,Direct display; single branch observation
+111,crew,assigned_recruit_label_at_engineering,1,boolean,Live engineering menu,J111-R003 frame 87,Direct display; single branch observation
+111,crew,assigned_recruit_label_at_engineering,1,boolean,Independent restart,J111-R006 frame 6,Persistent label; no performance test
+111,story,player_authored_log_lines,2,count,Edited player log retained,J111-R004 frame 14,Direct display; single branch observation
+111,story,recovered_recordings_listed,1,count,Existing dated recording,J111-R004 frame 24,Direct display; single branch observation
+111,story,recovered_recording_playback_confirmed,1,boolean,Actual playback after edited log save/reload,J111-R004 frame 35,Content not reproduced; no erase or new save

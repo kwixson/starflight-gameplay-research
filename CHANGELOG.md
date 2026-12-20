@@ -1,5 +1,12 @@
 # Changelog
 
+## Journal 111 — 2026-12-20
+
+- Added one archive, six runs, 388 matching captures, 539 attempted inputs and 108 measurement rows; no new exceptions.
+- New northwestern encounter locality, same species; unintended affirmative reply and 3.00 nominal energy loss, unsaved.
+- Safe polar landing and short negative mineral search; verified return cargo.
+- New recruit identified at two live stations after boarding; verified engineering restart. Recovered message still listed and playable after player-authored log edit.
+
 ## Journal 110 — 2026-12-20
 
 - Added one archive, nine runs, 555 matching captures, 388 attempted inputs and 186 measurement rows; no new exceptions.
