@@ -1,0 +1,116 @@
+journal,category,metric,value,unit,context,source_reference,qualification
+125,crew,vitality,73,displayed points,Fresh orbital exam before departure,J125-R001 frame 7,Direct display; single branch observation
+125,crew,durability,6,displayed points,Fresh orbital exam before departure,J125-R001 frame 7,Direct display; single branch observation
+125,crew,treatment_active,1,boolean,Fresh orbital exam before departure,J125-R001 frame 7,Direct display; single branch observation
+125,navigation,sector_x,118,displayed coordinate,Local system after orbit departure,J125-R001 frame 34,Direct display; single branch observation
+125,navigation,sector_y,146,displayed coordinate,Local system after orbit departure,J125-R001 frame 34,Direct display; single branch observation
+125,navigation,ecosphere_inner,4,displayed index,Local system after orbit departure,J125-R001 frame 34,Direct display; single branch observation
+125,navigation,ecosphere_outer,6,displayed index,Local system after orbit departure,J125-R001 frame 34,Direct display; single branch observation
+125,navigation,energy,11.9,displayed units,Local movement after departure,J125-R001 frame 80,Direct display; single branch observation
+125,navigation,cargo,28,%,Local movement after departure,J125-R001 frame 80,Direct display; single branch observation
+125,navigation,date_subfield,7,displayed index,Local movement after departure,J125-R001 frame 80,Direct display; single branch observation
+125,navigation,damage_present,0,boolean,Local movement after departure,J125-R001 frame 80,Direct display; single branch observation
+125,crew,vitality,75,displayed points,Fresh in-system exam at displayed date 06.08-01-4620,J125-R001 frame 95,Direct display; single branch observation
+125,crew,durability,6,displayed points,Fresh in-system exam at displayed date 06.08-01-4620,J125-R001 frame 95,Direct display; single branch observation
+125,crew,treatment_active,1,boolean,Fresh in-system exam at displayed date 06.08-01-4620,J125-R001 frame 95,Direct display; single branch observation
+125,crew,date_subfield,8,displayed index,Fresh in-system exam at displayed date 06.08-01-4620,J125-R001 frame 95,Direct display; single branch observation
+125,crew,energy,11.9,displayed units,Fresh in-system exam at displayed date 06.08-01-4620,J125-R001 frame 95,Direct display; single branch observation
+125,crew,vitality_change,2,displayed points,"Difference from f7; actual departure and elapsed game state, not isolated mechanism",J125-R001 frame 95,Derived from f7 and f95; initial date not displayed
+125,crew,vitality,75,displayed points,Repeat in-system exam,J125-R001 frame 101,Direct display; single branch observation
+125,crew,treatment_active,1,boolean,Repeat in-system exam,J125-R001 frame 101,Direct display; single branch observation
+125,communication,sector_x,126,displayed coordinate,Restored established-contact starting state,J125-R002 frame 6,Direct display; single branch observation
+125,communication,sector_y,109,displayed coordinate,Restored established-contact starting state,J125-R002 frame 6,Direct display; single branch observation
+125,communication,energy,10.3,displayed units,Restored established-contact starting state,J125-R002 frame 6,Direct display; single branch observation
+125,communication,cargo,11,%,Restored established-contact starting state,J125-R002 frame 6,Direct display; single branch observation
+125,communication,damage_present,0,boolean,Restored established-contact starting state,J125-R002 frame 6,Direct display; single branch observation
+125,communication,energy,10.3,displayed units,"Partially translated demand, affirmative selected before response",J125-R002 frame 50,Direct display; single branch observation
+125,communication,cargo,11,%,"Partially translated demand, affirmative selected before response",J125-R002 frame 50,Direct display; single branch observation
+125,communication,energy,7.3,displayed units,After affirmative response,J125-R002 frame 58,Direct display; single branch observation
+125,communication,cargo,8,%,After affirmative response,J125-R002 frame 58,Direct display; single branch observation
+125,communication,damage_present,0,boolean,After affirmative response,J125-R002 frame 58,Direct display; single branch observation
+125,communication,shields_up,0,boolean,After affirmative response,J125-R002 frame 58,Direct display; single branch observation
+125,communication,weapons_armed,0,boolean,After affirmative response,J125-R002 frame 58,Direct display; single branch observation
+125,communication,energy_change,-3.0,displayed units,Difference from pre-response f50,J125-R002 frame 58,Calculated from f50 and f58; not an isolated universal tribute price
+125,communication,cargo_change,-3,percentage points,Difference from pre-response f50,J125-R002 frame 58,Calculated from f50 and f58; not an isolated universal tribute price
+125,cargo,fuel,7.3,m3,Post-termination inventory,J125-R002 frame 105,Direct display; single branch observation
+125,cargo,titanium,1.1,m3,Post-termination inventory,J125-R002 frame 105,Direct display; single branch observation
+125,cargo,sector_x,126,displayed coordinate,Post-termination inventory,J125-R002 frame 105,Direct display; single branch observation
+125,cargo,sector_y,108,displayed coordinate,Post-termination inventory,J125-R002 frame 105,Direct display; single branch observation
+125,cargo,damage_present,0,boolean,Post-termination inventory,J125-R002 frame 105,Direct display; single branch observation
+125,cargo,fuel,12.3,m3,Original landed stock,J125-R003 frame 6,Direct display; single branch observation
+125,surface,vehicle_energy,100,%,First disembark and attack miss,J125-R003 frame 12,Direct display; single branch observation
+125,surface,vitality,100,%,First disembark and attack miss,J125-R003 frame 12,Direct display; single branch observation
+125,surface,cargo,0,%,First disembark and attack miss,J125-R003 frame 12,Direct display; single branch observation
+125,surface,efficiency,38,%,First disembark and attack miss,J125-R003 frame 12,Direct display; single branch observation
+125,surface,ship_distance,1,km,First disembark and attack miss,J125-R003 frame 12,Direct display; single branch observation
+125,surface,vehicle_energy,99,%,Eastward bounded movement,J125-R003 frame 17,Direct display; single branch observation
+125,surface,efficiency,34,%,Eastward bounded movement,J125-R003 frame 17,Direct display; single branch observation
+125,surface,vitality,100,%,Eastward bounded movement,J125-R003 frame 17,Direct display; single branch observation
+125,surface,ship_distance,4,km,Eastward bounded movement,J125-R003 frame 17,Direct display; single branch observation
+125,surface,vehicle_energy,98,%,Northward movement after attack,J125-R003 frame 20,Direct display; single branch observation
+125,surface,efficiency,32,%,Northward movement after attack,J125-R003 frame 20,Direct display; single branch observation
+125,surface,vitality,91,%,Northward movement after attack,J125-R003 frame 20,Direct display; single branch observation
+125,surface,ship_distance,4,km,Northward movement after attack,J125-R003 frame 20,Direct display; single branch observation
+125,surface,vehicle_energy,98,%,Ground lifeform listing before return,J125-R003 frame 31,Direct display; single branch observation
+125,surface,vitality,91,%,Ground lifeform listing before return,J125-R003 frame 31,Direct display; single branch observation
+125,surface,cargo,0,%,Ground lifeform listing before return,J125-R003 frame 31,Direct display; single branch observation
+125,surface,ship_distance,3,km,Ground lifeform listing before return,J125-R003 frame 31,Direct display; single branch observation
+125,surface,vitality,92,%,Fresh status after menu exit,J125-R003 frame 40,Direct display; single branch observation
+125,surface,ship_distance,3,km,Fresh status after menu exit,J125-R003 frame 40,Direct display; single branch observation
+125,surface,vehicle_energy,97,%,Approaching ship amid repeat attack,J125-R003 frame 45,Direct display; single branch observation
+125,surface,vitality,82,%,Approaching ship amid repeat attack,J125-R003 frame 45,Direct display; single branch observation
+125,surface,ship_distance,1,km,Approaching ship amid repeat attack,J125-R003 frame 45,Direct display; single branch observation
+125,surface,vehicle_energy,97,%,Reboarding transfer notification,J125-R003 frame 52,Direct display; single branch observation
+125,surface,vitality,72,%,Reboarding transfer notification,J125-R003 frame 52,Direct display; single branch observation
+125,surface,ship_distance,0,km,Reboarding transfer notification,J125-R003 frame 52,Direct display; single branch observation
+125,surface,cargo,0,%,Reboarding transfer notification,J125-R003 frame 52,Direct display; single branch observation
+125,crew,vitality,73,displayed points,Fresh medical assessment after return,J125-R003 frame 79,Direct display; single branch observation
+125,crew,durability,6,displayed points,Fresh medical assessment after return,J125-R003 frame 79,Direct display; single branch observation
+125,crew,vitality,73,displayed points,First fresh examination after initiating treatment,J125-R003 frame 99,Direct display; single branch observation
+125,crew,treatment_active,1,boolean,First fresh examination after initiating treatment,J125-R003 frame 99,Direct display; single branch observation
+125,equipment,shield_class,1,class,Before shield sale,J125-R004 frame 35,Direct display; single branch observation
+125,equipment,mass,186,tons,Before shield sale,J125-R004 frame 35,Direct display; single branch observation
+125,equipment,acceleration,5,G,Before shield sale,J125-R004 frame 35,Direct display; single branch observation
+125,equipment,balance,13128,MU,Before shield sale,J125-R004 frame 35,Direct display; single branch observation
+125,equipment,fuel,13.4,m3,Before shield sale,J125-R004 frame 35,Direct display; single branch observation
+125,equipment,class_1_shield_sale_quote,3800,MU,Actual displayed sale quote,J125-R004 frame 42,Direct display; single branch observation
+125,equipment,shield_class,0,class,After shield sale,J125-R004 frame 46,Direct display; single branch observation
+125,equipment,mass,181,tons,After shield sale,J125-R004 frame 46,Direct display; single branch observation
+125,equipment,acceleration,5,G,After shield sale,J125-R004 frame 46,Direct display; single branch observation
+125,equipment,balance,16928,MU,After shield sale,J125-R004 frame 46,Direct display; single branch observation
+125,equipment,fuel,13.4,m3,After shield sale,J125-R004 frame 46,Direct display; single branch observation
+125,equipment,shield_raise_refused,1,boolean,Preflight successful without shields; shield raise denied,J125-R004 frame 76,Direct display; single branch observation
+125,equipment,class_1_shield_purchase_quote,4000,MU,Actual displayed purchase quote,J125-R004 frame 119,Direct display; single branch observation
+125,equipment,shield_class,1,class,After shield repurchase,J125-R004 frame 126,Direct display; single branch observation
+125,equipment,mass,186,tons,After shield repurchase,J125-R004 frame 126,Direct display; single branch observation
+125,equipment,acceleration,5,G,After shield repurchase,J125-R004 frame 126,Direct display; single branch observation
+125,equipment,balance,12928,MU,After shield repurchase,J125-R004 frame 126,Direct display; single branch observation
+125,equipment,fuel,13.4,m3,After shield repurchase,J125-R004 frame 126,Direct display; single branch observation
+125,equipment,net_balance_change,-200,MU,Sale and repurchase difference,J125-R004 frame 126,Derived from f35 and f126
+125,equipment,shields_up,1,boolean,After boarding and fresh shield raise,J125-R004 frame 161,Direct display; single branch observation
+125,equipment,weapons_armed,0,boolean,After boarding and fresh shield raise,J125-R004 frame 161,Direct display; single branch observation
+125,equipment,energy,13.4,displayed units,After boarding and fresh shield raise,J125-R004 frame 161,Direct display; single branch observation
+125,equipment,damage_present,0,boolean,After boarding and fresh shield raise,J125-R004 frame 161,Direct display; single branch observation
+125,cargo,energy,7.3,displayed units,Tribute paid independent restart,J125-R005 frame 6,Direct display; single branch observation
+125,cargo,fuel,7.3,m3,Tribute paid independent restart,J125-R005 frame 6,Direct display; single branch observation
+125,cargo,cargo,8,%,Tribute paid independent restart,J125-R005 frame 6,Direct display; single branch observation
+125,cargo,titanium,1.1,m3,Tribute paid independent restart,J125-R005 frame 6,Direct display; single branch observation
+125,cargo,sector_x,126,displayed coordinate,Tribute paid independent restart,J125-R005 frame 6,Direct display; single branch observation
+125,cargo,sector_y,108,displayed coordinate,Tribute paid independent restart,J125-R005 frame 6,Direct display; single branch observation
+125,crew,vitality,75,displayed points,Independent in-system fresh exam,J125-R006 frame 9,Direct display; single branch observation
+125,crew,durability,6,displayed points,Independent in-system fresh exam,J125-R006 frame 9,Direct display; single branch observation
+125,crew,treatment_active,1,boolean,Independent in-system fresh exam,J125-R006 frame 9,Direct display; single branch observation
+125,crew,date_subfield,9,displayed index,Independent in-system fresh exam,J125-R006 frame 9,Direct display; single branch observation
+125,crew,energy,11.9,displayed units,Independent in-system fresh exam,J125-R006 frame 9,Direct display; single branch observation
+125,crew,vitality,73,displayed points,Independent landed fresh exam,J125-R007 frame 9,Direct display; single branch observation
+125,crew,durability,6,displayed points,Independent landed fresh exam,J125-R007 frame 9,Direct display; single branch observation
+125,crew,treatment_active,1,boolean,Independent landed fresh exam,J125-R007 frame 9,Direct display; single branch observation
+125,cargo,fuel,12.3,m3,Independent landed inventory after return; no other cargo listed,J125-R007 frame 27,Direct display; single branch observation
+125,equipment,shields_up,0,boolean,"Independent reboot, readiness differs from pre-save; boot inputs may affect menu",J125-R008 frame 6,Direct display; single branch observation
+125,equipment,energy,13.4,displayed units,"Independent reboot, readiness differs from pre-save; boot inputs may affect menu",J125-R008 frame 6,Direct display; single branch observation
+125,equipment,shields_up,1,boolean,Fresh raise after reboot,J125-R008 frame 10,Direct display; single branch observation
+125,equipment,shield_class,1,class,Independent configuration verification,J125-R008 frame 41,Direct display; single branch observation
+125,equipment,mass,186,tons,Independent configuration verification,J125-R008 frame 41,Direct display; single branch observation
+125,equipment,acceleration,5,G,Independent configuration verification,J125-R008 frame 41,Direct display; single branch observation
+125,equipment,balance,12928,MU,Independent configuration verification,J125-R008 frame 41,Direct display; single branch observation
+125,equipment,fuel,13.4,m3,Independent configuration verification,J125-R008 frame 41,Direct display; single branch observation

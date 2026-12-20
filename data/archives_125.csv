@@ -1,0 +1,2 @@
+journal,archive_filename,research_title,archive_bytes,archive_sha256,zip_crc,run_logs,capture_records,hash_match,hash_mismatch,file_missing,key_attempts,first_utc,last_utc,archive_crc32
+125,Starflight_Journal_125.zip,"Affirmative tribute, treatment in transit, radial encounter return and shield hardware restoration",4193798,7de8c6c3133d69bb3d2bf61ae92586a2fd2f7d36ebdbc5328d0550dd5b756a69,pass,8,633,633,0,0,350,2026-12-20T20:26:36.482529+00:00,2026-12-20T20:35:18.394298+00:00,bf6d2e40
