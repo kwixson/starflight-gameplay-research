@@ -1,0 +1,2 @@
+journal,archive_filename,research_title,archive_bytes,archive_sha256,zip_crc,run_logs,capture_records,hash_match,hash_mismatch,file_missing,key_attempts,first_utc,last_utc,archive_crc32
+140,Starflight_Journal_140.zip,"Alternative transit, communication interruption and cold surface trial",2984318,12c3fa3547203cb66fa95ff39e2f9d8ea1b32b74ea92541574c0a6d7fb2b4623,pass,7,513,513,0,0,484,2026-12-21T11:22:36.098447+00:00,2026-12-21T11:31:49.241815+00:00,b749be07

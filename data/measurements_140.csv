@@ -1,0 +1,87 @@
+journal,category,metric,value,unit,context,source_reference,qualification
+140,navigation,x,145,display coordinate,Transit display sample; timing may lag movement,J140-R001 frame 6,Direct display observation; limited to this trial.
+140,navigation,y,107,display coordinate,Transit display sample; timing may lag movement,J140-R001 frame 6,Direct display observation; limited to this trial.
+140,navigation,energy,26.14,display units,Transit display sample; timing may lag movement,J140-R001 frame 6,Direct display observation; limited to this trial.
+140,navigation,cargo,26,%,Transit display sample; timing may lag movement,J140-R001 frame 6,Direct display observation; limited to this trial.
+140,navigation,x,145,display coordinate,Transit display sample; timing may lag movement,J140-R001 frame 25,Direct display observation; limited to this trial.
+140,navigation,y,107,display coordinate,Transit display sample; timing may lag movement,J140-R001 frame 25,Direct display observation; limited to this trial.
+140,navigation,energy,26.04,display units,Transit display sample; timing may lag movement,J140-R001 frame 25,Direct display observation; limited to this trial.
+140,navigation,x,149,display coordinate,Transit display sample; timing may lag movement,J140-R001 frame 37,Direct display observation; limited to this trial.
+140,navigation,y,111,display coordinate,Transit display sample; timing may lag movement,J140-R001 frame 37,Direct display observation; limited to this trial.
+140,navigation,energy,24.24,display units,Transit display sample; timing may lag movement,J140-R001 frame 37,Direct display observation; limited to this trial.
+140,navigation,cargo,24,%,Transit display sample; timing may lag movement,J140-R001 frame 37,Direct display observation; limited to this trial.
+140,navigation,x,150,display coordinate,Transit display sample; timing may lag movement,J140-R001 frame 46,Direct display observation; limited to this trial.
+140,navigation,y,112,display coordinate,Transit display sample; timing may lag movement,J140-R001 frame 46,Direct display observation; limited to this trial.
+140,navigation,energy,23.64,display units,Transit display sample; timing may lag movement,J140-R001 frame 46,Direct display observation; limited to this trial.
+140,navigation,cargo,23,%,Transit display sample; timing may lag movement,J140-R001 frame 46,Direct display observation; limited to this trial.
+140,navigation,x,149,display coordinate,Transit display sample; timing may lag movement,J140-R001 frame 56,Direct display observation; limited to this trial.
+140,navigation,y,112,display coordinate,Transit display sample; timing may lag movement,J140-R001 frame 56,Direct display observation; limited to this trial.
+140,navigation,energy,23.4,display units,Transit display sample; timing may lag movement,J140-R001 frame 56,Direct display observation; limited to this trial.
+140,navigation,x,149,display coordinate,Transit display sample; timing may lag movement,J140-R001 frame 83,Direct display observation; limited to this trial.
+140,navigation,y,113,display coordinate,Transit display sample; timing may lag movement,J140-R001 frame 83,Direct display observation; limited to this trial.
+140,navigation,energy,23.34,display units,Transit display sample; timing may lag movement,J140-R001 frame 83,Direct display observation; limited to this trial.
+140,navigation,cargo,23,%,Transit display sample; timing may lag movement,J140-R001 frame 83,Direct display observation; limited to this trial.
+140,navigation,map_distance,53,display units,"Map preview, not necessarily executed",J140-R001 frame 12,Direct display observation; limited to this trial.
+140,navigation,map_fuel_forecast,25,display units,"Integer estimate, not actual debit",J140-R001 frame 12,Direct display observation; limited to this trial.
+140,navigation,map_distance,6,display units,"Map preview, not necessarily executed",J140-R001 frame 14,Direct display observation; limited to this trial.
+140,navigation,map_fuel_forecast,2,display units,"Integer estimate, not actual debit",J140-R001 frame 14,Direct display observation; limited to this trial.
+140,navigation,map_distance,5,display units,"Map preview, not necessarily executed",J140-R001 frame 17,Direct display observation; limited to this trial.
+140,navigation,map_fuel_forecast,2,display units,"Integer estimate, not actual debit",J140-R001 frame 17,Direct display observation; limited to this trial.
+140,navigation,map_distance,7,display units,"Map preview, not necessarily executed",J140-R001 frame 20,Direct display observation; limited to this trial.
+140,navigation,map_fuel_forecast,3,display units,"Integer estimate, not actual debit",J140-R001 frame 20,Direct display observation; limited to this trial.
+140,navigation,observed_energy_decrease,2.4,display units,Calculated f25 minus f46; not a per-step rule,J140-R001 frame 46,Direct display observation; limited to this trial.
+140,communication,hail_refused,1,Boolean,No contact identified at target,J140-R001 frame 67,Direct display observation; limited to this trial.
+140,checkpoint,energy,23.04,display units,Fresh verified restart,J140-R006 frame 6,Direct display observation; limited to this trial.
+140,checkpoint,x,149,display coordinate,Fresh verified restart,J140-R006 frame 6,Direct display observation; limited to this trial.
+140,checkpoint,y,113,display coordinate,Fresh verified restart,J140-R006 frame 6,Direct display observation; limited to this trial.
+140,checkpoint,cargo,23,%,Fresh verified restart,J140-R006 frame 6,Direct display observation; limited to this trial.
+140,checkpoint,damage_indicated,0,Boolean,Fresh verified restart,J140-R006 frame 6,Direct display observation; limited to this trial.
+140,checkpoint,restart_verified,1,Boolean,Normal save restarted,J140-R006 frame 6,Direct display observation; limited to this trial.
+140,exploration,surface_gravity,2.5,G,"Fresh orbit2 analysis, landing not attempted",J140-R002 frame 26,Direct display observation; limited to this trial.
+140,exploration,orbit_number,2,display index,Fresh liquid-surface screening,J140-R002 frame 26,Direct display observation; limited to this trial.
+140,exploration,new_orbit_confirmed,0,Boolean,Bounded movement with no invitation; failed trial,J140-R002 frame 86,Direct display observation; limited to this trial.
+140,exploration,energy,12.9,display units,Final local screen; no initial comparison,J140-R002 frame 86,Direct display observation; limited to this trial.
+140,communication,energy,10.3,display units,Interrupted nontribute attempt,J140-R003 frame 6,Direct display observation; limited to this trial.
+140,communication,cargo,11,%,Interrupted nontribute attempt,J140-R003 frame 6,Direct display observation; limited to this trial.
+140,communication,energy,7.3,display units,Interrupted nontribute attempt,J140-R003 frame 51,Direct display observation; limited to this trial.
+140,communication,cargo,8,%,Interrupted nontribute attempt,J140-R003 frame 51,Direct display observation; limited to this trial.
+140,communication,incidental_tribute_debit,3,display units,"Calculated f6 minus f51; unintended acceptance, not controlled tribute test",J140-R003 frame 51,Direct display observation; limited to this trial.
+140,communication,new_nontribute_topic_confirmed,0,Boolean,Failed attempt; later question not submitted,J140-R003 frame 53,Direct display observation; limited to this trial.
+140,exploration,orbit_number,6,display index,Fresh cold world screen,J140-R004 frame 24,Direct display observation; limited to this trial.
+140,exploration,surface_gravity,0.7,G,Fresh cold world screen,J140-R004 frame 24,Direct display observation; limited to this trial.
+140,exploration,bio,0,display units,Fresh cold world screen,J140-R004 frame 24,Direct display observation; limited to this trial.
+140,exploration,mineral,7,display units,Fresh cold world screen,J140-R004 frame 24,Direct display observation; limited to this trial.
+140,exploration,mass,4e+21,tons,Fresh cold world screen,J140-R004 frame 24,Direct display observation; limited to this trial.
+140,exploration,latitude,12,display degrees,New safe landing,J140-R004 frame 70,Direct display observation; limited to this trial.
+140,exploration,longitude,38,display degrees,New safe landing,J140-R004 frame 70,Direct display observation; limited to this trial.
+140,surface,vehicle_energy,100,%,Bounded out-and-back; terrain classes not isolated,J140-R004 frame 101,Direct display observation; limited to this trial.
+140,surface,vehicle_efficiency,64,%,Bounded out-and-back; terrain classes not isolated,J140-R004 frame 101,Direct display observation; limited to this trial.
+140,surface,ship_distance,1,km,Bounded out-and-back; terrain classes not isolated,J140-R004 frame 101,Direct display observation; limited to this trial.
+140,surface,vehicle_cargo,0,%,Bounded out-and-back; terrain classes not isolated,J140-R004 frame 101,Direct display observation; limited to this trial.
+140,surface,vitality,100,%,Bounded out-and-back; terrain classes not isolated,J140-R004 frame 101,Direct display observation; limited to this trial.
+140,surface,vehicle_energy,100,%,Bounded out-and-back; terrain classes not isolated,J140-R004 frame 112,Direct display observation; limited to this trial.
+140,surface,vehicle_efficiency,64,%,Bounded out-and-back; terrain classes not isolated,J140-R004 frame 112,Direct display observation; limited to this trial.
+140,surface,ship_distance,1,km,Bounded out-and-back; terrain classes not isolated,J140-R004 frame 112,Direct display observation; limited to this trial.
+140,surface,vehicle_cargo,0,%,Bounded out-and-back; terrain classes not isolated,J140-R004 frame 112,Direct display observation; limited to this trial.
+140,surface,vitality,100,%,Bounded out-and-back; terrain classes not isolated,J140-R004 frame 112,Direct display observation; limited to this trial.
+140,surface,vehicle_energy,99,%,Bounded out-and-back; terrain classes not isolated,J140-R004 frame 118,Direct display observation; limited to this trial.
+140,surface,vehicle_efficiency,45,%,Bounded out-and-back; terrain classes not isolated,J140-R004 frame 118,Direct display observation; limited to this trial.
+140,surface,ship_distance,4,km,Bounded out-and-back; terrain classes not isolated,J140-R004 frame 118,Direct display observation; limited to this trial.
+140,surface,vehicle_cargo,0,%,Bounded out-and-back; terrain classes not isolated,J140-R004 frame 118,Direct display observation; limited to this trial.
+140,surface,vitality,100,%,Bounded out-and-back; terrain classes not isolated,J140-R004 frame 118,Direct display observation; limited to this trial.
+140,surface,vehicle_energy,98,%,Bounded out-and-back; terrain classes not isolated,J140-R004 frame 122,Direct display observation; limited to this trial.
+140,surface,vehicle_efficiency,49,%,Bounded out-and-back; terrain classes not isolated,J140-R004 frame 122,Direct display observation; limited to this trial.
+140,surface,ship_distance,0,km,Bounded out-and-back; terrain classes not isolated,J140-R004 frame 122,Direct display observation; limited to this trial.
+140,surface,vehicle_cargo,0,%,Bounded out-and-back; terrain classes not isolated,J140-R004 frame 122,Direct display observation; limited to this trial.
+140,surface,vitality,100,%,Bounded out-and-back; terrain classes not isolated,J140-R004 frame 122,Direct display observation; limited to this trial.
+140,surface,vehicle_energy_decrease,2,percentage points,Calculated f112 minus f122,J140-R004 frame 122,Direct display observation; limited to this trial.
+140,cargo,fuel_volume,14.9,m3,After reboarding; no other listed cargo,J140-R004 frame 137,Direct display observation; limited to this trial.
+140,cargo,fuel_volume,14.9,m3,Independent restart at new site,J140-R007 frame 6,Direct display observation; limited to this trial.
+140,checkpoint,restart_verified,1,Boolean,"Landed normal save, 12N38E",J140-R007 frame 6,Direct display observation; limited to this trial.
+140,cargo,fuel_volume,12.1,m3,Preexisting specimen branch,J140-R005 frame 6,Direct display observation; limited to this trial.
+140,navigation,energy,11.9,display units,Local-system status; not hypothetical return cost,J140-R005 frame 45,Direct display observation; limited to this trial.
+140,navigation,cargo,28,%,"Existing cargo, no sale",J140-R005 frame 45,Direct display observation; limited to this trial.
+140,navigation,energy,11.9,display units,Local-system status; not hypothetical return cost,J140-R005 frame 111,Direct display observation; limited to this trial.
+140,navigation,cargo,28,%,"Existing cargo, no sale",J140-R005 frame 111,Direct display observation; limited to this trial.
+140,navigation,starmap_available,0,Boolean,Explicit refusal outside hyperspace,J140-R005 frame 71,Direct display observation; limited to this trial.
+140,trade,sale_confirmed,0,Boolean,Failed bounded return feasibility trial; station not reached,J140-R005 frame 111,Direct display observation; limited to this trial.

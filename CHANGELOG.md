@@ -1,5 +1,10 @@
 # Changelog
 
+## Journal 140 — 2026-12-21
+
+- Added one archive, 7 runs, 513 matching captures, 484 attempted inputs and 86 curated measurements; no new digest exceptions.
+- Alternative transit, communication interruption and cold surface trial. See findings for limitations.
+
 ## Journal 139 — 2026-12-21
 
 - Added one archive, 5 runs, 441 matching captures, 255 attempted inputs and 129 curated measurements; no new digest exceptions.
