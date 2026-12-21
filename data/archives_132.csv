@@ -1,0 +1,2 @@
+journal,archive_filename,research_title,archive_bytes,archive_sha256,zip_crc,run_logs,capture_records,hash_match,hash_mismatch,file_missing,key_attempts,first_utc,last_utc,archive_crc32
+132,Starflight_Journal_132.zip,"Trade-depot transaction aggregation, isolated crew vacancy recovery and eastward transit",3292474,62650db96aa2db22d3c5408ab9b48f4f415dd29e2f810a8e21e9729b37ffa4ae,pass,7,523,523,0,0,1235,2026-12-21T03:22:21.242870+00:00,2026-12-21T03:34:37.619073+00:00,e0b3546b

@@ -1,5 +1,10 @@
 # Changelog
 
+## Journal 132 — 2026-12-20
+
+- Added one archive, 7 runs, 523 matching captures, 1,235 attempted inputs and 104 curated measurements; no new digest exceptions.
+- Trade aggregation, crew vacancy recovery and eastward transit observations. See findings for observed outcomes and limitations.
+
 ## Journal 131 — 2026-12-20
 
 - Added one archive, 8 runs, 585 matching captures, 822 attempted inputs and 94 curated measurements; no new digest exceptions.

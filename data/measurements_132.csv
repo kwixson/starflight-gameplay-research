@@ -1,0 +1,105 @@
+journal,category,metric,value,unit,context,source_reference,qualification
+132,exploration,system x,129,coordinate,Starting cached planet survey,J132-R001 frame 6,"Cached analysis, not new scan"
+132,exploration,system y,123,coordinate,Starting cached planet survey,J132-R001 frame 6,"Cached analysis, not new scan"
+132,exploration,orbit,2,orbit,Starting cached planet survey,J132-R001 frame 6,"Cached analysis, not new scan"
+132,exploration,energy,17.4,display units,Starting cached planet survey,J132-R001 frame 6,"Cached analysis, not new scan"
+132,exploration,cargo,17,%,Starting cached planet survey,J132-R001 frame 6,"Cached analysis, not new scan"
+132,exploration,second orbit established,0,boolean,Bounded local approach and confirmation attempts,J132-R001 frame 81,"Failed objective, no new survey; not an impossibility claim"
+132,navigation,energy,17.4,display units,After local approach attempts,J132-R001 frame 90,Direct display; single branch observation
+132,navigation,cargo,17,%,After local approach attempts,J132-R001 frame 90,Direct display; single branch observation
+132,navigation,damage,0,reported damage,After local approach attempts,J132-R001 frame 90,Direct display; single branch observation
+132,crew,filled roles,6,roles,Original assignment,J132-R002 frame 124,Direct display; single branch observation
+132,crew,distinct staff,3,people,Original assignment,J132-R002 frame 124,Direct display; single branch observation
+132,crew,filled roles,6,roles,Before deleting single-role staff member,J132-R002 frame 133,Direct display; single branch observation
+132,crew,roles held by android,1,roles,Before deleting single-role staff member,J132-R002 frame 133,Direct display; single branch observation
+132,crew,navigation skill,150,display units,Personnel deletion confirmation,J132-R002 frame 166,Direct display; single branch observation
+132,crew,engineering skill,100,display units,Personnel deletion confirmation,J132-R002 frame 166,Direct display; single branch observation
+132,crew,vitality,100,%,Personnel deletion confirmation,J132-R002 frame 166,Direct display; single branch observation
+132,crew,filled roles,5,roles,After confirmed deletion,J132-R002 frame 185,Direct display; single branch observation
+132,crew,vacant navigator role,1,roles,After confirmed deletion,J132-R002 frame 185,Direct display; single branch observation
+132,crew,other roles vacant,0,roles,After confirmed deletion,J132-R002 frame 185,Direct display; single branch observation
+132,crew,navigation role restored,1,boolean,Assigned remaining captain to navigation,J132-R002 frame 189,Direct display; single branch observation
+132,crew,deleted personnel file empty,1,boolean,File 2 displayed empty,J132-R002 frame 191,Direct display; single branch observation
+132,crew,filled roles,6,roles,All assignments restored,J132-R002 frame 196,Direct display; single branch observation
+132,crew,distinct staff,2,people,All assignments restored,J132-R002 frame 196,Direct display; single branch observation
+132,crew,preflight allowed,1,boolean,Reboarded after restoring roles,J132-R002 frame 220,Direct display; single branch observation
+132,crew,energy,13.4,display units,Reboarded after restoring roles,J132-R002 frame 220,Direct display; single branch observation
+132,crew,cargo,14,%,Reboarded after restoring roles,J132-R002 frame 220,Direct display; single branch observation
+132,crew,damage,0,reported damage,Reboarded after restoring roles,J132-R002 frame 220,Direct display; single branch observation
+132,crew,active navigator restored,1,boolean,Active station label confirms new assignment,J132-R002 frame 230,Direct display; single branch observation
+132,trade,balance,9022,MU,Starting purchase quotes,J132-R003 frame 9,Direct display; single branch observation
+132,trade,titanium buy quote,480,MU/m3,Starting purchase quotes,J132-R003 frame 9,Direct display; single branch observation
+132,trade,promethium buy quote,600,MU/m3,Starting purchase quotes,J132-R003 frame 9,Direct display; single branch observation
+132,trade,molybdenum buy quote,320,MU/m3,Starting purchase quotes,J132-R003 frame 9,Direct display; single branch observation
+132,trade,titanium purchased,4.0,m3,First purchase confirmed,J132-R003 frame 18,Volume and balance direct; debit calculated
+132,trade,balance,7102,MU,First purchase confirmed,J132-R003 frame 18,Volume and balance direct; debit calculated
+132,trade,debit,1920,MU,First purchase confirmed,J132-R003 frame 18,Volume and balance direct; debit calculated
+132,trade,promethium purchased,0.5,m3,Second purchase confirmed,J132-R003 frame 25,Volume and balance direct; debit calculated
+132,trade,balance,6802,MU,Second purchase confirmed,J132-R003 frame 25,Volume and balance direct; debit calculated
+132,trade,debit,300,MU,Second purchase confirmed,J132-R003 frame 25,Volume and balance direct; debit calculated
+132,trade,molybdenum purchased,1.2,m3,Third purchase confirmed,J132-R003 frame 42,Volume and balance direct; debits calculated
+132,trade,balance,6418,MU,Third purchase confirmed,J132-R003 frame 42,Volume and balance direct; debits calculated
+132,trade,debit,384,MU,Third purchase confirmed,J132-R003 frame 42,Volume and balance direct; debits calculated
+132,trade,combined debit,2604,MU,Third purchase confirmed,J132-R003 frame 42,Volume and balance direct; debits calculated
+132,trade,molybdenum sale quote,160,MU/m3,Sale quotes,J132-R003 frame 53,Direct display; single branch observation
+132,trade,promethium sale quote,300,MU/m3,Sale quotes,J132-R003 frame 53,Direct display; single branch observation
+132,trade,titanium sale quote,240,MU/m3,Sale quotes,J132-R003 frame 53,Direct display; single branch observation
+132,trade,molybdenum remaining,1.0,m3,Partial sale confirmed,J132-R003 frame 73,Remaining volume and balance direct; amount sold and credit calculated
+132,trade,molybdenum sold,0.2,m3,Partial sale confirmed,J132-R003 frame 73,Remaining volume and balance direct; amount sold and credit calculated
+132,trade,balance,6450,MU,Partial sale confirmed,J132-R003 frame 73,Remaining volume and balance direct; amount sold and credit calculated
+132,trade,credit,32,MU,Partial sale confirmed,J132-R003 frame 73,Remaining volume and balance direct; amount sold and credit calculated
+132,trade,final trade ledger debit,2572,MU,Bank after four transactions at one depot visit,J132-R003 frame 86,Direct display; single branch observation
+132,trade,balance,6450,MU,Bank after four transactions at one depot visit,J132-R003 frame 86,Direct display; single branch observation
+132,trade,net trade operations,-2572,MU,Four actual trades during one visit; final bank line agrees,J132-R003 frame 86,"Calculated from f9 and f73, same as displayed debit; single visit, not universal grouping rule"
+132,navigation,sector x,145,coordinate,Eastbound samples,J132-R004 frame 6,Visible samples; display can lag motion
+132,navigation,sector y,107,coordinate,Eastbound samples,J132-R004 frame 6,Visible samples; display can lag motion
+132,navigation,energy,26.14,display units,Eastbound samples,J132-R004 frame 6,Visible samples; display can lag motion
+132,navigation,sector x,147,coordinate,Eastbound samples,J132-R004 frame 18,Visible samples; display can lag motion
+132,navigation,sector y,107,coordinate,Eastbound samples,J132-R004 frame 18,Visible samples; display can lag motion
+132,navigation,energy,26.04,display units,Eastbound samples,J132-R004 frame 18,Visible samples; display can lag motion
+132,navigation,sector x,149,coordinate,Eastbound samples,J132-R004 frame 22,Visible samples; display can lag motion
+132,navigation,sector y,107,coordinate,Eastbound samples,J132-R004 frame 22,Visible samples; display can lag motion
+132,navigation,energy,24.36,display units,Eastbound samples,J132-R004 frame 22,Visible samples; display can lag motion
+132,navigation,sector x,151,coordinate,Eastbound samples,J132-R004 frame 26,Visible samples; display can lag motion
+132,navigation,sector y,107,coordinate,Eastbound samples,J132-R004 frame 26,Visible samples; display can lag motion
+132,navigation,energy,24.36,display units,Eastbound samples,J132-R004 frame 26,Visible samples; display can lag motion
+132,navigation,sector x,154,coordinate,Eastbound samples,J132-R004 frame 31,Visible samples; display can lag motion
+132,navigation,sector y,107,coordinate,Eastbound samples,J132-R004 frame 31,Visible samples; display can lag motion
+132,navigation,energy,22.8,display units,Eastbound samples,J132-R004 frame 31,Visible samples; display can lag motion
+132,navigation,sector x,157,coordinate,Eastbound samples,J132-R004 frame 36,Visible samples; display can lag motion
+132,navigation,sector y,107,coordinate,Eastbound samples,J132-R004 frame 36,Visible samples; display can lag motion
+132,navigation,energy,20.88,display units,Eastbound samples,J132-R004 frame 36,Visible samples; display can lag motion
+132,navigation,sector x,161,coordinate,Eastbound samples,J132-R004 frame 42,Visible samples; display can lag motion
+132,navigation,sector y,107,coordinate,Eastbound samples,J132-R004 frame 42,Visible samples; display can lag motion
+132,navigation,energy,19.02,display units,Eastbound samples,J132-R004 frame 42,Visible samples; display can lag motion
+132,navigation,destination x,198,coordinate,Starmap candidate destination,J132-R004 frame 46,"Displayed route estimates, not actual travelled distance or cost"
+132,navigation,destination y,107,coordinate,Starmap candidate destination,J132-R004 frame 46,"Displayed route estimates, not actual travelled distance or cost"
+132,navigation,map distance estimate,37,display units,Starmap candidate destination,J132-R004 frame 46,"Displayed route estimates, not actual travelled distance or cost"
+132,navigation,map fuel estimate,17,display units,Starmap candidate destination,J132-R004 frame 46,"Displayed route estimates, not actual travelled distance or cost"
+132,navigation,destination x,121,coordinate,Starmap candidate destination,J132-R004 frame 51,"Displayed route estimates, not actual travelled distance or cost"
+132,navigation,destination y,107,coordinate,Starmap candidate destination,J132-R004 frame 51,"Displayed route estimates, not actual travelled distance or cost"
+132,navigation,map distance estimate,40,display units,Starmap candidate destination,J132-R004 frame 51,"Displayed route estimates, not actual travelled distance or cost"
+132,navigation,map fuel estimate,17,display units,Starmap candidate destination,J132-R004 frame 51,"Displayed route estimates, not actual travelled distance or cost"
+132,navigation,destination x,188,coordinate,Starmap candidate destination,J132-R004 frame 55,"Displayed route estimates, not actual travelled distance or cost"
+132,navigation,destination y,107,coordinate,Starmap candidate destination,J132-R004 frame 55,"Displayed route estimates, not actual travelled distance or cost"
+132,navigation,map distance estimate,27,display units,Starmap candidate destination,J132-R004 frame 55,"Displayed route estimates, not actual travelled distance or cost"
+132,navigation,map fuel estimate,13,display units,Starmap candidate destination,J132-R004 frame 55,"Displayed route estimates, not actual travelled distance or cost"
+132,navigation,destination x,106,coordinate,Starmap candidate destination,J132-R004 frame 58,"Displayed route estimates, not actual travelled distance or cost"
+132,navigation,destination y,130,coordinate,Starmap candidate destination,J132-R004 frame 58,"Displayed route estimates, not actual travelled distance or cost"
+132,navigation,map distance estimate,59,display units,Starmap candidate destination,J132-R004 frame 58,"Displayed route estimates, not actual travelled distance or cost"
+132,navigation,map fuel estimate,28,display units,Starmap candidate destination,J132-R004 frame 58,"Displayed route estimates, not actual travelled distance or cost"
+132,navigation,energy,18.3,display units,After exiting map,J132-R004 frame 60,Direct display; single branch observation
+132,navigation,cargo,18,%,After exiting map,J132-R004 frame 60,Direct display; single branch observation
+132,navigation,damage,0,reported damage,After exiting map,J132-R004 frame 60,Direct display; single branch observation
+132,trade,balance,6450,MU,Independent reload of bank checkpoint,J132-R005 frame 6,Verified persisted bank display; inventory not independently inspected
+132,trade,final trade ledger debit,2572,MU,Independent reload of bank checkpoint,J132-R005 frame 6,Verified persisted bank display; inventory not independently inspected
+132,navigation,sector x,161,coordinate,Independent reload of east checkpoint,J132-R006 frame 6,Direct display; single branch observation
+132,navigation,sector y,107,coordinate,Independent reload of east checkpoint,J132-R006 frame 6,Direct display; single branch observation
+132,navigation,energy,18.24,display units,Independent reload of east checkpoint,J132-R006 frame 6,Direct display; single branch observation
+132,navigation,cargo,18,%,Independent reload of east checkpoint,J132-R006 frame 6,Direct display; single branch observation
+132,navigation,damage,0,reported damage,Independent reload of east checkpoint,J132-R006 frame 6,Direct display; single branch observation
+132,crew,active navigator restored,1,boolean,Independent reload after restored assignment,J132-R007 frame 6,Verified navigator label and preflight; full roster not re-opened
+132,crew,preflight allowed,1,boolean,Independent reload after restored assignment,J132-R007 frame 6,Verified navigator label and preflight; full roster not re-opened
+132,crew,energy,13.4,display units,Independent reload after restored assignment,J132-R007 frame 6,Verified navigator label and preflight; full roster not re-opened
+132,crew,cargo,14,%,Independent reload after restored assignment,J132-R007 frame 6,Verified navigator label and preflight; full roster not re-opened
+132,crew,damage,0,reported damage,Independent reload after restored assignment,J132-R007 frame 6,Verified navigator label and preflight; full roster not re-opened
