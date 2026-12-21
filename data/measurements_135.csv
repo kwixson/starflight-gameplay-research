@@ -1,0 +1,103 @@
+journal,category,metric,value,unit,context,source_reference,qualification
+135,crew,vitality,22,display units,Fresh orbital examination,J135-R001 frame 9,Direct display observation; limited to this trial.
+135,crew,durability,6,display units,Fresh orbital examination,J135-R001 frame 9,Direct display observation; limited to this trial.
+135,crew,active_treatment,1,Boolean,Fresh orbital examination,J135-R001 frame 9,Direct display observation; limited to this trial.
+135,crew,vitality,24,display units,Fresh orbital examination,J135-R001 frame 23,Direct display observation; limited to this trial.
+135,crew,durability,6,display units,Fresh orbital examination,J135-R001 frame 23,Direct display observation; limited to this trial.
+135,crew,active_treatment,1,Boolean,Fresh orbital examination,J135-R001 frame 23,Direct display observation; limited to this trial.
+135,crew,vitality,24,display units,Fresh orbital examination,J135-R001 frame 51,Direct display observation; limited to this trial.
+135,crew,durability,6,display units,Fresh orbital examination,J135-R001 frame 51,Direct display observation; limited to this trial.
+135,crew,active_treatment,1,Boolean,Fresh orbital examination,J135-R001 frame 51,Direct display observation; limited to this trial.
+135,crew,vitality,24,display units,Fresh orbital examination,J135-R005 frame 9,Direct display observation; limited to this trial.
+135,crew,durability,6,display units,Fresh orbital examination,J135-R005 frame 9,Direct display observation; limited to this trial.
+135,crew,active_treatment,1,Boolean,Fresh orbital examination,J135-R005 frame 9,Direct display observation; limited to this trial.
+135,crew,vitality_change,2,display units,"Fresh exam f9 to f23, no travel",J135-R001 frame 23,Calculated; no untreated control or rate inferred.
+135,crew,vitality_change,0,display units,Fresh exam f23 to f51,J135-R001 frame 51,"Calculated; bounded observation, no rate inferred."
+135,status,energy,17.6,display units,Orbital status; no displayed damage,J135-R001 frame 37,Direct display observation; limited to this trial.
+135,status,cargo,17,%,Orbital status; no displayed damage,J135-R001 frame 37,Direct display observation; limited to this trial.
+135,status,damage_indicated,0,Boolean,Orbital status; no displayed damage,J135-R001 frame 37,Direct display observation; limited to this trial.
+135,status,energy,17.6,display units,Orbital status; no displayed damage,J135-R005 frame 6,Direct display observation; limited to this trial.
+135,status,cargo,17,%,Orbital status; no displayed damage,J135-R005 frame 6,Direct display observation; limited to this trial.
+135,status,damage_indicated,0,Boolean,Orbital status; no displayed damage,J135-R005 frame 6,Direct display observation; limited to this trial.
+135,status,energy,17.4,display units,Orbital status; no displayed damage,J135-R002 frame 6,Direct display observation; limited to this trial.
+135,status,cargo,17,%,Orbital status; no displayed damage,J135-R002 frame 6,Direct display observation; limited to this trial.
+135,status,damage_indicated,0,Boolean,Orbital status; no displayed damage,J135-R002 frame 6,Direct display observation; limited to this trial.
+135,status,energy,17.4,display units,Orbital status; no displayed damage,J135-R002 frame 80,Direct display observation; limited to this trial.
+135,status,cargo,17,%,Orbital status; no displayed damage,J135-R002 frame 80,Direct display observation; limited to this trial.
+135,status,damage_indicated,0,Boolean,Orbital status; no displayed damage,J135-R002 frame 80,Direct display observation; limited to this trial.
+135,status,energy,17.4,display units,Orbital status; no displayed damage,J135-R007 frame 6,Direct display observation; limited to this trial.
+135,status,cargo,17,%,Orbital status; no displayed damage,J135-R007 frame 6,Direct display observation; limited to this trial.
+135,status,damage_indicated,0,Boolean,Orbital status; no displayed damage,J135-R007 frame 6,Direct display observation; limited to this trial.
+135,status,energy,20.0,display units,Orbital status; no displayed damage,J135-R004 frame 83,Direct display observation; limited to this trial.
+135,status,cargo,20,%,Orbital status; no displayed damage,J135-R004 frame 83,Direct display observation; limited to this trial.
+135,status,damage_indicated,0,Boolean,Orbital status; no displayed damage,J135-R004 frame 83,Direct display observation; limited to this trial.
+135,status,energy,20.0,display units,Orbital status; no displayed damage,J135-R008 frame 6,Direct display observation; limited to this trial.
+135,status,cargo,20,%,Orbital status; no displayed damage,J135-R008 frame 6,Direct display observation; limited to this trial.
+135,status,damage_indicated,0,Boolean,Orbital status; no displayed damage,J135-R008 frame 6,Direct display observation; limited to this trial.
+135,crew,displayed_date_index,06.09,in-game label,Orbital medical branch,J135-R001 frame 37,Displayed label only; not host time.
+135,crew,displayed_date_index,06.10,in-game label,Orbital medical branch,J135-R001 frame 46,Displayed label only; not host time.
+135,exploration,displayed_date_index,06.13,in-game label,Orbital survey branch,J135-R002 frame 6,Displayed label only; no exact elapsed game-time model.
+135,exploration,displayed_date_index,06.21,in-game label,Orbital survey branch,J135-R002 frame 80,Displayed label only; no exact elapsed game-time model.
+135,navigation,marker_x,492,screen pixels,Top-left moving 4×2 marker in local system view,J135-R002 frame 14,Measured pixels; not game-world distance.
+135,navigation,marker_y,94,screen pixels,Top-left moving 4×2 marker in local system view,J135-R002 frame 14,Measured pixels; not game-world distance.
+135,navigation,marker_x,480,screen pixels,Top-left moving 4×2 marker in local system view,J135-R002 frame 31,Measured pixels; not game-world distance.
+135,navigation,marker_y,92,screen pixels,Top-left moving 4×2 marker in local system view,J135-R002 frame 31,Measured pixels; not game-world distance.
+135,navigation,marker_x,440,screen pixels,Top-left moving 4×2 marker in local system view,J135-R002 frame 36,Measured pixels; not game-world distance.
+135,navigation,marker_y,92,screen pixels,Top-left moving 4×2 marker in local system view,J135-R002 frame 36,Measured pixels; not game-world distance.
+135,navigation,marker_x,408,screen pixels,Top-left moving 4×2 marker in local system view,J135-R002 frame 43,Measured pixels; not game-world distance.
+135,navigation,marker_y,76,screen pixels,Top-left moving 4×2 marker in local system view,J135-R002 frame 43,Measured pixels; not game-world distance.
+135,navigation,marker_x,404,screen pixels,Top-left moving 4×2 marker in local system view,J135-R002 frame 49,Measured pixels; not game-world distance.
+135,navigation,marker_y,66,screen pixels,Top-left moving 4×2 marker in local system view,J135-R002 frame 49,Measured pixels; not game-world distance.
+135,navigation,marker_x,352,screen pixels,Top-left moving 4×2 marker in local system view,J135-R004 frame 6,Measured by frame differences; not game-world distance.
+135,navigation,marker_y,76,screen pixels,Top-left moving 4×2 marker in local system view,J135-R004 frame 6,Measured by frame differences; not game-world distance.
+135,navigation,marker_x,352,screen pixels,Top-left moving 4×2 marker in local system view,J135-R004 frame 28,Measured by frame differences; not game-world distance.
+135,navigation,marker_y,66,screen pixels,Top-left moving 4×2 marker in local system view,J135-R004 frame 28,Measured by frame differences; not game-world distance.
+135,navigation,marker_x,416,screen pixels,Top-left moving 4×2 marker in local system view,J135-R004 frame 34,Measured by frame differences; not game-world distance.
+135,navigation,marker_y,66,screen pixels,Top-left moving 4×2 marker in local system view,J135-R004 frame 34,Measured by frame differences; not game-world distance.
+135,navigation,marker_x,416,screen pixels,Top-left moving 4×2 marker in local system view,J135-R004 frame 38,Measured by frame differences; not game-world distance.
+135,navigation,marker_y,54,screen pixels,Top-left moving 4×2 marker in local system view,J135-R004 frame 38,Measured by frame differences; not game-world distance.
+135,science,mass,5e+23,tons,Fresh orbital sensor display,J135-R002 frame 72,Direct display observation; limited to this trial.
+135,science,bio,0,display units,Fresh orbital sensor display,J135-R002 frame 72,Direct display observation; limited to this trial.
+135,science,min,12,display units,Fresh orbital sensor display,J135-R002 frame 72,Direct display observation; limited to this trial.
+135,science,mass,3e+23,tons,Fresh orbital sensor display,J135-R004 frame 75,Direct display observation; limited to this trial.
+135,science,bio,0,display units,Fresh orbital sensor display,J135-R004 frame 75,Direct display observation; limited to this trial.
+135,science,min,3,display units,Fresh orbital sensor display,J135-R004 frame 75,Direct display observation; limited to this trial.
+135,science,orbit_number,5,index,"Fresh analysis; gas, thick atmosphere, hazardous weather",J135-R002 frame 76,Direct display observation; limited to this trial.
+135,science,gravity,17.0,G,"Fresh analysis; gas, thick atmosphere, hazardous weather",J135-R002 frame 76,Direct display observation; limited to this trial.
+135,exploration,landing_attempted,0,Boolean,Screened out for high gravity and gas surface,J135-R002 frame 76,"Decision, not failed descent."
+135,science,orbit_number,4,index,"Fresh analysis; gas, thick atmosphere, hazardous weather",J135-R004 frame 79,Direct display observation; limited to this trial.
+135,science,gravity,14.5,G,"Fresh analysis; gas, thick atmosphere, hazardous weather",J135-R004 frame 79,Direct display observation; limited to this trial.
+135,exploration,landing_attempted,0,Boolean,Screened out for high gravity and gas surface,J135-R004 frame 79,"Decision, not failed descent."
+135,exploration,sector_x,129,display coordinates,Confirmed orbit established,J135-R002 frame 63,Direct display observation; limited to this trial.
+135,exploration,sector_y,123,display coordinates,Confirmed orbit established,J135-R002 frame 63,Direct display observation; limited to this trial.
+135,exploration,orbit_established,1,Boolean,Confirmed orbital entry,J135-R002 frame 63,Direct display observation; limited to this trial.
+135,exploration,sector_x,158,display coordinates,Confirmed orbit established,J135-R004 frame 66,Direct display observation; limited to this trial.
+135,exploration,sector_y,95,display coordinates,Confirmed orbit established,J135-R004 frame 66,Direct display observation; limited to this trial.
+135,exploration,orbit_established,1,Boolean,Confirmed orbital entry,J135-R004 frame 66,Direct display observation; limited to this trial.
+135,trade,balance,6290,MU,Full molybdenum sale and repurchase branch,J135-R003 frame 6,Direct display observation; limited to this trial.
+135,trade,balance,6290,MU,Full molybdenum sale and repurchase branch,J135-R003 frame 15,Direct display observation; limited to this trial.
+135,trade,balance,6530,MU,Full molybdenum sale and repurchase branch,J135-R003 frame 21,Direct display observation; limited to this trial.
+135,trade,balance,6530,MU,Full molybdenum sale and repurchase branch,J135-R003 frame 27,Direct display observation; limited to this trial.
+135,trade,balance,6050,MU,Full molybdenum sale and repurchase branch,J135-R003 frame 33,Direct display observation; limited to this trial.
+135,trade,balance,6050,MU,Full molybdenum sale and repurchase branch,J135-R003 frame 45,Direct display observation; limited to this trial.
+135,trade,molybdenum_volume,1.5,m3,Displayed stock,J135-R003 frame 15,Direct display observation; limited to this trial.
+135,trade,molybdenum_volume,0,m3,Displayed stock,J135-R003 frame 27,Direct display observation; limited to this trial.
+135,trade,molybdenum_volume,1.5,m3,Displayed stock,J135-R003 frame 33,Direct display observation; limited to this trial.
+135,trade,molybdenum_sell_price,160,MU/m3,Sell quote,J135-R003 frame 15,Direct display observation; limited to this trial.
+135,trade,molybdenum_buy_price,320,MU/m3,Buy quote,J135-R003 frame 27,Direct display observation; limited to this trial.
+135,trade,molybdenum_sell_max,1.5,m3,Full fractional stock permitted,J135-R003 frame 18,Direct display observation; limited to this trial.
+135,trade,molybdenum_buy_max,20.4,m3,Quote with 6530 MU,J135-R003 frame 30,"Consistent with affordability, other constraints not isolated."
+135,trade,molybdenum_volume,0,m3,Row absent from sell list,J135-R003 frame 21,Row absent; zero subsequently displayed in buy list f27.
+135,trade,sale_credit,240,MU,Complete 1.5 m3 sale,J135-R003 frame 21,Calculated balance difference 6530−6290.
+135,trade,purchase_debit,480,MU,Reacquire 1.5 m3,J135-R003 frame 33,Calculated balance difference 6530−6050.
+135,trade,net_cash_change,-240,MU,Zero net stock change,J135-R003 frame 45,Calculated from starting and final balance.
+135,trade,net_volume_change,0,m3,Reacquired sold quantity,J135-R003 frame 33,Calculated from starting and final stock.
+135,trade,bank_final_debit,240,MU,Same-visit ledger entry,J135-R003 frame 45,Direct display observation; limited to this trial.
+135,trade,bank_final_debit,240,MU,Restart ledger confirmation,J135-R006 frame 6,Direct display observation; limited to this trial.
+135,trade,balance,6050,MU,Restart bank,J135-R006 frame 6,Direct display observation; limited to this trial.
+135,trade,molybdenum_volume,1.5,m3,Restart sell inventory,J135-R006 frame 15,Direct display observation; limited to this trial.
+135,trade,balance,6050,MU,Restart sell inventory,J135-R006 frame 15,Direct display observation; limited to this trial.
+135,checkpoint,restart_verified,1,Boolean,Independent normal-save visible state confirmation,J135-R005 frame 9,Direct display observation; limited to this trial.
+135,checkpoint,restart_verified,1,Boolean,Independent normal-save visible state confirmation,J135-R006 frame 15,Direct display observation; limited to this trial.
+135,checkpoint,restart_verified,1,Boolean,Independent normal-save visible state confirmation,J135-R007 frame 6,Direct display observation; limited to this trial.
+135,checkpoint,restart_verified,1,Boolean,Independent normal-save visible state confirmation,J135-R008 frame 6,Direct display observation; limited to this trial.

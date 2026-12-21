@@ -1,5 +1,10 @@
 # Changelog
 
+## Journal 135 — 2026-12-21
+
+- Added one archive, 8 runs, 335 matching captures, 1,303 attempted inputs and 102 curated measurements; no new digest exceptions.
+- Orbital recovery, full fractional cargo turnover and two distinct planetary surveys. See findings for limitations.
+
 ## Journal 134 — 2026-12-21
 
 - Added one archive, 5 runs, 255 matching captures, 191 attempted inputs and 60 curated measurements; no new digest exceptions.
