@@ -1,0 +1,2 @@
+journal,archive_filename,research_title,archive_bytes,archive_sha256,zip_crc,run_logs,capture_records,hash_match,hash_mismatch,file_missing,key_attempts,first_utc,last_utc,archive_crc32
+144,Starflight_Journal_144.zip,"New communication topics, marker-guided tungsten recovery and surveyed stellar arrival",2328991,6c189fa0c2b2ea463df5d0b5fdfaa688b30b72b51e138cbf72221fd6d87e6341,pass,6,345,345,0,0,804,2026-12-21T15:29:13.853286+00:00,2026-12-21T15:37:11.974255+00:00,cdc6bbc1

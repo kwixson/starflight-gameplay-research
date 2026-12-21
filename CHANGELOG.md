@@ -1,5 +1,10 @@
 # Changelog
 
+## Journal 144 — 2026-12-21
+
+- Added one archive, 6 runs, 345 matching captures, 804 attempted inputs and 135 curated measurements; no new digest exceptions.
+- New communication topics, marker-guided tungsten recovery and orbital survey. See findings for limitations.
+
 ## Journal 143 — 2026-12-21
 
 - Added one archive, 7 runs, 637 matching captures, 455 attempted inputs and 109 curated measurements; no new digest exceptions.

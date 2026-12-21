@@ -1,0 +1,136 @@
+journal,category,metric,value,unit,context,source_reference,qualification
+144,communication,energy,15.4,display units,Established contact; status at selected captures,J144-R001 frame 6,Direct display observation; limited to this trial.
+144,communication,cargo,15,%,Established contact; status at selected captures,J144-R001 frame 6,Direct display observation; limited to this trial.
+144,communication,damage_indicated,0,Boolean,Established contact; status at selected captures,J144-R001 frame 6,Direct display observation; limited to this trial.
+144,communication,shield_up,0,Boolean,Established contact; status at selected captures,J144-R001 frame 6,Direct display observation; limited to this trial.
+144,communication,weapons_armed,0,Boolean,Established contact; status at selected captures,J144-R001 frame 6,Direct display observation; limited to this trial.
+144,communication,energy,15.4,display units,Established contact; status at selected captures,J144-R001 frame 26,Direct display observation; limited to this trial.
+144,communication,cargo,15,%,Established contact; status at selected captures,J144-R001 frame 26,Direct display observation; limited to this trial.
+144,communication,damage_indicated,0,Boolean,Established contact; status at selected captures,J144-R001 frame 26,Direct display observation; limited to this trial.
+144,communication,shield_up,0,Boolean,Established contact; status at selected captures,J144-R001 frame 26,Direct display observation; limited to this trial.
+144,communication,weapons_armed,0,Boolean,Established contact; status at selected captures,J144-R001 frame 26,Direct display observation; limited to this trial.
+144,communication,energy,15.4,display units,Established contact; status at selected captures,J144-R001 frame 46,Direct display observation; limited to this trial.
+144,communication,cargo,15,%,Established contact; status at selected captures,J144-R001 frame 46,Direct display observation; limited to this trial.
+144,communication,damage_indicated,0,Boolean,Established contact; status at selected captures,J144-R001 frame 46,Direct display observation; limited to this trial.
+144,communication,shield_up,0,Boolean,Established contact; status at selected captures,J144-R001 frame 46,Direct display observation; limited to this trial.
+144,communication,weapons_armed,0,Boolean,Established contact; status at selected captures,J144-R001 frame 46,Direct display observation; limited to this trial.
+144,communication,energy,15.4,display units,Established contact; status at selected captures,J144-R001 frame 54,Direct display observation; limited to this trial.
+144,communication,cargo,15,%,Established contact; status at selected captures,J144-R001 frame 54,Direct display observation; limited to this trial.
+144,communication,damage_indicated,0,Boolean,Established contact; status at selected captures,J144-R001 frame 54,Direct display observation; limited to this trial.
+144,communication,shield_up,0,Boolean,Established contact; status at selected captures,J144-R001 frame 54,Direct display observation; limited to this trial.
+144,communication,weapons_armed,0,Boolean,Established contact; status at selected captures,J144-R001 frame 54,Direct display observation; limited to this trial.
+144,communication,substantive_reply,1,Boolean,"General information topic; resource-related historical clue, not verified",J144-R001 frame 26,Direct display observation; limited to this trial.
+144,communication,substantive_reply,1,Boolean,"Self-description topic; reported origin history, not verified",J144-R001 frame 46,Direct display observation; limited to this trial.
+144,communication,substantive_replies,2,count,"Two different question topics, not independent encounters",J144-R001 frame 46,Direct display observation; limited to this trial.
+144,communication,termination_confirmed,1,Boolean,Explicit termination and ordinary menu,J144-R001 frame 54,Direct display observation; limited to this trial.
+144,mining,tungsten_volume,2.6,m3,"Ship cargo, before and after excursion",J144-R002 frame 6,Direct display observation; limited to this trial.
+144,mining,chromium_volume,8.9,m3,"Ship cargo, before and after excursion",J144-R002 frame 6,Direct display observation; limited to this trial.
+144,mining,promethium_volume,4.3,m3,"Ship cargo, before and after excursion",J144-R002 frame 6,Direct display observation; limited to this trial.
+144,mining,fuel_volume,13.4,m3,"Ship cargo, before and after excursion",J144-R002 frame 6,Direct display observation; limited to this trial.
+144,mining,tungsten_volume,7.7,m3,"Ship cargo, before and after excursion",J144-R002 frame 96,Direct display observation; limited to this trial.
+144,mining,chromium_volume,8.9,m3,"Ship cargo, before and after excursion",J144-R002 frame 96,Direct display observation; limited to this trial.
+144,mining,promethium_volume,4.3,m3,"Ship cargo, before and after excursion",J144-R002 frame 96,Direct display observation; limited to this trial.
+144,mining,fuel_volume,13.4,m3,"Ship cargo, before and after excursion",J144-R002 frame 96,Direct display observation; limited to this trial.
+144,mining,vehicle_energy,100,%,Northeast prospecting and return; displayed values only,J144-R002 frame 12,Direct display observation; limited to this trial.
+144,mining,vehicle_efficiency,16,%,Northeast prospecting and return; displayed values only,J144-R002 frame 12,Direct display observation; limited to this trial.
+144,mining,vehicle_cargo,0,%,Northeast prospecting and return; displayed values only,J144-R002 frame 12,Direct display observation; limited to this trial.
+144,mining,distance_to_ship,1,km displayed,Northeast prospecting and return; displayed values only,J144-R002 frame 12,Direct display observation; limited to this trial.
+144,mining,vitality,100,%,Northeast prospecting and return; displayed values only,J144-R002 frame 12,Direct display observation; limited to this trial.
+144,mining,vehicle_energy,98,%,Northeast prospecting and return; displayed values only,J144-R002 frame 18,Direct display observation; limited to this trial.
+144,mining,vehicle_efficiency,15,%,Northeast prospecting and return; displayed values only,J144-R002 frame 18,Direct display observation; limited to this trial.
+144,mining,vehicle_cargo,0,%,Northeast prospecting and return; displayed values only,J144-R002 frame 18,Direct display observation; limited to this trial.
+144,mining,distance_to_ship,3,km displayed,Northeast prospecting and return; displayed values only,J144-R002 frame 18,Direct display observation; limited to this trial.
+144,mining,vitality,100,%,Northeast prospecting and return; displayed values only,J144-R002 frame 18,Direct display observation; limited to this trial.
+144,mining,vehicle_energy,96,%,Northeast prospecting and return; displayed values only,J144-R002 frame 22,Direct display observation; limited to this trial.
+144,mining,vehicle_efficiency,15,%,Northeast prospecting and return; displayed values only,J144-R002 frame 22,Direct display observation; limited to this trial.
+144,mining,vehicle_cargo,0,%,Northeast prospecting and return; displayed values only,J144-R002 frame 22,Direct display observation; limited to this trial.
+144,mining,distance_to_ship,7,km displayed,Northeast prospecting and return; displayed values only,J144-R002 frame 22,Direct display observation; limited to this trial.
+144,mining,vitality,100,%,Northeast prospecting and return; displayed values only,J144-R002 frame 22,Direct display observation; limited to this trial.
+144,mining,vehicle_energy,94,%,Northeast prospecting and return; displayed values only,J144-R002 frame 26,Direct display observation; limited to this trial.
+144,mining,vehicle_efficiency,16,%,Northeast prospecting and return; displayed values only,J144-R002 frame 26,Direct display observation; limited to this trial.
+144,mining,vehicle_cargo,0,%,Northeast prospecting and return; displayed values only,J144-R002 frame 26,Direct display observation; limited to this trial.
+144,mining,distance_to_ship,11,km displayed,Northeast prospecting and return; displayed values only,J144-R002 frame 26,Direct display observation; limited to this trial.
+144,mining,vitality,100,%,Northeast prospecting and return; displayed values only,J144-R002 frame 26,Direct display observation; limited to this trial.
+144,mining,vehicle_energy,93,%,Northeast prospecting and return; displayed values only,J144-R002 frame 33,Direct display observation; limited to this trial.
+144,mining,vehicle_efficiency,15,%,Northeast prospecting and return; displayed values only,J144-R002 frame 33,Direct display observation; limited to this trial.
+144,mining,vehicle_cargo,0,%,Northeast prospecting and return; displayed values only,J144-R002 frame 33,Direct display observation; limited to this trial.
+144,mining,distance_to_ship,9,km displayed,Northeast prospecting and return; displayed values only,J144-R002 frame 33,Direct display observation; limited to this trial.
+144,mining,vitality,100,%,Northeast prospecting and return; displayed values only,J144-R002 frame 33,Direct display observation; limited to this trial.
+144,mining,vehicle_energy,93,%,Northeast prospecting and return; displayed values only,J144-R002 frame 40,Direct display observation; limited to this trial.
+144,mining,vehicle_efficiency,15,%,Northeast prospecting and return; displayed values only,J144-R002 frame 40,Direct display observation; limited to this trial.
+144,mining,vehicle_cargo,10,%,Northeast prospecting and return; displayed values only,J144-R002 frame 40,Direct display observation; limited to this trial.
+144,mining,distance_to_ship,9,km displayed,Northeast prospecting and return; displayed values only,J144-R002 frame 40,Direct display observation; limited to this trial.
+144,mining,vitality,100,%,Northeast prospecting and return; displayed values only,J144-R002 frame 40,Direct display observation; limited to this trial.
+144,mining,vehicle_energy,88,%,Northeast prospecting and return; displayed values only,J144-R002 frame 53,Direct display observation; limited to this trial.
+144,mining,vehicle_efficiency,15,%,Northeast prospecting and return; displayed values only,J144-R002 frame 53,Direct display observation; limited to this trial.
+144,mining,vehicle_cargo,10,%,Northeast prospecting and return; displayed values only,J144-R002 frame 53,Direct display observation; limited to this trial.
+144,mining,distance_to_ship,0,km displayed,Northeast prospecting and return; displayed values only,J144-R002 frame 53,Direct display observation; limited to this trial.
+144,mining,vitality,100,%,Northeast prospecting and return; displayed values only,J144-R002 frame 53,Direct display observation; limited to this trial.
+144,mining,vehicle_energy,85,%,Northeast prospecting and return; displayed values only,J144-R002 frame 85,Direct display observation; limited to this trial.
+144,mining,vehicle_efficiency,15,%,Northeast prospecting and return; displayed values only,J144-R002 frame 85,Direct display observation; limited to this trial.
+144,mining,vehicle_cargo,10,%,Northeast prospecting and return; displayed values only,J144-R002 frame 85,Direct display observation; limited to this trial.
+144,mining,distance_to_ship,0,km displayed,Northeast prospecting and return; displayed values only,J144-R002 frame 85,Direct display observation; limited to this trial.
+144,mining,vitality,100,%,Northeast prospecting and return; displayed values only,J144-R002 frame 85,Direct display observation; limited to this trial.
+144,mining,ground_tungsten_volume,5.1,m3,Positive cargo list at visible cue; not every marker identified,J144-R002 frame 33,Direct display observation; limited to this trial.
+144,mining,tungsten_unit_quote,340,MU/m3,"Listed value, not sale proceeds",J144-R002 frame 33,Direct display observation; limited to this trial.
+144,mining,vehicle_tungsten_volume,5.1,m3,Confirmed transfer from surface,J144-R002 frame 40,Direct display observation; limited to this trial.
+144,mining,ground_tungsten_listed,0,Boolean,Full local list after pickup,J144-R002 frame 40,Direct display observation; limited to this trial.
+144,mining,cargo_transfer_confirmed,1,Boolean,Explicit refuel and transfer notice,J144-R002 frame 86,Direct display observation; limited to this trial.
+144,mining,ship_tungsten_gain,5.1,m3,"Calculated f96 minus f6; actual cargo, not sale",J144-R002 frame 96,Direct display observation; limited to this trial.
+144,checkpoint,tungsten_volume,7.7,m3,Independent restart ship cargo,J144-R005 frame 6,Direct display observation; limited to this trial.
+144,checkpoint,chromium_volume,8.9,m3,Independent restart ship cargo,J144-R005 frame 6,Direct display observation; limited to this trial.
+144,checkpoint,promethium_volume,4.3,m3,Independent restart ship cargo,J144-R005 frame 6,Direct display observation; limited to this trial.
+144,checkpoint,fuel_volume,13.4,m3,Independent restart ship cargo,J144-R005 frame 6,Direct display observation; limited to this trial.
+144,navigation,x,149,display coordinate,"Transit status, may lag; route includes correction and orbit",J144-R003 frame 6,Direct display observation; limited to this trial.
+144,navigation,y,113,display coordinate,"Transit status, may lag; route includes correction and orbit",J144-R003 frame 6,Direct display observation; limited to this trial.
+144,navigation,energy,23.04,display units,"Transit status, may lag; route includes correction and orbit",J144-R003 frame 6,Direct display observation; limited to this trial.
+144,navigation,cargo,23,%,"Transit status, may lag; route includes correction and orbit",J144-R003 frame 6,Direct display observation; limited to this trial.
+144,navigation,damage_indicated,0,Boolean,"Transit status, may lag; route includes correction and orbit",J144-R003 frame 6,Direct display observation; limited to this trial.
+144,navigation,x,149,display coordinate,"Transit status, may lag; route includes correction and orbit",J144-R003 frame 42,Direct display observation; limited to this trial.
+144,navigation,y,113,display coordinate,"Transit status, may lag; route includes correction and orbit",J144-R003 frame 42,Direct display observation; limited to this trial.
+144,navigation,energy,22.84,display units,"Transit status, may lag; route includes correction and orbit",J144-R003 frame 42,Direct display observation; limited to this trial.
+144,navigation,cargo,22,%,"Transit status, may lag; route includes correction and orbit",J144-R003 frame 42,Direct display observation; limited to this trial.
+144,navigation,damage_indicated,0,Boolean,"Transit status, may lag; route includes correction and orbit",J144-R003 frame 42,Direct display observation; limited to this trial.
+144,navigation,x,152,display coordinate,"Transit status, may lag; route includes correction and orbit",J144-R003 frame 54,Direct display observation; limited to this trial.
+144,navigation,y,118,display coordinate,"Transit status, may lag; route includes correction and orbit",J144-R003 frame 54,Direct display observation; limited to this trial.
+144,navigation,energy,20.44,display units,"Transit status, may lag; route includes correction and orbit",J144-R003 frame 54,Direct display observation; limited to this trial.
+144,navigation,cargo,20,%,"Transit status, may lag; route includes correction and orbit",J144-R003 frame 54,Direct display observation; limited to this trial.
+144,navigation,damage_indicated,0,Boolean,"Transit status, may lag; route includes correction and orbit",J144-R003 frame 54,Direct display observation; limited to this trial.
+144,navigation,x,152,display coordinate,"Transit status, may lag; route includes correction and orbit",J144-R003 frame 61,Direct display observation; limited to this trial.
+144,navigation,y,119,display coordinate,"Transit status, may lag; route includes correction and orbit",J144-R003 frame 61,Direct display observation; limited to this trial.
+144,navigation,energy,20.44,display units,"Transit status, may lag; route includes correction and orbit",J144-R003 frame 61,Direct display observation; limited to this trial.
+144,navigation,cargo,20,%,"Transit status, may lag; route includes correction and orbit",J144-R003 frame 61,Direct display observation; limited to this trial.
+144,navigation,damage_indicated,0,Boolean,"Transit status, may lag; route includes correction and orbit",J144-R003 frame 61,Direct display observation; limited to this trial.
+144,navigation,x,151,display coordinate,"Transit status, may lag; route includes correction and orbit",J144-R003 frame 125,Direct display observation; limited to this trial.
+144,navigation,y,119,display coordinate,"Transit status, may lag; route includes correction and orbit",J144-R003 frame 125,Direct display observation; limited to this trial.
+144,navigation,energy,19.3,display units,"Transit status, may lag; route includes correction and orbit",J144-R003 frame 125,Direct display observation; limited to this trial.
+144,navigation,cargo,19,%,"Transit status, may lag; route includes correction and orbit",J144-R003 frame 125,Direct display observation; limited to this trial.
+144,navigation,damage_indicated,0,Boolean,"Transit status, may lag; route includes correction and orbit",J144-R003 frame 125,Direct display observation; limited to this trial.
+144,navigation,map_destination_x,150,display coordinate,Map quote only; actual system is adjacent to f37 cursor,J144-R003 frame 18,Direct display observation; limited to this trial.
+144,navigation,map_destination_y,112,display coordinate,Map quote only; actual system is adjacent to f37 cursor,J144-R003 frame 18,Direct display observation; limited to this trial.
+144,navigation,map_quoted_distance,0,display units,Map quote only; actual system is adjacent to f37 cursor,J144-R003 frame 18,Direct display observation; limited to this trial.
+144,navigation,map_quoted_fuel,0,display units,Map quote only; actual system is adjacent to f37 cursor,J144-R003 frame 18,Direct display observation; limited to this trial.
+144,navigation,map_destination_x,151,display coordinate,Map quote only; actual system is adjacent to f37 cursor,J144-R003 frame 21,Direct display observation; limited to this trial.
+144,navigation,map_destination_y,165,display coordinate,Map quote only; actual system is adjacent to f37 cursor,J144-R003 frame 21,Direct display observation; limited to this trial.
+144,navigation,map_quoted_distance,52,display units,Map quote only; actual system is adjacent to f37 cursor,J144-R003 frame 21,Direct display observation; limited to this trial.
+144,navigation,map_quoted_fuel,24,display units,Map quote only; actual system is adjacent to f37 cursor,J144-R003 frame 21,Direct display observation; limited to this trial.
+144,navigation,map_destination_x,152,display coordinate,Map quote only; actual system is adjacent to f37 cursor,J144-R003 frame 37,Direct display observation; limited to this trial.
+144,navigation,map_destination_y,119,display coordinate,Map quote only; actual system is adjacent to f37 cursor,J144-R003 frame 37,Direct display observation; limited to this trial.
+144,navigation,map_quoted_distance,6,display units,Map quote only; actual system is adjacent to f37 cursor,J144-R003 frame 37,Direct display observation; limited to this trial.
+144,navigation,map_quoted_fuel,2,display units,Map quote only; actual system is adjacent to f37 cursor,J144-R003 frame 37,Direct display observation; limited to this trial.
+144,exploration,x,151,display coordinate,"Confirmed stellar entry, spectral A slightly unstable",J144-R003 frame 65,Direct display observation; limited to this trial.
+144,exploration,y,119,display coordinate,"Confirmed stellar entry, spectral A slightly unstable",J144-R003 frame 65,Direct display observation; limited to this trial.
+144,exploration,ecosphere_low,5,orbit index,"Confirmed stellar entry, spectral A slightly unstable",J144-R003 frame 65,Direct display observation; limited to this trial.
+144,exploration,ecosphere_high,7,orbit index,"Confirmed stellar entry, spectral A slightly unstable",J144-R003 frame 65,Direct display observation; limited to this trial.
+144,exploration,orbit_confirmed,1,Boolean,Explicit establishment after range correction,J144-R003 frame 108,Direct display observation; limited to this trial.
+144,exploration,mass,2e+23,reported tons,New orbital sensor reading,J144-R003 frame 117,Direct display observation; limited to this trial.
+144,exploration,bio,0,display units,New orbital sensor reading,J144-R003 frame 117,Direct display observation; limited to this trial.
+144,exploration,mineral,43,display units,New orbital sensor reading,J144-R003 frame 117,Direct display observation; limited to this trial.
+144,exploration,orbit_number,5,index,"Gas, very thick atmosphere and very violent weather; rejected landing on risk grounds",J144-R003 frame 121,Direct display observation; limited to this trial.
+144,exploration,gravity,13.6,G,"Gas, very thick atmosphere and very violent weather; rejected landing on risk grounds",J144-R003 frame 121,Direct display observation; limited to this trial.
+144,exploration,landing_attempted,0,Boolean,"Gas, very thick atmosphere and very violent weather; rejected landing on risk grounds",J144-R003 frame 121,Direct display observation; limited to this trial.
+144,navigation,displayed_energy_depletion,3.54,display units,"Calculated f42 minus f125; includes correction, entry and orbit; not comparable to quote",J144-R003 frame 125,Direct display observation; limited to this trial.
+144,navigation,displayed_energy_depletion,3.74,display units,Calculated f6 minus f125; includes incidental setup,J144-R003 frame 125,Direct display observation; limited to this trial.
+144,checkpoint,restart_verified,1,Boolean,Independent normal-save restart with visible verification,J144-R004 frame 4,Direct display observation; limited to this trial.
+144,checkpoint,restart_verified,1,Boolean,Independent normal-save restart with visible verification,J144-R005 frame 6,Direct display observation; limited to this trial.
+144,checkpoint,restart_verified,1,Boolean,Independent normal-save restart with visible verification,J144-R006 frame 6,Direct display observation; limited to this trial.
