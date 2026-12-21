@@ -1,0 +1,2 @@
+journal,archive_filename,research_title,archive_bytes,archive_sha256,zip_crc,run_logs,capture_records,hash_match,hash_mismatch,file_missing,key_attempts,first_utc,last_utc,archive_crc32
+137,Starflight_Journal_137.zip,"High-latitude environment, westbound readiness, repair-job persistence and incidental storm",1941268,dda7e4c20cf0546bf309a7266617526d21a0e94696121e15d13cbc70100f3442,pass,7,281,281,0,0,248,2026-12-21T08:21:40.963341+00:00,2026-12-21T08:29:49.607092+00:00,56887f04

@@ -1,5 +1,10 @@
 # Changelog
 
+## Journal 137 — 2026-12-21
+
+- Added one archive, 7 runs, 281 matching captures, 248 attempted inputs and 159 curated measurements; no new digest exceptions.
+- High-latitude environmental survey, westbound reserve, repair-job persistence and incidental storm. See findings for limitations.
+
 ## Journal 136 — 2026-12-21
 
 - Added one archive, 7 runs, 364 matching captures, 531 attempted inputs and 161 curated measurements; no new digest exceptions.

@@ -1,0 +1,160 @@
+journal,category,metric,value,unit,context,source_reference,qualification
+137,surface,vehicle_energy,100,%,New high-latitude landing and bounded out-and-back,J137-R001 frame 49,Direct display observation; limited to this trial.
+137,surface,ship_distance,1,km,New high-latitude landing and bounded out-and-back,J137-R001 frame 49,Direct display observation; limited to this trial.
+137,surface,vehicle_cargo,0,%,New high-latitude landing and bounded out-and-back,J137-R001 frame 49,Direct display observation; limited to this trial.
+137,surface,vehicle_efficiency,14,%,New high-latitude landing and bounded out-and-back,J137-R001 frame 49,Direct display observation; limited to this trial.
+137,surface,vitality,100,%,New high-latitude landing and bounded out-and-back,J137-R001 frame 49,Direct display observation; limited to this trial.
+137,surface,latitude,59,display degrees,New high-latitude landing and bounded out-and-back,J137-R001 frame 49,Direct display observation; limited to this trial.
+137,surface,longitude,48,display degrees,New high-latitude landing and bounded out-and-back,J137-R001 frame 49,Direct display observation; limited to this trial.
+137,surface,vehicle_energy,100,%,New high-latitude landing and bounded out-and-back,J137-R001 frame 58,Direct display observation; limited to this trial.
+137,surface,ship_distance,1,km,New high-latitude landing and bounded out-and-back,J137-R001 frame 58,Direct display observation; limited to this trial.
+137,surface,vehicle_cargo,0,%,New high-latitude landing and bounded out-and-back,J137-R001 frame 58,Direct display observation; limited to this trial.
+137,surface,vehicle_efficiency,14,%,New high-latitude landing and bounded out-and-back,J137-R001 frame 58,Direct display observation; limited to this trial.
+137,surface,vitality,100,%,New high-latitude landing and bounded out-and-back,J137-R001 frame 58,Direct display observation; limited to this trial.
+137,surface,latitude,59,display degrees,New high-latitude landing and bounded out-and-back,J137-R001 frame 58,Direct display observation; limited to this trial.
+137,surface,longitude,48,display degrees,New high-latitude landing and bounded out-and-back,J137-R001 frame 58,Direct display observation; limited to this trial.
+137,surface,vehicle_energy,95,%,New high-latitude landing and bounded out-and-back,J137-R001 frame 64,Direct display observation; limited to this trial.
+137,surface,ship_distance,5,km,New high-latitude landing and bounded out-and-back,J137-R001 frame 64,Direct display observation; limited to this trial.
+137,surface,vehicle_cargo,0,%,New high-latitude landing and bounded out-and-back,J137-R001 frame 64,Direct display observation; limited to this trial.
+137,surface,vehicle_efficiency,14,%,New high-latitude landing and bounded out-and-back,J137-R001 frame 64,Direct display observation; limited to this trial.
+137,surface,vitality,100,%,New high-latitude landing and bounded out-and-back,J137-R001 frame 64,Direct display observation; limited to this trial.
+137,surface,latitude,59,display degrees,New high-latitude landing and bounded out-and-back,J137-R001 frame 64,Direct display observation; limited to this trial.
+137,surface,longitude,48,display degrees,New high-latitude landing and bounded out-and-back,J137-R001 frame 64,Direct display observation; limited to this trial.
+137,surface,vehicle_energy,95,%,New high-latitude landing and bounded out-and-back,J137-R001 frame 66,Direct display observation; limited to this trial.
+137,surface,ship_distance,5,km,New high-latitude landing and bounded out-and-back,J137-R001 frame 66,Direct display observation; limited to this trial.
+137,surface,vehicle_cargo,0,%,New high-latitude landing and bounded out-and-back,J137-R001 frame 66,Direct display observation; limited to this trial.
+137,surface,vehicle_efficiency,14,%,New high-latitude landing and bounded out-and-back,J137-R001 frame 66,Direct display observation; limited to this trial.
+137,surface,vitality,100,%,New high-latitude landing and bounded out-and-back,J137-R001 frame 66,Direct display observation; limited to this trial.
+137,surface,latitude,59,display degrees,New high-latitude landing and bounded out-and-back,J137-R001 frame 66,Direct display observation; limited to this trial.
+137,surface,longitude,48,display degrees,New high-latitude landing and bounded out-and-back,J137-R001 frame 66,Direct display observation; limited to this trial.
+137,surface,vehicle_energy,91,%,New high-latitude landing and bounded out-and-back,J137-R001 frame 78,Direct display observation; limited to this trial.
+137,surface,ship_distance,1,km,New high-latitude landing and bounded out-and-back,J137-R001 frame 78,Direct display observation; limited to this trial.
+137,surface,vehicle_cargo,0,%,New high-latitude landing and bounded out-and-back,J137-R001 frame 78,Direct display observation; limited to this trial.
+137,surface,vehicle_efficiency,14,%,New high-latitude landing and bounded out-and-back,J137-R001 frame 78,Direct display observation; limited to this trial.
+137,surface,vitality,100,%,New high-latitude landing and bounded out-and-back,J137-R001 frame 78,Direct display observation; limited to this trial.
+137,surface,latitude,59,display degrees,New high-latitude landing and bounded out-and-back,J137-R001 frame 78,Direct display observation; limited to this trial.
+137,surface,longitude,48,display degrees,New high-latitude landing and bounded out-and-back,J137-R001 frame 78,Direct display observation; limited to this trial.
+137,surface,vehicle_energy,90,%,New high-latitude landing and bounded out-and-back,J137-R001 frame 79,Direct display observation; limited to this trial.
+137,surface,ship_distance,0,km,New high-latitude landing and bounded out-and-back,J137-R001 frame 79,Direct display observation; limited to this trial.
+137,surface,vehicle_cargo,0,%,New high-latitude landing and bounded out-and-back,J137-R001 frame 79,Direct display observation; limited to this trial.
+137,surface,vehicle_efficiency,14,%,New high-latitude landing and bounded out-and-back,J137-R001 frame 79,Direct display observation; limited to this trial.
+137,surface,vitality,100,%,New high-latitude landing and bounded out-and-back,J137-R001 frame 79,Direct display observation; limited to this trial.
+137,surface,latitude,59,display degrees,New high-latitude landing and bounded out-and-back,J137-R001 frame 79,Direct display observation; limited to this trial.
+137,surface,longitude,48,display degrees,New high-latitude landing and bounded out-and-back,J137-R001 frame 79,Direct display observation; limited to this trial.
+137,science,gravity,1.07,G,Local high-latitude maps,J137-R001 frame 58,Direct display observation; limited to this trial.
+137,science,temperature_class,temperate,category,Local high-latitude maps,J137-R001 frame 58,Direct display observation; limited to this trial.
+137,mining,listed_surface_resources,0,entries,Empty visible local surface list; bounded negative prospect,J137-R001 frame 66,Direct display observation; limited to this trial.
+137,surface,vehicle_energy_used,10,percentage points,Calculated from f49 and f79,J137-R001 frame 79,Direct display observation; limited to this trial.
+137,cargo,fuel_volume,17.8,m3,Fresh restart cargo list,J137-R007 frame 12,Direct display observation; limited to this trial.
+137,navigation,energy,11.5,display units,Westbound reserve and readiness; not controlled fuel-cost trial,J137-R002 frame 6,Direct display observation; limited to this trial.
+137,navigation,cargo,12,%,Westbound reserve and readiness; not controlled fuel-cost trial,J137-R002 frame 6,Direct display observation; limited to this trial.
+137,navigation,x,123,display coordinate,Westbound reserve and readiness; not controlled fuel-cost trial,J137-R002 frame 6,Direct display observation; limited to this trial.
+137,navigation,y,109,display coordinate,Westbound reserve and readiness; not controlled fuel-cost trial,J137-R002 frame 6,Direct display observation; limited to this trial.
+137,navigation,shield_up,1,Boolean,Westbound reserve and readiness; not controlled fuel-cost trial,J137-R002 frame 6,Direct display observation; limited to this trial.
+137,navigation,armed,1,Boolean,Westbound reserve and readiness; not controlled fuel-cost trial,J137-R002 frame 6,Direct display observation; limited to this trial.
+137,navigation,damage_indicated,0,Boolean,Westbound reserve and readiness; not controlled fuel-cost trial,J137-R002 frame 6,Direct display observation; limited to this trial.
+137,navigation,energy,11.24,display units,Westbound reserve and readiness; not controlled fuel-cost trial,J137-R002 frame 21,Direct display observation; limited to this trial.
+137,navigation,cargo,12,%,Westbound reserve and readiness; not controlled fuel-cost trial,J137-R002 frame 21,Direct display observation; limited to this trial.
+137,navigation,x,123,display coordinate,Westbound reserve and readiness; not controlled fuel-cost trial,J137-R002 frame 21,Direct display observation; limited to this trial.
+137,navigation,y,109,display coordinate,Westbound reserve and readiness; not controlled fuel-cost trial,J137-R002 frame 21,Direct display observation; limited to this trial.
+137,navigation,shield_up,1,Boolean,Westbound reserve and readiness; not controlled fuel-cost trial,J137-R002 frame 21,Direct display observation; limited to this trial.
+137,navigation,armed,1,Boolean,Westbound reserve and readiness; not controlled fuel-cost trial,J137-R002 frame 21,Direct display observation; limited to this trial.
+137,navigation,damage_indicated,0,Boolean,Westbound reserve and readiness; not controlled fuel-cost trial,J137-R002 frame 21,Direct display observation; limited to this trial.
+137,navigation,energy,11.0,display units,Westbound reserve and readiness; not controlled fuel-cost trial,J137-R002 frame 26,Direct display observation; limited to this trial.
+137,navigation,cargo,12,%,Westbound reserve and readiness; not controlled fuel-cost trial,J137-R002 frame 26,Direct display observation; limited to this trial.
+137,navigation,x,123,display coordinate,Westbound reserve and readiness; not controlled fuel-cost trial,J137-R002 frame 26,Direct display observation; limited to this trial.
+137,navigation,y,109,display coordinate,Westbound reserve and readiness; not controlled fuel-cost trial,J137-R002 frame 26,Direct display observation; limited to this trial.
+137,navigation,shield_up,1,Boolean,Westbound reserve and readiness; not controlled fuel-cost trial,J137-R002 frame 26,Direct display observation; limited to this trial.
+137,navigation,armed,1,Boolean,Westbound reserve and readiness; not controlled fuel-cost trial,J137-R002 frame 26,Direct display observation; limited to this trial.
+137,navigation,damage_indicated,0,Boolean,Westbound reserve and readiness; not controlled fuel-cost trial,J137-R002 frame 26,Direct display observation; limited to this trial.
+137,navigation,energy,9.04,display units,Westbound reserve and readiness; not controlled fuel-cost trial,J137-R002 frame 31,Direct display observation; limited to this trial.
+137,navigation,cargo,10,%,Westbound reserve and readiness; not controlled fuel-cost trial,J137-R002 frame 31,Direct display observation; limited to this trial.
+137,navigation,x,119,display coordinate,Westbound reserve and readiness; not controlled fuel-cost trial,J137-R002 frame 31,Direct display observation; limited to this trial.
+137,navigation,y,109,display coordinate,Westbound reserve and readiness; not controlled fuel-cost trial,J137-R002 frame 31,Direct display observation; limited to this trial.
+137,navigation,shield_up,1,Boolean,Westbound reserve and readiness; not controlled fuel-cost trial,J137-R002 frame 31,Direct display observation; limited to this trial.
+137,navigation,armed,1,Boolean,Westbound reserve and readiness; not controlled fuel-cost trial,J137-R002 frame 31,Direct display observation; limited to this trial.
+137,navigation,damage_indicated,0,Boolean,Westbound reserve and readiness; not controlled fuel-cost trial,J137-R002 frame 31,Direct display observation; limited to this trial.
+137,navigation,energy,8.7,display units,Westbound reserve and readiness; not controlled fuel-cost trial,J137-R002 frame 36,Direct display observation; limited to this trial.
+137,navigation,cargo,9,%,Westbound reserve and readiness; not controlled fuel-cost trial,J137-R002 frame 36,Direct display observation; limited to this trial.
+137,navigation,x,119,display coordinate,Westbound reserve and readiness; not controlled fuel-cost trial,J137-R002 frame 36,Direct display observation; limited to this trial.
+137,navigation,y,109,display coordinate,Westbound reserve and readiness; not controlled fuel-cost trial,J137-R002 frame 36,Direct display observation; limited to this trial.
+137,navigation,shield_up,1,Boolean,Westbound reserve and readiness; not controlled fuel-cost trial,J137-R002 frame 36,Direct display observation; limited to this trial.
+137,navigation,armed,1,Boolean,Westbound reserve and readiness; not controlled fuel-cost trial,J137-R002 frame 36,Direct display observation; limited to this trial.
+137,navigation,damage_indicated,0,Boolean,Westbound reserve and readiness; not controlled fuel-cost trial,J137-R002 frame 36,Direct display observation; limited to this trial.
+137,navigation,energy,8.64,display units,Westbound reserve and readiness; not controlled fuel-cost trial,J137-R002 frame 41,Direct display observation; limited to this trial.
+137,navigation,cargo,9,%,Westbound reserve and readiness; not controlled fuel-cost trial,J137-R002 frame 41,Direct display observation; limited to this trial.
+137,navigation,x,119,display coordinate,Westbound reserve and readiness; not controlled fuel-cost trial,J137-R002 frame 41,Direct display observation; limited to this trial.
+137,navigation,y,109,display coordinate,Westbound reserve and readiness; not controlled fuel-cost trial,J137-R002 frame 41,Direct display observation; limited to this trial.
+137,navigation,shield_up,1,Boolean,Westbound reserve and readiness; not controlled fuel-cost trial,J137-R002 frame 41,Direct display observation; limited to this trial.
+137,navigation,armed,1,Boolean,Westbound reserve and readiness; not controlled fuel-cost trial,J137-R002 frame 41,Direct display observation; limited to this trial.
+137,navigation,damage_indicated,0,Boolean,Westbound reserve and readiness; not controlled fuel-cost trial,J137-R002 frame 41,Direct display observation; limited to this trial.
+137,navigation,energy,8.3,display units,Westbound reserve and readiness; not controlled fuel-cost trial,J137-R002 frame 49,Direct display observation; limited to this trial.
+137,navigation,cargo,9,%,Westbound reserve and readiness; not controlled fuel-cost trial,J137-R002 frame 49,Direct display observation; limited to this trial.
+137,navigation,x,119,display coordinate,Westbound reserve and readiness; not controlled fuel-cost trial,J137-R002 frame 49,Direct display observation; limited to this trial.
+137,navigation,y,109,display coordinate,Westbound reserve and readiness; not controlled fuel-cost trial,J137-R002 frame 49,Direct display observation; limited to this trial.
+137,navigation,shield_up,1,Boolean,Westbound reserve and readiness; not controlled fuel-cost trial,J137-R002 frame 49,Direct display observation; limited to this trial.
+137,navigation,armed,1,Boolean,Westbound reserve and readiness; not controlled fuel-cost trial,J137-R002 frame 49,Direct display observation; limited to this trial.
+137,navigation,damage_indicated,0,Boolean,Westbound reserve and readiness; not controlled fuel-cost trial,J137-R002 frame 49,Direct display observation; limited to this trial.
+137,navigation,energy,8.3,display units,Westbound reserve and readiness; not controlled fuel-cost trial,J137-R002 frame 55,Direct display observation; limited to this trial.
+137,navigation,cargo,9,%,Westbound reserve and readiness; not controlled fuel-cost trial,J137-R002 frame 55,Direct display observation; limited to this trial.
+137,navigation,x,119,display coordinate,Westbound reserve and readiness; not controlled fuel-cost trial,J137-R002 frame 55,Direct display observation; limited to this trial.
+137,navigation,y,109,display coordinate,Westbound reserve and readiness; not controlled fuel-cost trial,J137-R002 frame 55,Direct display observation; limited to this trial.
+137,navigation,shield_up,0,Boolean,Westbound reserve and readiness; not controlled fuel-cost trial,J137-R002 frame 55,Direct display observation; limited to this trial.
+137,navigation,armed,1,Boolean,Westbound reserve and readiness; not controlled fuel-cost trial,J137-R002 frame 55,Direct display observation; limited to this trial.
+137,navigation,damage_indicated,0,Boolean,Westbound reserve and readiness; not controlled fuel-cost trial,J137-R002 frame 55,Direct display observation; limited to this trial.
+137,navigation,energy,8.3,display units,Westbound reserve and readiness; not controlled fuel-cost trial,J137-R002 frame 66,Direct display observation; limited to this trial.
+137,navigation,cargo,9,%,Westbound reserve and readiness; not controlled fuel-cost trial,J137-R002 frame 66,Direct display observation; limited to this trial.
+137,navigation,x,119,display coordinate,Westbound reserve and readiness; not controlled fuel-cost trial,J137-R002 frame 66,Direct display observation; limited to this trial.
+137,navigation,y,109,display coordinate,Westbound reserve and readiness; not controlled fuel-cost trial,J137-R002 frame 66,Direct display observation; limited to this trial.
+137,navigation,shield_up,0,Boolean,Westbound reserve and readiness; not controlled fuel-cost trial,J137-R002 frame 66,Direct display observation; limited to this trial.
+137,navigation,armed,0,Boolean,Westbound reserve and readiness; not controlled fuel-cost trial,J137-R002 frame 66,Direct display observation; limited to this trial.
+137,navigation,damage_indicated,0,Boolean,Westbound reserve and readiness; not controlled fuel-cost trial,J137-R002 frame 66,Direct display observation; limited to this trial.
+137,navigation,energy,8.3,display units,Westbound reserve and readiness; not controlled fuel-cost trial,J137-R005 frame 6,Direct display observation; limited to this trial.
+137,navigation,cargo,9,%,Westbound reserve and readiness; not controlled fuel-cost trial,J137-R005 frame 6,Direct display observation; limited to this trial.
+137,navigation,x,119,display coordinate,Westbound reserve and readiness; not controlled fuel-cost trial,J137-R005 frame 6,Direct display observation; limited to this trial.
+137,navigation,y,109,display coordinate,Westbound reserve and readiness; not controlled fuel-cost trial,J137-R005 frame 6,Direct display observation; limited to this trial.
+137,navigation,shield_up,0,Boolean,Westbound reserve and readiness; not controlled fuel-cost trial,J137-R005 frame 6,Direct display observation; limited to this trial.
+137,navigation,armed,0,Boolean,Westbound reserve and readiness; not controlled fuel-cost trial,J137-R005 frame 6,Direct display observation; limited to this trial.
+137,navigation,damage_indicated,0,Boolean,Westbound reserve and readiness; not controlled fuel-cost trial,J137-R005 frame 6,Direct display observation; limited to this trial.
+137,navigation,low_fuel_warning,1,Boolean,Visible at 9.04 energy; exact threshold unknown,J137-R002 frame 31,Direct display observation; limited to this trial.
+137,navigation,energy_change,-3.2,display units,Calculated f66 minus f6; route and elapsed time differ,J137-R002 frame 66,Direct display observation; limited to this trial.
+137,repair,hull_efficiency,53,%,Same hull before and after job switch,J137-R003 frame 9,Direct display observation; limited to this trial.
+137,repair,hull_estimated_repair,2,days,Same hull before and after job switch,J137-R003 frame 9,Direct display observation; limited to this trial.
+137,repair,hull_active,1,Boolean,Same hull before and after job switch,J137-R003 frame 9,Direct display observation; limited to this trial.
+137,repair,hull_efficiency,53,%,Same hull before and after job switch,J137-R003 frame 26,Direct display observation; limited to this trial.
+137,repair,hull_estimated_repair,2,days,Same hull before and after job switch,J137-R003 frame 26,Direct display observation; limited to this trial.
+137,repair,hull_active,1,Boolean,Same hull before and after job switch,J137-R003 frame 26,Direct display observation; limited to this trial.
+137,repair,hull_efficiency,53,%,Same hull before and after job switch,J137-R003 frame 56,Direct display observation; limited to this trial.
+137,repair,hull_estimated_repair,2,days,Same hull before and after job switch,J137-R003 frame 56,Direct display observation; limited to this trial.
+137,repair,hull_active,0,Boolean,Same hull before and after job switch,J137-R003 frame 56,Direct display observation; limited to this trial.
+137,repair,engine_efficiency,83,%,Fresh component report; no progress demonstrated,J137-R003 frame 43,Direct display observation; limited to this trial.
+137,repair,engine_estimated_repair,21,hours,Fresh component report; no progress demonstrated,J137-R003 frame 43,Direct display observation; limited to this trial.
+137,repair,engine_active,1,Boolean,Fresh component report; no progress demonstrated,J137-R003 frame 43,Direct display observation; limited to this trial.
+137,repair,engine_operative,1,Boolean,Fresh component report; no progress demonstrated,J137-R003 frame 43,Direct display observation; limited to this trial.
+137,repair,engine_efficiency,83,%,Fresh component report; no progress demonstrated,J137-R003 frame 50,Direct display observation; limited to this trial.
+137,repair,engine_estimated_repair,21,hours,Fresh component report; no progress demonstrated,J137-R003 frame 50,Direct display observation; limited to this trial.
+137,repair,engine_active,1,Boolean,Fresh component report; no progress demonstrated,J137-R003 frame 50,Direct display observation; limited to this trial.
+137,repair,engine_operative,1,Boolean,Fresh component report; no progress demonstrated,J137-R003 frame 50,Direct display observation; limited to this trial.
+137,repair,engine_efficiency,83,%,Fresh component report; no progress demonstrated,J137-R003 frame 55,Direct display observation; limited to this trial.
+137,repair,engine_estimated_repair,21,hours,Fresh component report; no progress demonstrated,J137-R003 frame 55,Direct display observation; limited to this trial.
+137,repair,engine_active,1,Boolean,Fresh component report; no progress demonstrated,J137-R003 frame 55,Direct display observation; limited to this trial.
+137,repair,engine_operative,1,Boolean,Fresh component report; no progress demonstrated,J137-R003 frame 55,Direct display observation; limited to this trial.
+137,repair,switch_declined,1,Boolean,Continuation confirmed,J137-R003 frame 19,Direct display observation; limited to this trial.
+137,repair,switch_accepted,1,Boolean,Hull ceased; engines began,J137-R003 frame 39,Direct display observation; limited to this trial.
+137,repair,active_engine_job_persisted,1,Boolean,Fresh reverse-switch prompt,J137-R006 frame 6,Direct display observation; limited to this trial.
+137,communication,opponent_armed_report,1,Boolean,Incidental Mechans contact on restart; no response or attack measured,J137-R006 frame 9,Direct display observation; limited to this trial.
+137,surface,vehicle_efficiency,14,%,Incidental thunderstorm; failed coastal specimen prospect,J137-R004 frame 11,Direct display observation; limited to this trial.
+137,surface,vitality,100,%,Incidental thunderstorm; failed coastal specimen prospect,J137-R004 frame 11,Direct display observation; limited to this trial.
+137,surface,vehicle_energy,100,%,Incidental thunderstorm; failed coastal specimen prospect,J137-R004 frame 11,Direct display observation; limited to this trial.
+137,surface,vehicle_cargo,0,%,Incidental thunderstorm; failed coastal specimen prospect,J137-R004 frame 11,Direct display observation; limited to this trial.
+137,surface,vehicle_efficiency,7,%,Incidental thunderstorm; failed coastal specimen prospect,J137-R004 frame 18,Direct display observation; limited to this trial.
+137,surface,vitality,80,%,Incidental thunderstorm; failed coastal specimen prospect,J137-R004 frame 18,Direct display observation; limited to this trial.
+137,surface,vehicle_energy,100,%,Incidental thunderstorm; failed coastal specimen prospect,J137-R004 frame 18,Direct display observation; limited to this trial.
+137,surface,vehicle_cargo,0,%,Incidental thunderstorm; failed coastal specimen prospect,J137-R004 frame 18,Direct display observation; limited to this trial.
+137,surface,ship_tracking_lost,1,Boolean,Storm; reboarding not demonstrated,J137-R004 frame 18,Direct display observation; limited to this trial.
+137,surface,vitality_change,-20,percentage points,Calculated f18 minus f11,J137-R004 frame 18,"Incidental exposure, no causal rate estimate."
+137,science,gravity,1.05,G,Local maps during storm,J137-R004 frame 18,Direct display observation; limited to this trial.
+137,mining,new_specimen_collected,0,Boolean,"Failed prospect, aborted unsaved",J137-R004 frame 18,Direct display observation; limited to this trial.
+137,checkpoint,restart_verified,1,Boolean,Independent normal-save visible state confirmation,J137-R005 frame 6,Direct display observation; limited to this trial.
+137,checkpoint,restart_verified,1,Boolean,Independent normal-save visible state confirmation,J137-R006 frame 6,Direct display observation; limited to this trial.
+137,checkpoint,restart_verified,1,Boolean,Independent normal-save visible state confirmation,J137-R007 frame 12,Direct display observation; limited to this trial.
