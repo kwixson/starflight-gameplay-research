@@ -1,5 +1,10 @@
 # Changelog
 
+## Journal 149 — 2026-12-21
+
+- Added one archive, 8 runs, 400 matching captures, 513 attempted inputs and 210 curated measurements; no new digest exceptions.
+- Assigned navigator comparison, northern prospect and stellar entry. See findings for limitations.
+
 ## Journal 148 — 2026-12-21
 
 - Added one archive, 6 runs, 223 matching captures, 194 attempted inputs and 131 curated measurements; no new digest exceptions.

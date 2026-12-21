@@ -1,0 +1,2 @@
+journal,archive_filename,research_title,archive_bytes,archive_sha256,zip_crc,run_logs,capture_records,hash_match,hash_mismatch,file_missing,key_attempts,first_utc,last_utc,archive_crc32
+149,Starflight_Journal_149.zip,"Assigned navigator comparison, northern prospect and stellar entry",2897758,878bd5a04f58e6d01200de7f0a3070a7769bdfa0706a59fb36b8146c66ff71ab,pass,8,400,400,0,0,513,2026-12-21T20:29:03.601132+00:00,2026-12-21T20:36:53.594520+00:00,fbbf7516

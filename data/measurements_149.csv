@@ -1,0 +1,211 @@
+journal,category,metric,value,unit,context,source_reference,qualification
+149,crew,navigation_skill,39,points,Same crew file and six roles; skill comparison not an operational performance test,J149-R001 frame 32,Direct display observation; limited to this trial.
+149,crew,science_skill,212,points,Same crew file and six roles; skill comparison not an operational performance test,J149-R001 frame 32,Direct display observation; limited to this trial.
+149,crew,engineering_skill,30,points,Same crew file and six roles; skill comparison not an operational performance test,J149-R001 frame 32,Direct display observation; limited to this trial.
+149,crew,communications_skill,30,points,Same crew file and six roles; skill comparison not an operational performance test,J149-R001 frame 32,Direct display observation; limited to this trial.
+149,crew,medicine_skill,30,points,Same crew file and six roles; skill comparison not an operational performance test,J149-R001 frame 32,Direct display observation; limited to this trial.
+149,crew,vitality,100,%,Same crew file and six roles; skill comparison not an operational performance test,J149-R001 frame 32,Direct display observation; limited to this trial.
+149,crew,durability,6,display units,Same crew file and six roles; skill comparison not an operational performance test,J149-R001 frame 32,Direct display observation; limited to this trial.
+149,crew,learning_rate,9,display units,Same crew file and six roles; skill comparison not an operational performance test,J149-R001 frame 32,Direct display observation; limited to this trial.
+149,crew,roles_assigned_to_same_file,6,count,Same crew file and six roles; skill comparison not an operational performance test,J149-R001 frame 32,Direct display observation; limited to this trial.
+149,crew,navigation_skill,30,points,Same crew file and six roles; skill comparison not an operational performance test,J149-R002 frame 37,Direct display observation; limited to this trial.
+149,crew,science_skill,212,points,Same crew file and six roles; skill comparison not an operational performance test,J149-R002 frame 37,Direct display observation; limited to this trial.
+149,crew,engineering_skill,30,points,Same crew file and six roles; skill comparison not an operational performance test,J149-R002 frame 37,Direct display observation; limited to this trial.
+149,crew,communications_skill,30,points,Same crew file and six roles; skill comparison not an operational performance test,J149-R002 frame 37,Direct display observation; limited to this trial.
+149,crew,medicine_skill,30,points,Same crew file and six roles; skill comparison not an operational performance test,J149-R002 frame 37,Direct display observation; limited to this trial.
+149,crew,vitality,100,%,Same crew file and six roles; skill comparison not an operational performance test,J149-R002 frame 37,Direct display observation; limited to this trial.
+149,crew,durability,6,display units,Same crew file and six roles; skill comparison not an operational performance test,J149-R002 frame 37,Direct display observation; limited to this trial.
+149,crew,learning_rate,9,display units,Same crew file and six roles; skill comparison not an operational performance test,J149-R002 frame 37,Direct display observation; limited to this trial.
+149,crew,roles_assigned_to_same_file,6,count,Same crew file and six roles; skill comparison not an operational performance test,J149-R002 frame 37,Direct display observation; limited to this trial.
+149,crew,energy,13.1,display units,"Docked preflight, refusal or independent restart",J149-R001 frame 70,Direct display observation; limited to this trial.
+149,crew,cargo,28,%,"Docked preflight, refusal or independent restart",J149-R001 frame 70,Direct display observation; limited to this trial.
+149,crew,damage_indicated,0,Boolean,"Docked preflight, refusal or independent restart",J149-R001 frame 70,Direct display observation; limited to this trial.
+149,crew,shield_up,0,Boolean,"Docked preflight, refusal or independent restart",J149-R001 frame 70,Direct display observation; limited to this trial.
+149,crew,weapons_armed,0,Boolean,"Docked preflight, refusal or independent restart",J149-R001 frame 70,Direct display observation; limited to this trial.
+149,crew,energy,13.4,display units,"Docked preflight, refusal or independent restart",J149-R002 frame 73,Direct display observation; limited to this trial.
+149,crew,cargo,28,%,"Docked preflight, refusal or independent restart",J149-R002 frame 73,Direct display observation; limited to this trial.
+149,crew,damage_indicated,0,Boolean,"Docked preflight, refusal or independent restart",J149-R002 frame 73,Direct display observation; limited to this trial.
+149,crew,shield_up,0,Boolean,"Docked preflight, refusal or independent restart",J149-R002 frame 73,Direct display observation; limited to this trial.
+149,crew,weapons_armed,0,Boolean,"Docked preflight, refusal or independent restart",J149-R002 frame 73,Direct display observation; limited to this trial.
+149,crew,energy,13.1,display units,"Docked preflight, refusal or independent restart",J149-R001 frame 80,Direct display observation; limited to this trial.
+149,crew,cargo,28,%,"Docked preflight, refusal or independent restart",J149-R001 frame 80,Direct display observation; limited to this trial.
+149,crew,damage_indicated,0,Boolean,"Docked preflight, refusal or independent restart",J149-R001 frame 80,Direct display observation; limited to this trial.
+149,crew,shield_up,0,Boolean,"Docked preflight, refusal or independent restart",J149-R001 frame 80,Direct display observation; limited to this trial.
+149,crew,weapons_armed,0,Boolean,"Docked preflight, refusal or independent restart",J149-R001 frame 80,Direct display observation; limited to this trial.
+149,crew,energy,13.4,display units,"Docked preflight, refusal or independent restart",J149-R002 frame 83,Direct display observation; limited to this trial.
+149,crew,cargo,28,%,"Docked preflight, refusal or independent restart",J149-R002 frame 83,Direct display observation; limited to this trial.
+149,crew,damage_indicated,0,Boolean,"Docked preflight, refusal or independent restart",J149-R002 frame 83,Direct display observation; limited to this trial.
+149,crew,shield_up,0,Boolean,"Docked preflight, refusal or independent restart",J149-R002 frame 83,Direct display observation; limited to this trial.
+149,crew,weapons_armed,0,Boolean,"Docked preflight, refusal or independent restart",J149-R002 frame 83,Direct display observation; limited to this trial.
+149,crew,energy,13.1,display units,"Docked preflight, refusal or independent restart",J149-R005 frame 6,Direct display observation; limited to this trial.
+149,crew,cargo,28,%,"Docked preflight, refusal or independent restart",J149-R005 frame 6,Direct display observation; limited to this trial.
+149,crew,damage_indicated,0,Boolean,"Docked preflight, refusal or independent restart",J149-R005 frame 6,Direct display observation; limited to this trial.
+149,crew,shield_up,0,Boolean,"Docked preflight, refusal or independent restart",J149-R005 frame 6,Direct display observation; limited to this trial.
+149,crew,weapons_armed,0,Boolean,"Docked preflight, refusal or independent restart",J149-R005 frame 6,Direct display observation; limited to this trial.
+149,crew,energy,13.4,display units,"Docked preflight, refusal or independent restart",J149-R006 frame 6,Direct display observation; limited to this trial.
+149,crew,cargo,28,%,"Docked preflight, refusal or independent restart",J149-R006 frame 6,Direct display observation; limited to this trial.
+149,crew,damage_indicated,0,Boolean,"Docked preflight, refusal or independent restart",J149-R006 frame 6,Direct display observation; limited to this trial.
+149,crew,shield_up,0,Boolean,"Docked preflight, refusal or independent restart",J149-R006 frame 6,Direct display observation; limited to this trial.
+149,crew,weapons_armed,0,Boolean,"Docked preflight, refusal or independent restart",J149-R006 frame 6,Direct display observation; limited to this trial.
+149,crew,preflight_complete,1,Boolean,Displayed completion; launch not attempted,J149-R001 frame 70,Direct display observation; limited to this trial.
+149,crew,preflight_complete,1,Boolean,Displayed completion; launch not attempted,J149-R002 frame 73,Direct display observation; limited to this trial.
+149,navigation,docked_starmap_refusal,1,Boolean,Docked context only; no skill-performance conclusion,J149-R001 frame 80,Direct display observation; limited to this trial.
+149,navigation,docked_starmap_refusal,1,Boolean,Docked context only; no skill-performance conclusion,J149-R002 frame 83,Direct display observation; limited to this trial.
+149,navigation,docked_starmap_refusal,1,Boolean,Docked context only; no skill-performance conclusion,J149-R005 frame 6,Direct display observation; limited to this trial.
+149,navigation,docked_starmap_refusal,1,Boolean,Docked context only; no skill-performance conclusion,J149-R006 frame 6,Direct display observation; limited to this trial.
+149,mining,latitude,25,degrees N,Landed inventory before/after prospect and restart,J149-R003 frame 6,Direct display observation; limited to this trial.
+149,mining,longitude,20,degrees W,Landed inventory before/after prospect and restart,J149-R003 frame 6,Direct display observation; limited to this trial.
+149,mining,chromium_volume,2.5,m3,Landed inventory before/after prospect and restart,J149-R003 frame 6,Direct display observation; limited to this trial.
+149,mining,tungsten_volume,6.7,m3,Landed inventory before/after prospect and restart,J149-R003 frame 6,Direct display observation; limited to this trial.
+149,mining,titanium_volume,1.1,m3,Landed inventory before/after prospect and restart,J149-R003 frame 6,Direct display observation; limited to this trial.
+149,mining,fuel_volume,13.4,m3,Landed inventory before/after prospect and restart,J149-R003 frame 6,Direct display observation; limited to this trial.
+149,mining,latitude,25,degrees N,Landed inventory before/after prospect and restart,J149-R003 frame 60,Direct display observation; limited to this trial.
+149,mining,longitude,20,degrees W,Landed inventory before/after prospect and restart,J149-R003 frame 60,Direct display observation; limited to this trial.
+149,mining,chromium_volume,2.5,m3,Landed inventory before/after prospect and restart,J149-R003 frame 60,Direct display observation; limited to this trial.
+149,mining,tungsten_volume,6.7,m3,Landed inventory before/after prospect and restart,J149-R003 frame 60,Direct display observation; limited to this trial.
+149,mining,titanium_volume,1.1,m3,Landed inventory before/after prospect and restart,J149-R003 frame 60,Direct display observation; limited to this trial.
+149,mining,fuel_volume,13.4,m3,Landed inventory before/after prospect and restart,J149-R003 frame 60,Direct display observation; limited to this trial.
+149,mining,latitude,25,degrees N,Landed inventory before/after prospect and restart,J149-R007 frame 6,Direct display observation; limited to this trial.
+149,mining,longitude,20,degrees W,Landed inventory before/after prospect and restart,J149-R007 frame 6,Direct display observation; limited to this trial.
+149,mining,chromium_volume,2.5,m3,Landed inventory before/after prospect and restart,J149-R007 frame 6,Direct display observation; limited to this trial.
+149,mining,tungsten_volume,6.7,m3,Landed inventory before/after prospect and restart,J149-R007 frame 6,Direct display observation; limited to this trial.
+149,mining,titanium_volume,1.1,m3,Landed inventory before/after prospect and restart,J149-R007 frame 6,Direct display observation; limited to this trial.
+149,mining,fuel_volume,13.4,m3,Landed inventory before/after prospect and restart,J149-R007 frame 6,Direct display observation; limited to this trial.
+149,exploration,latitude,25,degrees N,Sampled northern corridor; displayed distances and efficiency,J149-R003 frame 12,Direct display observation; limited to this trial.
+149,exploration,longitude,20,degrees W,Sampled northern corridor; displayed distances and efficiency,J149-R003 frame 12,Direct display observation; limited to this trial.
+149,exploration,vehicle_energy,100,%,Sampled northern corridor; displayed distances and efficiency,J149-R003 frame 12,Direct display observation; limited to this trial.
+149,exploration,vehicle_efficiency,14,%,Sampled northern corridor; displayed distances and efficiency,J149-R003 frame 12,Direct display observation; limited to this trial.
+149,exploration,distance_to_ship,1,km displayed,Sampled northern corridor; displayed distances and efficiency,J149-R003 frame 12,Direct display observation; limited to this trial.
+149,exploration,vehicle_cargo,0,%,Sampled northern corridor; displayed distances and efficiency,J149-R003 frame 12,Direct display observation; limited to this trial.
+149,exploration,vitality,100,%,Sampled northern corridor; displayed distances and efficiency,J149-R003 frame 12,Direct display observation; limited to this trial.
+149,exploration,latitude,26,degrees N,Sampled northern corridor; displayed distances and efficiency,J149-R003 frame 17,Direct display observation; limited to this trial.
+149,exploration,longitude,20,degrees W,Sampled northern corridor; displayed distances and efficiency,J149-R003 frame 17,Direct display observation; limited to this trial.
+149,exploration,vehicle_energy,97,%,Sampled northern corridor; displayed distances and efficiency,J149-R003 frame 17,Direct display observation; limited to this trial.
+149,exploration,vehicle_efficiency,14,%,Sampled northern corridor; displayed distances and efficiency,J149-R003 frame 17,Direct display observation; limited to this trial.
+149,exploration,distance_to_ship,5,km displayed,Sampled northern corridor; displayed distances and efficiency,J149-R003 frame 17,Direct display observation; limited to this trial.
+149,exploration,vehicle_cargo,0,%,Sampled northern corridor; displayed distances and efficiency,J149-R003 frame 17,Direct display observation; limited to this trial.
+149,exploration,vitality,100,%,Sampled northern corridor; displayed distances and efficiency,J149-R003 frame 17,Direct display observation; limited to this trial.
+149,exploration,latitude,27,degrees N,Sampled northern corridor; displayed distances and efficiency,J149-R003 frame 20,Direct display observation; limited to this trial.
+149,exploration,longitude,19,degrees W,Sampled northern corridor; displayed distances and efficiency,J149-R003 frame 20,Direct display observation; limited to this trial.
+149,exploration,vehicle_energy,95,%,Sampled northern corridor; displayed distances and efficiency,J149-R003 frame 20,Direct display observation; limited to this trial.
+149,exploration,vehicle_efficiency,13,%,Sampled northern corridor; displayed distances and efficiency,J149-R003 frame 20,Direct display observation; limited to this trial.
+149,exploration,distance_to_ship,10,km displayed,Sampled northern corridor; displayed distances and efficiency,J149-R003 frame 20,Direct display observation; limited to this trial.
+149,exploration,vehicle_cargo,0,%,Sampled northern corridor; displayed distances and efficiency,J149-R003 frame 20,Direct display observation; limited to this trial.
+149,exploration,vitality,100,%,Sampled northern corridor; displayed distances and efficiency,J149-R003 frame 20,Direct display observation; limited to this trial.
+149,exploration,latitude,28,degrees N,Sampled northern corridor; displayed distances and efficiency,J149-R003 frame 23,Direct display observation; limited to this trial.
+149,exploration,longitude,19,degrees W,Sampled northern corridor; displayed distances and efficiency,J149-R003 frame 23,Direct display observation; limited to this trial.
+149,exploration,vehicle_energy,92,%,Sampled northern corridor; displayed distances and efficiency,J149-R003 frame 23,Direct display observation; limited to this trial.
+149,exploration,vehicle_efficiency,13,%,Sampled northern corridor; displayed distances and efficiency,J149-R003 frame 23,Direct display observation; limited to this trial.
+149,exploration,distance_to_ship,13,km displayed,Sampled northern corridor; displayed distances and efficiency,J149-R003 frame 23,Direct display observation; limited to this trial.
+149,exploration,vehicle_cargo,0,%,Sampled northern corridor; displayed distances and efficiency,J149-R003 frame 23,Direct display observation; limited to this trial.
+149,exploration,vitality,100,%,Sampled northern corridor; displayed distances and efficiency,J149-R003 frame 23,Direct display observation; limited to this trial.
+149,exploration,latitude,28,degrees N,Sampled northern corridor; displayed distances and efficiency,J149-R003 frame 29,Direct display observation; limited to this trial.
+149,exploration,longitude,21,degrees W,Sampled northern corridor; displayed distances and efficiency,J149-R003 frame 29,Direct display observation; limited to this trial.
+149,exploration,vehicle_energy,86,%,Sampled northern corridor; displayed distances and efficiency,J149-R003 frame 29,Direct display observation; limited to this trial.
+149,exploration,vehicle_efficiency,14,%,Sampled northern corridor; displayed distances and efficiency,J149-R003 frame 29,Direct display observation; limited to this trial.
+149,exploration,distance_to_ship,11,km displayed,Sampled northern corridor; displayed distances and efficiency,J149-R003 frame 29,Direct display observation; limited to this trial.
+149,exploration,vehicle_cargo,0,%,Sampled northern corridor; displayed distances and efficiency,J149-R003 frame 29,Direct display observation; limited to this trial.
+149,exploration,vitality,100,%,Sampled northern corridor; displayed distances and efficiency,J149-R003 frame 29,Direct display observation; limited to this trial.
+149,exploration,latitude,28,degrees N,Sampled northern corridor; displayed distances and efficiency,J149-R003 frame 38,Direct display observation; limited to this trial.
+149,exploration,longitude,21,degrees W,Sampled northern corridor; displayed distances and efficiency,J149-R003 frame 38,Direct display observation; limited to this trial.
+149,exploration,vehicle_energy,84,%,Sampled northern corridor; displayed distances and efficiency,J149-R003 frame 38,Direct display observation; limited to this trial.
+149,exploration,vehicle_efficiency,15,%,Sampled northern corridor; displayed distances and efficiency,J149-R003 frame 38,Direct display observation; limited to this trial.
+149,exploration,distance_to_ship,14,km displayed,Sampled northern corridor; displayed distances and efficiency,J149-R003 frame 38,Direct display observation; limited to this trial.
+149,exploration,vehicle_cargo,0,%,Sampled northern corridor; displayed distances and efficiency,J149-R003 frame 38,Direct display observation; limited to this trial.
+149,exploration,vitality,100,%,Sampled northern corridor; displayed distances and efficiency,J149-R003 frame 38,Direct display observation; limited to this trial.
+149,exploration,latitude,27,degrees N,Sampled northern corridor; displayed distances and efficiency,J149-R003 frame 45,Direct display observation; limited to this trial.
+149,exploration,longitude,20,degrees W,Sampled northern corridor; displayed distances and efficiency,J149-R003 frame 45,Direct display observation; limited to this trial.
+149,exploration,vehicle_energy,79,%,Sampled northern corridor; displayed distances and efficiency,J149-R003 frame 45,Direct display observation; limited to this trial.
+149,exploration,vehicle_efficiency,14,%,Sampled northern corridor; displayed distances and efficiency,J149-R003 frame 45,Direct display observation; limited to this trial.
+149,exploration,distance_to_ship,7,km displayed,Sampled northern corridor; displayed distances and efficiency,J149-R003 frame 45,Direct display observation; limited to this trial.
+149,exploration,vehicle_cargo,0,%,Sampled northern corridor; displayed distances and efficiency,J149-R003 frame 45,Direct display observation; limited to this trial.
+149,exploration,vitality,100,%,Sampled northern corridor; displayed distances and efficiency,J149-R003 frame 45,Direct display observation; limited to this trial.
+149,exploration,latitude,26,degrees N,Sampled northern corridor; displayed distances and efficiency,J149-R003 frame 48,Direct display observation; limited to this trial.
+149,exploration,longitude,21,degrees W,Sampled northern corridor; displayed distances and efficiency,J149-R003 frame 48,Direct display observation; limited to this trial.
+149,exploration,vehicle_energy,76,%,Sampled northern corridor; displayed distances and efficiency,J149-R003 frame 48,Direct display observation; limited to this trial.
+149,exploration,vehicle_efficiency,14,%,Sampled northern corridor; displayed distances and efficiency,J149-R003 frame 48,Direct display observation; limited to this trial.
+149,exploration,distance_to_ship,1,km displayed,Sampled northern corridor; displayed distances and efficiency,J149-R003 frame 48,Direct display observation; limited to this trial.
+149,exploration,vehicle_cargo,0,%,Sampled northern corridor; displayed distances and efficiency,J149-R003 frame 48,Direct display observation; limited to this trial.
+149,exploration,vitality,100,%,Sampled northern corridor; displayed distances and efficiency,J149-R003 frame 48,Direct display observation; limited to this trial.
+149,exploration,latitude,26,degrees N,Sampled northern corridor; displayed distances and efficiency,J149-R003 frame 50,Direct display observation; limited to this trial.
+149,exploration,longitude,20,degrees W,Sampled northern corridor; displayed distances and efficiency,J149-R003 frame 50,Direct display observation; limited to this trial.
+149,exploration,vehicle_energy,76,%,Sampled northern corridor; displayed distances and efficiency,J149-R003 frame 50,Direct display observation; limited to this trial.
+149,exploration,vehicle_efficiency,14,%,Sampled northern corridor; displayed distances and efficiency,J149-R003 frame 50,Direct display observation; limited to this trial.
+149,exploration,distance_to_ship,0,km displayed,Sampled northern corridor; displayed distances and efficiency,J149-R003 frame 50,Direct display observation; limited to this trial.
+149,exploration,vehicle_cargo,0,%,Sampled northern corridor; displayed distances and efficiency,J149-R003 frame 50,Direct display observation; limited to this trial.
+149,exploration,vitality,100,%,Sampled northern corridor; displayed distances and efficiency,J149-R003 frame 50,Direct display observation; limited to this trial.
+149,mining,surface_items_listed,0,count,No listed target at sampled site; not a regional absence claim,J149-R003 frame 38,Direct display observation; limited to this trial.
+149,mining,successful_pickups,0,count,Bounded negative; no collection target recognized or pickup attempted,J149-R003 frame 60,Direct display observation; limited to this trial.
+149,exploration,vehicle_energy_delta,-24,percentage points,Calculated f50 minus f12 before refueling,J149-R003 frame 50,Direct display observation; limited to this trial.
+149,exploration,vehicle_refuel_notice,1,Boolean,"Displayed at ship, no measured cargo transfer",J149-R003 frame 51,Direct display observation; limited to this trial.
+149,mining,ship_fuel_delta,0,m3 displayed,Calculated f60 minus f6; changes below display resolution not excluded,J149-R003 frame 60,Direct display observation; limited to this trial.
+149,navigation,destination_x,157,display coordinate,"Map forecast only, not observed actual consumption",J149-R004 frame 50,Direct display observation; limited to this trial.
+149,navigation,destination_y,98,display coordinate,"Map forecast only, not observed actual consumption",J149-R004 frame 50,Direct display observation; limited to this trial.
+149,navigation,estimated_distance,7,display units,"Map forecast only, not observed actual consumption",J149-R004 frame 50,Direct display observation; limited to this trial.
+149,navigation,estimated_fuel,2,display units,"Map forecast only, not observed actual consumption",J149-R004 frame 50,Direct display observation; limited to this trial.
+149,navigation,sector_x,150,display coordinate,Displayed snapshots; status refresh and setup confound precise flight cost,J149-R004 frame 6,Direct display observation; limited to this trial.
+149,navigation,sector_y,98,display coordinate,Displayed snapshots; status refresh and setup confound precise flight cost,J149-R004 frame 6,Direct display observation; limited to this trial.
+149,navigation,energy,15.4,display units,Displayed snapshots; status refresh and setup confound precise flight cost,J149-R004 frame 6,Direct display observation; limited to this trial.
+149,navigation,cargo,15,%,Displayed snapshots; status refresh and setup confound precise flight cost,J149-R004 frame 6,Direct display observation; limited to this trial.
+149,navigation,damage_indicated,0,Boolean,Displayed snapshots; status refresh and setup confound precise flight cost,J149-R004 frame 6,Direct display observation; limited to this trial.
+149,navigation,shield_up,0,Boolean,Displayed snapshots; status refresh and setup confound precise flight cost,J149-R004 frame 6,Direct display observation; limited to this trial.
+149,navigation,weapons_armed,0,Boolean,Displayed snapshots; status refresh and setup confound precise flight cost,J149-R004 frame 6,Direct display observation; limited to this trial.
+149,navigation,sector_x,150,display coordinate,Displayed snapshots; status refresh and setup confound precise flight cost,J149-R004 frame 57,Direct display observation; limited to this trial.
+149,navigation,sector_y,98,display coordinate,Displayed snapshots; status refresh and setup confound precise flight cost,J149-R004 frame 57,Direct display observation; limited to this trial.
+149,navigation,energy,15.35,display units,Displayed snapshots; status refresh and setup confound precise flight cost,J149-R004 frame 57,Direct display observation; limited to this trial.
+149,navigation,cargo,15,%,Displayed snapshots; status refresh and setup confound precise flight cost,J149-R004 frame 57,Direct display observation; limited to this trial.
+149,navigation,damage_indicated,0,Boolean,Displayed snapshots; status refresh and setup confound precise flight cost,J149-R004 frame 57,Direct display observation; limited to this trial.
+149,navigation,shield_up,0,Boolean,Displayed snapshots; status refresh and setup confound precise flight cost,J149-R004 frame 57,Direct display observation; limited to this trial.
+149,navigation,weapons_armed,0,Boolean,Displayed snapshots; status refresh and setup confound precise flight cost,J149-R004 frame 57,Direct display observation; limited to this trial.
+149,navigation,sector_x,151,display coordinate,Displayed snapshots; status refresh and setup confound precise flight cost,J149-R004 frame 74,Direct display observation; limited to this trial.
+149,navigation,sector_y,98,display coordinate,Displayed snapshots; status refresh and setup confound precise flight cost,J149-R004 frame 74,Direct display observation; limited to this trial.
+149,navigation,energy,15.25,display units,Displayed snapshots; status refresh and setup confound precise flight cost,J149-R004 frame 74,Direct display observation; limited to this trial.
+149,navigation,cargo,15,%,Displayed snapshots; status refresh and setup confound precise flight cost,J149-R004 frame 74,Direct display observation; limited to this trial.
+149,navigation,damage_indicated,0,Boolean,Displayed snapshots; status refresh and setup confound precise flight cost,J149-R004 frame 74,Direct display observation; limited to this trial.
+149,navigation,shield_up,0,Boolean,Displayed snapshots; status refresh and setup confound precise flight cost,J149-R004 frame 74,Direct display observation; limited to this trial.
+149,navigation,weapons_armed,0,Boolean,Displayed snapshots; status refresh and setup confound precise flight cost,J149-R004 frame 74,Direct display observation; limited to this trial.
+149,navigation,sector_x,154,display coordinate,Displayed snapshots; status refresh and setup confound precise flight cost,J149-R004 frame 78,Direct display observation; limited to this trial.
+149,navigation,sector_y,98,display coordinate,Displayed snapshots; status refresh and setup confound precise flight cost,J149-R004 frame 78,Direct display observation; limited to this trial.
+149,navigation,energy,14.65,display units,Displayed snapshots; status refresh and setup confound precise flight cost,J149-R004 frame 78,Direct display observation; limited to this trial.
+149,navigation,cargo,14,%,Displayed snapshots; status refresh and setup confound precise flight cost,J149-R004 frame 78,Direct display observation; limited to this trial.
+149,navigation,damage_indicated,0,Boolean,Displayed snapshots; status refresh and setup confound precise flight cost,J149-R004 frame 78,Direct display observation; limited to this trial.
+149,navigation,shield_up,0,Boolean,Displayed snapshots; status refresh and setup confound precise flight cost,J149-R004 frame 78,Direct display observation; limited to this trial.
+149,navigation,weapons_armed,0,Boolean,Displayed snapshots; status refresh and setup confound precise flight cost,J149-R004 frame 78,Direct display observation; limited to this trial.
+149,navigation,sector_x,155,display coordinate,Displayed snapshots; status refresh and setup confound precise flight cost,J149-R004 frame 81,Direct display observation; limited to this trial.
+149,navigation,sector_y,98,display coordinate,Displayed snapshots; status refresh and setup confound precise flight cost,J149-R004 frame 81,Direct display observation; limited to this trial.
+149,navigation,energy,13.2,display units,Displayed snapshots; status refresh and setup confound precise flight cost,J149-R004 frame 81,Direct display observation; limited to this trial.
+149,navigation,cargo,13,%,Displayed snapshots; status refresh and setup confound precise flight cost,J149-R004 frame 81,Direct display observation; limited to this trial.
+149,navigation,damage_indicated,0,Boolean,Displayed snapshots; status refresh and setup confound precise flight cost,J149-R004 frame 81,Direct display observation; limited to this trial.
+149,navigation,shield_up,0,Boolean,Displayed snapshots; status refresh and setup confound precise flight cost,J149-R004 frame 81,Direct display observation; limited to this trial.
+149,navigation,weapons_armed,0,Boolean,Displayed snapshots; status refresh and setup confound precise flight cost,J149-R004 frame 81,Direct display observation; limited to this trial.
+149,navigation,sector_x,157,display coordinate,Displayed snapshots; status refresh and setup confound precise flight cost,J149-R004 frame 111,Direct display observation; limited to this trial.
+149,navigation,sector_y,98,display coordinate,Displayed snapshots; status refresh and setup confound precise flight cost,J149-R004 frame 111,Direct display observation; limited to this trial.
+149,navigation,energy,12.6,display units,Displayed snapshots; status refresh and setup confound precise flight cost,J149-R004 frame 111,Direct display observation; limited to this trial.
+149,navigation,cargo,12,%,Displayed snapshots; status refresh and setup confound precise flight cost,J149-R004 frame 111,Direct display observation; limited to this trial.
+149,navigation,damage_indicated,0,Boolean,Displayed snapshots; status refresh and setup confound precise flight cost,J149-R004 frame 111,Direct display observation; limited to this trial.
+149,navigation,shield_up,0,Boolean,Displayed snapshots; status refresh and setup confound precise flight cost,J149-R004 frame 111,Direct display observation; limited to this trial.
+149,navigation,weapons_armed,0,Boolean,Displayed snapshots; status refresh and setup confound precise flight cost,J149-R004 frame 111,Direct display observation; limited to this trial.
+149,navigation,sector_x,157,display coordinate,Displayed snapshots; status refresh and setup confound precise flight cost,J149-R008 frame 6,Direct display observation; limited to this trial.
+149,navigation,sector_y,98,display coordinate,Displayed snapshots; status refresh and setup confound precise flight cost,J149-R008 frame 6,Direct display observation; limited to this trial.
+149,navigation,energy,12.6,display units,Displayed snapshots; status refresh and setup confound precise flight cost,J149-R008 frame 6,Direct display observation; limited to this trial.
+149,navigation,cargo,12,%,Displayed snapshots; status refresh and setup confound precise flight cost,J149-R008 frame 6,Direct display observation; limited to this trial.
+149,navigation,damage_indicated,0,Boolean,Displayed snapshots; status refresh and setup confound precise flight cost,J149-R008 frame 6,Direct display observation; limited to this trial.
+149,navigation,shield_up,0,Boolean,Displayed snapshots; status refresh and setup confound precise flight cost,J149-R008 frame 6,Direct display observation; limited to this trial.
+149,navigation,weapons_armed,0,Boolean,Displayed snapshots; status refresh and setup confound precise flight cost,J149-R008 frame 6,Direct display observation; limited to this trial.
+149,exploration,sector_x,157,display coordinate,"M class, slightly unstable; system name and story connection unverified",J149-R004 frame 89,Direct display observation; limited to this trial.
+149,exploration,sector_y,98,display coordinate,"M class, slightly unstable; system name and story connection unverified",J149-R004 frame 89,Direct display observation; limited to this trial.
+149,exploration,stellar_ecosphere_min,1,index,"M class, slightly unstable; system name and story connection unverified",J149-R004 frame 89,Direct display observation; limited to this trial.
+149,exploration,stellar_ecosphere_max,3,index,"M class, slightly unstable; system name and story connection unverified",J149-R004 frame 89,Direct display observation; limited to this trial.
+149,exploration,stellar_entry_confirmed,1,Boolean,"M class, slightly unstable; system name and story connection unverified",J149-R004 frame 89,Direct display observation; limited to this trial.
+149,exploration,sector_x,157,display coordinate,"M class, slightly unstable; system name and story connection unverified",J149-R008 frame 6,Direct display observation; limited to this trial.
+149,exploration,sector_y,98,display coordinate,"M class, slightly unstable; system name and story connection unverified",J149-R008 frame 6,Direct display observation; limited to this trial.
+149,exploration,stellar_ecosphere_min,1,index,"M class, slightly unstable; system name and story connection unverified",J149-R008 frame 6,Direct display observation; limited to this trial.
+149,exploration,stellar_ecosphere_max,3,index,"M class, slightly unstable; system name and story connection unverified",J149-R008 frame 6,Direct display observation; limited to this trial.
+149,exploration,stellar_entry_confirmed,1,Boolean,"M class, slightly unstable; system name and story connection unverified",J149-R008 frame 6,Direct display observation; limited to this trial.
+149,navigation,energy_delta_from_map_exit,-2.75,display units,"Calculated f111 minus f57, not controlled flight cost",J149-R004 frame 111,Direct display observation; limited to this trial.
+149,navigation,energy_delta_from_start,-2.8,display units,"Calculated f111 minus f6, includes encounter and map setup",J149-R004 frame 111,Direct display observation; limited to this trial.
+149,communications,new_substantive_reply,0,Boolean,Unintended friendly hail terminated without new substantive reply,J149-R004 frame 19,Direct display observation; limited to this trial.
+149,checkpoint,restart_verified,1,Boolean,Independent normal-save restart; verifier not resaved,J149-R005 frame 6,Direct display observation; limited to this trial.
+149,checkpoint,restart_verified,1,Boolean,Independent normal-save restart; verifier not resaved,J149-R006 frame 6,Direct display observation; limited to this trial.
+149,checkpoint,restart_verified,1,Boolean,Independent normal-save restart; verifier not resaved,J149-R007 frame 6,Direct display observation; limited to this trial.
+149,checkpoint,restart_verified,1,Boolean,Independent normal-save restart; verifier not resaved,J149-R008 frame 6,Direct display observation; limited to this trial.
