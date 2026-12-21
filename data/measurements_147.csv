@@ -1,0 +1,148 @@
+journal,category,metric,value,unit,context,source_reference,qualification
+147,exploration,fuel_volume,12.1,m3,"Landed ship, fuel-only cargo",J147-R001 frame 6,Direct display observation; limited to this trial.
+147,exploration,latitude,39,degrees N,"Landed ship, fuel-only cargo",J147-R001 frame 6,Direct display observation; limited to this trial.
+147,exploration,longitude,15,degrees W,"Landed ship, fuel-only cargo",J147-R001 frame 6,Direct display observation; limited to this trial.
+147,exploration,fuel_volume,12.1,m3,"Landed ship, fuel-only cargo",J147-R001 frame 62,Direct display observation; limited to this trial.
+147,exploration,latitude,39,degrees N,"Landed ship, fuel-only cargo",J147-R001 frame 62,Direct display observation; limited to this trial.
+147,exploration,longitude,15,degrees W,"Landed ship, fuel-only cargo",J147-R001 frame 62,Direct display observation; limited to this trial.
+147,exploration,fuel_volume,12.1,m3,"Landed ship, fuel-only cargo",J147-R004 frame 6,Direct display observation; limited to this trial.
+147,exploration,latitude,39,degrees N,"Landed ship, fuel-only cargo",J147-R004 frame 6,Direct display observation; limited to this trial.
+147,exploration,longitude,15,degrees W,"Landed ship, fuel-only cargo",J147-R004 frame 6,Direct display observation; limited to this trial.
+147,colony,duplicate_refusal,1,Boolean,"Same previously logged body; new landing site vs J93/R001, no new acceptance",J147-R001 frame 16,Direct display observation; limited to this trial.
+147,colony,longitude_difference,47,degrees east,"Calculated 62W to 15W, not physical distance",J147-R001 frame 16,Direct display observation; limited to this trial.
+147,exploration,latitude,39,degrees N,Display at sampled terrain position; not isolated cause of efficiency,J147-R001 frame 23,Direct display observation; limited to this trial.
+147,exploration,longitude,15,degrees W,Display at sampled terrain position; not isolated cause of efficiency,J147-R001 frame 23,Direct display observation; limited to this trial.
+147,exploration,vehicle_energy,100,%,Display at sampled terrain position; not isolated cause of efficiency,J147-R001 frame 23,Direct display observation; limited to this trial.
+147,exploration,vehicle_efficiency,43,%,Display at sampled terrain position; not isolated cause of efficiency,J147-R001 frame 23,Direct display observation; limited to this trial.
+147,exploration,distance_to_ship,1,km displayed,Display at sampled terrain position; not isolated cause of efficiency,J147-R001 frame 23,Direct display observation; limited to this trial.
+147,exploration,vehicle_cargo,0,%,Display at sampled terrain position; not isolated cause of efficiency,J147-R001 frame 23,Direct display observation; limited to this trial.
+147,exploration,vitality,100,%,Display at sampled terrain position; not isolated cause of efficiency,J147-R001 frame 23,Direct display observation; limited to this trial.
+147,exploration,latitude,39,degrees N,Display at sampled terrain position; not isolated cause of efficiency,J147-R001 frame 27,Direct display observation; limited to this trial.
+147,exploration,longitude,15,degrees W,Display at sampled terrain position; not isolated cause of efficiency,J147-R001 frame 27,Direct display observation; limited to this trial.
+147,exploration,vehicle_energy,100,%,Display at sampled terrain position; not isolated cause of efficiency,J147-R001 frame 27,Direct display observation; limited to this trial.
+147,exploration,vehicle_efficiency,43,%,Display at sampled terrain position; not isolated cause of efficiency,J147-R001 frame 27,Direct display observation; limited to this trial.
+147,exploration,distance_to_ship,1,km displayed,Display at sampled terrain position; not isolated cause of efficiency,J147-R001 frame 27,Direct display observation; limited to this trial.
+147,exploration,vehicle_cargo,0,%,Display at sampled terrain position; not isolated cause of efficiency,J147-R001 frame 27,Direct display observation; limited to this trial.
+147,exploration,vitality,100,%,Display at sampled terrain position; not isolated cause of efficiency,J147-R001 frame 27,Direct display observation; limited to this trial.
+147,exploration,latitude,39,degrees N,Display at sampled terrain position; not isolated cause of efficiency,J147-R001 frame 35,Direct display observation; limited to this trial.
+147,exploration,longitude,14,degrees W,Display at sampled terrain position; not isolated cause of efficiency,J147-R001 frame 35,Direct display observation; limited to this trial.
+147,exploration,vehicle_energy,99,%,Display at sampled terrain position; not isolated cause of efficiency,J147-R001 frame 35,Direct display observation; limited to this trial.
+147,exploration,vehicle_efficiency,67,%,Display at sampled terrain position; not isolated cause of efficiency,J147-R001 frame 35,Direct display observation; limited to this trial.
+147,exploration,distance_to_ship,6,km displayed,Display at sampled terrain position; not isolated cause of efficiency,J147-R001 frame 35,Direct display observation; limited to this trial.
+147,exploration,vehicle_cargo,0,%,Display at sampled terrain position; not isolated cause of efficiency,J147-R001 frame 35,Direct display observation; limited to this trial.
+147,exploration,vitality,100,%,Display at sampled terrain position; not isolated cause of efficiency,J147-R001 frame 35,Direct display observation; limited to this trial.
+147,exploration,latitude,39,degrees N,Display at sampled terrain position; not isolated cause of efficiency,J147-R001 frame 39,Direct display observation; limited to this trial.
+147,exploration,longitude,14,degrees W,Display at sampled terrain position; not isolated cause of efficiency,J147-R001 frame 39,Direct display observation; limited to this trial.
+147,exploration,vehicle_energy,98,%,Display at sampled terrain position; not isolated cause of efficiency,J147-R001 frame 39,Direct display observation; limited to this trial.
+147,exploration,vehicle_efficiency,52,%,Display at sampled terrain position; not isolated cause of efficiency,J147-R001 frame 39,Direct display observation; limited to this trial.
+147,exploration,distance_to_ship,5,km displayed,Display at sampled terrain position; not isolated cause of efficiency,J147-R001 frame 39,Direct display observation; limited to this trial.
+147,exploration,vehicle_cargo,0,%,Display at sampled terrain position; not isolated cause of efficiency,J147-R001 frame 39,Direct display observation; limited to this trial.
+147,exploration,vitality,100,%,Display at sampled terrain position; not isolated cause of efficiency,J147-R001 frame 39,Direct display observation; limited to this trial.
+147,exploration,latitude,39,degrees N,Display at sampled terrain position; not isolated cause of efficiency,J147-R001 frame 43,Direct display observation; limited to this trial.
+147,exploration,longitude,14,degrees W,Display at sampled terrain position; not isolated cause of efficiency,J147-R001 frame 43,Direct display observation; limited to this trial.
+147,exploration,vehicle_energy,98,%,Display at sampled terrain position; not isolated cause of efficiency,J147-R001 frame 43,Direct display observation; limited to this trial.
+147,exploration,vehicle_efficiency,52,%,Display at sampled terrain position; not isolated cause of efficiency,J147-R001 frame 43,Direct display observation; limited to this trial.
+147,exploration,distance_to_ship,5,km displayed,Display at sampled terrain position; not isolated cause of efficiency,J147-R001 frame 43,Direct display observation; limited to this trial.
+147,exploration,vehicle_cargo,0,%,Display at sampled terrain position; not isolated cause of efficiency,J147-R001 frame 43,Direct display observation; limited to this trial.
+147,exploration,vitality,100,%,Display at sampled terrain position; not isolated cause of efficiency,J147-R001 frame 43,Direct display observation; limited to this trial.
+147,exploration,latitude,39,degrees N,Display at sampled terrain position; not isolated cause of efficiency,J147-R001 frame 49,Direct display observation; limited to this trial.
+147,exploration,longitude,15,degrees W,Display at sampled terrain position; not isolated cause of efficiency,J147-R001 frame 49,Direct display observation; limited to this trial.
+147,exploration,vehicle_energy,98,%,Display at sampled terrain position; not isolated cause of efficiency,J147-R001 frame 49,Direct display observation; limited to this trial.
+147,exploration,vehicle_efficiency,39,%,Display at sampled terrain position; not isolated cause of efficiency,J147-R001 frame 49,Direct display observation; limited to this trial.
+147,exploration,distance_to_ship,1,km displayed,Display at sampled terrain position; not isolated cause of efficiency,J147-R001 frame 49,Direct display observation; limited to this trial.
+147,exploration,vehicle_cargo,0,%,Display at sampled terrain position; not isolated cause of efficiency,J147-R001 frame 49,Direct display observation; limited to this trial.
+147,exploration,vitality,100,%,Display at sampled terrain position; not isolated cause of efficiency,J147-R001 frame 49,Direct display observation; limited to this trial.
+147,exploration,latitude,40,degrees N,Display at sampled terrain position; not isolated cause of efficiency,J147-R001 frame 50,Direct display observation; limited to this trial.
+147,exploration,longitude,15,degrees W,Display at sampled terrain position; not isolated cause of efficiency,J147-R001 frame 50,Direct display observation; limited to this trial.
+147,exploration,vehicle_energy,97,%,Display at sampled terrain position; not isolated cause of efficiency,J147-R001 frame 50,Direct display observation; limited to this trial.
+147,exploration,vehicle_efficiency,49,%,Display at sampled terrain position; not isolated cause of efficiency,J147-R001 frame 50,Direct display observation; limited to this trial.
+147,exploration,distance_to_ship,0,km displayed,Display at sampled terrain position; not isolated cause of efficiency,J147-R001 frame 50,Direct display observation; limited to this trial.
+147,exploration,vehicle_cargo,0,%,Display at sampled terrain position; not isolated cause of efficiency,J147-R001 frame 50,Direct display observation; limited to this trial.
+147,exploration,vitality,100,%,Display at sampled terrain position; not isolated cause of efficiency,J147-R001 frame 50,Direct display observation; limited to this trial.
+147,exploration,local_gravity,1.05,G,Fresh maps at two points,J147-R001 frame 27,Direct display observation; limited to this trial.
+147,exploration,local_gravity,1.05,G,Fresh maps at two points,J147-R001 frame 43,Direct display observation; limited to this trial.
+147,exploration,efficiency_change,9,percentage points,Calculated f43 minus f27; coarse local environment classifications unchanged,J147-R001 frame 43,Direct display observation; limited to this trial.
+147,exploration,vehicle_refuel_notice,1,Boolean,Return and refuel/transfer notice; zero cargo,J147-R001 frame 53,Direct display observation; limited to this trial.
+147,exploration,sortie_fuel_delta,0,m3 displayed,Calculated f62 minus f6; below-resolution fuel changes not ruled out,J147-R001 frame 62,Direct display observation; limited to this trial.
+147,crew,science,212,skill points,Same personnel file; independent restart for final verification,J147-R002 frame 27,Direct display observation; limited to this trial.
+147,crew,navigation,30,skill points,Same personnel file; independent restart for final verification,J147-R002 frame 27,Direct display observation; limited to this trial.
+147,crew,engineering,30,skill points,Same personnel file; independent restart for final verification,J147-R002 frame 27,Direct display observation; limited to this trial.
+147,crew,communications,30,skill points,Same personnel file; independent restart for final verification,J147-R002 frame 27,Direct display observation; limited to this trial.
+147,crew,medicine,30,skill points,Same personnel file; independent restart for final verification,J147-R002 frame 27,Direct display observation; limited to this trial.
+147,crew,learning_rate,9,display units,Same personnel file; independent restart for final verification,J147-R002 frame 27,Direct display observation; limited to this trial.
+147,crew,durability,6,display units,Same personnel file; independent restart for final verification,J147-R002 frame 27,Direct display observation; limited to this trial.
+147,crew,vitality,100,%,Same personnel file; independent restart for final verification,J147-R002 frame 27,Direct display observation; limited to this trial.
+147,crew,science,212,skill points,Same personnel file; independent restart for final verification,J147-R002 frame 122,Direct display observation; limited to this trial.
+147,crew,navigation,39,skill points,Same personnel file; independent restart for final verification,J147-R002 frame 122,Direct display observation; limited to this trial.
+147,crew,engineering,30,skill points,Same personnel file; independent restart for final verification,J147-R002 frame 122,Direct display observation; limited to this trial.
+147,crew,communications,30,skill points,Same personnel file; independent restart for final verification,J147-R002 frame 122,Direct display observation; limited to this trial.
+147,crew,medicine,30,skill points,Same personnel file; independent restart for final verification,J147-R002 frame 122,Direct display observation; limited to this trial.
+147,crew,learning_rate,9,display units,Same personnel file; independent restart for final verification,J147-R002 frame 122,Direct display observation; limited to this trial.
+147,crew,durability,6,display units,Same personnel file; independent restart for final verification,J147-R002 frame 122,Direct display observation; limited to this trial.
+147,crew,vitality,100,%,Same personnel file; independent restart for final verification,J147-R002 frame 122,Direct display observation; limited to this trial.
+147,crew,science,212,skill points,Same personnel file; independent restart for final verification,J147-R005 frame 6,Direct display observation; limited to this trial.
+147,crew,navigation,39,skill points,Same personnel file; independent restart for final verification,J147-R005 frame 6,Direct display observation; limited to this trial.
+147,crew,engineering,30,skill points,Same personnel file; independent restart for final verification,J147-R005 frame 6,Direct display observation; limited to this trial.
+147,crew,communications,30,skill points,Same personnel file; independent restart for final verification,J147-R005 frame 6,Direct display observation; limited to this trial.
+147,crew,medicine,30,skill points,Same personnel file; independent restart for final verification,J147-R005 frame 6,Direct display observation; limited to this trial.
+147,crew,learning_rate,9,display units,Same personnel file; independent restart for final verification,J147-R005 frame 6,Direct display observation; limited to this trial.
+147,crew,durability,6,display units,Same personnel file; independent restart for final verification,J147-R005 frame 6,Direct display observation; limited to this trial.
+147,crew,vitality,100,%,Same personnel file; independent restart for final verification,J147-R005 frame 6,Direct display observation; limited to this trial.
+147,crew,training_refused_insufficient_funds,1,Boolean,Failed training attempt before/after sale-funded purchase,J147-R002 frame 31,Direct display observation; limited to this trial.
+147,crew,training_refused_insufficient_funds,1,Boolean,Failed training attempt before/after sale-funded purchase,J147-R002 frame 126,Direct display observation; limited to this trial.
+147,trade,balance,44,MU,Displayed account balance,J147-R002 frame 60,Direct display observation; limited to this trial.
+147,trade,balance,344,MU,Displayed account balance,J147-R002 frame 84,Direct display observation; limited to this trial.
+147,trade,balance,344,MU,Displayed account balance,J147-R002 frame 117,Direct display observation; limited to this trial.
+147,trade,fuel_volume,13.4,m3,Displayed fuel stock,J147-R002 frame 60,Direct display observation; limited to this trial.
+147,trade,fuel_volume,13.1,m3,Displayed fuel stock,J147-R002 frame 84,Direct display observation; limited to this trial.
+147,trade,aluminum_volume,1,m3,Inventory at initial trade screen,J147-R002 frame 60,Direct display observation; limited to this trial.
+147,trade,aluminum_unit_value,220,MU/m3,Displayed value; not an actual sale,J147-R002 frame 60,Direct display observation; limited to this trial.
+147,trade,fuel_unit_value,1000,MU/m3,Displayed value,J147-R002 frame 60,Direct display observation; limited to this trial.
+147,trade,fuel_sale_maximum,13.4,m3,Quoted maximum; not all sold,J147-R002 frame 79,Direct display observation; limited to this trial.
+147,trade,fuel_sold,0.3,m3,Calculated before/after f60 and f84,J147-R002 frame 84,Direct display observation; limited to this trial.
+147,trade,realized_sale_credit,300,MU,Calculated account delta f60 to f84,J147-R002 frame 84,Direct display observation; limited to this trial.
+147,crew,training_cost_quote,300,MU/session,Navigation training quote,J147-R002 frame 117,Direct display observation; limited to this trial.
+147,crew,maximum_sessions,1,count,Displayed at balance 344,J147-R002 frame 117,Direct display observation; limited to this trial.
+147,crew,navigation_gain,9,skill points,Calculated f122 minus f27 after one purchased session,J147-R002 frame 122,Direct display observation; limited to this trial.
+147,trade,balance,44,MU,Independent restart after training; trade screen,J147-R005 frame 34,Direct display observation; limited to this trial.
+147,trade,fuel_volume,13.1,m3,Independent restart after training,J147-R005 frame 34,Direct display observation; limited to this trial.
+147,trade,aluminum_volume,1,m3,Independent restart; aluminum unchanged,J147-R005 frame 34,Direct display observation; limited to this trial.
+147,crew,realized_training_debit,300,MU,Calculated f117 balance minus independent restart balance; no intervening purchases,J147-R005 frame 34,Direct display observation; limited to this trial.
+147,orbit,sector_x,158,display coordinate,Starting cached analysis or new analysis/restart; no landing,J147-R003 frame 6,Direct display observation; limited to this trial.
+147,orbit,sector_y,95,display coordinate,Starting cached analysis or new analysis/restart; no landing,J147-R003 frame 6,Direct display observation; limited to this trial.
+147,orbit,orbit_number,4,index,Starting cached analysis or new analysis/restart; no landing,J147-R003 frame 6,Direct display observation; limited to this trial.
+147,orbit,gravity,14.5,G,Starting cached analysis or new analysis/restart; no landing,J147-R003 frame 6,Direct display observation; limited to this trial.
+147,orbit,energy,20,display units,Starting cached analysis or new analysis/restart; no landing,J147-R003 frame 6,Direct display observation; limited to this trial.
+147,orbit,cargo,20,%,Starting cached analysis or new analysis/restart; no landing,J147-R003 frame 6,Direct display observation; limited to this trial.
+147,orbit,damage_indicated,0,Boolean,Starting cached analysis or new analysis/restart; no landing,J147-R003 frame 6,Direct display observation; limited to this trial.
+147,orbit,shield_up,0,Boolean,Starting cached analysis or new analysis/restart; no landing,J147-R003 frame 6,Direct display observation; limited to this trial.
+147,orbit,weapons_armed,0,Boolean,Starting cached analysis or new analysis/restart; no landing,J147-R003 frame 6,Direct display observation; limited to this trial.
+147,orbit,sector_x,158,display coordinate,Starting cached analysis or new analysis/restart; no landing,J147-R003 frame 117,Direct display observation; limited to this trial.
+147,orbit,sector_y,95,display coordinate,Starting cached analysis or new analysis/restart; no landing,J147-R003 frame 117,Direct display observation; limited to this trial.
+147,orbit,orbit_number,3,index,Starting cached analysis or new analysis/restart; no landing,J147-R003 frame 117,Direct display observation; limited to this trial.
+147,orbit,gravity,9.3,G,Starting cached analysis or new analysis/restart; no landing,J147-R003 frame 117,Direct display observation; limited to this trial.
+147,orbit,energy,20,display units,Starting cached analysis or new analysis/restart; no landing,J147-R003 frame 117,Direct display observation; limited to this trial.
+147,orbit,cargo,20,%,Starting cached analysis or new analysis/restart; no landing,J147-R003 frame 117,Direct display observation; limited to this trial.
+147,orbit,damage_indicated,0,Boolean,Starting cached analysis or new analysis/restart; no landing,J147-R003 frame 117,Direct display observation; limited to this trial.
+147,orbit,shield_up,0,Boolean,Starting cached analysis or new analysis/restart; no landing,J147-R003 frame 117,Direct display observation; limited to this trial.
+147,orbit,weapons_armed,0,Boolean,Starting cached analysis or new analysis/restart; no landing,J147-R003 frame 117,Direct display observation; limited to this trial.
+147,orbit,sector_x,158,display coordinate,Starting cached analysis or new analysis/restart; no landing,J147-R006 frame 6,Direct display observation; limited to this trial.
+147,orbit,sector_y,95,display coordinate,Starting cached analysis or new analysis/restart; no landing,J147-R006 frame 6,Direct display observation; limited to this trial.
+147,orbit,orbit_number,3,index,Starting cached analysis or new analysis/restart; no landing,J147-R006 frame 6,Direct display observation; limited to this trial.
+147,orbit,gravity,9.3,G,Starting cached analysis or new analysis/restart; no landing,J147-R006 frame 6,Direct display observation; limited to this trial.
+147,orbit,energy,20,display units,Starting cached analysis or new analysis/restart; no landing,J147-R006 frame 6,Direct display observation; limited to this trial.
+147,orbit,cargo,20,%,Starting cached analysis or new analysis/restart; no landing,J147-R006 frame 6,Direct display observation; limited to this trial.
+147,orbit,damage_indicated,0,Boolean,Starting cached analysis or new analysis/restart; no landing,J147-R006 frame 6,Direct display observation; limited to this trial.
+147,orbit,shield_up,0,Boolean,Starting cached analysis or new analysis/restart; no landing,J147-R006 frame 6,Direct display observation; limited to this trial.
+147,orbit,weapons_armed,0,Boolean,Starting cached analysis or new analysis/restart; no landing,J147-R006 frame 6,Direct display observation; limited to this trial.
+147,orbit,out_of_range_report_visible,1,Boolean,Visible refusal history; not distinct attempted-orbit count,J147-R003 frame 74,Direct display observation; limited to this trial.
+147,orbit,out_of_range_report_visible,1,Boolean,Visible refusal history; not distinct attempted-orbit count,J147-R003 frame 80,Direct display observation; limited to this trial.
+147,orbit,orbit_established,1,Boolean,New orbit confirmed,J147-R003 frame 89,Direct display observation; limited to this trial.
+147,orbit,mass,5e+22,displayed tons,Fresh sensor reading for orbit 3; no extraction or physical validation,J147-R003 frame 108,Direct display observation; limited to this trial.
+147,orbit,bio,0,display index,Fresh sensor reading for orbit 3; no extraction or physical validation,J147-R003 frame 108,Direct display observation; limited to this trial.
+147,orbit,min,11,display index,Fresh sensor reading for orbit 3; no extraction or physical validation,J147-R003 frame 108,Direct display observation; limited to this trial.
+147,orbit,gravity_difference,-5.2,G,"Calculated orbit 3 minus orbit 4, different bodies",J147-R003 frame 117,Direct display observation; limited to this trial.
+147,orbit,energy_delta,0,display units,Calculated f117 minus f6; no claim of zero underlying cost,J147-R003 frame 117,Direct display observation; limited to this trial.
+147,checkpoint,restart_verified,1,Boolean,Independent normal-save restart; verifier not resaved,J147-R004 frame 6,Direct display observation; limited to this trial.
+147,checkpoint,restart_verified,1,Boolean,Independent normal-save restart; verifier not resaved,J147-R005 frame 6,Direct display observation; limited to this trial.
+147,checkpoint,restart_verified,1,Boolean,Independent normal-save restart; verifier not resaved,J147-R006 frame 6,Direct display observation; limited to this trial.

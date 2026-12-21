@@ -1,5 +1,10 @@
 # Changelog
 
+## Journal 147 — 2026-12-21
+
+- Added one archive, 6 runs, 384 matching captures, 760 attempted inputs and 147 curated measurements; no new digest exceptions.
+- Cross-site recommendation, crew budget and inner orbit survey. See findings for limitations.
+
 ## Journal 146 — 2026-12-21
 
 - Added one archive, 6 runs, 373 matching captures, 178 attempted inputs and 173 curated measurements; no new digest exceptions.

@@ -1,0 +1,2 @@
+journal,archive_filename,research_title,archive_bytes,archive_sha256,zip_crc,run_logs,capture_records,hash_match,hash_mismatch,file_missing,key_attempts,first_utc,last_utc,archive_crc32
+147,Starflight_Journal_147.zip,"Cross-site recommendation, training budget and inner orbit survey",2714691,23a51a88d540dcf1d3a01f2e99e7af53990325e2290a5f485ae7bfc697276178,pass,6,384,384,0,0,760,2026-12-21T18:21:49.264256+00:00,2026-12-21T18:31:02.466935+00:00,5245be01
