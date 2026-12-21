@@ -1,0 +1,2 @@
+journal,archive_filename,research_title,archive_bytes,archive_sha256,zip_crc,run_logs,capture_records,hash_match,hash_mismatch,file_missing,key_attempts,first_utc,last_utc,archive_crc32
+141,Starflight_Journal_141.zip,"Charted home transit, cross-service accounting and medicine cap",2483697,ab811207e62947e819541f7d1b4f10ac4716247f4fc53e3c8b020027f098fe67,pass,7,380,380,0,0,576,2026-12-21T12:29:07.573129+00:00,2026-12-21T12:36:08.234031+00:00,b526d38e

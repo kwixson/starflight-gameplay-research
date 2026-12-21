@@ -1,0 +1,136 @@
+journal,category,metric,value,unit,context,source_reference,qualification
+141,navigation,x,149,display coordinate,Sampled status along charted route; movement and status timing may differ,J141-R001 frame 6,Direct display observation; limited to this trial.
+141,navigation,y,113,display coordinate,Sampled status along charted route; movement and status timing may differ,J141-R001 frame 6,Direct display observation; limited to this trial.
+141,navigation,energy,23.04,display units,Sampled status along charted route; movement and status timing may differ,J141-R001 frame 6,Direct display observation; limited to this trial.
+141,navigation,cargo,23,%,Sampled status along charted route; movement and status timing may differ,J141-R001 frame 6,Direct display observation; limited to this trial.
+141,navigation,x,148,display coordinate,Sampled status along charted route; movement and status timing may differ,J141-R001 frame 59,Direct display observation; limited to this trial.
+141,navigation,y,112,display coordinate,Sampled status along charted route; movement and status timing may differ,J141-R001 frame 59,Direct display observation; limited to this trial.
+141,navigation,energy,22.94,display units,Sampled status along charted route; movement and status timing may differ,J141-R001 frame 59,Direct display observation; limited to this trial.
+141,navigation,cargo,23,%,Sampled status along charted route; movement and status timing may differ,J141-R001 frame 59,Direct display observation; limited to this trial.
+141,navigation,x,144,display coordinate,Sampled status along charted route; movement and status timing may differ,J141-R001 frame 65,Direct display observation; limited to this trial.
+141,navigation,y,108,display coordinate,Sampled status along charted route; movement and status timing may differ,J141-R001 frame 65,Direct display observation; limited to this trial.
+141,navigation,energy,21.08,display units,Sampled status along charted route; movement and status timing may differ,J141-R001 frame 65,Direct display observation; limited to this trial.
+141,navigation,cargo,21,%,Sampled status along charted route; movement and status timing may differ,J141-R001 frame 65,Direct display observation; limited to this trial.
+141,navigation,x,140,display coordinate,Sampled status along charted route; movement and status timing may differ,J141-R001 frame 69,Direct display observation; limited to this trial.
+141,navigation,y,104,display coordinate,Sampled status along charted route; movement and status timing may differ,J141-R001 frame 69,Direct display observation; limited to this trial.
+141,navigation,energy,19.16,display units,Sampled status along charted route; movement and status timing may differ,J141-R001 frame 69,Direct display observation; limited to this trial.
+141,navigation,cargo,19,%,Sampled status along charted route; movement and status timing may differ,J141-R001 frame 69,Direct display observation; limited to this trial.
+141,navigation,x,136,display coordinate,Sampled status along charted route; movement and status timing may differ,J141-R001 frame 75,Direct display observation; limited to this trial.
+141,navigation,y,100,display coordinate,Sampled status along charted route; movement and status timing may differ,J141-R001 frame 75,Direct display observation; limited to this trial.
+141,navigation,energy,17.06,display units,Sampled status along charted route; movement and status timing may differ,J141-R001 frame 75,Direct display observation; limited to this trial.
+141,navigation,cargo,17,%,Sampled status along charted route; movement and status timing may differ,J141-R001 frame 75,Direct display observation; limited to this trial.
+141,navigation,x,132,display coordinate,Sampled status along charted route; movement and status timing may differ,J141-R001 frame 81,Direct display observation; limited to this trial.
+141,navigation,y,100,display coordinate,Sampled status along charted route; movement and status timing may differ,J141-R001 frame 81,Direct display observation; limited to this trial.
+141,navigation,energy,15.14,display units,Sampled status along charted route; movement and status timing may differ,J141-R001 frame 81,Direct display observation; limited to this trial.
+141,navigation,cargo,15,%,Sampled status along charted route; movement and status timing may differ,J141-R001 frame 81,Direct display observation; limited to this trial.
+141,navigation,x,127,display coordinate,Sampled status along charted route; movement and status timing may differ,J141-R001 frame 88,Direct display observation; limited to this trial.
+141,navigation,y,100,display coordinate,Sampled status along charted route; movement and status timing may differ,J141-R001 frame 88,Direct display observation; limited to this trial.
+141,navigation,energy,13.16,display units,Sampled status along charted route; movement and status timing may differ,J141-R001 frame 88,Direct display observation; limited to this trial.
+141,navigation,cargo,13,%,Sampled status along charted route; movement and status timing may differ,J141-R001 frame 88,Direct display observation; limited to this trial.
+141,navigation,x,126,display coordinate,Sampled status along charted route; movement and status timing may differ,J141-R001 frame 91,Direct display observation; limited to this trial.
+141,navigation,y,100,display coordinate,Sampled status along charted route; movement and status timing may differ,J141-R001 frame 91,Direct display observation; limited to this trial.
+141,navigation,energy,13.16,display units,Sampled status along charted route; movement and status timing may differ,J141-R001 frame 91,Direct display observation; limited to this trial.
+141,navigation,cargo,13,%,Sampled status along charted route; movement and status timing may differ,J141-R001 frame 91,Direct display observation; limited to this trial.
+141,navigation,x,126,display coordinate,Sampled status along charted route; movement and status timing may differ,J141-R001 frame 95,Direct display observation; limited to this trial.
+141,navigation,y,100,display coordinate,Sampled status along charted route; movement and status timing may differ,J141-R001 frame 95,Direct display observation; limited to this trial.
+141,navigation,energy,11.66,display units,Sampled status along charted route; movement and status timing may differ,J141-R001 frame 95,Direct display observation; limited to this trial.
+141,navigation,cargo,11,%,Sampled status along charted route; movement and status timing may differ,J141-R001 frame 95,Direct display observation; limited to this trial.
+141,navigation,x,125,display coordinate,Sampled status along charted route; movement and status timing may differ,J141-R001 frame 113,Direct display observation; limited to this trial.
+141,navigation,y,100,display coordinate,Sampled status along charted route; movement and status timing may differ,J141-R001 frame 113,Direct display observation; limited to this trial.
+141,navigation,energy,11.4,display units,Sampled status along charted route; movement and status timing may differ,J141-R001 frame 113,Direct display observation; limited to this trial.
+141,navigation,cargo,11,%,Sampled status along charted route; movement and status timing may differ,J141-R001 frame 113,Direct display observation; limited to this trial.
+141,navigation,map_distance,26,display units,"Charted home system target, forecast not actual expenditure",J141-R001 frame 49,Direct display observation; limited to this trial.
+141,navigation,map_fuel_forecast,12,display units,"Charted home system target, forecast not actual expenditure",J141-R001 frame 49,Direct display observation; limited to this trial.
+141,navigation,destination_x,125,display coordinate,"Charted home system target, forecast not actual expenditure",J141-R001 frame 49,Direct display observation; limited to this trial.
+141,navigation,destination_y,100,display coordinate,"Charted home system target, forecast not actual expenditure",J141-R001 frame 49,Direct display observation; limited to this trial.
+141,navigation,energy,23.0,display units,Post-map departure sample,J141-R001 frame 53,Direct display observation; limited to this trial.
+141,navigation,system_entry_confirmed,1,Boolean,Visible local system rings and stellar classification; not orbit or docking,J141-R001 frame 99,Direct display observation; limited to this trial.
+141,navigation,actual_energy_decrease,11.64,display units,Calculated f6 minus f113; includes map/time intervals,J141-R001 frame 113,Direct display observation; limited to this trial.
+141,navigation,actual_energy_decrease,11.6,display units,"Calculated f53 minus f113, post-map to arrival",J141-R001 frame 113,Direct display observation; limited to this trial.
+141,navigation,docking_confirmed,0,Boolean,No docking attempted; local system arrival only,J141-R001 frame 113,Direct display observation; limited to this trial.
+141,checkpoint,x,125,display coordinate,Independent home system restart,J141-R007 frame 6,Direct display observation; limited to this trial.
+141,checkpoint,y,100,display coordinate,Independent home system restart,J141-R007 frame 6,Direct display observation; limited to this trial.
+141,checkpoint,energy,11.4,display units,Independent home system restart,J141-R007 frame 6,Direct display observation; limited to this trial.
+141,checkpoint,damage_indicated,0,Boolean,Independent home system restart,J141-R007 frame 6,Direct display observation; limited to this trial.
+141,checkpoint,restart_verified,1,Boolean,Independent home system restart,J141-R007 frame 6,Direct display observation; limited to this trial.
+141,cargo,aluminium_volume,1,m3,Preexisting full hold before sale,J141-R002 frame 6,Direct display observation; limited to this trial.
+141,cargo,cobalt_volume,3.8,m3,Preexisting full hold before sale,J141-R002 frame 6,Direct display observation; limited to this trial.
+141,cargo,titanium_volume,31.6,m3,Preexisting full hold before sale,J141-R002 frame 6,Direct display observation; limited to this trial.
+141,cargo,fuel_volume,13.4,m3,Preexisting full hold before sale,J141-R002 frame 6,Direct display observation; limited to this trial.
+141,cargo,artifact_volume,0.2,m3,Preexisting full hold before sale,J141-R002 frame 6,Direct display observation; limited to this trial.
+141,trade,balance,7796,MU,Cross-service expenditure,J141-R002 frame 6,Direct display observation; limited to this trial.
+141,trade,balance,10796,MU,Cross-service expenditure,J141-R002 frame 15,Direct display observation; limited to this trial.
+141,trade,balance,10796,MU,Cross-service expenditure,J141-R002 frame 35,Direct display observation; limited to this trial.
+141,trade,balance,6796,MU,Cross-service expenditure,J141-R002 frame 44,Direct display observation; limited to this trial.
+141,trade,balance,6796,MU,Cross-service expenditure,J141-R002 frame 68,Direct display observation; limited to this trial.
+141,trade,artifact_resale_quote,3000,MU,Whole-item quoted resale,J141-R002 frame 12,Direct display observation; limited to this trial.
+141,trade,artifact_sale_credit,3000,MU,Calculated f15 minus f6,J141-R002 frame 15,Direct display observation; limited to this trial.
+141,trade,shield_purchase_price,4000,MU,Class 1 displayed quote,J141-R002 frame 40,Direct display observation; limited to this trial.
+141,equipment,shield_class,0,display class,"Configuration display, no flight test",J141-R002 frame 35,Direct display observation; limited to this trial.
+141,equipment,mass,100,tons,"Configuration display, no flight test",J141-R002 frame 35,Direct display observation; limited to this trial.
+141,equipment,acceleration,5,G,"Configuration display, no flight test",J141-R002 frame 35,Direct display observation; limited to this trial.
+141,equipment,fuel_volume,13.4,m3,"Configuration display, no flight test",J141-R002 frame 35,Direct display observation; limited to this trial.
+141,equipment,shield_class,1,display class,"Configuration display, no flight test",J141-R002 frame 44,Direct display observation; limited to this trial.
+141,equipment,mass,105,tons,"Configuration display, no flight test",J141-R002 frame 44,Direct display observation; limited to this trial.
+141,equipment,acceleration,4,G,"Configuration display, no flight test",J141-R002 frame 44,Direct display observation; limited to this trial.
+141,equipment,fuel_volume,13.4,m3,"Configuration display, no flight test",J141-R002 frame 44,Direct display observation; limited to this trial.
+141,trade,two_service_net_expense,1000,MU,Calculated 4000 less 3000 sale credit,J141-R002 frame 44,Direct display observation; limited to this trial.
+141,bank,configuration_debit,4000,MU,Final visible ledger line,J141-R002 frame 68,Direct display observation; limited to this trial.
+141,bank,trade_depot_debit,2864,MU,Preceding line; calculated 120−5984+3000 matches J136/J138/J141 chain; boundary not isolated,J141-R002 frame 68,Direct display observation; limited to this trial.
+141,bank,balance,6796,MU,Visible ledger balance,J141-R002 frame 68,Direct display observation; limited to this trial.
+141,bank,configuration_debit,4000,MU,Final visible ledger line,J141-R006 frame 9,Direct display observation; limited to this trial.
+141,bank,trade_depot_debit,2864,MU,Preceding line; calculated 120−5984+3000 matches J136/J138/J141 chain; boundary not isolated,J141-R006 frame 9,Direct display observation; limited to this trial.
+141,bank,balance,6796,MU,Visible ledger balance,J141-R006 frame 9,Direct display observation; limited to this trial.
+141,equipment,shield_class,1,display class,Independent configuration reinspection,J141-R006 frame 22,Direct display observation; limited to this trial.
+141,equipment,mass,105,tons,Independent configuration reinspection,J141-R006 frame 22,Direct display observation; limited to this trial.
+141,equipment,acceleration,4,G,Independent configuration reinspection,J141-R006 frame 22,Direct display observation; limited to this trial.
+141,equipment,fuel_volume,13.4,m3,Independent configuration reinspection,J141-R006 frame 22,Direct display observation; limited to this trial.
+141,equipment,balance,6796,MU,Independent configuration reinspection,J141-R006 frame 22,Direct display observation; limited to this trial.
+141,equipment,restart_verified,1,Boolean,Independent configuration reinspection,J141-R006 frame 22,Direct display observation; limited to this trial.
+141,communication,new_interactive_reply_confirmed,0,Boolean,Restored previously scanned target; bounded repeated hail showed no new response,J141-R003 frame 73,Direct display observation; limited to this trial.
+141,communication,x,175,display coordinate,Final refreshed status; no combat,J141-R003 frame 73,Direct display observation; limited to this trial.
+141,communication,y,94,display coordinate,Final refreshed status; no combat,J141-R003 frame 73,Direct display observation; limited to this trial.
+141,communication,energy,12,display units,Final refreshed status; no combat,J141-R003 frame 73,Direct display observation; limited to this trial.
+141,communication,cargo,12,%,Final refreshed status; no combat,J141-R003 frame 73,Direct display observation; limited to this trial.
+141,communication,damage_indicated,0,Boolean,Final refreshed status; no combat,J141-R003 frame 73,Direct display observation; limited to this trial.
+141,crew,science,59,display units,"Same file, medicine purchase cap boundary",J141-R004 frame 6,Direct display observation; limited to this trial.
+141,crew,navigation,30,display units,"Same file, medicine purchase cap boundary",J141-R004 frame 6,Direct display observation; limited to this trial.
+141,crew,engineering,57,display units,"Same file, medicine purchase cap boundary",J141-R004 frame 6,Direct display observation; limited to this trial.
+141,crew,communications,30,display units,"Same file, medicine purchase cap boundary",J141-R004 frame 6,Direct display observation; limited to this trial.
+141,crew,medicine,57,display units,"Same file, medicine purchase cap boundary",J141-R004 frame 6,Direct display observation; limited to this trial.
+141,crew,learning_rate,9,display units,"Same file, medicine purchase cap boundary",J141-R004 frame 6,Direct display observation; limited to this trial.
+141,crew,durability,6,display units,"Same file, medicine purchase cap boundary",J141-R004 frame 6,Direct display observation; limited to this trial.
+141,crew,vitality,100,%,"Same file, no injury",J141-R004 frame 6,Direct display observation; limited to this trial.
+141,crew,science,59,display units,"Same file, medicine purchase cap boundary",J141-R004 frame 13,Direct display observation; limited to this trial.
+141,crew,navigation,30,display units,"Same file, medicine purchase cap boundary",J141-R004 frame 13,Direct display observation; limited to this trial.
+141,crew,engineering,57,display units,"Same file, medicine purchase cap boundary",J141-R004 frame 13,Direct display observation; limited to this trial.
+141,crew,communications,30,display units,"Same file, medicine purchase cap boundary",J141-R004 frame 13,Direct display observation; limited to this trial.
+141,crew,medicine,192,display units,"Same file, medicine purchase cap boundary",J141-R004 frame 13,Direct display observation; limited to this trial.
+141,crew,learning_rate,9,display units,"Same file, medicine purchase cap boundary",J141-R004 frame 13,Direct display observation; limited to this trial.
+141,crew,durability,6,display units,"Same file, medicine purchase cap boundary",J141-R004 frame 13,Direct display observation; limited to this trial.
+141,crew,vitality,100,%,"Same file, no injury",J141-R004 frame 13,Direct display observation; limited to this trial.
+141,crew,science,59,display units,"Same file, medicine purchase cap boundary",J141-R004 frame 21,Direct display observation; limited to this trial.
+141,crew,navigation,30,display units,"Same file, medicine purchase cap boundary",J141-R004 frame 21,Direct display observation; limited to this trial.
+141,crew,engineering,57,display units,"Same file, medicine purchase cap boundary",J141-R004 frame 21,Direct display observation; limited to this trial.
+141,crew,communications,30,display units,"Same file, medicine purchase cap boundary",J141-R004 frame 21,Direct display observation; limited to this trial.
+141,crew,medicine,200,display units,"Same file, medicine purchase cap boundary",J141-R004 frame 21,Direct display observation; limited to this trial.
+141,crew,learning_rate,9,display units,"Same file, medicine purchase cap boundary",J141-R004 frame 21,Direct display observation; limited to this trial.
+141,crew,durability,6,display units,"Same file, medicine purchase cap boundary",J141-R004 frame 21,Direct display observation; limited to this trial.
+141,crew,vitality,100,%,"Same file, no injury",J141-R004 frame 21,Direct display observation; limited to this trial.
+141,crew,training_balance,15445,MU,Science quote at f31 after medicine cap,J141-R004 frame 10,Direct display observation; limited to this trial.
+141,crew,training_session_max,16,sessions,Medicine at f10/f18; science at f31,J141-R004 frame 10,Direct display observation; limited to this trial.
+141,crew,training_session_price,300,MU/session,Displayed quote,J141-R004 frame 10,Direct display observation; limited to this trial.
+141,crew,training_balance,10945,MU,Science quote at f31 after medicine cap,J141-R004 frame 18,Direct display observation; limited to this trial.
+141,crew,training_session_max,1,sessions,Medicine at f10/f18; science at f31,J141-R004 frame 18,Direct display observation; limited to this trial.
+141,crew,training_session_price,300,MU/session,Displayed quote,J141-R004 frame 18,Direct display observation; limited to this trial.
+141,crew,training_balance,10645,MU,Science quote at f31 after medicine cap,J141-R004 frame 31,Direct display observation; limited to this trial.
+141,crew,training_session_max,22,sessions,Medicine at f10/f18; science at f31,J141-R004 frame 31,Direct display observation; limited to this trial.
+141,crew,training_session_price,300,MU/session,Displayed quote,J141-R004 frame 31,Direct display observation; limited to this trial.
+141,crew,medicine_sessions_purchased,15,sessions,Actual purchased first batch,J141-R004 frame 13,Direct display observation; limited to this trial.
+141,crew,medicine_sessions_purchased,1,sessions,Actual capped final session,J141-R004 frame 21,Direct display observation; limited to this trial.
+141,crew,medicine_skill_gain,8,display units,Calculated final 200−192; learning rate9,J141-R004 frame 21,Direct display observation; limited to this trial.
+141,crew,final_session_cost,300,MU,Calculated 10945−10645; full price for capped increment,J141-R004 frame 31,Direct display observation; limited to this trial.
+141,crew,training_cap_refusal,1,Boolean,Explicit maximum reached message,J141-R004 frame 26,Direct display observation; limited to this trial.
+141,crew,medicine,200,display units,Fresh normal save independently restarted,J141-R005 frame 6,Direct display observation; limited to this trial.
+141,crew,training_balance,10645,MU,Fresh science training quote after restart,J141-R005 frame 11,Direct display observation; limited to this trial.
+141,checkpoint,restart_verified,1,Boolean,Fresh personnel restart,J141-R005 frame 6,Direct display observation; limited to this trial.

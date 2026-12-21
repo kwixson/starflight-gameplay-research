@@ -1,5 +1,10 @@
 # Changelog
 
+## Journal 141 — 2026-12-21
+
+- Added one archive, 7 runs, 380 matching captures, 576 attempted inputs and 135 curated measurements; no new digest exceptions.
+- Charted home transit, cross-service accounting and medicine cap. See findings for limitations.
+
 ## Journal 140 — 2026-12-21
 
 - Added one archive, 7 runs, 513 matching captures, 484 attempted inputs and 86 curated measurements; no new digest exceptions.
