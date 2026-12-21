@@ -1,5 +1,10 @@
 # Changelog
 
+## Journal 138 — 2026-12-21
+
+- Added one archive, 8 runs, 286 matching captures, 357 attempted inputs and 168 curated measurements; no new digest exceptions.
+- Alternative contact posture, separate record persistence, whole-item purchase threshold and bounded exploration. See findings for limitations.
+
 ## Journal 137 — 2026-12-21
 
 - Added one archive, 7 runs, 281 matching captures, 248 attempted inputs and 159 curated measurements; no new digest exceptions.

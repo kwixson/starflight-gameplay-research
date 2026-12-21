@@ -1,0 +1,2 @@
+journal,archive_filename,research_title,archive_bytes,archive_sha256,zip_crc,run_logs,capture_records,hash_match,hash_mismatch,file_missing,key_attempts,first_utc,last_utc,archive_crc32
+138,Starflight_Journal_138.zip,"Matched contact posture, record coexistence, whole-item admission threshold and bounded exploration",1811481,4b89a3bd5ed552a5bb580506c13fd26f7333167fdb8b7c006c35f92c8ad9fc67,pass,8,286,286,0,0,357,2026-12-21T09:21:50.191190+00:00,2026-12-21T09:29:14.485143+00:00,967417de

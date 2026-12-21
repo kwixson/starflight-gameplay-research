@@ -1,0 +1,169 @@
+journal,category,metric,value,unit,context,source_reference,qualification
+138,communication,energy,11.2,display units,Same J89 source; hostile posture trial,J138-R001 frame 6,Direct display observation; limited to this trial.
+138,communication,cargo,27,%,Same J89 source; hostile posture trial,J138-R001 frame 6,Direct display observation; limited to this trial.
+138,communication,x,116,display coordinate,Same J89 source; hostile posture trial,J138-R001 frame 6,Direct display observation; limited to this trial.
+138,communication,y,146,display coordinate,Same J89 source; hostile posture trial,J138-R001 frame 6,Direct display observation; limited to this trial.
+138,communication,shield_up,0,Boolean,Same J89 source; hostile posture trial,J138-R001 frame 6,Direct display observation; limited to this trial.
+138,communication,armed,0,Boolean,Same J89 source; hostile posture trial,J138-R001 frame 6,Direct display observation; limited to this trial.
+138,communication,damage_indicated,0,Boolean,Same J89 source; hostile posture trial,J138-R001 frame 6,Direct display observation; limited to this trial.
+138,communication,energy,11.2,display units,Same J89 source; hostile posture trial,J138-R001 frame 10,Direct display observation; limited to this trial.
+138,communication,cargo,27,%,Same J89 source; hostile posture trial,J138-R001 frame 10,Direct display observation; limited to this trial.
+138,communication,x,116,display coordinate,Same J89 source; hostile posture trial,J138-R001 frame 10,Direct display observation; limited to this trial.
+138,communication,y,146,display coordinate,Same J89 source; hostile posture trial,J138-R001 frame 10,Direct display observation; limited to this trial.
+138,communication,shield_up,0,Boolean,Same J89 source; hostile posture trial,J138-R001 frame 10,Direct display observation; limited to this trial.
+138,communication,armed,0,Boolean,Same J89 source; hostile posture trial,J138-R001 frame 10,Direct display observation; limited to this trial.
+138,communication,damage_indicated,0,Boolean,Same J89 source; hostile posture trial,J138-R001 frame 10,Direct display observation; limited to this trial.
+138,communication,energy,11.2,display units,Same J89 source; hostile posture trial,J138-R001 frame 15,Direct display observation; limited to this trial.
+138,communication,cargo,27,%,Same J89 source; hostile posture trial,J138-R001 frame 15,Direct display observation; limited to this trial.
+138,communication,x,116,display coordinate,Same J89 source; hostile posture trial,J138-R001 frame 15,Direct display observation; limited to this trial.
+138,communication,y,146,display coordinate,Same J89 source; hostile posture trial,J138-R001 frame 15,Direct display observation; limited to this trial.
+138,communication,shield_up,0,Boolean,Same J89 source; hostile posture trial,J138-R001 frame 15,Direct display observation; limited to this trial.
+138,communication,armed,0,Boolean,Same J89 source; hostile posture trial,J138-R001 frame 15,Direct display observation; limited to this trial.
+138,communication,damage_indicated,0,Boolean,Same J89 source; hostile posture trial,J138-R001 frame 15,Direct display observation; limited to this trial.
+138,communication,energy,11.2,display units,Same J89 source; hostile posture trial,J138-R001 frame 19,Direct display observation; limited to this trial.
+138,communication,cargo,27,%,Same J89 source; hostile posture trial,J138-R001 frame 19,Direct display observation; limited to this trial.
+138,communication,x,116,display coordinate,Same J89 source; hostile posture trial,J138-R001 frame 19,Direct display observation; limited to this trial.
+138,communication,y,146,display coordinate,Same J89 source; hostile posture trial,J138-R001 frame 19,Direct display observation; limited to this trial.
+138,communication,shield_up,0,Boolean,Same J89 source; hostile posture trial,J138-R001 frame 19,Direct display observation; limited to this trial.
+138,communication,armed,0,Boolean,Same J89 source; hostile posture trial,J138-R001 frame 19,Direct display observation; limited to this trial.
+138,communication,damage_indicated,0,Boolean,Same J89 source; hostile posture trial,J138-R001 frame 19,Direct display observation; limited to this trial.
+138,communication,hostile_greeting,1,Boolean,Actual threatening transmission,J138-R001 frame 10,Direct display observation; limited to this trial.
+138,communication,opponent_armed_report,1,Boolean,Hostile reply; no causal isolation,J138-R001 frame 15,Direct display observation; limited to this trial.
+138,communication,termination_confirmed,1,Boolean,Own termination selection confirmed,J138-R001 frame 19,Direct display observation; limited to this trial.
+138,combat,damage_indicated,1,Boolean,Visible component damage bars and beam after contact terminated,J138-R001 frame 20,Direct display observation; limited to this trial.
+138,combat,damage_indicated,1,Boolean,Visible component damage bars and beam after contact terminated,J138-R001 frame 21,Direct display observation; limited to this trial.
+138,crew,heavily_wounded_report,1,Boolean,"Explicit wound report, no numeric vitality measured",J138-R001 frame 20,Direct display observation; limited to this trial.
+138,surface,vehicle_energy,100,%,Bounded northwest prospect; no new collection,J138-R002 frame 11,Direct display observation; limited to this trial.
+138,surface,vehicle_efficiency,17,%,Bounded northwest prospect; no new collection,J138-R002 frame 11,Direct display observation; limited to this trial.
+138,surface,ship_distance,1,km,Bounded northwest prospect; no new collection,J138-R002 frame 11,Direct display observation; limited to this trial.
+138,surface,latitude,0,display degrees,Bounded northwest prospect; no new collection,J138-R002 frame 11,Direct display observation; limited to this trial.
+138,surface,longitude,0,display degrees,Bounded northwest prospect; no new collection,J138-R002 frame 11,Direct display observation; limited to this trial.
+138,surface,vehicle_cargo,0,%,Bounded northwest prospect; no new collection,J138-R002 frame 11,Direct display observation; limited to this trial.
+138,surface,vitality,100,%,Bounded northwest prospect; no new collection,J138-R002 frame 11,Direct display observation; limited to this trial.
+138,surface,vehicle_energy,97,%,Bounded northwest prospect; no new collection,J138-R002 frame 14,Direct display observation; limited to this trial.
+138,surface,vehicle_efficiency,20,%,Bounded northwest prospect; no new collection,J138-R002 frame 14,Direct display observation; limited to this trial.
+138,surface,ship_distance,7,km,Bounded northwest prospect; no new collection,J138-R002 frame 14,Direct display observation; limited to this trial.
+138,surface,latitude,1,display degrees,Bounded northwest prospect; no new collection,J138-R002 frame 14,Direct display observation; limited to this trial.
+138,surface,longitude,0,display degrees,Bounded northwest prospect; no new collection,J138-R002 frame 14,Direct display observation; limited to this trial.
+138,surface,vehicle_cargo,0,%,Bounded northwest prospect; no new collection,J138-R002 frame 14,Direct display observation; limited to this trial.
+138,surface,vitality,100,%,Bounded northwest prospect; no new collection,J138-R002 frame 14,Direct display observation; limited to this trial.
+138,surface,vehicle_energy,93,%,Bounded northwest prospect; no new collection,J138-R002 frame 17,Direct display observation; limited to this trial.
+138,surface,vehicle_efficiency,16,%,Bounded northwest prospect; no new collection,J138-R002 frame 17,Direct display observation; limited to this trial.
+138,surface,ship_distance,13,km,Bounded northwest prospect; no new collection,J138-R002 frame 17,Direct display observation; limited to this trial.
+138,surface,latitude,1,display degrees,Bounded northwest prospect; no new collection,J138-R002 frame 17,Direct display observation; limited to this trial.
+138,surface,longitude,-1,display degrees,Bounded northwest prospect; no new collection,J138-R002 frame 17,Direct display observation; limited to this trial.
+138,surface,vehicle_cargo,0,%,Bounded northwest prospect; no new collection,J138-R002 frame 17,Direct display observation; limited to this trial.
+138,surface,vitality,100,%,Bounded northwest prospect; no new collection,J138-R002 frame 17,Direct display observation; limited to this trial.
+138,surface,vehicle_energy,87,%,Bounded northwest prospect; no new collection,J138-R002 frame 21,Direct display observation; limited to this trial.
+138,surface,vehicle_efficiency,17,%,Bounded northwest prospect; no new collection,J138-R002 frame 21,Direct display observation; limited to this trial.
+138,surface,ship_distance,1,km,Bounded northwest prospect; no new collection,J138-R002 frame 21,Direct display observation; limited to this trial.
+138,surface,latitude,0,display degrees,Bounded northwest prospect; no new collection,J138-R002 frame 21,Direct display observation; limited to this trial.
+138,surface,longitude,0,display degrees,Bounded northwest prospect; no new collection,J138-R002 frame 21,Direct display observation; limited to this trial.
+138,surface,vehicle_cargo,0,%,Bounded northwest prospect; no new collection,J138-R002 frame 21,Direct display observation; limited to this trial.
+138,surface,vitality,100,%,Bounded northwest prospect; no new collection,J138-R002 frame 21,Direct display observation; limited to this trial.
+138,surface,vehicle_energy,87,%,Bounded northwest prospect; no new collection,J138-R002 frame 22,Direct display observation; limited to this trial.
+138,surface,vehicle_efficiency,17,%,Bounded northwest prospect; no new collection,J138-R002 frame 22,Direct display observation; limited to this trial.
+138,surface,ship_distance,0,km,Bounded northwest prospect; no new collection,J138-R002 frame 22,Direct display observation; limited to this trial.
+138,surface,latitude,0,display degrees,Bounded northwest prospect; no new collection,J138-R002 frame 22,Direct display observation; limited to this trial.
+138,surface,longitude,0,display degrees,Bounded northwest prospect; no new collection,J138-R002 frame 22,Direct display observation; limited to this trial.
+138,surface,vehicle_cargo,0,%,Bounded northwest prospect; no new collection,J138-R002 frame 22,Direct display observation; limited to this trial.
+138,surface,vitality,100,%,Bounded northwest prospect; no new collection,J138-R002 frame 22,Direct display observation; limited to this trial.
+138,surface,vehicle_energy,87,%,Bounded northwest prospect; no new collection,J138-R002 frame 24,Direct display observation; limited to this trial.
+138,surface,vehicle_efficiency,17,%,Bounded northwest prospect; no new collection,J138-R002 frame 24,Direct display observation; limited to this trial.
+138,surface,ship_distance,0,km,Bounded northwest prospect; no new collection,J138-R002 frame 24,Direct display observation; limited to this trial.
+138,surface,latitude,0,display degrees,Bounded northwest prospect; no new collection,J138-R002 frame 24,Direct display observation; limited to this trial.
+138,surface,longitude,0,display degrees,Bounded northwest prospect; no new collection,J138-R002 frame 24,Direct display observation; limited to this trial.
+138,surface,vehicle_cargo,0,%,Bounded northwest prospect; no new collection,J138-R002 frame 24,Direct display observation; limited to this trial.
+138,surface,vitality,100,%,Bounded northwest prospect; no new collection,J138-R002 frame 24,Direct display observation; limited to this trial.
+138,surface,vehicle_energy_used,13,percentage points,Calculated f11 minus f22,J138-R002 frame 22,Direct display observation; limited to this trial.
+138,mining,new_resource_collected,0,Boolean,No observed pickup; no entire region absence inferred,J138-R002 frame 29,Direct display observation; limited to this trial.
+138,cargo,chromium_volume,6,m3,Ship inventory before and after excursion,J138-R002 frame 6,Direct display observation; limited to this trial.
+138,cargo,zinc_volume,7.5,m3,Ship inventory before and after excursion,J138-R002 frame 6,Direct display observation; limited to this trial.
+138,cargo,titanium_volume,1.1,m3,Ship inventory before and after excursion,J138-R002 frame 6,Direct display observation; limited to this trial.
+138,cargo,fuel_volume,13.4,m3,Ship inventory before and after excursion,J138-R002 frame 6,Direct display observation; limited to this trial.
+138,cargo,chromium_volume,6,m3,Ship inventory before and after excursion,J138-R002 frame 29,Direct display observation; limited to this trial.
+138,cargo,zinc_volume,7.5,m3,Ship inventory before and after excursion,J138-R002 frame 29,Direct display observation; limited to this trial.
+138,cargo,titanium_volume,1.1,m3,Ship inventory before and after excursion,J138-R002 frame 29,Direct display observation; limited to this trial.
+138,cargo,fuel_volume,13.4,m3,Ship inventory before and after excursion,J138-R002 frame 29,Direct display observation; limited to this trial.
+138,navigation,energy,9.2,display units,Failed orbit attempt; system departure observed,J138-R004 frame 6,Direct display observation; limited to this trial.
+138,navigation,x,163,display coordinate,Failed orbit attempt; system departure observed,J138-R004 frame 6,Direct display observation; limited to this trial.
+138,navigation,y,119,display coordinate,Failed orbit attempt; system departure observed,J138-R004 frame 6,Direct display observation; limited to this trial.
+138,navigation,cargo,9,%,Failed orbit attempt; system departure observed,J138-R004 frame 6,Direct display observation; limited to this trial.
+138,navigation,damage_indicated,0,Boolean,Failed orbit attempt; system departure observed,J138-R004 frame 6,Direct display observation; limited to this trial.
+138,navigation,energy,9.2,display units,Failed orbit attempt; system departure observed,J138-R004 frame 17,Direct display observation; limited to this trial.
+138,navigation,x,163,display coordinate,Failed orbit attempt; system departure observed,J138-R004 frame 17,Direct display observation; limited to this trial.
+138,navigation,y,119,display coordinate,Failed orbit attempt; system departure observed,J138-R004 frame 17,Direct display observation; limited to this trial.
+138,navigation,cargo,9,%,Failed orbit attempt; system departure observed,J138-R004 frame 17,Direct display observation; limited to this trial.
+138,navigation,damage_indicated,0,Boolean,Failed orbit attempt; system departure observed,J138-R004 frame 17,Direct display observation; limited to this trial.
+138,navigation,energy,9.2,display units,Failed orbit attempt; system departure observed,J138-R004 frame 19,Direct display observation; limited to this trial.
+138,navigation,x,163,display coordinate,Failed orbit attempt; system departure observed,J138-R004 frame 19,Direct display observation; limited to this trial.
+138,navigation,y,119,display coordinate,Failed orbit attempt; system departure observed,J138-R004 frame 19,Direct display observation; limited to this trial.
+138,navigation,cargo,9,%,Failed orbit attempt; system departure observed,J138-R004 frame 19,Direct display observation; limited to this trial.
+138,navigation,damage_indicated,0,Boolean,Failed orbit attempt; system departure observed,J138-R004 frame 19,Direct display observation; limited to this trial.
+138,navigation,energy,9.0,display units,Failed orbit attempt; system departure observed,J138-R004 frame 22,Direct display observation; limited to this trial.
+138,navigation,x,163,display coordinate,Failed orbit attempt; system departure observed,J138-R004 frame 22,Direct display observation; limited to this trial.
+138,navigation,y,119,display coordinate,Failed orbit attempt; system departure observed,J138-R004 frame 22,Direct display observation; limited to this trial.
+138,navigation,cargo,9,%,Failed orbit attempt; system departure observed,J138-R004 frame 22,Direct display observation; limited to this trial.
+138,navigation,damage_indicated,0,Boolean,Failed orbit attempt; system departure observed,J138-R004 frame 22,Direct display observation; limited to this trial.
+138,navigation,system_departure,1,Boolean,Explicit departure and interstellar view,J138-R004 frame 17,Direct display observation; limited to this trial.
+138,navigation,low_fuel_warning,1,Boolean,"At sampled 9.00, exact threshold unknown",J138-R004 frame 22,Direct display observation; limited to this trial.
+138,navigation,new_orbit_established,0,Boolean,Failed bounded attempt,J138-R004 frame 22,Direct display observation; limited to this trial.
+138,story,player_log_lines,2,lines,Original six-character lines unchanged,J138-R005 frame 6,Direct display observation; limited to this trial.
+138,story,player_log_total_characters,12,characters,"Count of original test text, not game narrative",J138-R005 frame 6,Direct display observation; limited to this trial.
+138,story,player_log_lines,2,lines,Original six-character lines unchanged,J138-R005 frame 53,Direct display observation; limited to this trial.
+138,story,player_log_total_characters,12,characters,"Count of original test text, not game narrative",J138-R005 frame 53,Direct display observation; limited to this trial.
+138,story,player_log_lines,2,lines,Original six-character lines unchanged,J138-R007 frame 11,Direct display observation; limited to this trial.
+138,story,player_log_total_characters,12,characters,"Count of original test text, not game narrative",J138-R007 frame 11,Direct display observation; limited to this trial.
+138,story,recovered_message_entries,1,entries,Separate dated cargo entry retained after edit/playback,J138-R005 frame 17,Direct display observation; limited to this trial.
+138,cargo,fuel_volume,11.6,m3,Landed ship cargo,J138-R005 frame 17,Direct display observation; limited to this trial.
+138,story,recovered_message_entries,1,entries,Separate dated cargo entry retained after edit/playback,J138-R005 frame 48,Direct display observation; limited to this trial.
+138,cargo,fuel_volume,11.6,m3,Landed ship cargo,J138-R005 frame 48,Direct display observation; limited to this trial.
+138,story,recovered_message_entries,1,entries,Separate dated cargo entry retained after edit/playback,J138-R005 frame 62,Direct display observation; limited to this trial.
+138,cargo,fuel_volume,11.6,m3,Landed ship cargo,J138-R005 frame 62,Direct display observation; limited to this trial.
+138,story,recovered_message_entries,1,entries,Separate dated cargo entry retained after edit/playback,J138-R007 frame 6,Direct display observation; limited to this trial.
+138,cargo,fuel_volume,11.6,m3,Landed ship cargo,J138-R007 frame 6,Direct display observation; limited to this trial.
+138,story,playback_portions_observed,3,portions,Three distinct visible samples of recovered account; previously discovered,J138-R005 frame 44,Direct display observation; limited to this trial.
+138,story,record_coexistence_verified,1,Boolean,Both types retained through normal save and restart,J138-R007 frame 11,Direct display observation; limited to this trial.
+138,trade,balance,13780,MU,Whole-item capacity boundary trial,J138-R006 frame 6,Direct display observation; limited to this trial.
+138,trade,balance,13780,MU,Whole-item capacity boundary trial,J138-R006 frame 38,Direct display observation; limited to this trial.
+138,trade,balance,13780,MU,Whole-item capacity boundary trial,J138-R006 frame 41,Direct display observation; limited to this trial.
+138,trade,balance,13788,MU,Whole-item capacity boundary trial,J138-R006 frame 53,Direct display observation; limited to this trial.
+138,trade,balance,13788,MU,Whole-item capacity boundary trial,J138-R006 frame 60,Direct display observation; limited to this trial.
+138,trade,balance,13788,MU,Whole-item capacity boundary trial,J138-R006 frame 63,Direct display observation; limited to this trial.
+138,trade,balance,13796,MU,Whole-item capacity boundary trial,J138-R006 frame 73,Direct display observation; limited to this trial.
+138,trade,balance,13796,MU,Whole-item capacity boundary trial,J138-R006 frame 80,Direct display observation; limited to this trial.
+138,trade,balance,7796,MU,Whole-item capacity boundary trial,J138-R006 frame 83,Direct display observation; limited to this trial.
+138,trade,balance,7796,MU,Whole-item capacity boundary trial,J138-R006 frame 88,Direct display observation; limited to this trial.
+138,trade,nominal_free_cargo,0,m3,Calculated from preceding displayed holdings and 50 m3 initial total,J138-R006 frame 41,"Calculated; display precision, not hidden capacity."
+138,trade,artifact_purchase_accepted,0,Boolean,"Same 0.2 m3 whole item, affordable balance throughout",J138-R006 frame 41,Direct display observation; limited to this trial.
+138,trade,nominal_free_cargo,0.1,m3,Calculated from preceding displayed holdings and 50 m3 initial total,J138-R006 frame 63,"Calculated; display precision, not hidden capacity."
+138,trade,artifact_purchase_accepted,0,Boolean,"Same 0.2 m3 whole item, affordable balance throughout",J138-R006 frame 63,Direct display observation; limited to this trial.
+138,trade,nominal_free_cargo,0.2,m3,Calculated from preceding displayed holdings and 50 m3 initial total,J138-R006 frame 83,"Calculated; display precision, not hidden capacity."
+138,trade,artifact_purchase_accepted,1,Boolean,"Same 0.2 m3 whole item, affordable balance throughout",J138-R006 frame 83,Direct display observation; limited to this trial.
+138,trade,cobalt_volume,4,m3,Two distinct 0.1 sales,J138-R006 frame 6,Direct display observation; limited to this trial.
+138,trade,cobalt_volume,3.9,m3,Two distinct 0.1 sales,J138-R006 frame 53,Direct display observation; limited to this trial.
+138,trade,cobalt_volume,3.8,m3,Two distinct 0.1 sales,J138-R006 frame 73,Direct display observation; limited to this trial.
+138,trade,cobalt_volume,3.8,m3,Two distinct 0.1 sales,J138-R006 frame 88,Direct display observation; limited to this trial.
+138,trade,cobalt_sale_price,80,MU/m3,Explicit quote,J138-R006 frame 50,Direct display observation; limited to this trial.
+138,trade,cobalt_sale_credit,8,MU,Calculated f53 minus f50 balance,J138-R006 frame 53,Direct display observation; limited to this trial.
+138,trade,cobalt_sale_credit,8,MU,Calculated f73 minus f70 balance,J138-R006 frame 73,Direct display observation; limited to this trial.
+138,trade,artifact_volume,0.2,m3,Whole item quoted,J138-R006 frame 38,Direct display observation; limited to this trial.
+138,trade,artifact_purchase_price,6000,MU,Whole item quoted,J138-R006 frame 38,Direct display observation; limited to this trial.
+138,trade,artifact_purchase_debit,6000,MU,Calculated f80 minus f83,J138-R006 frame 83,Direct display observation; limited to this trial.
+138,trade,artifact_resale_quote,3000,MU,Quote; not a realized sale,J138-R006 frame 88,Direct display observation; limited to this trial.
+138,trade,net_cash_change,-5984,MU,Calculated f88 minus f6; item retained,J138-R006 frame 88,Direct display observation; limited to this trial.
+138,cargo,aluminum_volume,1,m3,Final mixed inventory,J138-R006 frame 88,Direct display observation; limited to this trial.
+138,cargo,cobalt_volume,3.8,m3,Final mixed inventory,J138-R006 frame 88,Direct display observation; limited to this trial.
+138,cargo,titanium_volume,31.6,m3,Final mixed inventory,J138-R006 frame 88,Direct display observation; limited to this trial.
+138,cargo,fuel_volume,13.4,m3,Final mixed inventory,J138-R006 frame 88,Direct display observation; limited to this trial.
+138,cargo,artifact_volume,0.2,m3,Final mixed inventory,J138-R006 frame 88,Direct display observation; limited to this trial.
+138,cargo,total_volume,50,m3,Sum of displayed final volumes,J138-R006 frame 88,Calculated; not hidden capacity formula.
+138,cargo,aluminum_volume,1,m3,Final mixed inventory,J138-R008 frame 6,Direct display observation; limited to this trial.
+138,cargo,cobalt_volume,3.8,m3,Final mixed inventory,J138-R008 frame 6,Direct display observation; limited to this trial.
+138,cargo,titanium_volume,31.6,m3,Final mixed inventory,J138-R008 frame 6,Direct display observation; limited to this trial.
+138,cargo,fuel_volume,13.4,m3,Final mixed inventory,J138-R008 frame 6,Direct display observation; limited to this trial.
+138,cargo,artifact_volume,0.2,m3,Final mixed inventory,J138-R008 frame 6,Direct display observation; limited to this trial.
+138,cargo,total_volume,50,m3,Sum of displayed final volumes,J138-R008 frame 6,Calculated; not hidden capacity formula.
+138,trade,balance,7796,MU,Independent restart confirms final inventory,J138-R008 frame 6,Direct display observation; limited to this trial.
+138,checkpoint,restart_verified,1,Boolean,Independent normal-save visible state confirmation,J138-R007 frame 11,Direct display observation; limited to this trial.
+138,checkpoint,restart_verified,1,Boolean,Independent normal-save visible state confirmation,J138-R008 frame 6,Direct display observation; limited to this trial.
