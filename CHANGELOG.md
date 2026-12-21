@@ -1,5 +1,10 @@
 # Changelog
 
+## Journal 129 — 2026-12-20
+
+- Added one archive, 7 runs, 441 matching captures, 294 attempted inputs and 106 curated measurements; no new exceptions.
+- Navigation forecast, surface relocation, treatment and repair observations. See findings for verified outcomes and limitations.
+
 ## Journal 128 — 2026-12-20
 
 - Added one archive, 7 runs, 752 matching captures, 705 attempted inputs and 104 curated measurements; no new exceptions.

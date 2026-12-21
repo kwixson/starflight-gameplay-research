@@ -1,0 +1,107 @@
+journal,category,metric,value,unit,context,source_reference,qualification
+129,cargo,chromium,6.0,m3,Original landed inventory,J129-R001 frame 6,Direct display; single branch observation
+129,cargo,zinc,7.5,m3,Original landed inventory,J129-R001 frame 6,Direct display; single branch observation
+129,cargo,titanium,1.1,m3,Original landed inventory,J129-R001 frame 6,Direct display; single branch observation
+129,cargo,fuel,13.4,m3,Original landed inventory,J129-R001 frame 6,Direct display; single branch observation
+129,surface,latitude,57,degrees N,New safe landing,J129-R001 frame 68,Direct display; single branch observation
+129,surface,longitude,47,degrees E,New safe landing,J129-R001 frame 68,Direct display; single branch observation
+129,surface,safe landing,1,boolean,New safe landing,J129-R001 frame 68,Direct display; single branch observation
+129,surface,vehicle energy,100,%,New site disembark,J129-R001 frame 74,Direct display; single branch observation
+129,surface,efficiency,19,%,New site disembark,J129-R001 frame 74,Direct display; single branch observation
+129,surface,vitality,100,%,New site disembark,J129-R001 frame 74,Direct display; single branch observation
+129,surface,vehicle cargo,0,%,New site disembark,J129-R001 frame 74,Direct display; single branch observation
+129,surface,distance to ship,1,km,New site disembark,J129-R001 frame 74,Direct display; single branch observation
+129,surface,latitude,58,degrees N,Northeast excursion,J129-R001 frame 81,Direct display; single branch observation
+129,surface,longitude,47,degrees E,Northeast excursion,J129-R001 frame 81,Direct display; single branch observation
+129,surface,vehicle energy,97,%,Northeast excursion,J129-R001 frame 81,Direct display; single branch observation
+129,surface,efficiency,21,%,Northeast excursion,J129-R001 frame 81,Direct display; single branch observation
+129,surface,distance to ship,7,km,Northeast excursion,J129-R001 frame 81,Direct display; single branch observation
+129,surface,latitude,59,degrees N,Endpoint cargo inspection,J129-R001 frame 90,Direct display; single branch observation
+129,surface,longitude,49,degrees E,Endpoint cargo inspection,J129-R001 frame 90,Direct display; single branch observation
+129,surface,vehicle energy,94,%,Endpoint cargo inspection,J129-R001 frame 90,Direct display; single branch observation
+129,surface,efficiency,20,%,Endpoint cargo inspection,J129-R001 frame 90,Direct display; single branch observation
+129,surface,distance to ship,14,km,Endpoint cargo inspection,J129-R001 frame 90,Direct display; single branch observation
+129,surface,listed ground items,0,items,Endpoint cargo inspection,J129-R001 frame 90,Direct display; single branch observation
+129,surface,latitude,56,degrees N,Overshot return,J129-R001 frame 102,Direct display; single branch observation
+129,surface,longitude,46,degrees E,Overshot return,J129-R001 frame 102,Direct display; single branch observation
+129,surface,vehicle energy,88,%,Overshot return,J129-R001 frame 102,Direct display; single branch observation
+129,surface,distance to ship,3,km,Overshot return,J129-R001 frame 102,Direct display; single branch observation
+129,surface,vehicle energy,86,%,Returned to ship,J129-R001 frame 109,Direct display; single branch observation
+129,surface,efficiency,19,%,Returned to ship,J129-R001 frame 109,Direct display; single branch observation
+129,surface,vitality,100,%,Returned to ship,J129-R001 frame 109,Direct display; single branch observation
+129,surface,vehicle cargo,0,%,Returned to ship,J129-R001 frame 109,Direct display; single branch observation
+129,surface,distance to ship,0,km,Returned to ship,J129-R001 frame 109,Direct display; single branch observation
+129,surface,vehicle energy decrease,14,percentage points,New landing excursion,J129-R001 frame 109,Calculated f74 to f109
+129,cargo,chromium,6.0,m3,After relocation and reboarding,J129-R001 frame 125,Direct display; single branch observation
+129,cargo,zinc,7.5,m3,After relocation and reboarding,J129-R001 frame 125,Direct display; single branch observation
+129,cargo,titanium,1.1,m3,After relocation and reboarding,J129-R001 frame 125,Direct display; single branch observation
+129,cargo,fuel,13.4,m3,After relocation and reboarding,J129-R001 frame 125,Direct display; single branch observation
+129,ship,energy,15.4,display units,Prior contact source,J129-R002 frame 6,Direct display; single branch observation
+129,ship,cargo,15,%,Prior contact source,J129-R002 frame 6,Direct display; single branch observation
+129,ship,damage,0,reported damage,Prior contact source,J129-R002 frame 6,Direct display; single branch observation
+129,communications,encounter terminated,1,boolean,After outgoing friendly greeting,J129-R002 frame 12,No identifiable new reply
+129,communications,hail target available,0,boolean,Fresh hail after motion report,J129-R002 frame 43,Explicit no target; not global absence
+129,repair,hull efficiency,100,%,Healthy hull selected,J129-R002 frame 53,Direct display; single branch observation
+129,repair,repair needed,0,boolean,Actual healthy-hull repair selection,J129-R002 frame 59,Explicit no repairs necessary; no restoration
+129,combat,combat verified,0,boolean,Attempted combat selection,J129-R002 frame 83,"No verified combat state, target or shot"
+129,ship,energy,15.4,display units,Refreshed status at same sector,J129-R002 frame 97,Direct display; single branch observation
+129,ship,cargo,15,%,Refreshed status at same sector,J129-R002 frame 97,Direct display; single branch observation
+129,ship,damage,0,reported damage,Refreshed status at same sector,J129-R002 frame 97,Direct display; single branch observation
+129,navigation,sector x,126,coordinate,Initial hyperspace status,J129-R003 frame 6,Direct display; single branch observation
+129,navigation,sector y,108,coordinate,Initial hyperspace status,J129-R003 frame 6,Direct display; single branch observation
+129,navigation,energy,10.3,display units,Initial hyperspace status,J129-R003 frame 6,Direct display; single branch observation
+129,navigation,cargo,11,%,Initial hyperspace status,J129-R003 frame 6,Direct display; single branch observation
+129,navigation,destination x,123,coordinate,Short route forecast,J129-R003 frame 18,Direct display; single branch observation
+129,navigation,destination y,107,coordinate,Short route forecast,J129-R003 frame 18,Direct display; single branch observation
+129,navigation,estimated distance,3,display units,Short route forecast,J129-R003 frame 18,Direct display; single branch observation
+129,navigation,estimated fuel,1,display units,Short route forecast,J129-R003 frame 18,Direct display; single branch observation
+129,navigation,destination x,100,coordinate,Unexecuted longer quote,J129-R003 frame 21,Direct display; single branch observation
+129,navigation,destination y,107,coordinate,Unexecuted longer quote,J129-R003 frame 21,Direct display; single branch observation
+129,navigation,estimated distance,26,display units,Unexecuted longer quote,J129-R003 frame 21,Direct display; single branch observation
+129,navigation,estimated fuel,12,display units,Unexecuted longer quote,J129-R003 frame 21,Direct display; single branch observation
+129,navigation,sector x,125,coordinate,Intermediate transit display,J129-R003 frame 32,Panel may lag
+129,navigation,sector y,108,coordinate,Intermediate transit display,J129-R003 frame 32,Panel may lag
+129,navigation,energy,10.24,display units,Intermediate transit display,J129-R003 frame 32,Panel may lag
+129,navigation,sector x,124,coordinate,Intermediate transit display,J129-R003 frame 37,Panel may lag
+129,navigation,sector y,108,coordinate,Intermediate transit display,J129-R003 frame 37,Panel may lag
+129,navigation,energy,9.16,display units,Intermediate transit display,J129-R003 frame 37,Panel may lag
+129,navigation,sector x,123,coordinate,Near target with low-fuel warning,J129-R003 frame 41,Direct display; single branch observation
+129,navigation,sector y,108,coordinate,Near target with low-fuel warning,J129-R003 frame 41,Direct display; single branch observation
+129,navigation,energy,9.04,display units,Near target with low-fuel warning,J129-R003 frame 41,Direct display; single branch observation
+129,navigation,low fuel warning,1,boolean,Near target with low-fuel warning,J129-R003 frame 41,Direct display; single branch observation
+129,navigation,system x,123,coordinate,Actual system entry,J129-R003 frame 45,Direct display; single branch observation
+129,navigation,system y,107,coordinate,Actual system entry,J129-R003 frame 45,Direct display; single branch observation
+129,navigation,ecosphere minimum,7,orbit,Actual system entry,J129-R003 frame 45,Direct display; single branch observation
+129,navigation,ecosphere maximum,8,orbit,Actual system entry,J129-R003 frame 45,Direct display; single branch observation
+129,ship,energy,8.7,display units,Fresh status at quoted destination,J129-R003 frame 89,Direct display; single branch observation
+129,ship,cargo,9,%,Fresh status at quoted destination,J129-R003 frame 89,Direct display; single branch observation
+129,ship,damage,0,reported damage,Fresh status at quoted destination,J129-R003 frame 89,Direct display; single branch observation
+129,navigation,displayed energy decrease,1.6,display units,Initial to refreshed endpoint,J129-R003 frame 89,Calculated f6 to f89; not direct-path isolated
+129,navigation,difference from integer forecast,0.6,display units,Observed difference minus quoted fuel,J129-R003 frame 89,Calculated using f18; rounding and unit convention uncertain
+129,medical,vitality,73,display units,Initial fresh exam,J129-R004 frame 9,Direct display; single branch observation
+129,medical,durability,6,display units,Initial fresh exam,J129-R004 frame 9,Direct display; single branch observation
+129,medical,treatment active,1,boolean,Initial fresh exam,J129-R004 frame 9,Direct display; single branch observation
+129,medical,cessation announced,1,boolean,Affirmative stop treatment decision,J129-R004 frame 14,Direct display; single branch observation
+129,medical,restart announced,1,boolean,Same patient selected again,J129-R004 frame 18,Direct display; single branch observation
+129,medical,treatment continuation announced,1,boolean,Negative stop decision,J129-R004 frame 23,Direct display; single branch observation
+129,medical,vitality,73,display units,Fresh exam after first restart,J129-R004 frame 31,Direct display; single branch observation
+129,medical,durability,6,display units,Fresh exam after first restart,J129-R004 frame 31,Direct display; single branch observation
+129,medical,treatment active,1,boolean,Fresh exam after first restart,J129-R004 frame 31,Direct display; single branch observation
+129,medical,restart announced,1,boolean,Second affirmative stop/reselect,J129-R004 frame 41,Direct display; single branch observation
+129,medical,vitality,73,display units,Fresh exam after second restart,J129-R004 frame 51,Direct display; single branch observation
+129,medical,durability,6,display units,Fresh exam after second restart,J129-R004 frame 51,Direct display; single branch observation
+129,medical,treatment active,1,boolean,Fresh exam after second restart,J129-R004 frame 51,Direct display; single branch observation
+129,medical,vitality,73,display units,Independent reboot and fresh exam,J129-R005 frame 9,Verified after reboot
+129,medical,durability,6,display units,Independent reboot and fresh exam,J129-R005 frame 9,Verified after reboot
+129,medical,treatment active,1,boolean,Independent reboot and fresh exam,J129-R005 frame 9,Verified after reboot
+129,cargo,latitude,57,degrees N,Independent reboot at new landing,J129-R006 frame 6,Verified after reboot
+129,cargo,longitude,47,degrees E,Independent reboot at new landing,J129-R006 frame 6,Verified after reboot
+129,cargo,chromium,6.0,m3,Independent reboot at new landing,J129-R006 frame 6,Verified after reboot
+129,cargo,zinc,7.5,m3,Independent reboot at new landing,J129-R006 frame 6,Verified after reboot
+129,cargo,titanium,1.1,m3,Independent reboot at new landing,J129-R006 frame 6,Verified after reboot
+129,cargo,fuel,13.4,m3,Independent reboot at new landing,J129-R006 frame 6,Verified after reboot
+129,navigation,system x,123,coordinate,Independent reboot at quoted system,J129-R007 frame 6,Verified after reboot
+129,navigation,system y,107,coordinate,Independent reboot at quoted system,J129-R007 frame 6,Verified after reboot
+129,navigation,energy,8.7,display units,Independent reboot at quoted system,J129-R007 frame 6,Verified after reboot
+129,navigation,cargo,9,%,Independent reboot at quoted system,J129-R007 frame 6,Verified after reboot
+129,navigation,damage,0,reported damage,Independent reboot at quoted system,J129-R007 frame 6,Verified after reboot
