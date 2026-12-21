@@ -1,5 +1,10 @@
 # Changelog
 
+## Journal 151 — 2026-12-21
+
+- Added one archive, 6 runs, 602 matching captures, 697 attempted inputs and 237 curated measurements; no new digest exceptions.
+- Persistent depletion, a new magnesium deposit, and hostile contact. See findings for limitations.
+
 ## Journal 150 — 2026-12-21
 
 - Added one archive, 8 runs, 476 matching captures, 601 attempted inputs and 163 curated measurements; no new digest exceptions.

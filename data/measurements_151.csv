@@ -1,0 +1,238 @@
+journal,category,metric,value,unit,context,source_reference,qualification
+151,combat,sector_x,138,display coordinate,Damaged source and later encounter; sector change not observed,J151-R001 frame 6,Direct display observation; limited to this trial.
+151,combat,sector_y,103,display coordinate,Damaged source and later encounter; sector change not observed,J151-R001 frame 6,Direct display observation; limited to this trial.
+151,combat,sector_x,138,display coordinate,Damaged source and later encounter; sector change not observed,J151-R001 frame 12,Direct display observation; limited to this trial.
+151,combat,sector_y,103,display coordinate,Damaged source and later encounter; sector change not observed,J151-R001 frame 12,Direct display observation; limited to this trial.
+151,combat,sector_x,138,display coordinate,Damaged source and later encounter; sector change not observed,J151-R001 frame 15,Direct display observation; limited to this trial.
+151,combat,sector_y,103,display coordinate,Damaged source and later encounter; sector change not observed,J151-R001 frame 15,Direct display observation; limited to this trial.
+151,combat,sector_x,138,display coordinate,Damaged source and later encounter; sector change not observed,J151-R001 frame 54,Direct display observation; limited to this trial.
+151,combat,sector_y,103,display coordinate,Damaged source and later encounter; sector change not observed,J151-R001 frame 54,Direct display observation; limited to this trial.
+151,combat,sector_x,138,display coordinate,Damaged source and later encounter; sector change not observed,J151-R001 frame 61,Direct display observation; limited to this trial.
+151,combat,sector_y,103,display coordinate,Damaged source and later encounter; sector change not observed,J151-R001 frame 61,Direct display observation; limited to this trial.
+151,combat,sector_x,138,display coordinate,Damaged source and later encounter; sector change not observed,J151-R001 frame 92,Direct display observation; limited to this trial.
+151,combat,sector_y,103,display coordinate,Damaged source and later encounter; sector change not observed,J151-R001 frame 92,Direct display observation; limited to this trial.
+151,combat,sector_x,138,display coordinate,Damaged source and later encounter; sector change not observed,J151-R001 frame 101,Direct display observation; limited to this trial.
+151,combat,sector_y,103,display coordinate,Damaged source and later encounter; sector change not observed,J151-R001 frame 101,Direct display observation; limited to this trial.
+151,crew,vitality,100,%,Fresh exam before later missile reports; not post-impact status,J151-R001 frame 21,Direct display observation; limited to this trial.
+151,crew,durability,6,index,Fresh exam before later missile reports; not post-impact status,J151-R001 frame 21,Direct display observation; limited to this trial.
+151,crew,wounded,0,Boolean,Fresh exam before later missile reports; not post-impact status,J151-R001 frame 21,Direct display observation; limited to this trial.
+151,crew,vitality,100,%,Fresh exam before later missile reports; not post-impact status,J151-R001 frame 75,Direct display observation; limited to this trial.
+151,crew,durability,6,index,Fresh exam before later missile reports; not post-impact status,J151-R001 frame 75,Direct display observation; limited to this trial.
+151,crew,wounded,0,Boolean,Fresh exam before later missile reports; not post-impact status,J151-R001 frame 75,Direct display observation; limited to this trial.
+151,combat,engine_job_active,1,Boolean,Switch prompt indicates current engine task,J151-R001 frame 6,Direct display observation; limited to this trial.
+151,communication,identified_contact,1,Boolean,Fresh Mechans identification,J151-R001 frame 12,Direct display observation; limited to this trial.
+151,communication,opponent_armed_report,1,Boolean,Explicit opponent readiness report,J151-R001 frame 15,Direct display observation; limited to this trial.
+151,communication,friendly_greeting_sent,1,Boolean,Friendly posture and outgoing greeting,J151-R001 frame 34,Direct display observation; limited to this trial.
+151,communication,general_question_sent,1,Boolean,Actual outgoing general question,J151-R001 frame 44,Direct display observation; limited to this trial.
+151,communication,departure_demand,1,Boolean,Explicit refusal and demand to leave,J151-R001 frame 54,Direct display observation; limited to this trial.
+151,communication,distress_report,1,Boolean,Received alien distress report,J151-R001 frame 61,Direct display observation; limited to this trial.
+151,communication,reinforcement_report,1,Boolean,Additional ships arrival reported,J151-R001 frame 61,Direct display observation; limited to this trial.
+151,communication,communication_terminated,1,Boolean,Explicit termination confirmed,J151-R001 frame 61,Direct display observation; limited to this trial.
+151,combat,escape_confirmed,0,Boolean,Attempted departure did not change displayed sector,J151-R001 frame 101,Direct display observation; limited to this trial.
+151,combat,repair_progress_confirmed,0,Boolean,No fresh efficiency measure or isolated repair interval,J151-R001 frame 101,Direct display observation; limited to this trial.
+151,combat,green_contact_markers,1,count,"Visible marks, not independently verified number of ships",J151-R001 frame 15,Direct display observation; limited to this trial.
+151,combat,green_contact_markers,2,count,"Visible marks, not independently verified number of ships",J151-R001 frame 61,Direct display observation; limited to this trial.
+151,combat,condition_bars_shortened,5,count,"Visual comparison of f101 to f6; sensors, comms, shields and two weapons systems; not exact efficiency or hit count",J151-R001 frame 101,Direct display observation; limited to this trial.
+151,combat,missile_reports_visible,2,lines,"Two report lines, not count of actual strikes",J151-R001 frame 101,Direct display observation; limited to this trial.
+151,navigation,sector_x,149,display coordinate,Displayed readings on bounded route; may lag while moving,J151-R002 frame 6,Direct display observation; limited to this trial.
+151,navigation,sector_y,113,display coordinate,Displayed readings on bounded route; may lag while moving,J151-R002 frame 6,Direct display observation; limited to this trial.
+151,navigation,energy,23.04,display units,Displayed readings on bounded route; may lag while moving,J151-R002 frame 6,Direct display observation; limited to this trial.
+151,navigation,cargo,23,%,Displayed readings on bounded route; may lag while moving,J151-R002 frame 6,Direct display observation; limited to this trial.
+151,navigation,damage_indicated,0,Boolean,Displayed readings on bounded route; may lag while moving,J151-R002 frame 6,Direct display observation; limited to this trial.
+151,navigation,sector_x,150,display coordinate,Displayed readings on bounded route; may lag while moving,J151-R002 frame 38,Direct display observation; limited to this trial.
+151,navigation,sector_y,112,display coordinate,Displayed readings on bounded route; may lag while moving,J151-R002 frame 38,Direct display observation; limited to this trial.
+151,navigation,energy,22.44,display units,Displayed readings on bounded route; may lag while moving,J151-R002 frame 38,Direct display observation; limited to this trial.
+151,navigation,cargo,23,%,Displayed readings on bounded route; may lag while moving,J151-R002 frame 38,Direct display observation; limited to this trial.
+151,navigation,damage_indicated,0,Boolean,Displayed readings on bounded route; may lag while moving,J151-R002 frame 38,Direct display observation; limited to this trial.
+151,navigation,sector_x,150,display coordinate,Displayed readings on bounded route; may lag while moving,J151-R002 frame 48,Direct display observation; limited to this trial.
+151,navigation,sector_y,116,display coordinate,Displayed readings on bounded route; may lag while moving,J151-R002 frame 48,Direct display observation; limited to this trial.
+151,navigation,energy,20.78,display units,Displayed readings on bounded route; may lag while moving,J151-R002 frame 48,Direct display observation; limited to this trial.
+151,navigation,cargo,20,%,Displayed readings on bounded route; may lag while moving,J151-R002 frame 48,Direct display observation; limited to this trial.
+151,navigation,damage_indicated,0,Boolean,Displayed readings on bounded route; may lag while moving,J151-R002 frame 48,Direct display observation; limited to this trial.
+151,navigation,sector_x,150,display coordinate,Displayed readings on bounded route; may lag while moving,J151-R002 frame 52,Direct display observation; limited to this trial.
+151,navigation,sector_y,117,display coordinate,Displayed readings on bounded route; may lag while moving,J151-R002 frame 52,Direct display observation; limited to this trial.
+151,navigation,energy,20.78,display units,Displayed readings on bounded route; may lag while moving,J151-R002 frame 52,Direct display observation; limited to this trial.
+151,navigation,cargo,20,%,Displayed readings on bounded route; may lag while moving,J151-R002 frame 52,Direct display observation; limited to this trial.
+151,navigation,damage_indicated,0,Boolean,Displayed readings on bounded route; may lag while moving,J151-R002 frame 52,Direct display observation; limited to this trial.
+151,navigation,sector_x,149,display coordinate,Displayed readings on bounded route; may lag while moving,J151-R002 frame 58,Direct display observation; limited to this trial.
+151,navigation,sector_y,118,display coordinate,Displayed readings on bounded route; may lag while moving,J151-R002 frame 58,Direct display observation; limited to this trial.
+151,navigation,energy,19.82,display units,Displayed readings on bounded route; may lag while moving,J151-R002 frame 58,Direct display observation; limited to this trial.
+151,navigation,cargo,19,%,Displayed readings on bounded route; may lag while moving,J151-R002 frame 58,Direct display observation; limited to this trial.
+151,navigation,damage_indicated,0,Boolean,Displayed readings on bounded route; may lag while moving,J151-R002 frame 58,Direct display observation; limited to this trial.
+151,navigation,sector_x,148,display coordinate,Displayed readings on bounded route; may lag while moving,J151-R002 frame 62,Direct display observation; limited to this trial.
+151,navigation,sector_y,118,display coordinate,Displayed readings on bounded route; may lag while moving,J151-R002 frame 62,Direct display observation; limited to this trial.
+151,navigation,energy,19.82,display units,Displayed readings on bounded route; may lag while moving,J151-R002 frame 62,Direct display observation; limited to this trial.
+151,navigation,cargo,19,%,Displayed readings on bounded route; may lag while moving,J151-R002 frame 62,Direct display observation; limited to this trial.
+151,navigation,damage_indicated,0,Boolean,Displayed readings on bounded route; may lag while moving,J151-R002 frame 62,Direct display observation; limited to this trial.
+151,navigation,sector_x,148,display coordinate,Displayed readings on bounded route; may lag while moving,J151-R002 frame 79,Direct display observation; limited to this trial.
+151,navigation,sector_y,118,display coordinate,Displayed readings on bounded route; may lag while moving,J151-R002 frame 79,Direct display observation; limited to this trial.
+151,navigation,energy,19.6,display units,Displayed readings on bounded route; may lag while moving,J151-R002 frame 79,Direct display observation; limited to this trial.
+151,navigation,cargo,19,%,Displayed readings on bounded route; may lag while moving,J151-R002 frame 79,Direct display observation; limited to this trial.
+151,navigation,damage_indicated,0,Boolean,Displayed readings on bounded route; may lag while moving,J151-R002 frame 79,Direct display observation; limited to this trial.
+151,navigation,cursor_x,150,display coordinate,"Map forecast only, not traveled destination",J151-R002 frame 13,Direct display observation; limited to this trial.
+151,navigation,cursor_y,112,display coordinate,"Map forecast only, not traveled destination",J151-R002 frame 13,Direct display observation; limited to this trial.
+151,navigation,quoted_distance,0,display units,"Map forecast only, not traveled destination",J151-R002 frame 13,Direct display observation; limited to this trial.
+151,navigation,quoted_fuel,0,display units,"Map forecast only, not traveled destination",J151-R002 frame 13,Direct display observation; limited to this trial.
+151,navigation,cursor_x,165,display coordinate,"Map forecast only, not traveled destination",J151-R002 frame 18,Direct display observation; limited to this trial.
+151,navigation,cursor_y,112,display coordinate,"Map forecast only, not traveled destination",J151-R002 frame 18,Direct display observation; limited to this trial.
+151,navigation,quoted_distance,15,display units,"Map forecast only, not traveled destination",J151-R002 frame 18,Direct display observation; limited to this trial.
+151,navigation,quoted_fuel,7,display units,"Map forecast only, not traveled destination",J151-R002 frame 18,Direct display observation; limited to this trial.
+151,navigation,cursor_x,59,display coordinate,"Map forecast only, not traveled destination",J151-R002 frame 27,Direct display observation; limited to this trial.
+151,navigation,cursor_y,118,display coordinate,"Map forecast only, not traveled destination",J151-R002 frame 27,Direct display observation; limited to this trial.
+151,navigation,quoted_distance,90,display units,"Map forecast only, not traveled destination",J151-R002 frame 27,Direct display observation; limited to this trial.
+151,navigation,quoted_fuel,43,display units,"Map forecast only, not traveled destination",J151-R002 frame 27,Direct display observation; limited to this trial.
+151,communication,hail_available,0,Boolean,Explicit unavailable at final sector,J151-R002 frame 79,Direct display observation; limited to this trial.
+151,navigation,energy_delta,-3.44,display units,Calculated f79 minus f6; lag and menu time not isolated,J151-R002 frame 79,Direct display observation; limited to this trial.
+151,surface,latitude,43,degrees N,Matched location/return sequence; no exact tile-coordinate or energy-rate inference,J151-R003 frame 12,Direct display observation; limited to this trial.
+151,surface,longitude,19,degrees W,Matched location/return sequence; no exact tile-coordinate or energy-rate inference,J151-R003 frame 12,Direct display observation; limited to this trial.
+151,surface,vehicle_energy,100,%,Matched location/return sequence; no exact tile-coordinate or energy-rate inference,J151-R003 frame 12,Direct display observation; limited to this trial.
+151,surface,vehicle_efficiency,16,%,Matched location/return sequence; no exact tile-coordinate or energy-rate inference,J151-R003 frame 12,Direct display observation; limited to this trial.
+151,surface,vehicle_cargo,0,%,Matched location/return sequence; no exact tile-coordinate or energy-rate inference,J151-R003 frame 12,Direct display observation; limited to this trial.
+151,surface,distance_to_ship,1,km displayed,Matched location/return sequence; no exact tile-coordinate or energy-rate inference,J151-R003 frame 12,Direct display observation; limited to this trial.
+151,surface,vitality,100,%,Matched location/return sequence; no exact tile-coordinate or energy-rate inference,J151-R003 frame 12,Direct display observation; limited to this trial.
+151,surface,latitude,44,degrees N,Matched location/return sequence; no exact tile-coordinate or energy-rate inference,J151-R003 frame 42,Direct display observation; limited to this trial.
+151,surface,longitude,17,degrees W,Matched location/return sequence; no exact tile-coordinate or energy-rate inference,J151-R003 frame 42,Direct display observation; limited to this trial.
+151,surface,vehicle_energy,93,%,Matched location/return sequence; no exact tile-coordinate or energy-rate inference,J151-R003 frame 42,Direct display observation; limited to this trial.
+151,surface,vehicle_efficiency,15,%,Matched location/return sequence; no exact tile-coordinate or energy-rate inference,J151-R003 frame 42,Direct display observation; limited to this trial.
+151,surface,vehicle_cargo,0,%,Matched location/return sequence; no exact tile-coordinate or energy-rate inference,J151-R003 frame 42,Direct display observation; limited to this trial.
+151,surface,distance_to_ship,9,km displayed,Matched location/return sequence; no exact tile-coordinate or energy-rate inference,J151-R003 frame 42,Direct display observation; limited to this trial.
+151,surface,vitality,100,%,Matched location/return sequence; no exact tile-coordinate or energy-rate inference,J151-R003 frame 42,Direct display observation; limited to this trial.
+151,surface,latitude,44,degrees N,Matched location/return sequence; no exact tile-coordinate or energy-rate inference,J151-R003 frame 49,Direct display observation; limited to this trial.
+151,surface,longitude,17,degrees W,Matched location/return sequence; no exact tile-coordinate or energy-rate inference,J151-R003 frame 49,Direct display observation; limited to this trial.
+151,surface,vehicle_energy,93,%,Matched location/return sequence; no exact tile-coordinate or energy-rate inference,J151-R003 frame 49,Direct display observation; limited to this trial.
+151,surface,vehicle_efficiency,15,%,Matched location/return sequence; no exact tile-coordinate or energy-rate inference,J151-R003 frame 49,Direct display observation; limited to this trial.
+151,surface,vehicle_cargo,10,%,Matched location/return sequence; no exact tile-coordinate or energy-rate inference,J151-R003 frame 49,Direct display observation; limited to this trial.
+151,surface,distance_to_ship,9,km displayed,Matched location/return sequence; no exact tile-coordinate or energy-rate inference,J151-R003 frame 49,Direct display observation; limited to this trial.
+151,surface,vitality,100,%,Matched location/return sequence; no exact tile-coordinate or energy-rate inference,J151-R003 frame 49,Direct display observation; limited to this trial.
+151,surface,latitude,43,degrees N,Matched location/return sequence; no exact tile-coordinate or energy-rate inference,J151-R003 frame 65,Direct display observation; limited to this trial.
+151,surface,longitude,19,degrees W,Matched location/return sequence; no exact tile-coordinate or energy-rate inference,J151-R003 frame 65,Direct display observation; limited to this trial.
+151,surface,vehicle_energy,88,%,Matched location/return sequence; no exact tile-coordinate or energy-rate inference,J151-R003 frame 65,Direct display observation; limited to this trial.
+151,surface,vehicle_efficiency,15,%,Matched location/return sequence; no exact tile-coordinate or energy-rate inference,J151-R003 frame 65,Direct display observation; limited to this trial.
+151,surface,vehicle_cargo,10,%,Matched location/return sequence; no exact tile-coordinate or energy-rate inference,J151-R003 frame 65,Direct display observation; limited to this trial.
+151,surface,distance_to_ship,0,km displayed,Matched location/return sequence; no exact tile-coordinate or energy-rate inference,J151-R003 frame 65,Direct display observation; limited to this trial.
+151,surface,vitality,100,%,Matched location/return sequence; no exact tile-coordinate or energy-rate inference,J151-R003 frame 65,Direct display observation; limited to this trial.
+151,surface,latitude,43,degrees N,Matched location/return sequence; no exact tile-coordinate or energy-rate inference,J151-R003 frame 73,Direct display observation; limited to this trial.
+151,surface,longitude,19,degrees W,Matched location/return sequence; no exact tile-coordinate or energy-rate inference,J151-R003 frame 73,Direct display observation; limited to this trial.
+151,surface,vehicle_energy,100,%,Matched location/return sequence; no exact tile-coordinate or energy-rate inference,J151-R003 frame 73,Direct display observation; limited to this trial.
+151,surface,vehicle_efficiency,16,%,Matched location/return sequence; no exact tile-coordinate or energy-rate inference,J151-R003 frame 73,Direct display observation; limited to this trial.
+151,surface,vehicle_cargo,0,%,Matched location/return sequence; no exact tile-coordinate or energy-rate inference,J151-R003 frame 73,Direct display observation; limited to this trial.
+151,surface,distance_to_ship,1,km displayed,Matched location/return sequence; no exact tile-coordinate or energy-rate inference,J151-R003 frame 73,Direct display observation; limited to this trial.
+151,surface,vitality,100,%,Matched location/return sequence; no exact tile-coordinate or energy-rate inference,J151-R003 frame 73,Direct display observation; limited to this trial.
+151,surface,latitude,44,degrees N,Matched location/return sequence; no exact tile-coordinate or energy-rate inference,J151-R003 frame 94,Direct display observation; limited to this trial.
+151,surface,longitude,17,degrees W,Matched location/return sequence; no exact tile-coordinate or energy-rate inference,J151-R003 frame 94,Direct display observation; limited to this trial.
+151,surface,vehicle_energy,93,%,Matched location/return sequence; no exact tile-coordinate or energy-rate inference,J151-R003 frame 94,Direct display observation; limited to this trial.
+151,surface,vehicle_efficiency,15,%,Matched location/return sequence; no exact tile-coordinate or energy-rate inference,J151-R003 frame 94,Direct display observation; limited to this trial.
+151,surface,vehicle_cargo,0,%,Matched location/return sequence; no exact tile-coordinate or energy-rate inference,J151-R003 frame 94,Direct display observation; limited to this trial.
+151,surface,distance_to_ship,9,km displayed,Matched location/return sequence; no exact tile-coordinate or energy-rate inference,J151-R003 frame 94,Direct display observation; limited to this trial.
+151,surface,vitality,100,%,Matched location/return sequence; no exact tile-coordinate or energy-rate inference,J151-R003 frame 94,Direct display observation; limited to this trial.
+151,surface,latitude,43,degrees N,Matched location/return sequence; no exact tile-coordinate or energy-rate inference,J151-R003 frame 110,Direct display observation; limited to this trial.
+151,surface,longitude,19,degrees W,Matched location/return sequence; no exact tile-coordinate or energy-rate inference,J151-R003 frame 110,Direct display observation; limited to this trial.
+151,surface,vehicle_energy,88,%,Matched location/return sequence; no exact tile-coordinate or energy-rate inference,J151-R003 frame 110,Direct display observation; limited to this trial.
+151,surface,vehicle_efficiency,15,%,Matched location/return sequence; no exact tile-coordinate or energy-rate inference,J151-R003 frame 110,Direct display observation; limited to this trial.
+151,surface,vehicle_cargo,0,%,Matched location/return sequence; no exact tile-coordinate or energy-rate inference,J151-R003 frame 110,Direct display observation; limited to this trial.
+151,surface,distance_to_ship,0,km displayed,Matched location/return sequence; no exact tile-coordinate or energy-rate inference,J151-R003 frame 110,Direct display observation; limited to this trial.
+151,surface,vitality,100,%,Matched location/return sequence; no exact tile-coordinate or energy-rate inference,J151-R003 frame 110,Direct display observation; limited to this trial.
+151,mining,ground_tungsten,5.1,m3,Observed local inventory: zero denotes absent entry in complete list,J151-R003 frame 42,Direct display observation; limited to this trial.
+151,mining,vehicle_tungsten,0,m3,Observed local inventory: zero denotes absent entry in complete list,J151-R003 frame 42,Direct display observation; limited to this trial.
+151,mining,ground_tungsten,0,m3,Observed local inventory: zero denotes absent entry in complete list,J151-R003 frame 49,Direct display observation; limited to this trial.
+151,mining,vehicle_tungsten,5.1,m3,Observed local inventory: zero denotes absent entry in complete list,J151-R003 frame 49,Direct display observation; limited to this trial.
+151,mining,ground_tungsten,0,m3,Observed local inventory: zero denotes absent entry in complete list,J151-R003 frame 94,Direct display observation; limited to this trial.
+151,mining,vehicle_tungsten,0,m3,Observed local inventory: zero denotes absent entry in complete list,J151-R003 frame 94,Direct display observation; limited to this trial.
+151,mining,tungsten_unit_value,340,MU/m3,"Displayed appraisal only, no sale",J151-R003 frame 42,Direct display observation; limited to this trial.
+151,mining,immediate_reappearance,0,Boolean,At matched displayed position after ship transfer and second disembarkation; not permanent depletion,J151-R003 frame 94,Direct display observation; limited to this trial.
+151,mining,tungsten_volume,2.6,m3,Ship inventory before/after two sorties or verified reload,J151-R003 frame 6,Direct display observation; limited to this trial.
+151,mining,chromium_volume,8.9,m3,Ship inventory before/after two sorties or verified reload,J151-R003 frame 6,Direct display observation; limited to this trial.
+151,mining,promethium_volume,4.3,m3,Ship inventory before/after two sorties or verified reload,J151-R003 frame 6,Direct display observation; limited to this trial.
+151,mining,fuel_volume,13.4,m3,Ship inventory before/after two sorties or verified reload,J151-R003 frame 6,Direct display observation; limited to this trial.
+151,mining,tungsten_volume,7.7,m3,Ship inventory before/after two sorties or verified reload,J151-R003 frame 119,Direct display observation; limited to this trial.
+151,mining,chromium_volume,8.9,m3,Ship inventory before/after two sorties or verified reload,J151-R003 frame 119,Direct display observation; limited to this trial.
+151,mining,promethium_volume,4.3,m3,Ship inventory before/after two sorties or verified reload,J151-R003 frame 119,Direct display observation; limited to this trial.
+151,mining,fuel_volume,13.4,m3,Ship inventory before/after two sorties or verified reload,J151-R003 frame 119,Direct display observation; limited to this trial.
+151,mining,tungsten_volume,7.7,m3,Ship inventory before/after two sorties or verified reload,J151-R005 frame 6,Direct display observation; limited to this trial.
+151,mining,chromium_volume,8.9,m3,Ship inventory before/after two sorties or verified reload,J151-R005 frame 6,Direct display observation; limited to this trial.
+151,mining,promethium_volume,4.3,m3,Ship inventory before/after two sorties or verified reload,J151-R005 frame 6,Direct display observation; limited to this trial.
+151,mining,fuel_volume,13.4,m3,Ship inventory before/after two sorties or verified reload,J151-R005 frame 6,Direct display observation; limited to this trial.
+151,mining,tungsten_ship_delta,5.1,m3,"Calculated final minus initial, no second pickup",J151-R003 frame 119,Direct display observation; limited to this trial.
+151,surface,vehicle_energy_delta,-12,percentage points,Calculated from preceding full-energy departure,J151-R003 frame 65,Direct display observation; limited to this trial.
+151,surface,vehicle_energy_delta,-12,percentage points,Calculated from preceding full-energy departure,J151-R003 frame 110,Direct display observation; limited to this trial.
+151,exploration,sector_x,157,display coordinate,Before/after local approach; display precision only,J151-R004 frame 6,Direct display observation; limited to this trial.
+151,exploration,sector_y,98,display coordinate,Before/after local approach; display precision only,J151-R004 frame 6,Direct display observation; limited to this trial.
+151,exploration,energy,12.6,display units,Before/after local approach; display precision only,J151-R004 frame 6,Direct display observation; limited to this trial.
+151,exploration,cargo,12,%,Before/after local approach; display precision only,J151-R004 frame 6,Direct display observation; limited to this trial.
+151,exploration,damage_indicated,0,Boolean,Before/after local approach; display precision only,J151-R004 frame 6,Direct display observation; limited to this trial.
+151,exploration,shield_up,0,Boolean,Before/after local approach; display precision only,J151-R004 frame 6,Direct display observation; limited to this trial.
+151,exploration,weapons_armed,0,Boolean,Before/after local approach; display precision only,J151-R004 frame 6,Direct display observation; limited to this trial.
+151,exploration,sector_x,157,display coordinate,Before/after local approach; display precision only,J151-R004 frame 139,Direct display observation; limited to this trial.
+151,exploration,sector_y,98,display coordinate,Before/after local approach; display precision only,J151-R004 frame 139,Direct display observation; limited to this trial.
+151,exploration,energy,12.6,display units,Before/after local approach; display precision only,J151-R004 frame 139,Direct display observation; limited to this trial.
+151,exploration,cargo,12,%,Before/after local approach; display precision only,J151-R004 frame 139,Direct display observation; limited to this trial.
+151,exploration,damage_indicated,0,Boolean,Before/after local approach; display precision only,J151-R004 frame 139,Direct display observation; limited to this trial.
+151,exploration,shield_up,0,Boolean,Before/after local approach; display precision only,J151-R004 frame 139,Direct display observation; limited to this trial.
+151,exploration,weapons_armed,0,Boolean,Before/after local approach; display precision only,J151-R004 frame 139,Direct display observation; limited to this trial.
+151,exploration,outside_orbit_range_report,1,Boolean,Fresh observed report/action for distinct body; not resource distribution model,J151-R004 frame 107,Direct display observation; limited to this trial.
+151,exploration,orbit_established,1,Boolean,Fresh observed report/action for distinct body; not resource distribution model,J151-R004 frame 117,Direct display observation; limited to this trial.
+151,exploration,reported_mass,2e+21,displayed tons,Fresh observed report/action for distinct body; not resource distribution model,J151-R004 frame 131,Direct display observation; limited to this trial.
+151,exploration,bio_index,0,index,Fresh observed report/action for distinct body; not resource distribution model,J151-R004 frame 131,Direct display observation; limited to this trial.
+151,exploration,mineral_index,10,index,Fresh observed report/action for distinct body; not resource distribution model,J151-R004 frame 131,Direct display observation; limited to this trial.
+151,exploration,orbit_index,1,index,Fresh observed report/action for distinct body; not resource distribution model,J151-R004 frame 135,Direct display observation; limited to this trial.
+151,exploration,gravity,0.44,G,Fresh observed report/action for distinct body; not resource distribution model,J151-R004 frame 135,Direct display observation; limited to this trial.
+151,exploration,safe_landing_confirmed,1,Boolean,Fresh observed report/action for distinct body; not resource distribution model,J151-R004 frame 191,Direct display observation; limited to this trial.
+151,exploration,local_gravity,0.44,G,Fresh observed report/action for distinct body; not resource distribution model,J151-R004 frame 214,Direct display observation; limited to this trial.
+151,exploration,latitude,74,degrees N,Selected site and actual landed ship,J151-R004 frame 181,Direct display observation; limited to this trial.
+151,exploration,longitude,174,degrees W,Selected site and actual landed ship,J151-R004 frame 181,Direct display observation; limited to this trial.
+151,exploration,latitude,74,degrees N,Selected site and actual landed ship,J151-R004 frame 191,Direct display observation; limited to this trial.
+151,exploration,longitude,174,degrees W,Selected site and actual landed ship,J151-R004 frame 191,Direct display observation; limited to this trial.
+151,exploration,latitude,74,degrees N,Selected site and actual landed ship,J151-R004 frame 263,Direct display observation; limited to this trial.
+151,exploration,longitude,174,degrees W,Selected site and actual landed ship,J151-R004 frame 263,Direct display observation; limited to this trial.
+151,surface,vehicle_energy,100,%,"Short targeted sortie, not a terrain or load causation test",J151-R004 frame 210,Direct display observation; limited to this trial.
+151,surface,vehicle_efficiency,18,%,"Short targeted sortie, not a terrain or load causation test",J151-R004 frame 210,Direct display observation; limited to this trial.
+151,surface,vehicle_cargo,0,%,"Short targeted sortie, not a terrain or load causation test",J151-R004 frame 210,Direct display observation; limited to this trial.
+151,surface,distance_to_ship,1,km displayed,"Short targeted sortie, not a terrain or load causation test",J151-R004 frame 210,Direct display observation; limited to this trial.
+151,surface,vitality,100,%,"Short targeted sortie, not a terrain or load causation test",J151-R004 frame 210,Direct display observation; limited to this trial.
+151,surface,vehicle_energy,100,%,"Short targeted sortie, not a terrain or load causation test",J151-R004 frame 214,Direct display observation; limited to this trial.
+151,surface,vehicle_efficiency,18,%,"Short targeted sortie, not a terrain or load causation test",J151-R004 frame 214,Direct display observation; limited to this trial.
+151,surface,vehicle_cargo,0,%,"Short targeted sortie, not a terrain or load causation test",J151-R004 frame 214,Direct display observation; limited to this trial.
+151,surface,distance_to_ship,1,km displayed,"Short targeted sortie, not a terrain or load causation test",J151-R004 frame 214,Direct display observation; limited to this trial.
+151,surface,vitality,100,%,"Short targeted sortie, not a terrain or load causation test",J151-R004 frame 214,Direct display observation; limited to this trial.
+151,surface,vehicle_energy,98,%,"Short targeted sortie, not a terrain or load causation test",J151-R004 frame 230,Direct display observation; limited to this trial.
+151,surface,vehicle_efficiency,21,%,"Short targeted sortie, not a terrain or load causation test",J151-R004 frame 230,Direct display observation; limited to this trial.
+151,surface,vehicle_cargo,0,%,"Short targeted sortie, not a terrain or load causation test",J151-R004 frame 230,Direct display observation; limited to this trial.
+151,surface,distance_to_ship,4,km displayed,"Short targeted sortie, not a terrain or load causation test",J151-R004 frame 230,Direct display observation; limited to this trial.
+151,surface,vitality,100,%,"Short targeted sortie, not a terrain or load causation test",J151-R004 frame 230,Direct display observation; limited to this trial.
+151,surface,vehicle_energy,98,%,"Short targeted sortie, not a terrain or load causation test",J151-R004 frame 235,Direct display observation; limited to this trial.
+151,surface,vehicle_efficiency,21,%,"Short targeted sortie, not a terrain or load causation test",J151-R004 frame 235,Direct display observation; limited to this trial.
+151,surface,vehicle_cargo,0,%,"Short targeted sortie, not a terrain or load causation test",J151-R004 frame 235,Direct display observation; limited to this trial.
+151,surface,distance_to_ship,4,km displayed,"Short targeted sortie, not a terrain or load causation test",J151-R004 frame 235,Direct display observation; limited to this trial.
+151,surface,vitality,100,%,"Short targeted sortie, not a terrain or load causation test",J151-R004 frame 235,Direct display observation; limited to this trial.
+151,surface,vehicle_energy,98,%,"Short targeted sortie, not a terrain or load causation test",J151-R004 frame 242,Direct display observation; limited to this trial.
+151,surface,vehicle_efficiency,21,%,"Short targeted sortie, not a terrain or load causation test",J151-R004 frame 242,Direct display observation; limited to this trial.
+151,surface,vehicle_cargo,3,%,"Short targeted sortie, not a terrain or load causation test",J151-R004 frame 242,Direct display observation; limited to this trial.
+151,surface,distance_to_ship,4,km displayed,"Short targeted sortie, not a terrain or load causation test",J151-R004 frame 242,Direct display observation; limited to this trial.
+151,surface,vitality,100,%,"Short targeted sortie, not a terrain or load causation test",J151-R004 frame 242,Direct display observation; limited to this trial.
+151,surface,vehicle_energy,97,%,"Short targeted sortie, not a terrain or load causation test",J151-R004 frame 250,Direct display observation; limited to this trial.
+151,surface,vehicle_efficiency,18,%,"Short targeted sortie, not a terrain or load causation test",J151-R004 frame 250,Direct display observation; limited to this trial.
+151,surface,vehicle_cargo,3,%,"Short targeted sortie, not a terrain or load causation test",J151-R004 frame 250,Direct display observation; limited to this trial.
+151,surface,distance_to_ship,1,km displayed,"Short targeted sortie, not a terrain or load causation test",J151-R004 frame 250,Direct display observation; limited to this trial.
+151,surface,vitality,100,%,"Short targeted sortie, not a terrain or load causation test",J151-R004 frame 250,Direct display observation; limited to this trial.
+151,surface,vehicle_energy,97,%,"Short targeted sortie, not a terrain or load causation test",J151-R004 frame 253,Direct display observation; limited to this trial.
+151,surface,vehicle_efficiency,19,%,"Short targeted sortie, not a terrain or load causation test",J151-R004 frame 253,Direct display observation; limited to this trial.
+151,surface,vehicle_cargo,3,%,"Short targeted sortie, not a terrain or load causation test",J151-R004 frame 253,Direct display observation; limited to this trial.
+151,surface,distance_to_ship,0,km displayed,"Short targeted sortie, not a terrain or load causation test",J151-R004 frame 253,Direct display observation; limited to this trial.
+151,surface,vitality,100,%,"Short targeted sortie, not a terrain or load causation test",J151-R004 frame 253,Direct display observation; limited to this trial.
+151,mining,ground_magnesium,1.7,m3,Observed local lists at same position before/after pickup,J151-R004 frame 235,Direct display observation; limited to this trial.
+151,mining,vehicle_magnesium,0,m3,Observed local lists at same position before/after pickup,J151-R004 frame 235,Direct display observation; limited to this trial.
+151,mining,ground_magnesium,0,m3,Observed local lists at same position before/after pickup,J151-R004 frame 242,Direct display observation; limited to this trial.
+151,mining,vehicle_magnesium,1.7,m3,Observed local lists at same position before/after pickup,J151-R004 frame 242,Direct display observation; limited to this trial.
+151,mining,magnesium_unit_value,200,MU/m3,"Displayed appraisal, no sale",J151-R004 frame 235,Direct display observation; limited to this trial.
+151,mining,nominal_magnesium_appraisal,340,MU,Calculated quantity times displayed quote; not realized sale,J151-R004 frame 242,Direct display observation; limited to this trial.
+151,surface,vehicle_energy_delta,-3,percentage points,"Calculated f253 minus f210, not isolated consumption rate",J151-R004 frame 253,Direct display observation; limited to this trial.
+151,mining,magnesium_volume,1.7,m3,"Landed ship inventory and coordinates, actual pickup and transfer",J151-R004 frame 263,Direct display observation; limited to this trial.
+151,mining,fuel_volume,12.5,m3,"Landed ship inventory and coordinates, actual pickup and transfer",J151-R004 frame 263,Direct display observation; limited to this trial.
+151,mining,latitude,74,degrees N,"Landed ship inventory and coordinates, actual pickup and transfer",J151-R004 frame 263,Direct display observation; limited to this trial.
+151,mining,longitude,174,degrees W,"Landed ship inventory and coordinates, actual pickup and transfer",J151-R004 frame 263,Direct display observation; limited to this trial.
+151,mining,magnesium_volume,1.7,m3,"Landed ship inventory and coordinates, actual pickup and transfer",J151-R006 frame 6,Direct display observation; limited to this trial.
+151,mining,fuel_volume,12.5,m3,"Landed ship inventory and coordinates, actual pickup and transfer",J151-R006 frame 6,Direct display observation; limited to this trial.
+151,mining,latitude,74,degrees N,"Landed ship inventory and coordinates, actual pickup and transfer",J151-R006 frame 6,Direct display observation; limited to this trial.
+151,mining,longitude,174,degrees W,"Landed ship inventory and coordinates, actual pickup and transfer",J151-R006 frame 6,Direct display observation; limited to this trial.
+151,checkpoint,restart_verified,1,Boolean,Independent normal-save restart; verifier not resaved,J151-R005 frame 6,Direct display observation; limited to this trial.
+151,checkpoint,restart_verified,1,Boolean,Independent normal-save restart; verifier not resaved,J151-R006 frame 6,Direct display observation; limited to this trial.
