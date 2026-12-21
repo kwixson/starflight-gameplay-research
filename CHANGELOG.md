@@ -1,5 +1,10 @@
 # Changelog
 
+## Journal 136 — 2026-12-21
+
+- Added one archive, 7 runs, 364 matching captures, 531 attempted inputs and 161 curated measurements; no new digest exceptions.
+- Opposed surface transects, mixed commodity capacity, cross-skill training and a failed contact-question trial. See findings for limitations.
+
 ## Journal 135 — 2026-12-21
 
 - Added one archive, 8 runs, 335 matching captures, 1,303 attempted inputs and 102 curated measurements; no new digest exceptions.

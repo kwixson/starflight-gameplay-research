@@ -1,0 +1,2 @@
+journal,archive_filename,research_title,archive_bytes,archive_sha256,zip_crc,run_logs,capture_records,hash_match,hash_mismatch,file_missing,key_attempts,first_utc,last_utc,archive_crc32
+136,Starflight_Journal_136.zip,"Opposed surface transects, mixed cargo capacity, cross-skill training and contact follow-up",2481011,9db6c0d065906cade1b46c8f56e07cafcd53fec37bc4a174760dd328c5088d5b,pass,7,364,364,0,0,531,2026-12-21T07:31:00.143888+00:00,2026-12-21T07:39:34.563108+00:00,5dbe63b8

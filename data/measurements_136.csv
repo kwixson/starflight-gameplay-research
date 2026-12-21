@@ -1,0 +1,162 @@
+journal,category,metric,value,unit,context,source_reference,qualification
+136,surface,vehicle_energy,100,%,"Opposed short transects, displayed values",J136-R001 frame 13,Direct display observation; limited to this trial.
+136,surface,ship_distance,1,km,"Opposed short transects, displayed values",J136-R001 frame 13,Direct display observation; limited to this trial.
+136,surface,latitude,39,display degrees,"Opposed short transects, displayed values",J136-R001 frame 13,Direct display observation; limited to this trial.
+136,surface,longitude,-62,display degrees,"Opposed short transects, displayed values",J136-R001 frame 13,Direct display observation; limited to this trial.
+136,surface,vitality,100,%,"Opposed short transects, displayed values",J136-R001 frame 13,Direct display observation; limited to this trial.
+136,surface,vehicle_cargo,0,%,"Opposed short transects, displayed values",J136-R001 frame 13,Direct display observation; limited to this trial.
+136,surface,vehicle_efficiency,14,%,"Opposed short transects, displayed values",J136-R001 frame 13,Direct display observation; limited to this trial.
+136,surface,vehicle_energy,95,%,"Opposed short transects, displayed values",J136-R001 frame 34,Direct display observation; limited to this trial.
+136,surface,ship_distance,8,km,"Opposed short transects, displayed values",J136-R001 frame 34,Direct display observation; limited to this trial.
+136,surface,latitude,39,display degrees,"Opposed short transects, displayed values",J136-R001 frame 34,Direct display observation; limited to this trial.
+136,surface,longitude,-61,display degrees,"Opposed short transects, displayed values",J136-R001 frame 34,Direct display observation; limited to this trial.
+136,surface,vitality,100,%,"Opposed short transects, displayed values",J136-R001 frame 34,Direct display observation; limited to this trial.
+136,surface,vehicle_cargo,0,%,"Opposed short transects, displayed values",J136-R001 frame 34,Direct display observation; limited to this trial.
+136,surface,vehicle_efficiency,14,%,"Opposed short transects, displayed values",J136-R001 frame 34,Direct display observation; limited to this trial.
+136,surface,vehicle_energy,93,%,"Opposed short transects, displayed values",J136-R001 frame 42,Direct display observation; limited to this trial.
+136,surface,ship_distance,4,km,"Opposed short transects, displayed values",J136-R001 frame 42,Direct display observation; limited to this trial.
+136,surface,latitude,39,display degrees,"Opposed short transects, displayed values",J136-R001 frame 42,Direct display observation; limited to this trial.
+136,surface,longitude,-62,display degrees,"Opposed short transects, displayed values",J136-R001 frame 42,Direct display observation; limited to this trial.
+136,surface,vitality,100,%,"Opposed short transects, displayed values",J136-R001 frame 42,Direct display observation; limited to this trial.
+136,surface,vehicle_cargo,0,%,"Opposed short transects, displayed values",J136-R001 frame 42,Direct display observation; limited to this trial.
+136,surface,vehicle_efficiency,14,%,"Opposed short transects, displayed values",J136-R001 frame 42,Direct display observation; limited to this trial.
+136,surface,vehicle_energy,90,%,"Opposed short transects, displayed values",J136-R001 frame 48,Direct display observation; limited to this trial.
+136,surface,ship_distance,0,km,"Opposed short transects, displayed values",J136-R001 frame 48,Direct display observation; limited to this trial.
+136,surface,latitude,40,display degrees,"Opposed short transects, displayed values",J136-R001 frame 48,Direct display observation; limited to this trial.
+136,surface,longitude,-62,display degrees,"Opposed short transects, displayed values",J136-R001 frame 48,Direct display observation; limited to this trial.
+136,surface,vitality,100,%,"Opposed short transects, displayed values",J136-R001 frame 48,Direct display observation; limited to this trial.
+136,surface,vehicle_cargo,0,%,"Opposed short transects, displayed values",J136-R001 frame 48,Direct display observation; limited to this trial.
+136,surface,vehicle_efficiency,14,%,"Opposed short transects, displayed values",J136-R001 frame 48,Direct display observation; limited to this trial.
+136,surface,vehicle_energy,100,%,"Opposed short transects, displayed values",J136-R001 frame 60,Direct display observation; limited to this trial.
+136,surface,ship_distance,1,km,"Opposed short transects, displayed values",J136-R001 frame 60,Direct display observation; limited to this trial.
+136,surface,latitude,39,display degrees,"Opposed short transects, displayed values",J136-R001 frame 60,Direct display observation; limited to this trial.
+136,surface,longitude,-62,display degrees,"Opposed short transects, displayed values",J136-R001 frame 60,Direct display observation; limited to this trial.
+136,surface,vitality,100,%,"Opposed short transects, displayed values",J136-R001 frame 60,Direct display observation; limited to this trial.
+136,surface,vehicle_cargo,0,%,"Opposed short transects, displayed values",J136-R001 frame 60,Direct display observation; limited to this trial.
+136,surface,vehicle_efficiency,14,%,"Opposed short transects, displayed values",J136-R001 frame 60,Direct display observation; limited to this trial.
+136,surface,vehicle_energy,96,%,"Opposed short transects, displayed values",J136-R001 frame 68,Direct display observation; limited to this trial.
+136,surface,ship_distance,8,km,"Opposed short transects, displayed values",J136-R001 frame 68,Direct display observation; limited to this trial.
+136,surface,latitude,39,display degrees,"Opposed short transects, displayed values",J136-R001 frame 68,Direct display observation; limited to this trial.
+136,surface,longitude,-64,display degrees,"Opposed short transects, displayed values",J136-R001 frame 68,Direct display observation; limited to this trial.
+136,surface,vitality,100,%,"Opposed short transects, displayed values",J136-R001 frame 68,Direct display observation; limited to this trial.
+136,surface,vehicle_cargo,0,%,"Opposed short transects, displayed values",J136-R001 frame 68,Direct display observation; limited to this trial.
+136,surface,vehicle_efficiency,14,%,"Opposed short transects, displayed values",J136-R001 frame 68,Direct display observation; limited to this trial.
+136,surface,vehicle_energy,95,%,"Opposed short transects, displayed values",J136-R001 frame 78,Direct display observation; limited to this trial.
+136,surface,ship_distance,4,km,"Opposed short transects, displayed values",J136-R001 frame 78,Direct display observation; limited to this trial.
+136,surface,latitude,39,display degrees,"Opposed short transects, displayed values",J136-R001 frame 78,Direct display observation; limited to this trial.
+136,surface,longitude,-63,display degrees,"Opposed short transects, displayed values",J136-R001 frame 78,Direct display observation; limited to this trial.
+136,surface,vitality,100,%,"Opposed short transects, displayed values",J136-R001 frame 78,Direct display observation; limited to this trial.
+136,surface,vehicle_cargo,0,%,"Opposed short transects, displayed values",J136-R001 frame 78,Direct display observation; limited to this trial.
+136,surface,vehicle_efficiency,14,%,"Opposed short transects, displayed values",J136-R001 frame 78,Direct display observation; limited to this trial.
+136,surface,vehicle_energy,93,%,"Opposed short transects, displayed values",J136-R001 frame 84,Direct display observation; limited to this trial.
+136,surface,ship_distance,1,km,"Opposed short transects, displayed values",J136-R001 frame 84,Direct display observation; limited to this trial.
+136,surface,latitude,39,display degrees,"Opposed short transects, displayed values",J136-R001 frame 84,Direct display observation; limited to this trial.
+136,surface,longitude,-62,display degrees,"Opposed short transects, displayed values",J136-R001 frame 84,Direct display observation; limited to this trial.
+136,surface,vitality,100,%,"Opposed short transects, displayed values",J136-R001 frame 84,Direct display observation; limited to this trial.
+136,surface,vehicle_cargo,0,%,"Opposed short transects, displayed values",J136-R001 frame 84,Direct display observation; limited to this trial.
+136,surface,vehicle_efficiency,14,%,"Opposed short transects, displayed values",J136-R001 frame 84,Direct display observation; limited to this trial.
+136,surface,vehicle_energy,92,%,"Opposed short transects, displayed values",J136-R001 frame 85,Direct display observation; limited to this trial.
+136,surface,ship_distance,0,km,"Opposed short transects, displayed values",J136-R001 frame 85,Direct display observation; limited to this trial.
+136,surface,latitude,40,display degrees,"Opposed short transects, displayed values",J136-R001 frame 85,Direct display observation; limited to this trial.
+136,surface,longitude,-62,display degrees,"Opposed short transects, displayed values",J136-R001 frame 85,Direct display observation; limited to this trial.
+136,surface,vitality,100,%,"Opposed short transects, displayed values",J136-R001 frame 85,Direct display observation; limited to this trial.
+136,surface,vehicle_cargo,0,%,"Opposed short transects, displayed values",J136-R001 frame 85,Direct display observation; limited to this trial.
+136,surface,vehicle_efficiency,14,%,"Opposed short transects, displayed values",J136-R001 frame 85,Direct display observation; limited to this trial.
+136,mining,listed_surface_resources,0,entries,Empty visible surface and vehicle lists; bounded negative prospect,J136-R001 frame 34,Direct display observation; limited to this trial.
+136,mining,listed_surface_resources,0,entries,Empty visible surface and vehicle lists; bounded negative prospect,J136-R001 frame 68,Direct display observation; limited to this trial.
+136,mining,listed_surface_resources,0,entries,Empty visible surface and vehicle lists; bounded negative prospect,J136-R001 frame 78,Direct display observation; limited to this trial.
+136,surface,vehicle_energy_used,10,percentage points,Calculated from fresh disembark and return at ship distance zero,J136-R001 frame 48,Not causal weather effect; path and timing differ.
+136,surface,vehicle_energy_used,8,percentage points,Calculated from fresh disembark and return at ship distance zero,J136-R001 frame 85,Not causal weather effect; path and timing differ.
+136,science,gravity,1.05,G,Local maps,J136-R001 frame 18,Direct display observation; limited to this trial.
+136,cargo,fuel_volume,12.5,m3,Ship cargo after two negative transects,J136-R001 frame 94,Direct display observation; limited to this trial.
+136,cargo,fuel_volume,12.5,m3,Ship cargo after two negative transects,J136-R006 frame 6,Direct display observation; limited to this trial.
+136,communication,energy,10.3,display units,Contact follow-up with unintended affirmative replies,J136-R002 frame 6,Direct display observation; limited to this trial.
+136,communication,cargo,11,%,Contact follow-up with unintended affirmative replies,J136-R002 frame 6,Direct display observation; limited to this trial.
+136,communication,damage_indicated,0,Boolean,Contact follow-up with unintended affirmative replies,J136-R002 frame 6,Direct display observation; limited to this trial.
+136,communication,energy,10.3,display units,Contact follow-up with unintended affirmative replies,J136-R002 frame 31,Direct display observation; limited to this trial.
+136,communication,cargo,11,%,Contact follow-up with unintended affirmative replies,J136-R002 frame 31,Direct display observation; limited to this trial.
+136,communication,damage_indicated,0,Boolean,Contact follow-up with unintended affirmative replies,J136-R002 frame 31,Direct display observation; limited to this trial.
+136,communication,energy,7.3,display units,Contact follow-up with unintended affirmative replies,J136-R002 frame 33,Direct display observation; limited to this trial.
+136,communication,cargo,8,%,Contact follow-up with unintended affirmative replies,J136-R002 frame 33,Direct display observation; limited to this trial.
+136,communication,damage_indicated,0,Boolean,Contact follow-up with unintended affirmative replies,J136-R002 frame 33,Direct display observation; limited to this trial.
+136,communication,energy,7.3,display units,Contact follow-up with unintended affirmative replies,J136-R002 frame 38,Direct display observation; limited to this trial.
+136,communication,cargo,8,%,Contact follow-up with unintended affirmative replies,J136-R002 frame 38,Direct display observation; limited to this trial.
+136,communication,damage_indicated,0,Boolean,Contact follow-up with unintended affirmative replies,J136-R002 frame 38,Direct display observation; limited to this trial.
+136,communication,energy,7.3,display units,Contact follow-up with unintended affirmative replies,J136-R002 frame 45,Direct display observation; limited to this trial.
+136,communication,cargo,8,%,Contact follow-up with unintended affirmative replies,J136-R002 frame 45,Direct display observation; limited to this trial.
+136,communication,damage_indicated,0,Boolean,Contact follow-up with unintended affirmative replies,J136-R002 frame 45,Direct display observation; limited to this trial.
+136,communication,energy_change,-3,display units,First affirmative reply; repeated payment-like observation,J136-R002 frame 33,Calculated from f31; not a new controlled tribute test.
+136,communication,second_affirmative,1,Boolean,Unexpected follow-up prompt; topic objective failed,J136-R002 frame 36,Direct display observation; limited to this trial.
+136,communication,opponent_armed_report,1,Boolean,Following second affirmative; causality uncertain,J136-R002 frame 38,Direct display observation; limited to this trial.
+136,communication,contact_terminated,1,Boolean,No displayed damage; no weapon firing observed,J136-R002 frame 45,Direct display observation; limited to this trial.
+136,communication,question_answer_obtained,0,Boolean,Intended topic test failed,J136-R002 frame 45,Direct display observation; limited to this trial.
+136,crew,medicine,39,display units,Same personnel file after cross-skill training,J136-R003 frame 31,Direct display observation; limited to this trial.
+136,crew,engineering,57,display units,Same personnel file after cross-skill training,J136-R003 frame 31,Direct display observation; limited to this trial.
+136,crew,science,59,display units,Same personnel file after cross-skill training,J136-R003 frame 31,Direct display observation; limited to this trial.
+136,crew,navigation,30,display units,Same personnel file after cross-skill training,J136-R003 frame 31,Direct display observation; limited to this trial.
+136,crew,communications,30,display units,Same personnel file after cross-skill training,J136-R003 frame 31,Direct display observation; limited to this trial.
+136,crew,learning_rate,9,display units,Same personnel file after cross-skill training,J136-R003 frame 31,Direct display observation; limited to this trial.
+136,crew,vitality,100,%,Same personnel file after cross-skill training,J136-R003 frame 31,Direct display observation; limited to this trial.
+136,crew,medicine,57,display units,Same personnel file after cross-skill training,J136-R003 frame 43,Direct display observation; limited to this trial.
+136,crew,engineering,57,display units,Same personnel file after cross-skill training,J136-R003 frame 43,Direct display observation; limited to this trial.
+136,crew,science,59,display units,Same personnel file after cross-skill training,J136-R003 frame 43,Direct display observation; limited to this trial.
+136,crew,navigation,30,display units,Same personnel file after cross-skill training,J136-R003 frame 43,Direct display observation; limited to this trial.
+136,crew,communications,30,display units,Same personnel file after cross-skill training,J136-R003 frame 43,Direct display observation; limited to this trial.
+136,crew,learning_rate,9,display units,Same personnel file after cross-skill training,J136-R003 frame 43,Direct display observation; limited to this trial.
+136,crew,vitality,100,%,Same personnel file after cross-skill training,J136-R003 frame 43,Direct display observation; limited to this trial.
+136,crew,medicine,57,display units,Same personnel file after cross-skill training,J136-R005 frame 6,Direct display observation; limited to this trial.
+136,crew,engineering,57,display units,Same personnel file after cross-skill training,J136-R005 frame 6,Direct display observation; limited to this trial.
+136,crew,science,59,display units,Same personnel file after cross-skill training,J136-R005 frame 6,Direct display observation; limited to this trial.
+136,crew,navigation,30,display units,Same personnel file after cross-skill training,J136-R005 frame 6,Direct display observation; limited to this trial.
+136,crew,communications,30,display units,Same personnel file after cross-skill training,J136-R005 frame 6,Direct display observation; limited to this trial.
+136,crew,learning_rate,9,display units,Same personnel file after cross-skill training,J136-R005 frame 6,Direct display observation; limited to this trial.
+136,crew,vitality,100,%,Same personnel file after cross-skill training,J136-R005 frame 6,Direct display observation; limited to this trial.
+136,crew,balance,16045,MU,Medicine quote,J136-R003 frame 40,Direct display observation; limited to this trial.
+136,crew,training_max,18,sessions,Medicine quote,J136-R003 frame 40,Direct display observation; limited to this trial.
+136,crew,training_price,300,MU/session,Medicine quote,J136-R003 frame 40,Direct display observation; limited to this trial.
+136,crew,balance,15445,MU,Medicine quote,J136-R003 frame 48,Direct display observation; limited to this trial.
+136,crew,training_max,16,sessions,Medicine quote,J136-R003 frame 48,Direct display observation; limited to this trial.
+136,crew,training_price,300,MU/session,Medicine quote,J136-R003 frame 48,Direct display observation; limited to this trial.
+136,crew,balance,15445,MU,Medicine quote,J136-R005 frame 12,Direct display observation; limited to this trial.
+136,crew,training_max,16,sessions,Medicine quote,J136-R005 frame 12,Direct display observation; limited to this trial.
+136,crew,training_price,300,MU/session,Medicine quote,J136-R005 frame 12,Direct display observation; limited to this trial.
+136,crew,training_sessions,2,sessions,Actual purchased medicine sessions,J136-R003 frame 43,Direct display observation; limited to this trial.
+136,crew,medicine_gain,18,display units,Calculated same-file gain 57−39,J136-R003 frame 43,Matches twice displayed learning rate; no operational performance inferred.
+136,crew,training_debit,600,MU,Calculated f40−f48 balance,J136-R003 frame 48,Direct display observation; limited to this trial.
+136,trade,balance,13660,MU,Mixed commodity capacity trial,J136-R004 frame 58,Direct display observation; limited to this trial.
+136,trade,balance,14860,MU,Mixed commodity capacity trial,J136-R004 frame 79,Direct display observation; limited to this trial.
+136,trade,balance,14860,MU,Mixed commodity capacity trial,J136-R004 frame 84,Direct display observation; limited to this trial.
+136,trade,balance,14860,MU,Mixed commodity capacity trial,J136-R004 frame 91,Direct display observation; limited to this trial.
+136,trade,balance,14220,MU,Mixed commodity capacity trial,J136-R004 frame 96,Direct display observation; limited to this trial.
+136,trade,balance,14220,MU,Mixed commodity capacity trial,J136-R004 frame 101,Direct display observation; limited to this trial.
+136,trade,balance,13780,MU,Mixed commodity capacity trial,J136-R004 frame 106,Direct display observation; limited to this trial.
+136,trade,balance,13780,MU,Mixed commodity capacity trial,J136-R004 frame 111,Direct display observation; limited to this trial.
+136,trade,titanium_volume,36.6,m3,Titanium resale from full hold,J136-R004 frame 58,Direct display observation; limited to this trial.
+136,trade,titanium_volume,31.6,m3,Titanium resale from full hold,J136-R004 frame 79,Direct display observation; limited to this trial.
+136,trade,titanium_volume,31.6,m3,Titanium resale from full hold,J136-R004 frame 111,Direct display observation; limited to this trial.
+136,trade,titanium_sale_price,240,MU/m3,Shared capacity under mixed goods,J136-R004 frame 58,Direct display observation; limited to this trial.
+136,trade,titanium_sold,5,m3,Shared capacity under mixed goods,J136-R004 frame 79,Direct display observation; limited to this trial.
+136,trade,sale_credit,1200,MU,Shared capacity under mixed goods,J136-R004 frame 79,Direct display observation; limited to this trial.
+136,trade,cobalt_buy_price,160,MU/m3,Shared capacity under mixed goods,J136-R004 frame 91,Direct display observation; limited to this trial.
+136,trade,cobalt_buy_max,5,m3,Shared capacity under mixed goods,J136-R004 frame 91,Direct display observation; limited to this trial.
+136,trade,cobalt_volume,4,m3,Shared capacity under mixed goods,J136-R004 frame 96,Direct display observation; limited to this trial.
+136,trade,cobalt_buy_max,1,m3,Shared capacity under mixed goods,J136-R004 frame 96,Direct display observation; limited to this trial.
+136,trade,aluminum_buy_price,440,MU/m3,Shared capacity under mixed goods,J136-R004 frame 101,Direct display observation; limited to this trial.
+136,trade,aluminum_buy_max,1,m3,Shared capacity under mixed goods,J136-R004 frame 101,Direct display observation; limited to this trial.
+136,trade,aluminum_volume,1,m3,Shared capacity under mixed goods,J136-R004 frame 106,Direct display observation; limited to this trial.
+136,trade,additional_purchase_refused,1,Boolean,Shared capacity under mixed goods,J136-R004 frame 106,Direct display observation; limited to this trial.
+136,trade,net_cash_change,120,MU,Shared capacity under mixed goods,J136-R004 frame 111,Direct display observation; limited to this trial.
+136,cargo,aluminum_volume,1,m3,Final four-material inventory,J136-R004 frame 111,Direct display observation; limited to this trial.
+136,cargo,cobalt_volume,4,m3,Final four-material inventory,J136-R004 frame 111,Direct display observation; limited to this trial.
+136,cargo,titanium_volume,31.6,m3,Final four-material inventory,J136-R004 frame 111,Direct display observation; limited to this trial.
+136,cargo,fuel_volume,13.4,m3,Final four-material inventory,J136-R004 frame 111,Direct display observation; limited to this trial.
+136,cargo,total_volume,50,m3,Sum of displayed volumes,J136-R004 frame 111,Calculated; not an artifact-capacity formula.
+136,cargo,aluminum_volume,1,m3,Final four-material inventory,J136-R007 frame 6,Direct display observation; limited to this trial.
+136,cargo,cobalt_volume,4,m3,Final four-material inventory,J136-R007 frame 6,Direct display observation; limited to this trial.
+136,cargo,titanium_volume,31.6,m3,Final four-material inventory,J136-R007 frame 6,Direct display observation; limited to this trial.
+136,cargo,fuel_volume,13.4,m3,Final four-material inventory,J136-R007 frame 6,Direct display observation; limited to this trial.
+136,cargo,total_volume,50,m3,Sum of displayed volumes,J136-R007 frame 6,Calculated; not an artifact-capacity formula.
+136,trade,balance,13780,MU,Restart sell inventory,J136-R007 frame 6,Direct display observation; limited to this trial.
+136,checkpoint,restart_verified,1,Boolean,Independent normal-save visible state confirmation,J136-R005 frame 12,Direct display observation; limited to this trial.
+136,checkpoint,restart_verified,1,Boolean,Independent normal-save visible state confirmation,J136-R006 frame 6,Direct display observation; limited to this trial.
+136,checkpoint,restart_verified,1,Boolean,Independent normal-save visible state confirmation,J136-R007 frame 6,Direct display observation; limited to this trial.
