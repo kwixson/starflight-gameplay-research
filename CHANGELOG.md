@@ -1,5 +1,10 @@
 # Changelog
 
+## Journal 148 — 2026-12-21
+
+- Added one archive, 6 runs, 223 matching captures, 194 attempted inputs and 131 curated measurements; no new digest exceptions.
+- Historical clue, bounded southeast prospect and aluminum round trip. See findings for limitations.
+
 ## Journal 147 — 2026-12-21
 
 - Added one archive, 6 runs, 384 matching captures, 760 attempted inputs and 147 curated measurements; no new digest exceptions.

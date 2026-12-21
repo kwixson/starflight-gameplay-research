@@ -1,0 +1,2 @@
+journal,archive_filename,research_title,archive_bytes,archive_sha256,zip_crc,run_logs,capture_records,hash_match,hash_mismatch,file_missing,key_attempts,first_utc,last_utc,archive_crc32
+148,Starflight_Journal_148.zip,"Historical contact clue, southeastern prospect and aluminum round trip",1745873,1e78232f3c27160bbf2b2f45497c79bcdcb1e2feff9d00ff36a7133fa2213228,pass,6,223,223,0,0,194,2026-12-21T19:21:38.381686+00:00,2026-12-21T19:27:44.616480+00:00,b1e212b8

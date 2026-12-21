@@ -1,0 +1,132 @@
+journal,category,metric,value,unit,context,source_reference,qualification
+148,communications,sector_x,150,display coordinate,"Matched source, response, termination or independent restart",J148-R001 frame 8,Direct display observation; limited to this trial.
+148,communications,sector_y,98,display coordinate,"Matched source, response, termination or independent restart",J148-R001 frame 8,Direct display observation; limited to this trial.
+148,communications,energy,15.4,display units,"Matched source, response, termination or independent restart",J148-R001 frame 8,Direct display observation; limited to this trial.
+148,communications,cargo,15,%,"Matched source, response, termination or independent restart",J148-R001 frame 8,Direct display observation; limited to this trial.
+148,communications,damage_indicated,0,Boolean,"Matched source, response, termination or independent restart",J148-R001 frame 8,Direct display observation; limited to this trial.
+148,communications,shield_up,0,Boolean,"Matched source, response, termination or independent restart",J148-R001 frame 8,Direct display observation; limited to this trial.
+148,communications,weapons_armed,0,Boolean,"Matched source, response, termination or independent restart",J148-R001 frame 8,Direct display observation; limited to this trial.
+148,communications,sector_x,150,display coordinate,"Matched source, response, termination or independent restart",J148-R001 frame 25,Direct display observation; limited to this trial.
+148,communications,sector_y,98,display coordinate,"Matched source, response, termination or independent restart",J148-R001 frame 25,Direct display observation; limited to this trial.
+148,communications,energy,15.4,display units,"Matched source, response, termination or independent restart",J148-R001 frame 25,Direct display observation; limited to this trial.
+148,communications,cargo,15,%,"Matched source, response, termination or independent restart",J148-R001 frame 25,Direct display observation; limited to this trial.
+148,communications,damage_indicated,0,Boolean,"Matched source, response, termination or independent restart",J148-R001 frame 25,Direct display observation; limited to this trial.
+148,communications,shield_up,0,Boolean,"Matched source, response, termination or independent restart",J148-R001 frame 25,Direct display observation; limited to this trial.
+148,communications,weapons_armed,0,Boolean,"Matched source, response, termination or independent restart",J148-R001 frame 25,Direct display observation; limited to this trial.
+148,communications,sector_x,150,display coordinate,"Matched source, response, termination or independent restart",J148-R001 frame 32,Direct display observation; limited to this trial.
+148,communications,sector_y,98,display coordinate,"Matched source, response, termination or independent restart",J148-R001 frame 32,Direct display observation; limited to this trial.
+148,communications,energy,15.4,display units,"Matched source, response, termination or independent restart",J148-R001 frame 32,Direct display observation; limited to this trial.
+148,communications,cargo,15,%,"Matched source, response, termination or independent restart",J148-R001 frame 32,Direct display observation; limited to this trial.
+148,communications,damage_indicated,0,Boolean,"Matched source, response, termination or independent restart",J148-R001 frame 32,Direct display observation; limited to this trial.
+148,communications,shield_up,0,Boolean,"Matched source, response, termination or independent restart",J148-R001 frame 32,Direct display observation; limited to this trial.
+148,communications,weapons_armed,0,Boolean,"Matched source, response, termination or independent restart",J148-R001 frame 32,Direct display observation; limited to this trial.
+148,communications,sector_x,150,display coordinate,"Matched source, response, termination or independent restart",J148-R004 frame 6,Direct display observation; limited to this trial.
+148,communications,sector_y,98,display coordinate,"Matched source, response, termination or independent restart",J148-R004 frame 6,Direct display observation; limited to this trial.
+148,communications,energy,15.4,display units,"Matched source, response, termination or independent restart",J148-R004 frame 6,Direct display observation; limited to this trial.
+148,communications,cargo,15,%,"Matched source, response, termination or independent restart",J148-R004 frame 6,Direct display observation; limited to this trial.
+148,communications,damage_indicated,0,Boolean,"Matched source, response, termination or independent restart",J148-R004 frame 6,Direct display observation; limited to this trial.
+148,communications,shield_up,0,Boolean,"Matched source, response, termination or independent restart",J148-R004 frame 6,Direct display observation; limited to this trial.
+148,communications,weapons_armed,0,Boolean,"Matched source, response, termination or independent restart",J148-R004 frame 6,Direct display observation; limited to this trial.
+148,communications,substantive_historical_reply,1,Boolean,"New historical topic selected; in-world testimony, not independent corroboration",J148-R001 frame 25,Direct display observation; limited to this trial.
+148,story,reported_discovery_year,2100,in-game year,"Attributed alien account of early fuel discovery, not independently verified",J148-R001 frame 25,Direct display observation; limited to this trial.
+148,story,reported_planet_index,4,index,Attributed location of early fuel discovery in Sol system; no site reached,J148-R001 frame 25,Direct display observation; limited to this trial.
+148,communications,terminated,1,Boolean,Contact ended with energy and damage unchanged at display resolution,J148-R001 frame 32,Direct display observation; limited to this trial.
+148,communications,contact_active,0,Boolean,Independent restart; message itself not verified to persist,J148-R004 frame 6,Direct display observation; limited to this trial.
+148,mining,latitude,43,degrees N,Landed ship inventory before/after bounded prospect or independent restart,J148-R002 frame 6,Direct display observation; limited to this trial.
+148,mining,longitude,19,degrees W,Landed ship inventory before/after bounded prospect or independent restart,J148-R002 frame 6,Direct display observation; limited to this trial.
+148,mining,tungsten_volume,7.7,m3,Landed ship inventory before/after bounded prospect or independent restart,J148-R002 frame 6,Direct display observation; limited to this trial.
+148,mining,chromium_volume,8.9,m3,Landed ship inventory before/after bounded prospect or independent restart,J148-R002 frame 6,Direct display observation; limited to this trial.
+148,mining,promethium_volume,4.3,m3,Landed ship inventory before/after bounded prospect or independent restart,J148-R002 frame 6,Direct display observation; limited to this trial.
+148,mining,fuel_volume,13.4,m3,Landed ship inventory before/after bounded prospect or independent restart,J148-R002 frame 6,Direct display observation; limited to this trial.
+148,mining,latitude,43,degrees N,Landed ship inventory before/after bounded prospect or independent restart,J148-R002 frame 54,Direct display observation; limited to this trial.
+148,mining,longitude,19,degrees W,Landed ship inventory before/after bounded prospect or independent restart,J148-R002 frame 54,Direct display observation; limited to this trial.
+148,mining,tungsten_volume,7.7,m3,Landed ship inventory before/after bounded prospect or independent restart,J148-R002 frame 54,Direct display observation; limited to this trial.
+148,mining,chromium_volume,8.9,m3,Landed ship inventory before/after bounded prospect or independent restart,J148-R002 frame 54,Direct display observation; limited to this trial.
+148,mining,promethium_volume,4.3,m3,Landed ship inventory before/after bounded prospect or independent restart,J148-R002 frame 54,Direct display observation; limited to this trial.
+148,mining,fuel_volume,13.4,m3,Landed ship inventory before/after bounded prospect or independent restart,J148-R002 frame 54,Direct display observation; limited to this trial.
+148,mining,latitude,43,degrees N,Landed ship inventory before/after bounded prospect or independent restart,J148-R005 frame 10,Direct display observation; limited to this trial.
+148,mining,longitude,19,degrees W,Landed ship inventory before/after bounded prospect or independent restart,J148-R005 frame 10,Direct display observation; limited to this trial.
+148,mining,tungsten_volume,7.7,m3,Landed ship inventory before/after bounded prospect or independent restart,J148-R005 frame 10,Direct display observation; limited to this trial.
+148,mining,chromium_volume,8.9,m3,Landed ship inventory before/after bounded prospect or independent restart,J148-R005 frame 10,Direct display observation; limited to this trial.
+148,mining,promethium_volume,4.3,m3,Landed ship inventory before/after bounded prospect or independent restart,J148-R005 frame 10,Direct display observation; limited to this trial.
+148,mining,fuel_volume,13.4,m3,Landed ship inventory before/after bounded prospect or independent restart,J148-R005 frame 10,Direct display observation; limited to this trial.
+148,exploration,latitude,43,degrees N,"Sample of outward/return corridor, not isolated cause of efficiency",J148-R002 frame 12,Direct display observation; limited to this trial.
+148,exploration,longitude,19,degrees W,"Sample of outward/return corridor, not isolated cause of efficiency",J148-R002 frame 12,Direct display observation; limited to this trial.
+148,exploration,vehicle_energy,100,%,"Sample of outward/return corridor, not isolated cause of efficiency",J148-R002 frame 12,Direct display observation; limited to this trial.
+148,exploration,vehicle_efficiency,16,%,"Sample of outward/return corridor, not isolated cause of efficiency",J148-R002 frame 12,Direct display observation; limited to this trial.
+148,exploration,distance_to_ship,1,km displayed,"Sample of outward/return corridor, not isolated cause of efficiency",J148-R002 frame 12,Direct display observation; limited to this trial.
+148,exploration,vehicle_cargo,0,%,"Sample of outward/return corridor, not isolated cause of efficiency",J148-R002 frame 12,Direct display observation; limited to this trial.
+148,exploration,vitality,100,%,"Sample of outward/return corridor, not isolated cause of efficiency",J148-R002 frame 12,Direct display observation; limited to this trial.
+148,exploration,latitude,42,degrees N,"Sample of outward/return corridor, not isolated cause of efficiency",J148-R002 frame 18,Direct display observation; limited to this trial.
+148,exploration,longitude,18,degrees W,"Sample of outward/return corridor, not isolated cause of efficiency",J148-R002 frame 18,Direct display observation; limited to this trial.
+148,exploration,vehicle_energy,98,%,"Sample of outward/return corridor, not isolated cause of efficiency",J148-R002 frame 18,Direct display observation; limited to this trial.
+148,exploration,vehicle_efficiency,16,%,"Sample of outward/return corridor, not isolated cause of efficiency",J148-R002 frame 18,Direct display observation; limited to this trial.
+148,exploration,distance_to_ship,6,km displayed,"Sample of outward/return corridor, not isolated cause of efficiency",J148-R002 frame 18,Direct display observation; limited to this trial.
+148,exploration,vehicle_cargo,0,%,"Sample of outward/return corridor, not isolated cause of efficiency",J148-R002 frame 18,Direct display observation; limited to this trial.
+148,exploration,vitality,100,%,"Sample of outward/return corridor, not isolated cause of efficiency",J148-R002 frame 18,Direct display observation; limited to this trial.
+148,exploration,latitude,41,degrees N,"Sample of outward/return corridor, not isolated cause of efficiency",J148-R002 frame 21,Direct display observation; limited to this trial.
+148,exploration,longitude,17,degrees W,"Sample of outward/return corridor, not isolated cause of efficiency",J148-R002 frame 21,Direct display observation; limited to this trial.
+148,exploration,vehicle_energy,94,%,"Sample of outward/return corridor, not isolated cause of efficiency",J148-R002 frame 21,Direct display observation; limited to this trial.
+148,exploration,vehicle_efficiency,14,%,"Sample of outward/return corridor, not isolated cause of efficiency",J148-R002 frame 21,Direct display observation; limited to this trial.
+148,exploration,distance_to_ship,14,km displayed,"Sample of outward/return corridor, not isolated cause of efficiency",J148-R002 frame 21,Direct display observation; limited to this trial.
+148,exploration,vehicle_cargo,0,%,"Sample of outward/return corridor, not isolated cause of efficiency",J148-R002 frame 21,Direct display observation; limited to this trial.
+148,exploration,vitality,100,%,"Sample of outward/return corridor, not isolated cause of efficiency",J148-R002 frame 21,Direct display observation; limited to this trial.
+148,exploration,latitude,41,degrees N,"Sample of outward/return corridor, not isolated cause of efficiency",J148-R002 frame 24,Direct display observation; limited to this trial.
+148,exploration,longitude,17,degrees W,"Sample of outward/return corridor, not isolated cause of efficiency",J148-R002 frame 24,Direct display observation; limited to this trial.
+148,exploration,vehicle_energy,92,%,"Sample of outward/return corridor, not isolated cause of efficiency",J148-R002 frame 24,Direct display observation; limited to this trial.
+148,exploration,vehicle_efficiency,14,%,"Sample of outward/return corridor, not isolated cause of efficiency",J148-R002 frame 24,Direct display observation; limited to this trial.
+148,exploration,distance_to_ship,17,km displayed,"Sample of outward/return corridor, not isolated cause of efficiency",J148-R002 frame 24,Direct display observation; limited to this trial.
+148,exploration,vehicle_cargo,0,%,"Sample of outward/return corridor, not isolated cause of efficiency",J148-R002 frame 24,Direct display observation; limited to this trial.
+148,exploration,vitality,100,%,"Sample of outward/return corridor, not isolated cause of efficiency",J148-R002 frame 24,Direct display observation; limited to this trial.
+148,exploration,latitude,43,degrees N,"Sample of outward/return corridor, not isolated cause of efficiency",J148-R002 frame 37,Direct display observation; limited to this trial.
+148,exploration,longitude,18,degrees W,"Sample of outward/return corridor, not isolated cause of efficiency",J148-R002 frame 37,Direct display observation; limited to this trial.
+148,exploration,vehicle_energy,86,%,"Sample of outward/return corridor, not isolated cause of efficiency",J148-R002 frame 37,Direct display observation; limited to this trial.
+148,exploration,vehicle_efficiency,15,%,"Sample of outward/return corridor, not isolated cause of efficiency",J148-R002 frame 37,Direct display observation; limited to this trial.
+148,exploration,distance_to_ship,2,km displayed,"Sample of outward/return corridor, not isolated cause of efficiency",J148-R002 frame 37,Direct display observation; limited to this trial.
+148,exploration,vehicle_cargo,0,%,"Sample of outward/return corridor, not isolated cause of efficiency",J148-R002 frame 37,Direct display observation; limited to this trial.
+148,exploration,vitality,100,%,"Sample of outward/return corridor, not isolated cause of efficiency",J148-R002 frame 37,Direct display observation; limited to this trial.
+148,exploration,latitude,43,degrees N,"Sample of outward/return corridor, not isolated cause of efficiency",J148-R002 frame 44,Direct display observation; limited to this trial.
+148,exploration,longitude,19,degrees W,"Sample of outward/return corridor, not isolated cause of efficiency",J148-R002 frame 44,Direct display observation; limited to this trial.
+148,exploration,vehicle_energy,84,%,"Sample of outward/return corridor, not isolated cause of efficiency",J148-R002 frame 44,Direct display observation; limited to this trial.
+148,exploration,vehicle_efficiency,15,%,"Sample of outward/return corridor, not isolated cause of efficiency",J148-R002 frame 44,Direct display observation; limited to this trial.
+148,exploration,distance_to_ship,0,km displayed,"Sample of outward/return corridor, not isolated cause of efficiency",J148-R002 frame 44,Direct display observation; limited to this trial.
+148,exploration,vehicle_cargo,0,%,"Sample of outward/return corridor, not isolated cause of efficiency",J148-R002 frame 44,Direct display observation; limited to this trial.
+148,exploration,vitality,100,%,"Sample of outward/return corridor, not isolated cause of efficiency",J148-R002 frame 44,Direct display observation; limited to this trial.
+148,exploration,vehicle_energy_delta,-16,percentage points,Calculated f44 minus f12 before refueling,J148-R002 frame 44,Direct display observation; limited to this trial.
+148,exploration,vehicle_refuel_notice,1,Boolean,Reached ship; zero observed cargo,J148-R002 frame 45,Direct display observation; limited to this trial.
+148,mining,successful_pickups,0,count,"Bounded scouting; no target recognized, no pickup attempted, not proof of regional absence",J148-R002 frame 54,Direct display observation; limited to this trial.
+148,exploration,sortie_fuel_delta,0,m3 displayed,Calculated f54 minus f6; below-display changes not ruled out,J148-R002 frame 54,Direct display observation; limited to this trial.
+148,trade,balance,44,MU,Displayed inventory/balance; zero for absence after complete sale,J148-R003 frame 34,Direct display observation; limited to this trial.
+148,trade,aluminum_volume,1,m3,Displayed inventory/balance; zero for absence after complete sale,J148-R003 frame 34,Direct display observation; limited to this trial.
+148,trade,fuel_volume,13.1,m3,Displayed inventory/balance; zero for absence after complete sale,J148-R003 frame 34,Direct display observation; limited to this trial.
+148,trade,balance,264,MU,Displayed inventory/balance; zero for absence after complete sale,J148-R003 frame 52,Direct display observation; limited to this trial.
+148,trade,aluminum_volume,0,m3,Displayed inventory/balance; zero for absence after complete sale,J148-R003 frame 52,Direct display observation; limited to this trial.
+148,trade,fuel_volume,13.1,m3,Displayed inventory/balance; zero for absence after complete sale,J148-R003 frame 52,Direct display observation; limited to this trial.
+148,trade,balance,264,MU,Displayed inventory/balance; zero for absence after complete sale,J148-R003 frame 60,Direct display observation; limited to this trial.
+148,trade,aluminum_volume,0,m3,Displayed inventory/balance; zero for absence after complete sale,J148-R003 frame 60,Direct display observation; limited to this trial.
+148,trade,fuel_volume,13.1,m3,Displayed inventory/balance; zero for absence after complete sale,J148-R003 frame 60,Direct display observation; limited to this trial.
+148,trade,balance,0,MU,Displayed inventory/balance; zero for absence after complete sale,J148-R003 frame 74,Direct display observation; limited to this trial.
+148,trade,aluminum_volume,0.6,m3,Displayed inventory/balance; zero for absence after complete sale,J148-R003 frame 74,Direct display observation; limited to this trial.
+148,trade,fuel_volume,13.1,m3,Displayed inventory/balance; zero for absence after complete sale,J148-R003 frame 74,Direct display observation; limited to this trial.
+148,trade,balance,0,MU,Displayed inventory/balance; zero for absence after complete sale,J148-R003 frame 81,Direct display observation; limited to this trial.
+148,trade,aluminum_volume,0.6,m3,Displayed inventory/balance; zero for absence after complete sale,J148-R003 frame 81,Direct display observation; limited to this trial.
+148,trade,fuel_volume,13.1,m3,Displayed inventory/balance; zero for absence after complete sale,J148-R003 frame 81,Direct display observation; limited to this trial.
+148,trade,aluminum_unit_quote,220,MU/m3,Sell or buy quote; actual transactions below,J148-R003 frame 34,Direct display observation; limited to this trial.
+148,trade,aluminum_unit_quote,440,MU/m3,Sell or buy quote; actual transactions below,J148-R003 frame 60,Direct display observation; limited to this trial.
+148,trade,aluminum_unit_quote,220,MU/m3,Sell or buy quote; actual transactions below,J148-R003 frame 81,Direct display observation; limited to this trial.
+148,trade,selection_advance_failed,1,Boolean,"Bounded failed downward selection from header, distinct from transaction failure",J148-R003 frame 41,Direct display observation; limited to this trial.
+148,trade,aluminum_sale_maximum,1,m3,Displayed maximum,J148-R003 frame 47,Direct display observation; limited to this trial.
+148,trade,aluminum_sold,1,m3,Calculated full inventory removal f34 to f52,J148-R003 frame 52,Direct display observation; limited to this trial.
+148,trade,sale_credit,220,MU,Calculated balance change f34 to f52,J148-R003 frame 52,Direct display observation; limited to this trial.
+148,trade,aluminum_purchase_maximum,0.6,m3,Displayed upper bound at balance264 and quote440,J148-R003 frame 69,Direct display observation; limited to this trial.
+148,trade,aluminum_purchased,0.6,m3,Actual repurchase f74 and f81,J148-R003 frame 81,Direct display observation; limited to this trial.
+148,trade,purchase_debit,264,MU,Calculated f52 balance minus f81 balance,J148-R003 frame 81,Direct display observation; limited to this trial.
+148,trade,net_balance_delta,-44,MU,Calculated f81 minus f34,J148-R003 frame 81,Direct display observation; limited to this trial.
+148,trade,net_aluminum_delta,-0.4,m3,Calculated f81 minus f34,J148-R003 frame 81,Direct display observation; limited to this trial.
+148,trade,quantity_recovered,60,%,Calculated f81 quantity divided by f34 quantity,J148-R003 frame 81,Direct display observation; limited to this trial.
+148,trade,balance,0,MU,Independent normal-save restart,J148-R006 frame 6,Direct display observation; limited to this trial.
+148,trade,aluminum_volume,0.6,m3,Independent normal-save restart,J148-R006 frame 6,Direct display observation; limited to this trial.
+148,trade,fuel_volume,13.1,m3,Independent normal-save restart,J148-R006 frame 6,Direct display observation; limited to this trial.
+148,checkpoint,restart_verified,1,Boolean,Independent normal-save restart; verifier not resaved,J148-R004 frame 6,Direct display observation; limited to this trial.
+148,checkpoint,restart_verified,1,Boolean,Independent normal-save restart; verifier not resaved,J148-R005 frame 10,Direct display observation; limited to this trial.
+148,checkpoint,restart_verified,1,Boolean,Independent normal-save restart; verifier not resaved,J148-R006 frame 6,Direct display observation; limited to this trial.
