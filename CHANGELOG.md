@@ -1,5 +1,10 @@
 # Changelog
 
+## Journal 142 — 2026-12-21
+
+- Added one archive, 6 runs, 425 matching captures, 1,068 attempted inputs and 58 curated measurements; no new digest exceptions.
+- Docked shield readiness, physician assignment, and bounded docking trial. See findings for limitations.
+
 ## Journal 141 — 2026-12-21
 
 - Added one archive, 7 runs, 380 matching captures, 576 attempted inputs and 135 curated measurements; no new digest exceptions.

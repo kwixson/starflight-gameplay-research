@@ -1,0 +1,2 @@
+journal,archive_filename,research_title,archive_bytes,archive_sha256,zip_crc,run_logs,capture_records,hash_match,hash_mismatch,file_missing,key_attempts,first_utc,last_utc,archive_crc32
+142,Starflight_Journal_142.zip,"Docking approach, docked shield readiness and physician assignment",2519518,8f6bf21bc768bec185e35d9d68c2114d9ff52b3e42588e74a1ac96ba713d5785,pass,6,425,425,0,0,1068,2026-12-21T13:23:00.856669+00:00,2026-12-21T13:33:47.618774+00:00,b11e4c34

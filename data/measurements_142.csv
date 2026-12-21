@@ -1,0 +1,59 @@
+journal,category,metric,value,unit,context,source_reference,qualification
+142,navigation,x,125,display coordinate,Home local system direct approach; sampled status,J142-R001 frame 6,Direct display observation; limited to this trial.
+142,navigation,y,100,display coordinate,Home local system direct approach; sampled status,J142-R001 frame 6,Direct display observation; limited to this trial.
+142,navigation,energy,11.4,display units,Home local system direct approach; sampled status,J142-R001 frame 6,Direct display observation; limited to this trial.
+142,navigation,cargo,11,%,Home local system direct approach; sampled status,J142-R001 frame 6,Direct display observation; limited to this trial.
+142,navigation,damage_indicated,0,Boolean,Home local system direct approach; sampled status,J142-R001 frame 6,Direct display observation; limited to this trial.
+142,navigation,x,125,display coordinate,Home local system direct approach; sampled status,J142-R001 frame 127,Direct display observation; limited to this trial.
+142,navigation,y,100,display coordinate,Home local system direct approach; sampled status,J142-R001 frame 127,Direct display observation; limited to this trial.
+142,navigation,energy,11.4,display units,Home local system direct approach; sampled status,J142-R001 frame 127,Direct display observation; limited to this trial.
+142,navigation,cargo,11,%,Home local system direct approach; sampled status,J142-R001 frame 127,Direct display observation; limited to this trial.
+142,navigation,damage_indicated,0,Boolean,Home local system direct approach; sampled status,J142-R001 frame 127,Direct display observation; limited to this trial.
+142,navigation,docking_confirmed,0,Boolean,Failed bounded direct approach; no explicit docking cue,J142-R001 frame 127,Direct display observation; limited to this trial.
+142,navigation,displayed_energy_change,0,display units,Calculated f127 minus f6; display precision only,J142-R001 frame 127,Direct display observation; limited to this trial.
+142,navigation,elapsed_display_day_change,7,display day units,Calculated displayed day difference; not simulation elapsed time,J142-R001 frame 127,Direct display observation; limited to this trial.
+142,navigation,launch_confirmed,0,Boolean,Aborted launch attempt at security modal; no departure,J142-R002 frame 47,Direct display observation; limited to this trial.
+142,crew,medicine,70,display units,Original assigned physician file,J142-R003 frame 42,Direct display observation; limited to this trial.
+142,crew,vitality,100,%,Original assigned physician file,J142-R003 frame 42,Direct display observation; limited to this trial.
+142,crew,medicine,200,display units,Final assignment after correction; no injury,J142-R003 frame 99,Direct display observation; limited to this trial.
+142,crew,vitality,100,%,Final assignment after correction; no injury,J142-R003 frame 99,Direct display observation; limited to this trial.
+142,crew,durability,6,display units,Final assignment after correction; no injury,J142-R003 frame 99,Direct display observation; limited to this trial.
+142,crew,learning_rate,9,display units,Final assignment after correction; no injury,J142-R003 frame 99,Direct display observation; limited to this trial.
+142,crew,doctor_changed,1,Boolean,Final assignment after correction; no injury,J142-R003 frame 99,Direct display observation; limited to this trial.
+142,crew,other_roles_retained,5,roles,Final assignment after correction; no injury,J142-R003 frame 99,Direct display observation; limited to this trial.
+142,crew,preflight_complete,1,Boolean,Bridge after assignment,J142-R003 frame 120,Direct display observation; limited to this trial.
+142,crew,energy,13.4,display units,Bridge after assignment,J142-R003 frame 120,Direct display observation; limited to this trial.
+142,crew,cargo,14,%,Bridge after assignment,J142-R003 frame 120,Direct display observation; limited to this trial.
+142,crew,damage_indicated,0,Boolean,Bridge after assignment,J142-R003 frame 120,Direct display observation; limited to this trial.
+142,crew,operational_doctor_changed,1,Boolean,Bridge physician role reflects assignment,J142-R003 frame 138,Direct display observation; limited to this trial.
+142,crew,vitality,100,%,Doctor self-examination,J142-R003 frame 147,Direct display observation; limited to this trial.
+142,crew,durability,6,display units,Doctor self-examination,J142-R003 frame 147,Direct display observation; limited to this trial.
+142,crew,treatment_refused_healthy,1,Boolean,Explicit treatment not required; no injury recovery tested,J142-R003 frame 155,Direct display observation; limited to this trial.
+142,checkpoint,restart_verified,1,Boolean,Doctor role verified on fresh normal save,J142-R005 frame 6,Direct display observation; limited to this trial.
+142,defense,shield_up,0,Boolean,Docked readiness; no combat or flight; status display only,J142-R004 frame 23,Direct display observation; limited to this trial.
+142,defense,energy,13.4,display units,Docked readiness; no combat or flight; status display only,J142-R004 frame 23,Direct display observation; limited to this trial.
+142,defense,cargo,99,%,Docked readiness; no combat or flight; status display only,J142-R004 frame 23,Direct display observation; limited to this trial.
+142,defense,damage_indicated,0,Boolean,Docked readiness; no combat or flight; status display only,J142-R004 frame 23,Direct display observation; limited to this trial.
+142,defense,weapons_armed,0,Boolean,Docked readiness; no combat or flight; status display only,J142-R004 frame 23,Direct display observation; limited to this trial.
+142,defense,shield_up,1,Boolean,Docked readiness; no combat or flight; status display only,J142-R004 frame 36,Direct display observation; limited to this trial.
+142,defense,energy,13.4,display units,Docked readiness; no combat or flight; status display only,J142-R004 frame 36,Direct display observation; limited to this trial.
+142,defense,cargo,99,%,Docked readiness; no combat or flight; status display only,J142-R004 frame 36,Direct display observation; limited to this trial.
+142,defense,damage_indicated,0,Boolean,Docked readiness; no combat or flight; status display only,J142-R004 frame 36,Direct display observation; limited to this trial.
+142,defense,weapons_armed,0,Boolean,Docked readiness; no combat or flight; status display only,J142-R004 frame 36,Direct display observation; limited to this trial.
+142,defense,shield_up,0,Boolean,Docked readiness; no combat or flight; status display only,J142-R004 frame 41,Direct display observation; limited to this trial.
+142,defense,energy,13.4,display units,Docked readiness; no combat or flight; status display only,J142-R004 frame 41,Direct display observation; limited to this trial.
+142,defense,cargo,99,%,Docked readiness; no combat or flight; status display only,J142-R004 frame 41,Direct display observation; limited to this trial.
+142,defense,damage_indicated,0,Boolean,Docked readiness; no combat or flight; status display only,J142-R004 frame 41,Direct display observation; limited to this trial.
+142,defense,weapons_armed,0,Boolean,Docked readiness; no combat or flight; status display only,J142-R004 frame 41,Direct display observation; limited to this trial.
+142,defense,shield_up,1,Boolean,Docked readiness; no combat or flight; status display only,J142-R004 frame 45,Direct display observation; limited to this trial.
+142,defense,energy,13.4,display units,Docked readiness; no combat or flight; status display only,J142-R004 frame 45,Direct display observation; limited to this trial.
+142,defense,cargo,99,%,Docked readiness; no combat or flight; status display only,J142-R004 frame 45,Direct display observation; limited to this trial.
+142,defense,damage_indicated,0,Boolean,Docked readiness; no combat or flight; status display only,J142-R004 frame 45,Direct display observation; limited to this trial.
+142,defense,weapons_armed,0,Boolean,Docked readiness; no combat or flight; status display only,J142-R004 frame 45,Direct display observation; limited to this trial.
+142,checkpoint,shield_up,1,Boolean,Fresh restart; highlighted action invoked by bootstrap Enter at f5,J142-R006 frame 4,Direct display observation; limited to this trial.
+142,checkpoint,energy,13.4,display units,Fresh restart; highlighted action invoked by bootstrap Enter at f5,J142-R006 frame 4,Direct display observation; limited to this trial.
+142,checkpoint,cargo,99,%,Fresh restart; highlighted action invoked by bootstrap Enter at f5,J142-R006 frame 4,Direct display observation; limited to this trial.
+142,checkpoint,shield_up,0,Boolean,Fresh restart; highlighted action invoked by bootstrap Enter at f5,J142-R006 frame 6,Direct display observation; limited to this trial.
+142,checkpoint,energy,13.4,display units,Fresh restart; highlighted action invoked by bootstrap Enter at f5,J142-R006 frame 6,Direct display observation; limited to this trial.
+142,checkpoint,cargo,99,%,Fresh restart; highlighted action invoked by bootstrap Enter at f5,J142-R006 frame 6,Direct display observation; limited to this trial.
+142,checkpoint,restart_verified,1,Boolean,Fresh save shows shields up prior to additional bootstrap input,J142-R006 frame 4,Direct display observation; limited to this trial.
