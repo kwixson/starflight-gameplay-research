@@ -1,5 +1,10 @@
 # Changelog
 
+## Journal 133 — 2026-12-20
+
+- Added one archive, 7 runs, 229 matching captures, 351 attempted inputs and 107 curated measurements; no new digest exceptions.
+- Separate trade entries, chromium retrieval, interrupted repair and historical communication. See findings for observed outcomes and limitations.
+
 ## Journal 132 — 2026-12-20
 
 - Added one archive, 7 runs, 523 matching captures, 1,235 attempted inputs and 104 curated measurements; no new digest exceptions.

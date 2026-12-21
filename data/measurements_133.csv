@@ -1,0 +1,108 @@
+journal,category,metric,value,unit,context,source_reference,qualification
+133,trade,balance,6450,MU,Bank starting after prior visit and restart,J133-R001 frame 6,Direct display; single branch observation
+133,trade,prior depot debit,2572,MU,Bank starting after prior visit and restart,J133-R001 frame 6,Direct display; single branch observation
+133,trade,molybdenum buy quote,320,MU/m3,Purchase quote,J133-R001 frame 15,Direct display; single branch observation
+133,trade,molybdenum stock,1.0,m3,Purchase quote,J133-R001 frame 15,Direct display; single branch observation
+133,trade,balance,6450,MU,Purchase quote,J133-R001 frame 15,Direct display; single branch observation
+133,trade,molybdenum stock,1.5,m3,Purchase confirmed,J133-R001 frame 19,Stock and balance directly displayed; purchased quantity and debit calculated from f15 and f19
+133,trade,balance,6290,MU,Purchase confirmed,J133-R001 frame 19,Stock and balance directly displayed; purchased quantity and debit calculated from f15 and f19
+133,trade,molybdenum purchased,0.5,m3,Purchase confirmed,J133-R001 frame 19,Stock and balance directly displayed; purchased quantity and debit calculated from f15 and f19
+133,trade,debit,160,MU,Purchase confirmed,J133-R001 frame 19,Stock and balance directly displayed; purchased quantity and debit calculated from f15 and f19
+133,trade,balance,6290,MU,Bank after distinct depot visit,J133-R001 frame 30,Direct visible lines same displayed game date; not a universal rule or isolated grouping trigger
+133,trade,latest depot debit,160,MU,Bank after distinct depot visit,J133-R001 frame 30,Direct visible lines same displayed game date; not a universal rule or isolated grouping trigger
+133,trade,previous depot debit,2572,MU,Bank after distinct depot visit,J133-R001 frame 30,Direct visible lines same displayed game date; not a universal rule or isolated grouping trigger
+133,trade,distinct adjacent depot ledger entries,2,entries,Bank after distinct depot visit,J133-R001 frame 30,Direct visible lines same displayed game date; not a universal rule or isolated grouping trigger
+133,mining,latitude north,43,coordinate,Initial ship hold,J133-R002 frame 6,Direct display; single branch observation
+133,mining,longitude west,19,coordinate,Initial ship hold,J133-R002 frame 6,Direct display; single branch observation
+133,mining,tungsten,2.6,m3,Initial ship hold,J133-R002 frame 6,Direct display; single branch observation
+133,mining,chromium,7.9,m3,Initial ship hold,J133-R002 frame 6,Direct display; single branch observation
+133,mining,promethium,4.3,m3,Initial ship hold,J133-R002 frame 6,Direct display; single branch observation
+133,mining,fuel,13.4,m3,Initial ship hold,J133-R002 frame 6,Direct display; single branch observation
+133,mining,latitude north,43,coordinate,Vehicle outward samples,J133-R002 frame 11,Displayed samples; no per-step energy formula
+133,mining,longitude west,19,coordinate,Vehicle outward samples,J133-R002 frame 11,Displayed samples; no per-step energy formula
+133,mining,vehicle energy,100,%,Vehicle outward samples,J133-R002 frame 11,Displayed samples; no per-step energy formula
+133,mining,efficiency,16,%,Vehicle outward samples,J133-R002 frame 11,Displayed samples; no per-step energy formula
+133,mining,ship distance,1,km,Vehicle outward samples,J133-R002 frame 11,Displayed samples; no per-step energy formula
+133,mining,latitude north,42,coordinate,Vehicle outward samples,J133-R002 frame 15,Displayed samples; no per-step energy formula
+133,mining,longitude west,19,coordinate,Vehicle outward samples,J133-R002 frame 15,Displayed samples; no per-step energy formula
+133,mining,vehicle energy,97,%,Vehicle outward samples,J133-R002 frame 15,Displayed samples; no per-step energy formula
+133,mining,efficiency,14,%,Vehicle outward samples,J133-R002 frame 15,Displayed samples; no per-step energy formula
+133,mining,ship distance,6,km,Vehicle outward samples,J133-R002 frame 15,Displayed samples; no per-step energy formula
+133,mining,latitude north,41,coordinate,Vehicle outward samples,J133-R002 frame 18,Displayed samples; no per-step energy formula
+133,mining,longitude west,18,coordinate,Vehicle outward samples,J133-R002 frame 18,Displayed samples; no per-step energy formula
+133,mining,vehicle energy,94,%,Vehicle outward samples,J133-R002 frame 18,Displayed samples; no per-step energy formula
+133,mining,efficiency,13,%,Vehicle outward samples,J133-R002 frame 18,Displayed samples; no per-step energy formula
+133,mining,ship distance,11,km,Vehicle outward samples,J133-R002 frame 18,Displayed samples; no per-step energy formula
+133,mining,latitude north,42,coordinate,Vehicle outward samples,J133-R002 frame 21,Displayed samples; no per-step energy formula
+133,mining,longitude west,18,coordinate,Vehicle outward samples,J133-R002 frame 21,Displayed samples; no per-step energy formula
+133,mining,vehicle energy,91,%,Vehicle outward samples,J133-R002 frame 21,Displayed samples; no per-step energy formula
+133,mining,efficiency,15,%,Vehicle outward samples,J133-R002 frame 21,Displayed samples; no per-step energy formula
+133,mining,ship distance,9,km,Vehicle outward samples,J133-R002 frame 21,Displayed samples; no per-step energy formula
+133,mining,latitude north,42,coordinate,Vehicle outward samples,J133-R002 frame 27,Displayed samples; no per-step energy formula
+133,mining,longitude west,18,coordinate,Vehicle outward samples,J133-R002 frame 27,Displayed samples; no per-step energy formula
+133,mining,vehicle energy,90,%,Vehicle outward samples,J133-R002 frame 27,Displayed samples; no per-step energy formula
+133,mining,efficiency,16,%,Vehicle outward samples,J133-R002 frame 27,Displayed samples; no per-step energy formula
+133,mining,ship distance,8,km,Vehicle outward samples,J133-R002 frame 27,Displayed samples; no per-step energy formula
+133,mining,chromium,1.0,m3,Selected ground resource,J133-R002 frame 27,Direct display; single branch observation
+133,mining,unit value,260,display units,Selected ground resource,J133-R002 frame 27,Direct display; single branch observation
+133,mining,vitality,100,%,Selected ground resource,J133-R002 frame 27,Direct display; single branch observation
+133,mining,ground cue cleared,1,boolean,After transfer into vehicle,J133-R002 frame 33,Direct display; single branch observation
+133,mining,vehicle cargo,2,%,After transfer into vehicle,J133-R002 frame 33,Direct display; single branch observation
+133,mining,vehicle energy,90,%,After transfer into vehicle,J133-R002 frame 33,Direct display; single branch observation
+133,mining,vitality,100,%,After transfer into vehicle,J133-R002 frame 33,Direct display; single branch observation
+133,mining,ship distance,0,km,Reached ship,J133-R002 frame 45,Direct display; single branch observation
+133,mining,vehicle energy,86,%,Reached ship,J133-R002 frame 45,Direct display; single branch observation
+133,mining,efficiency,15,%,Reached ship,J133-R002 frame 45,Direct display; single branch observation
+133,mining,vitality,100,%,Reached ship,J133-R002 frame 45,Direct display; single branch observation
+133,mining,vehicle cargo,2,%,Reached ship,J133-R002 frame 45,Direct display; single branch observation
+133,mining,chromium,8.9,m3,Ship hold after returning,J133-R002 frame 52,Direct display; single branch observation
+133,mining,tungsten,2.6,m3,Ship hold after returning,J133-R002 frame 52,Direct display; single branch observation
+133,mining,promethium,4.3,m3,Ship hold after returning,J133-R002 frame 52,Direct display; single branch observation
+133,mining,fuel,13.4,m3,Ship hold after returning,J133-R002 frame 52,Direct display; single branch observation
+133,mining,chromium increase,1.0,m3,Recovered resource transferred to ship,J133-R002 frame 52,"Calculated difference from f6, not global ore distribution"
+133,repair,hull condition,54,%,Declined change of repair target,J133-R003 frame 9,Direct display; single branch observation
+133,repair,repair estimate,2,days,Declined change of repair target,J133-R003 frame 9,Direct display; single branch observation
+133,repair,hull repair active,1,boolean,Declined change of repair target,J133-R003 frame 9,Direct display; single branch observation
+133,repair,engine condition,82,%,Engine status inspected,J133-R003 frame 20,"Displayed estimate, not actual completed repair duration"
+133,repair,engine repair estimate,22,hours,Engine status inspected,J133-R003 frame 20,"Displayed estimate, not actual completed repair duration"
+133,repair,hull condition,54,%,Hull status after declining switch,J133-R003 frame 27,Direct display; single branch observation
+133,repair,hull repair active,1,boolean,Hull status after declining switch,J133-R003 frame 27,Direct display; single branch observation
+133,repair,same target already under repair,1,boolean,Selecting already active target elicited confirmation,J133-R003 frame 39,Direct display; single branch observation
+133,combat,sector x,138,coordinate,Passive science inspection before encounter,J133-R003 frame 49,Direct display; single branch observation
+133,combat,sector y,103,coordinate,Passive science inspection before encounter,J133-R003 frame 49,Direct display; single branch observation
+133,combat,energy,1.6,display units,Passive science inspection before encounter,J133-R003 frame 49,Direct display; single branch observation
+133,combat,cargo,1,%,Passive science inspection before encounter,J133-R003 frame 49,Direct display; single branch observation
+133,combat,shields raised,0,boolean,Passive science inspection before encounter,J133-R003 frame 49,Direct display; single branch observation
+133,combat,weapons armed,0,boolean,Passive science inspection before encounter,J133-R003 frame 49,Direct display; single branch observation
+133,combat,hostile notices visible,1,boolean,During passive inspection,J133-R003 frame 51,Directly displayed; no projectile count or per-projectile causal attribution
+133,combat,crew wound reported,1,boolean,During passive inspection,J133-R003 frame 51,Directly displayed; no projectile count or per-projectile causal attribution
+133,combat,ship destroyed,1,boolean,Terminal state during passive inspection,J133-R003 frame 52,"Game-over direct, own actions from attempt log f50–55; repair progress test interrupted"
+133,combat,own maneuver during passive batch,0,boolean,Terminal state during passive inspection,J133-R003 frame 52,"Game-over direct, own actions from attempt log f50–55; repair progress test interrupted"
+133,combat,own firing during passive batch,0,boolean,Terminal state during passive inspection,J133-R003 frame 52,"Game-over direct, own actions from attempt log f50–55; repair progress test interrupted"
+133,communication,sector x,150,coordinate,Established contact start,J133-R004 frame 6,Direct display; single branch observation
+133,communication,sector y,98,coordinate,Established contact start,J133-R004 frame 6,Direct display; single branch observation
+133,communication,energy,15.4,display units,Established contact start,J133-R004 frame 6,Direct display; single branch observation
+133,communication,cargo,15,%,Established contact start,J133-R004 frame 6,Direct display; single branch observation
+133,communication,damage,0,reported damage,Established contact start,J133-R004 frame 6,Direct display; single branch observation
+133,communication,substantive reply observed,1,boolean,Historical topic request,J133-R004 frame 20,Qualitative coding of directly observed reply; content not independently verified
+133,communication,different reply to repeated topic,1,boolean,Second request on same historical topic,J133-R004 frame 29,Qualitative comparison with f20; not proof all replies vary
+133,communication,substantive reply observed,1,boolean,Changed to topic about other groups,J133-R004 frame 37,Qualitative coding; no new independent historical verification
+133,communication,termination observed,1,boolean,Interaction terminated by selected action,J133-R004 frame 41,Direct display; single branch observation
+133,communication,energy,15.4,display units,Interaction terminated by selected action,J133-R004 frame 41,Direct display; single branch observation
+133,communication,cargo,15,%,Interaction terminated by selected action,J133-R004 frame 41,Direct display; single branch observation
+133,communication,damage,0,reported damage,Interaction terminated by selected action,J133-R004 frame 41,Direct display; single branch observation
+133,trade,balance,6290,MU,Independent bank restart,J133-R005 frame 6,Bank display verified independently; inventory not reopened
+133,trade,latest depot debit,160,MU,Independent bank restart,J133-R005 frame 6,Bank display verified independently; inventory not reopened
+133,trade,previous depot debit,2572,MU,Independent bank restart,J133-R005 frame 6,Bank display verified independently; inventory not reopened
+133,mining,latitude north,43,coordinate,Independent landed cargo restart,J133-R006 frame 6,Independently verified visible ship hold
+133,mining,longitude west,19,coordinate,Independent landed cargo restart,J133-R006 frame 6,Independently verified visible ship hold
+133,mining,chromium,8.9,m3,Independent landed cargo restart,J133-R006 frame 6,Independently verified visible ship hold
+133,mining,tungsten,2.6,m3,Independent landed cargo restart,J133-R006 frame 6,Independently verified visible ship hold
+133,mining,promethium,4.3,m3,Independent landed cargo restart,J133-R006 frame 6,Independently verified visible ship hold
+133,mining,fuel,13.4,m3,Independent landed cargo restart,J133-R006 frame 6,Independently verified visible ship hold
+133,communication,sector x,150,coordinate,Independent restart after termination,J133-R007 frame 6,Visible position/status and menu; hidden relations not verified
+133,communication,sector y,98,coordinate,Independent restart after termination,J133-R007 frame 6,Visible position/status and menu; hidden relations not verified
+133,communication,energy,15.4,display units,Independent restart after termination,J133-R007 frame 6,Visible position/status and menu; hidden relations not verified
+133,communication,cargo,15,%,Independent restart after termination,J133-R007 frame 6,Visible position/status and menu; hidden relations not verified
+133,communication,damage,0,reported damage,Independent restart after termination,J133-R007 frame 6,Visible position/status and menu; hidden relations not verified
+133,communication,active contact portrait,0,boolean,Independent restart after termination,J133-R007 frame 6,Visible position/status and menu; hidden relations not verified
