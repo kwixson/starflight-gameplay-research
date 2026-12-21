@@ -1,0 +1,5 @@
+journal,run_id,source_folder,first_utc,last_utc,capture_records,passive_captures,key_attempts,hash_match,hash_mismatch,file_missing,utc_nondecreasing
+152,J152-R001,surface,2026-12-21T23:30:51.939320+00:00,2026-12-21T23:33:58.389310+00:00,86,47,61,86,0,0,true
+152,J152-R002,trade,2026-12-21T23:30:51.922408+00:00,2026-12-21T23:33:17.911781+00:00,79,35,48,79,0,0,true
+152,J152-R003,verifyTrade,2026-12-21T23:33:30.437869+00:00,2026-12-21T23:34:55.091814+00:00,26,11,101,26,0,0,true
+152,J152-R004,verifySurface,2026-12-21T23:34:07.925882+00:00,2026-12-21T23:34:26.045864+00:00,6,2,8,6,0,0,true

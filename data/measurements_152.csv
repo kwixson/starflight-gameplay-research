@@ -1,0 +1,129 @@
+journal,category,metric,value,unit,context,source_reference,qualification
+152,surface,latitude,74,degrees N,"Bounded northeast route, coarse readings and no pickup; not a causal efficiency test",J152-R001 frame 13,Direct display observation; limited to this trial.
+152,surface,longitude,174,degrees W,"Bounded northeast route, coarse readings and no pickup; not a causal efficiency test",J152-R001 frame 13,Direct display observation; limited to this trial.
+152,surface,vehicle_energy,100,%,"Bounded northeast route, coarse readings and no pickup; not a causal efficiency test",J152-R001 frame 13,Direct display observation; limited to this trial.
+152,surface,vehicle_efficiency,18,%,"Bounded northeast route, coarse readings and no pickup; not a causal efficiency test",J152-R001 frame 13,Direct display observation; limited to this trial.
+152,surface,distance_to_ship,1,km displayed,"Bounded northeast route, coarse readings and no pickup; not a causal efficiency test",J152-R001 frame 13,Direct display observation; limited to this trial.
+152,surface,vehicle_cargo,0,%,"Bounded northeast route, coarse readings and no pickup; not a causal efficiency test",J152-R001 frame 13,Direct display observation; limited to this trial.
+152,surface,vitality,100,%,"Bounded northeast route, coarse readings and no pickup; not a causal efficiency test",J152-R001 frame 13,Direct display observation; limited to this trial.
+152,surface,latitude,74,degrees N,"Bounded northeast route, coarse readings and no pickup; not a causal efficiency test",J152-R001 frame 16,Direct display observation; limited to this trial.
+152,surface,longitude,174,degrees W,"Bounded northeast route, coarse readings and no pickup; not a causal efficiency test",J152-R001 frame 16,Direct display observation; limited to this trial.
+152,surface,vehicle_energy,100,%,"Bounded northeast route, coarse readings and no pickup; not a causal efficiency test",J152-R001 frame 16,Direct display observation; limited to this trial.
+152,surface,vehicle_efficiency,18,%,"Bounded northeast route, coarse readings and no pickup; not a causal efficiency test",J152-R001 frame 16,Direct display observation; limited to this trial.
+152,surface,distance_to_ship,1,km displayed,"Bounded northeast route, coarse readings and no pickup; not a causal efficiency test",J152-R001 frame 16,Direct display observation; limited to this trial.
+152,surface,vehicle_cargo,0,%,"Bounded northeast route, coarse readings and no pickup; not a causal efficiency test",J152-R001 frame 16,Direct display observation; limited to this trial.
+152,surface,vitality,100,%,"Bounded northeast route, coarse readings and no pickup; not a causal efficiency test",J152-R001 frame 16,Direct display observation; limited to this trial.
+152,surface,latitude,75,degrees N,"Bounded northeast route, coarse readings and no pickup; not a causal efficiency test",J152-R001 frame 28,Direct display observation; limited to this trial.
+152,surface,longitude,173,degrees W,"Bounded northeast route, coarse readings and no pickup; not a causal efficiency test",J152-R001 frame 28,Direct display observation; limited to this trial.
+152,surface,vehicle_energy,98,%,"Bounded northeast route, coarse readings and no pickup; not a causal efficiency test",J152-R001 frame 28,Direct display observation; limited to this trial.
+152,surface,vehicle_efficiency,16,%,"Bounded northeast route, coarse readings and no pickup; not a causal efficiency test",J152-R001 frame 28,Direct display observation; limited to this trial.
+152,surface,distance_to_ship,5,km displayed,"Bounded northeast route, coarse readings and no pickup; not a causal efficiency test",J152-R001 frame 28,Direct display observation; limited to this trial.
+152,surface,vehicle_cargo,0,%,"Bounded northeast route, coarse readings and no pickup; not a causal efficiency test",J152-R001 frame 28,Direct display observation; limited to this trial.
+152,surface,vitality,100,%,"Bounded northeast route, coarse readings and no pickup; not a causal efficiency test",J152-R001 frame 28,Direct display observation; limited to this trial.
+152,surface,latitude,75,degrees N,"Bounded northeast route, coarse readings and no pickup; not a causal efficiency test",J152-R001 frame 31,Direct display observation; limited to this trial.
+152,surface,longitude,173,degrees W,"Bounded northeast route, coarse readings and no pickup; not a causal efficiency test",J152-R001 frame 31,Direct display observation; limited to this trial.
+152,surface,vehicle_energy,96,%,"Bounded northeast route, coarse readings and no pickup; not a causal efficiency test",J152-R001 frame 31,Direct display observation; limited to this trial.
+152,surface,vehicle_efficiency,14,%,"Bounded northeast route, coarse readings and no pickup; not a causal efficiency test",J152-R001 frame 31,Direct display observation; limited to this trial.
+152,surface,distance_to_ship,8,km displayed,"Bounded northeast route, coarse readings and no pickup; not a causal efficiency test",J152-R001 frame 31,Direct display observation; limited to this trial.
+152,surface,vehicle_cargo,0,%,"Bounded northeast route, coarse readings and no pickup; not a causal efficiency test",J152-R001 frame 31,Direct display observation; limited to this trial.
+152,surface,vitality,100,%,"Bounded northeast route, coarse readings and no pickup; not a causal efficiency test",J152-R001 frame 31,Direct display observation; limited to this trial.
+152,surface,latitude,75,degrees N,"Bounded northeast route, coarse readings and no pickup; not a causal efficiency test",J152-R001 frame 36,Direct display observation; limited to this trial.
+152,surface,longitude,173,degrees W,"Bounded northeast route, coarse readings and no pickup; not a causal efficiency test",J152-R001 frame 36,Direct display observation; limited to this trial.
+152,surface,vehicle_energy,96,%,"Bounded northeast route, coarse readings and no pickup; not a causal efficiency test",J152-R001 frame 36,Direct display observation; limited to this trial.
+152,surface,vehicle_efficiency,14,%,"Bounded northeast route, coarse readings and no pickup; not a causal efficiency test",J152-R001 frame 36,Direct display observation; limited to this trial.
+152,surface,distance_to_ship,8,km displayed,"Bounded northeast route, coarse readings and no pickup; not a causal efficiency test",J152-R001 frame 36,Direct display observation; limited to this trial.
+152,surface,vehicle_cargo,0,%,"Bounded northeast route, coarse readings and no pickup; not a causal efficiency test",J152-R001 frame 36,Direct display observation; limited to this trial.
+152,surface,vitality,100,%,"Bounded northeast route, coarse readings and no pickup; not a causal efficiency test",J152-R001 frame 36,Direct display observation; limited to this trial.
+152,surface,latitude,76,degrees N,"Bounded northeast route, coarse readings and no pickup; not a causal efficiency test",J152-R001 frame 43,Direct display observation; limited to this trial.
+152,surface,longitude,173,degrees W,"Bounded northeast route, coarse readings and no pickup; not a causal efficiency test",J152-R001 frame 43,Direct display observation; limited to this trial.
+152,surface,vehicle_energy,93,%,"Bounded northeast route, coarse readings and no pickup; not a causal efficiency test",J152-R001 frame 43,Direct display observation; limited to this trial.
+152,surface,vehicle_efficiency,15,%,"Bounded northeast route, coarse readings and no pickup; not a causal efficiency test",J152-R001 frame 43,Direct display observation; limited to this trial.
+152,surface,distance_to_ship,10,km displayed,"Bounded northeast route, coarse readings and no pickup; not a causal efficiency test",J152-R001 frame 43,Direct display observation; limited to this trial.
+152,surface,vehicle_cargo,0,%,"Bounded northeast route, coarse readings and no pickup; not a causal efficiency test",J152-R001 frame 43,Direct display observation; limited to this trial.
+152,surface,vitality,100,%,"Bounded northeast route, coarse readings and no pickup; not a causal efficiency test",J152-R001 frame 43,Direct display observation; limited to this trial.
+152,surface,latitude,76,degrees N,"Bounded northeast route, coarse readings and no pickup; not a causal efficiency test",J152-R001 frame 48,Direct display observation; limited to this trial.
+152,surface,longitude,173,degrees W,"Bounded northeast route, coarse readings and no pickup; not a causal efficiency test",J152-R001 frame 48,Direct display observation; limited to this trial.
+152,surface,vehicle_energy,93,%,"Bounded northeast route, coarse readings and no pickup; not a causal efficiency test",J152-R001 frame 48,Direct display observation; limited to this trial.
+152,surface,vehicle_efficiency,15,%,"Bounded northeast route, coarse readings and no pickup; not a causal efficiency test",J152-R001 frame 48,Direct display observation; limited to this trial.
+152,surface,distance_to_ship,10,km displayed,"Bounded northeast route, coarse readings and no pickup; not a causal efficiency test",J152-R001 frame 48,Direct display observation; limited to this trial.
+152,surface,vehicle_cargo,0,%,"Bounded northeast route, coarse readings and no pickup; not a causal efficiency test",J152-R001 frame 48,Direct display observation; limited to this trial.
+152,surface,vitality,100,%,"Bounded northeast route, coarse readings and no pickup; not a causal efficiency test",J152-R001 frame 48,Direct display observation; limited to this trial.
+152,surface,latitude,75,degrees N,"Bounded northeast route, coarse readings and no pickup; not a causal efficiency test",J152-R001 frame 55,Direct display observation; limited to this trial.
+152,surface,longitude,173,degrees W,"Bounded northeast route, coarse readings and no pickup; not a causal efficiency test",J152-R001 frame 55,Direct display observation; limited to this trial.
+152,surface,vehicle_energy,91,%,"Bounded northeast route, coarse readings and no pickup; not a causal efficiency test",J152-R001 frame 55,Direct display observation; limited to this trial.
+152,surface,vehicle_efficiency,16,%,"Bounded northeast route, coarse readings and no pickup; not a causal efficiency test",J152-R001 frame 55,Direct display observation; limited to this trial.
+152,surface,distance_to_ship,5,km displayed,"Bounded northeast route, coarse readings and no pickup; not a causal efficiency test",J152-R001 frame 55,Direct display observation; limited to this trial.
+152,surface,vehicle_cargo,0,%,"Bounded northeast route, coarse readings and no pickup; not a causal efficiency test",J152-R001 frame 55,Direct display observation; limited to this trial.
+152,surface,vitality,100,%,"Bounded northeast route, coarse readings and no pickup; not a causal efficiency test",J152-R001 frame 55,Direct display observation; limited to this trial.
+152,surface,latitude,74,degrees N,"Bounded northeast route, coarse readings and no pickup; not a causal efficiency test",J152-R001 frame 58,Direct display observation; limited to this trial.
+152,surface,longitude,174,degrees W,"Bounded northeast route, coarse readings and no pickup; not a causal efficiency test",J152-R001 frame 58,Direct display observation; limited to this trial.
+152,surface,vehicle_energy,90,%,"Bounded northeast route, coarse readings and no pickup; not a causal efficiency test",J152-R001 frame 58,Direct display observation; limited to this trial.
+152,surface,vehicle_efficiency,18,%,"Bounded northeast route, coarse readings and no pickup; not a causal efficiency test",J152-R001 frame 58,Direct display observation; limited to this trial.
+152,surface,distance_to_ship,1,km displayed,"Bounded northeast route, coarse readings and no pickup; not a causal efficiency test",J152-R001 frame 58,Direct display observation; limited to this trial.
+152,surface,vehicle_cargo,0,%,"Bounded northeast route, coarse readings and no pickup; not a causal efficiency test",J152-R001 frame 58,Direct display observation; limited to this trial.
+152,surface,vitality,100,%,"Bounded northeast route, coarse readings and no pickup; not a causal efficiency test",J152-R001 frame 58,Direct display observation; limited to this trial.
+152,surface,latitude,75,degrees N,"Bounded northeast route, coarse readings and no pickup; not a causal efficiency test",J152-R001 frame 60,Direct display observation; limited to this trial.
+152,surface,longitude,174,degrees W,"Bounded northeast route, coarse readings and no pickup; not a causal efficiency test",J152-R001 frame 60,Direct display observation; limited to this trial.
+152,surface,vehicle_energy,89,%,"Bounded northeast route, coarse readings and no pickup; not a causal efficiency test",J152-R001 frame 60,Direct display observation; limited to this trial.
+152,surface,vehicle_efficiency,19,%,"Bounded northeast route, coarse readings and no pickup; not a causal efficiency test",J152-R001 frame 60,Direct display observation; limited to this trial.
+152,surface,distance_to_ship,0,km displayed,"Bounded northeast route, coarse readings and no pickup; not a causal efficiency test",J152-R001 frame 60,Direct display observation; limited to this trial.
+152,surface,vehicle_cargo,0,%,"Bounded northeast route, coarse readings and no pickup; not a causal efficiency test",J152-R001 frame 60,Direct display observation; limited to this trial.
+152,surface,vitality,100,%,"Bounded northeast route, coarse readings and no pickup; not a causal efficiency test",J152-R001 frame 60,Direct display observation; limited to this trial.
+152,surface,local_gravity,0.44,G,"Fresh local map report, unchanged broad temperature and terrain classifications",J152-R001 frame 16,Direct display observation; limited to this trial.
+152,surface,local_gravity,0.44,G,"Fresh local map report, unchanged broad temperature and terrain classifications",J152-R001 frame 36,Direct display observation; limited to this trial.
+152,surface,local_lists_empty,1,Boolean,Both displayed lists empty; not absence of resources across entire corridor,J152-R001 frame 48,Direct display observation; limited to this trial.
+152,surface,vehicle_energy_delta,-11,percentage points,Calculated f60 minus f13; no exact movement-cost rule,J152-R001 frame 60,Direct display observation; limited to this trial.
+152,surface,transfer_refuel_report,1,Boolean,Return to ship; no newly obtained cargo,J152-R001 frame 61,Direct display observation; limited to this trial.
+152,mining,latitude,74,degrees N,"Before/after ship stock or independent restart at same landing, display precision only",J152-R001 frame 6,Direct display observation; limited to this trial.
+152,mining,longitude,174,degrees W,"Before/after ship stock or independent restart at same landing, display precision only",J152-R001 frame 6,Direct display observation; limited to this trial.
+152,mining,magnesium_volume,1.7,m3,"Before/after ship stock or independent restart at same landing, display precision only",J152-R001 frame 6,Direct display observation; limited to this trial.
+152,mining,fuel_volume,12.5,m3,"Before/after ship stock or independent restart at same landing, display precision only",J152-R001 frame 6,Direct display observation; limited to this trial.
+152,mining,latitude,74,degrees N,"Before/after ship stock or independent restart at same landing, display precision only",J152-R001 frame 73,Direct display observation; limited to this trial.
+152,mining,longitude,174,degrees W,"Before/after ship stock or independent restart at same landing, display precision only",J152-R001 frame 73,Direct display observation; limited to this trial.
+152,mining,magnesium_volume,1.7,m3,"Before/after ship stock or independent restart at same landing, display precision only",J152-R001 frame 73,Direct display observation; limited to this trial.
+152,mining,fuel_volume,12.5,m3,"Before/after ship stock or independent restart at same landing, display precision only",J152-R001 frame 73,Direct display observation; limited to this trial.
+152,mining,latitude,74,degrees N,"Before/after ship stock or independent restart at same landing, display precision only",J152-R004 frame 6,Direct display observation; limited to this trial.
+152,mining,longitude,174,degrees W,"Before/after ship stock or independent restart at same landing, display precision only",J152-R004 frame 6,Direct display observation; limited to this trial.
+152,mining,magnesium_volume,1.7,m3,"Before/after ship stock or independent restart at same landing, display precision only",J152-R004 frame 6,Direct display observation; limited to this trial.
+152,mining,fuel_volume,12.5,m3,"Before/after ship stock or independent restart at same landing, display precision only",J152-R004 frame 6,Direct display observation; limited to this trial.
+152,trade,aluminum_volume,1,m3,Whole-item roundtrip start/end or independently restored depot sell listing,J152-R002 frame 6,Direct display observation; limited to this trial.
+152,trade,cobalt_volume,3.8,m3,Whole-item roundtrip start/end or independently restored depot sell listing,J152-R002 frame 6,Direct display observation; limited to this trial.
+152,trade,titanium_volume,31.6,m3,Whole-item roundtrip start/end or independently restored depot sell listing,J152-R002 frame 6,Direct display observation; limited to this trial.
+152,trade,fuel_volume,13.4,m3,Whole-item roundtrip start/end or independently restored depot sell listing,J152-R002 frame 6,Direct display observation; limited to this trial.
+152,trade,artifact_volume,0.2,m3,Whole-item roundtrip start/end or independently restored depot sell listing,J152-R002 frame 6,Direct display observation; limited to this trial.
+152,trade,account_balance,7796,MU,Whole-item roundtrip start/end or independently restored depot sell listing,J152-R002 frame 6,Direct display observation; limited to this trial.
+152,trade,artifact_sell_quote,3000,MU,Whole-item roundtrip start/end or independently restored depot sell listing,J152-R002 frame 6,Direct display observation; limited to this trial.
+152,trade,total_displayed_hold,50,m3,Calculated sum of five visible amounts,J152-R002 frame 6,Direct display observation; limited to this trial.
+152,trade,aluminum_volume,1,m3,Whole-item roundtrip start/end or independently restored depot sell listing,J152-R002 frame 42,Direct display observation; limited to this trial.
+152,trade,cobalt_volume,3.8,m3,Whole-item roundtrip start/end or independently restored depot sell listing,J152-R002 frame 42,Direct display observation; limited to this trial.
+152,trade,titanium_volume,31.6,m3,Whole-item roundtrip start/end or independently restored depot sell listing,J152-R002 frame 42,Direct display observation; limited to this trial.
+152,trade,fuel_volume,13.4,m3,Whole-item roundtrip start/end or independently restored depot sell listing,J152-R002 frame 42,Direct display observation; limited to this trial.
+152,trade,artifact_volume,0.2,m3,Whole-item roundtrip start/end or independently restored depot sell listing,J152-R002 frame 42,Direct display observation; limited to this trial.
+152,trade,account_balance,4796,MU,Whole-item roundtrip start/end or independently restored depot sell listing,J152-R002 frame 42,Direct display observation; limited to this trial.
+152,trade,artifact_sell_quote,3000,MU,Whole-item roundtrip start/end or independently restored depot sell listing,J152-R002 frame 42,Direct display observation; limited to this trial.
+152,trade,total_displayed_hold,50,m3,Calculated sum of five visible amounts,J152-R002 frame 42,Direct display observation; limited to this trial.
+152,trade,aluminum_volume,1,m3,Whole-item roundtrip start/end or independently restored depot sell listing,J152-R003 frame 10,Direct display observation; limited to this trial.
+152,trade,cobalt_volume,3.8,m3,Whole-item roundtrip start/end or independently restored depot sell listing,J152-R003 frame 10,Direct display observation; limited to this trial.
+152,trade,titanium_volume,31.6,m3,Whole-item roundtrip start/end or independently restored depot sell listing,J152-R003 frame 10,Direct display observation; limited to this trial.
+152,trade,fuel_volume,13.4,m3,Whole-item roundtrip start/end or independently restored depot sell listing,J152-R003 frame 10,Direct display observation; limited to this trial.
+152,trade,artifact_volume,0.2,m3,Whole-item roundtrip start/end or independently restored depot sell listing,J152-R003 frame 10,Direct display observation; limited to this trial.
+152,trade,account_balance,4796,MU,Whole-item roundtrip start/end or independently restored depot sell listing,J152-R003 frame 10,Direct display observation; limited to this trial.
+152,trade,artifact_sell_quote,3000,MU,Whole-item roundtrip start/end or independently restored depot sell listing,J152-R003 frame 10,Direct display observation; limited to this trial.
+152,trade,total_displayed_hold,50,m3,Calculated sum of five visible amounts,J152-R003 frame 10,Direct display observation; limited to this trial.
+152,trade,account_balance,7796,MU,Before or after completed whole-item sale or reacquisition,J152-R002 frame 18,Direct display observation; limited to this trial.
+152,trade,account_balance,10796,MU,Before or after completed whole-item sale or reacquisition,J152-R002 frame 21,Direct display observation; limited to this trial.
+152,trade,account_balance,10796,MU,Before or after completed whole-item sale or reacquisition,J152-R002 frame 34,Direct display observation; limited to this trial.
+152,trade,account_balance,4796,MU,Before or after completed whole-item sale or reacquisition,J152-R002 frame 35,Direct display observation; limited to this trial.
+152,trade,artifact_sell_quote,3000,MU,Selected whole item quote,J152-R002 frame 18,Direct display observation; limited to this trial.
+152,trade,realized_credit,3000,MU,"Calculated f21 minus f18, item removed",J152-R002 frame 21,Direct display observation; limited to this trial.
+152,trade,artifact_owned,0,Boolean,Sell list end following item removal,J152-R002 frame 21,Direct display observation; limited to this trial.
+152,trade,artifact_buy_quote,6000,MU,"Whole item quote, offered volume 0.2 m3",J152-R002 frame 34,Direct display observation; limited to this trial.
+152,trade,artifact_offer_volume,0.2,m3,Buy listing following sale,J152-R002 frame 34,Direct display observation; limited to this trial.
+152,trade,realized_debit,6000,MU,Calculated f34 minus f35,J152-R002 frame 35,Direct display observation; limited to this trial.
+152,trade,roundtrip_net_balance,-3000,MU,Calculated final minus initial,J152-R002 frame 42,Direct display observation; limited to this trial.
+152,trade,recovered_volume_fraction,1,ratio,Final divided by initial artifact volume,J152-R002 frame 42,Direct display observation; limited to this trial.
+152,trade,sale_to_buy_ratio,0.5,ratio,Realized credit divided by debit,J152-R002 frame 42,Direct display observation; limited to this trial.
+152,trade,account_balance,4796,MU,"Bank on independent restart; prior transaction activity included, grouping boundary not proved",J152-R003 frame 26,Direct display observation; limited to this trial.
+152,trade,latest_trade_debit,8864,MU,"Bank on independent restart; prior transaction activity included, grouping boundary not proved",J152-R003 frame 26,Direct display observation; limited to this trial.
+152,checkpoint,restart_verified,1,Boolean,"Fresh normal-save boot, depot inventory",J152-R003 frame 10,Direct display observation; limited to this trial.
+152,checkpoint,restart_verified,1,Boolean,"Fresh normal-save boot, landed cargo",J152-R004 frame 6,Direct display observation; limited to this trial.

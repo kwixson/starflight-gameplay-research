@@ -1,5 +1,10 @@
 # Changelog
 
+## Journal 152 — 2026-12-21
+
+- Added one archive, 4 runs, 197 matching captures, 218 attempted inputs and 128 curated measurements; no new digest exceptions.
+- Realized whole-item round trip and bounded northeast surface survey. See findings for limitations.
+
 ## Journal 151 — 2026-12-21
 
 - Added one archive, 6 runs, 602 matching captures, 697 attempted inputs and 237 curated measurements; no new digest exceptions.
