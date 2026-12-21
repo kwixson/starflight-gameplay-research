@@ -1,5 +1,10 @@
 # Changelog
 
+## Journal 130 — 2026-12-20
+
+- Added one archive, 6 runs, 533 matching captures, 378 attempted inputs and 105 curated measurements; no new exceptions.
+- Artifact appraisal, surface sampling, communication and route observations. See findings for verified outcomes and limitations.
+
 ## Journal 129 — 2026-12-20
 
 - Added one archive, 7 runs, 441 matching captures, 294 attempted inputs and 106 curated measurements; no new exceptions.

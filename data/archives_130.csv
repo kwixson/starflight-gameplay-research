@@ -1,0 +1,2 @@
+journal,archive_filename,research_title,archive_bytes,archive_sha256,zip_crc,run_logs,capture_records,hash_match,hash_mismatch,file_missing,key_attempts,first_utc,last_utc,archive_crc32
+130,Starflight_Journal_130.zip,"Artifact appraisal, surface inspection, communication playback and route sampling",2595340,743e1ea63e00b5eb13ec1151739285ad0be36a7c407ea48227666c1b1e2915b1,pass,6,533,533,0,0,378,2026-12-21T01:29:25.545989+00:00,2026-12-21T01:40:48.034833+00:00,77293cad
