@@ -1,0 +1,2 @@
+journal,archive_filename,research_title,archive_bytes,archive_sha256,zip_crc,run_logs,capture_records,hash_match,hash_mismatch,file_missing,key_attempts,first_utc,last_utc,archive_crc32
+145,Starflight_Journal_145.zip,Spatial ore-list control and distinct rocky orbital survey,1502129,cc966adfeac809edbccac28251085cfa6fd9c648d0741d7411917191f998729c,pass,4,253,253,0,0,385,2026-12-21T16:29:40.069155+00:00,2026-12-21T16:34:27.552553+00:00,5175bae0

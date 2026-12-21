@@ -1,0 +1,107 @@
+journal,category,metric,value,unit,context,source_reference,qualification
+145,mining,tungsten_volume,2.6,m3,Ship cargo before and after noncollecting spatial control,J145-R001 frame 6,Direct display observation; limited to this trial.
+145,mining,chromium_volume,8.9,m3,Ship cargo before and after noncollecting spatial control,J145-R001 frame 6,Direct display observation; limited to this trial.
+145,mining,promethium_volume,4.3,m3,Ship cargo before and after noncollecting spatial control,J145-R001 frame 6,Direct display observation; limited to this trial.
+145,mining,fuel_volume,13.4,m3,Ship cargo before and after noncollecting spatial control,J145-R001 frame 6,Direct display observation; limited to this trial.
+145,mining,tungsten_volume,2.6,m3,Ship cargo before and after noncollecting spatial control,J145-R001 frame 133,Direct display observation; limited to this trial.
+145,mining,chromium_volume,8.9,m3,Ship cargo before and after noncollecting spatial control,J145-R001 frame 133,Direct display observation; limited to this trial.
+145,mining,promethium_volume,4.3,m3,Ship cargo before and after noncollecting spatial control,J145-R001 frame 133,Direct display observation; limited to this trial.
+145,mining,fuel_volume,13.4,m3,Ship cargo before and after noncollecting spatial control,J145-R001 frame 133,Direct display observation; limited to this trial.
+145,mining,vehicle_energy,100,%,Nondestructive prospecting and return; readout precision only,J145-R001 frame 12,Direct display observation; limited to this trial.
+145,mining,vehicle_efficiency,16,%,Nondestructive prospecting and return; readout precision only,J145-R001 frame 12,Direct display observation; limited to this trial.
+145,mining,vehicle_cargo,0,%,Nondestructive prospecting and return; readout precision only,J145-R001 frame 12,Direct display observation; limited to this trial.
+145,mining,distance_to_ship,1,km displayed,Nondestructive prospecting and return; readout precision only,J145-R001 frame 12,Direct display observation; limited to this trial.
+145,mining,vitality,100,%,Nondestructive prospecting and return; readout precision only,J145-R001 frame 12,Direct display observation; limited to this trial.
+145,mining,vehicle_energy,96,%,Nondestructive prospecting and return; readout precision only,J145-R001 frame 22,Direct display observation; limited to this trial.
+145,mining,vehicle_efficiency,15,%,Nondestructive prospecting and return; readout precision only,J145-R001 frame 22,Direct display observation; limited to this trial.
+145,mining,vehicle_cargo,0,%,Nondestructive prospecting and return; readout precision only,J145-R001 frame 22,Direct display observation; limited to this trial.
+145,mining,distance_to_ship,7,km displayed,Nondestructive prospecting and return; readout precision only,J145-R001 frame 22,Direct display observation; limited to this trial.
+145,mining,vitality,100,%,Nondestructive prospecting and return; readout precision only,J145-R001 frame 22,Direct display observation; limited to this trial.
+145,mining,vehicle_energy,94,%,Nondestructive prospecting and return; readout precision only,J145-R001 frame 26,Direct display observation; limited to this trial.
+145,mining,vehicle_efficiency,16,%,Nondestructive prospecting and return; readout precision only,J145-R001 frame 26,Direct display observation; limited to this trial.
+145,mining,vehicle_cargo,0,%,Nondestructive prospecting and return; readout precision only,J145-R001 frame 26,Direct display observation; limited to this trial.
+145,mining,distance_to_ship,11,km displayed,Nondestructive prospecting and return; readout precision only,J145-R001 frame 26,Direct display observation; limited to this trial.
+145,mining,vitality,100,%,Nondestructive prospecting and return; readout precision only,J145-R001 frame 26,Direct display observation; limited to this trial.
+145,mining,vehicle_energy,94,%,Nondestructive prospecting and return; readout precision only,J145-R001 frame 31,Direct display observation; limited to this trial.
+145,mining,vehicle_efficiency,16,%,Nondestructive prospecting and return; readout precision only,J145-R001 frame 31,Direct display observation; limited to this trial.
+145,mining,vehicle_cargo,0,%,Nondestructive prospecting and return; readout precision only,J145-R001 frame 31,Direct display observation; limited to this trial.
+145,mining,distance_to_ship,11,km displayed,Nondestructive prospecting and return; readout precision only,J145-R001 frame 31,Direct display observation; limited to this trial.
+145,mining,vitality,100,%,Nondestructive prospecting and return; readout precision only,J145-R001 frame 31,Direct display observation; limited to this trial.
+145,mining,vehicle_energy,93,%,Nondestructive prospecting and return; readout precision only,J145-R001 frame 42,Direct display observation; limited to this trial.
+145,mining,vehicle_efficiency,15,%,Nondestructive prospecting and return; readout precision only,J145-R001 frame 42,Direct display observation; limited to this trial.
+145,mining,vehicle_cargo,0,%,Nondestructive prospecting and return; readout precision only,J145-R001 frame 42,Direct display observation; limited to this trial.
+145,mining,distance_to_ship,9,km displayed,Nondestructive prospecting and return; readout precision only,J145-R001 frame 42,Direct display observation; limited to this trial.
+145,mining,vitality,100,%,Nondestructive prospecting and return; readout precision only,J145-R001 frame 42,Direct display observation; limited to this trial.
+145,mining,vehicle_energy,92,%,Nondestructive prospecting and return; readout precision only,J145-R001 frame 53,Direct display observation; limited to this trial.
+145,mining,vehicle_efficiency,16,%,Nondestructive prospecting and return; readout precision only,J145-R001 frame 53,Direct display observation; limited to this trial.
+145,mining,vehicle_cargo,0,%,Nondestructive prospecting and return; readout precision only,J145-R001 frame 53,Direct display observation; limited to this trial.
+145,mining,distance_to_ship,11,km displayed,Nondestructive prospecting and return; readout precision only,J145-R001 frame 53,Direct display observation; limited to this trial.
+145,mining,vitality,100,%,Nondestructive prospecting and return; readout precision only,J145-R001 frame 53,Direct display observation; limited to this trial.
+145,mining,vehicle_energy,91,%,Nondestructive prospecting and return; readout precision only,J145-R001 frame 64,Direct display observation; limited to this trial.
+145,mining,vehicle_efficiency,15,%,Nondestructive prospecting and return; readout precision only,J145-R001 frame 64,Direct display observation; limited to this trial.
+145,mining,vehicle_cargo,0,%,Nondestructive prospecting and return; readout precision only,J145-R001 frame 64,Direct display observation; limited to this trial.
+145,mining,distance_to_ship,9,km displayed,Nondestructive prospecting and return; readout precision only,J145-R001 frame 64,Direct display observation; limited to this trial.
+145,mining,vitality,100,%,Nondestructive prospecting and return; readout precision only,J145-R001 frame 64,Direct display observation; limited to this trial.
+145,mining,vehicle_energy,86,%,Nondestructive prospecting and return; readout precision only,J145-R001 frame 77,Direct display observation; limited to this trial.
+145,mining,vehicle_efficiency,15,%,Nondestructive prospecting and return; readout precision only,J145-R001 frame 77,Direct display observation; limited to this trial.
+145,mining,vehicle_cargo,0,%,Nondestructive prospecting and return; readout precision only,J145-R001 frame 77,Direct display observation; limited to this trial.
+145,mining,distance_to_ship,0,km displayed,Nondestructive prospecting and return; readout precision only,J145-R001 frame 77,Direct display observation; limited to this trial.
+145,mining,vitality,100,%,Nondestructive prospecting and return; readout precision only,J145-R001 frame 77,Direct display observation; limited to this trial.
+145,mining,vehicle_energy,83,%,Nondestructive prospecting and return; readout precision only,J145-R001 frame 108,Direct display observation; limited to this trial.
+145,mining,vehicle_efficiency,15,%,Nondestructive prospecting and return; readout precision only,J145-R001 frame 108,Direct display observation; limited to this trial.
+145,mining,vehicle_cargo,0,%,Nondestructive prospecting and return; readout precision only,J145-R001 frame 108,Direct display observation; limited to this trial.
+145,mining,distance_to_ship,0,km displayed,Nondestructive prospecting and return; readout precision only,J145-R001 frame 108,Direct display observation; limited to this trial.
+145,mining,vitality,100,%,Nondestructive prospecting and return; readout precision only,J145-R001 frame 108,Direct display observation; limited to this trial.
+145,mining,vehicle_energy,100,%,Nondestructive prospecting and return; readout precision only,J145-R001 frame 117,Direct display observation; limited to this trial.
+145,mining,vehicle_efficiency,16,%,Nondestructive prospecting and return; readout precision only,J145-R001 frame 117,Direct display observation; limited to this trial.
+145,mining,vehicle_cargo,0,%,Nondestructive prospecting and return; readout precision only,J145-R001 frame 117,Direct display observation; limited to this trial.
+145,mining,distance_to_ship,1,km displayed,Nondestructive prospecting and return; readout precision only,J145-R001 frame 117,Direct display observation; limited to this trial.
+145,mining,vitality,100,%,Nondestructive prospecting and return; readout precision only,J145-R001 frame 117,Direct display observation; limited to this trial.
+145,mining,vehicle_energy,99,%,Nondestructive prospecting and return; readout precision only,J145-R001 frame 123,Direct display observation; limited to this trial.
+145,mining,vehicle_efficiency,15,%,Nondestructive prospecting and return; readout precision only,J145-R001 frame 123,Direct display observation; limited to this trial.
+145,mining,vehicle_cargo,0,%,Nondestructive prospecting and return; readout precision only,J145-R001 frame 123,Direct display observation; limited to this trial.
+145,mining,distance_to_ship,0,km displayed,Nondestructive prospecting and return; readout precision only,J145-R001 frame 123,Direct display observation; limited to this trial.
+145,mining,vitality,100,%,Nondestructive prospecting and return; readout precision only,J145-R001 frame 123,Direct display observation; limited to this trial.
+145,mining,local_tungsten_listed,0,Boolean,A1 local list; no pickup; paired positions same coarse coordinates,J145-R001 frame 31,Direct display observation; limited to this trial.
+145,mining,local_tungsten_listed_volume,0.0,m3,"A1 displayed list; 0 means no listing, not proof of ore absence",J145-R001 frame 31,Direct display observation; limited to this trial.
+145,mining,local_tungsten_listed,1,Boolean,B1 local list; no pickup; paired positions same coarse coordinates,J145-R001 frame 42,Direct display observation; limited to this trial.
+145,mining,local_tungsten_listed_volume,5.1,m3,"B1 displayed list; 0 means no listing, not proof of ore absence",J145-R001 frame 42,Direct display observation; limited to this trial.
+145,mining,tungsten_unit_quote,340,MU/m3,"B1 same deposit quote, no sale",J145-R001 frame 42,Direct display observation; limited to this trial.
+145,mining,local_tungsten_listed,0,Boolean,A2 local list; no pickup; paired positions same coarse coordinates,J145-R001 frame 53,Direct display observation; limited to this trial.
+145,mining,local_tungsten_listed_volume,0.0,m3,"A2 displayed list; 0 means no listing, not proof of ore absence",J145-R001 frame 53,Direct display observation; limited to this trial.
+145,mining,local_tungsten_listed,1,Boolean,B2 local list; no pickup; paired positions same coarse coordinates,J145-R001 frame 64,Direct display observation; limited to this trial.
+145,mining,local_tungsten_listed_volume,5.1,m3,"B2 displayed list; 0 means no listing, not proof of ore absence",J145-R001 frame 64,Direct display observation; limited to this trial.
+145,mining,tungsten_unit_quote,340,MU/m3,"B2 same deposit quote, no sale",J145-R001 frame 64,Direct display observation; limited to this trial.
+145,mining,ship_tungsten_gain,0,m3,"Calculated f133 minus f6, no collection",J145-R001 frame 133,Direct display observation; limited to this trial.
+145,mining,refuel_transfer_notice,1,Boolean,"Empty cargo return, explicit notice",J145-R001 frame 109,Direct display observation; limited to this trial.
+145,mining,refuel_transfer_notice,1,Boolean,"Incidental second short disembark, explicit notice",J145-R001 frame 123,Direct display observation; limited to this trial.
+145,navigation,x,151,display coordinate,Local orbital transfer; displayed status,J145-R002 frame 6,Direct display observation; limited to this trial.
+145,navigation,y,119,display coordinate,Local orbital transfer; displayed status,J145-R002 frame 6,Direct display observation; limited to this trial.
+145,navigation,energy,19.3,display units,Local orbital transfer; displayed status,J145-R002 frame 6,Direct display observation; limited to this trial.
+145,navigation,cargo,19,%,Local orbital transfer; displayed status,J145-R002 frame 6,Direct display observation; limited to this trial.
+145,navigation,damage_indicated,0,Boolean,Local orbital transfer; displayed status,J145-R002 frame 6,Direct display observation; limited to this trial.
+145,navigation,shield_up,0,Boolean,Local orbital transfer; displayed status,J145-R002 frame 6,Direct display observation; limited to this trial.
+145,navigation,weapons_armed,0,Boolean,Local orbital transfer; displayed status,J145-R002 frame 6,Direct display observation; limited to this trial.
+145,navigation,x,151,display coordinate,Local orbital transfer; displayed status,J145-R002 frame 73,Direct display observation; limited to this trial.
+145,navigation,y,119,display coordinate,Local orbital transfer; displayed status,J145-R002 frame 73,Direct display observation; limited to this trial.
+145,navigation,energy,19.3,display units,Local orbital transfer; displayed status,J145-R002 frame 73,Direct display observation; limited to this trial.
+145,navigation,cargo,19,%,Local orbital transfer; displayed status,J145-R002 frame 73,Direct display observation; limited to this trial.
+145,navigation,damage_indicated,0,Boolean,Local orbital transfer; displayed status,J145-R002 frame 73,Direct display observation; limited to this trial.
+145,navigation,shield_up,0,Boolean,Local orbital transfer; displayed status,J145-R002 frame 73,Direct display observation; limited to this trial.
+145,navigation,weapons_armed,0,Boolean,Local orbital transfer; displayed status,J145-R002 frame 73,Direct display observation; limited to this trial.
+145,navigation,displayed_energy_depletion,0,display units,Calculated f6 minus f73; not claim of free motion,J145-R002 frame 73,Direct display observation; limited to this trial.
+145,exploration,orbit_confirmed,1,Boolean,New established orbit after range corrections,J145-R002 frame 56,Direct display observation; limited to this trial.
+145,exploration,mass,5e+21,reported tons,Fresh orbital sensor reading,J145-R002 frame 65,Direct display observation; limited to this trial.
+145,exploration,bio,0,display units,Fresh orbital sensor reading,J145-R002 frame 65,Direct display observation; limited to this trial.
+145,exploration,mineral,6,display units,Fresh orbital sensor reading,J145-R002 frame 65,Direct display observation; limited to this trial.
+145,exploration,orbit_number,5,index,Earlier cached vs fresh orbital analysis,J145-R002 frame 6,Direct display observation; limited to this trial.
+145,exploration,gravity,13.6,G,Earlier cached vs fresh orbital analysis,J145-R002 frame 6,Direct display observation; limited to this trial.
+145,exploration,orbit_number,3,index,Earlier cached vs fresh orbital analysis,J145-R002 frame 73,Direct display observation; limited to this trial.
+145,exploration,gravity,0.97,G,Earlier cached vs fresh orbital analysis,J145-R002 frame 73,Direct display observation; limited to this trial.
+145,exploration,landing_attempted,0,Boolean,"Rock, very thin atmosphere, searing to inferno, no global weather; rejected due to heat",J145-R002 frame 73,Direct display observation; limited to this trial.
+145,checkpoint,tungsten_volume,2.6,m3,Independent restart ship cargo,J145-R003 frame 6,Direct display observation; limited to this trial.
+145,checkpoint,chromium_volume,8.9,m3,Independent restart ship cargo,J145-R003 frame 6,Direct display observation; limited to this trial.
+145,checkpoint,promethium_volume,4.3,m3,Independent restart ship cargo,J145-R003 frame 6,Direct display observation; limited to this trial.
+145,checkpoint,fuel_volume,13.4,m3,Independent restart ship cargo,J145-R003 frame 6,Direct display observation; limited to this trial.
+145,checkpoint,restart_verified,1,Boolean,Independent normal-save restart with visible verification,J145-R003 frame 6,Direct display observation; limited to this trial.
+145,checkpoint,restart_verified,1,Boolean,Independent normal-save restart with visible verification,J145-R004 frame 6,Direct display observation; limited to this trial.

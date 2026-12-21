@@ -1,5 +1,10 @@
 # Changelog
 
+## Journal 145 — 2026-12-21
+
+- Added one archive, 4 runs, 253 matching captures, 385 attempted inputs and 106 curated measurements; no new digest exceptions.
+- Spatial ore-list control and distinct rocky orbital survey. See findings for limitations.
+
 ## Journal 144 — 2026-12-21
 
 - Added one archive, 6 runs, 345 matching captures, 804 attempted inputs and 135 curated measurements; no new digest exceptions.

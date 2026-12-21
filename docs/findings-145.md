@@ -1,0 +1,15 @@
+# Journal 145 — Spatial ore-list control and distinct rocky orbital survey
+
+## Surface prospecting: location association, not a universal marker rule
+
+A new controlled contrast extended Journal 144's positive mineral recovery. Starting from a preserved pre-collection checkpoint, two nearby locations at the same displayed 44N 17W were visited in A–B–A–B order. At A, the visible resource cue lay west of the vehicle; at B, the cue and vehicle appeared aligned. The complete local cargo lists showed no surface entry at A1 (J145-R001 frame 31) and A2 (frame 53), but tungsten 5.1 m³, listed quote 340 MU/m³ at B1 (frame 42) and B2 (frame 64). Vehicle cargo remained 0%, crew vitality 100%, and displayed vehicle energy moved from 94 to 91%. The A and B positions had different displayed ship distances, 11 km and 9 km respectively. This is one deposit observed twice, not two deposits or independent worlds; no pickup was attempted. A blank list is not proof of absence elsewhere or at finer spatial scales. The observation does not identify a general tile boundary, interaction radius, or the meaning of every marker.
+
+Ship tungsten (2.6), chromium (8.9), promethium (4.3), and fuel (13.4 m³) matched before and after the excursion (frames 6 and 133); unchanged quantities confirmed on independent restart (J145-R003 frame 6). Refueling and transfer notice appeared even with empty vehicle cargo (J145-R001 frame 109). A brief incidental second excursion also ended with an explicit notice (frame 123). No sale, extraction or post-save visit to the deposit was attempted.
+
+## Local transfer and survey
+
+The previously entered system at 151×119 had an established gas-body orbit 5, cached gravity 13.60 G (J145-R002 frame 6). A local approach to another body produced range failures followed by an active orbit invitation (frame 50); orbit established (frame 56). Fresh readings: mass 5×10^21 reported tons, Bio 0, Min 6 (frame 65), and rocky orbit 3, 0.97 G, very thin atmosphere, extremely hot temperature range, no global weather (frame 73). Heat was reason not to attempt landing; do not interpret this as an observed game refusal or an assessment of mineable yield. Displayed energy 19.30 and cargo 19%, intact, remained unchanged at initial/final refreshed status (frames 6, 73); this does not establish zero underlying maneuver cost. The initial inactive-maneuver direction attempts (frames 18, 20) did not visibly move the local map marker; later active maneuver did. Independent restart confirmed the new orbital context and cached analysis (J145-R004 frame 6).
+
+## Evidence scope
+
+Four run logs, 253 timestamped captures, all SHA-256 rechecks matched, 385 attempted inputs, 106 curated measurement rows, zero newly introduced digest exceptions, two verified matched normal-save pairs. Public references identify evidence in private archives; no original imagery, exact keys, save data or dialogue is included. No new combat or communication outcome. Future work should favor different safe solid worlds, distinct contacts and practical crew/trade experiments rather than repeating these two locations without a novel hypothesis.
