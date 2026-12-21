@@ -1,0 +1,130 @@
+journal,category,metric,value,unit,context,source_reference,qualification
+139,cargo,fuel_volume,12.1,m3,Preexisting landed cargo,J139-R001 frame 6,Direct display observation; limited to this trial.
+139,cargo,bio_data_volume,0,m3,Preexisting record,J139-R001 frame 12,Direct display observation; limited to this trial.
+139,cargo,bio_data_value,127,display value,Preexisting record,J139-R001 frame 12,Direct display observation; limited to this trial.
+139,cargo,specimen_volume,16.3,m3,Preexisting specimen; no new pickup,J139-R001 frame 12,Direct display observation; limited to this trial.
+139,cargo,specimen_value,1017,display value,Preexisting specimen,J139-R001 frame 12,Direct display observation; limited to this trial.
+139,exploration,latitude,31,display degrees,Safe new landing,J139-R001 frame 66,Direct display observation; limited to this trial.
+139,exploration,longitude,-20,display degrees,Safe new landing,J139-R001 frame 66,Direct display observation; limited to this trial.
+139,surface,vitality,100,%,Incidental combined lifeform and storm exposure,J139-R001 frame 77,Direct display observation; limited to this trial.
+139,surface,vehicle_energy,100,%,Incidental combined lifeform and storm exposure,J139-R001 frame 77,Direct display observation; limited to this trial.
+139,surface,vehicle_efficiency,16,%,Incidental combined lifeform and storm exposure,J139-R001 frame 77,Direct display observation; limited to this trial.
+139,surface,vehicle_cargo,0,%,Incidental combined lifeform and storm exposure,J139-R001 frame 77,Direct display observation; limited to this trial.
+139,surface,ship_lost_indication,1,Boolean,"Visible indicator, not verified ship destruction",J139-R001 frame 77,Direct display observation; limited to this trial.
+139,surface,vitality,48,%,Incidental combined lifeform and storm exposure,J139-R001 frame 86,Direct display observation; limited to this trial.
+139,surface,vehicle_energy,100,%,Incidental combined lifeform and storm exposure,J139-R001 frame 86,Direct display observation; limited to this trial.
+139,surface,vehicle_efficiency,16,%,Incidental combined lifeform and storm exposure,J139-R001 frame 86,Direct display observation; limited to this trial.
+139,surface,vehicle_cargo,0,%,Incidental combined lifeform and storm exposure,J139-R001 frame 86,Direct display observation; limited to this trial.
+139,surface,ship_lost_indication,1,Boolean,"Visible indicator, not verified ship destruction",J139-R001 frame 86,Direct display observation; limited to this trial.
+139,surface,attack_report,1,Boolean,Bilateral lifeform attack explicitly reported,J139-R001 frame 77,Direct display observation; limited to this trial.
+139,surface,windstorm_report,1,Boolean,Incidental weather; no causal isolation,J139-R001 frame 86,Direct display observation; limited to this trial.
+139,crew,vitality_decrease,52,percentage points,"Calculated f77 minus f86, combined exposure; no per-hit estimate",J139-R001 frame 86,Direct display observation; limited to this trial.
+139,surface,vehicle_energy,100,%,Targeted deposit approach and recovery,J139-R002 frame 94,Direct display observation; limited to this trial.
+139,surface,vehicle_efficiency,14,%,Targeted deposit approach and recovery,J139-R002 frame 94,Direct display observation; limited to this trial.
+139,surface,ship_distance,1,km,Targeted deposit approach and recovery,J139-R002 frame 94,Direct display observation; limited to this trial.
+139,surface,vehicle_cargo,0,%,Targeted deposit approach and recovery,J139-R002 frame 94,Direct display observation; limited to this trial.
+139,surface,vitality,100,%,Targeted deposit approach and recovery,J139-R002 frame 94,Direct display observation; limited to this trial.
+139,surface,vehicle_energy,93,%,Targeted deposit approach and recovery,J139-R002 frame 132,Direct display observation; limited to this trial.
+139,surface,vehicle_efficiency,15,%,Targeted deposit approach and recovery,J139-R002 frame 132,Direct display observation; limited to this trial.
+139,surface,ship_distance,4,km,Targeted deposit approach and recovery,J139-R002 frame 132,Direct display observation; limited to this trial.
+139,surface,vehicle_cargo,0,%,Targeted deposit approach and recovery,J139-R002 frame 132,Direct display observation; limited to this trial.
+139,surface,vitality,100,%,Targeted deposit approach and recovery,J139-R002 frame 132,Direct display observation; limited to this trial.
+139,surface,vehicle_energy,91,%,Targeted deposit approach and recovery,J139-R002 frame 143,Direct display observation; limited to this trial.
+139,surface,vehicle_efficiency,13,%,Targeted deposit approach and recovery,J139-R002 frame 143,Direct display observation; limited to this trial.
+139,surface,ship_distance,6,km,Targeted deposit approach and recovery,J139-R002 frame 143,Direct display observation; limited to this trial.
+139,surface,vehicle_cargo,0,%,Targeted deposit approach and recovery,J139-R002 frame 143,Direct display observation; limited to this trial.
+139,surface,vitality,100,%,Targeted deposit approach and recovery,J139-R002 frame 143,Direct display observation; limited to this trial.
+139,surface,vehicle_energy,89,%,Targeted deposit approach and recovery,J139-R002 frame 147,Direct display observation; limited to this trial.
+139,surface,vehicle_efficiency,13,%,Targeted deposit approach and recovery,J139-R002 frame 147,Direct display observation; limited to this trial.
+139,surface,ship_distance,9,km,Targeted deposit approach and recovery,J139-R002 frame 147,Direct display observation; limited to this trial.
+139,surface,vehicle_cargo,0,%,Targeted deposit approach and recovery,J139-R002 frame 147,Direct display observation; limited to this trial.
+139,surface,vitality,100,%,Targeted deposit approach and recovery,J139-R002 frame 147,Direct display observation; limited to this trial.
+139,surface,vehicle_energy,89,%,Targeted deposit approach and recovery,J139-R002 frame 152,Direct display observation; limited to this trial.
+139,surface,vehicle_efficiency,13,%,Targeted deposit approach and recovery,J139-R002 frame 152,Direct display observation; limited to this trial.
+139,surface,ship_distance,9,km,Targeted deposit approach and recovery,J139-R002 frame 152,Direct display observation; limited to this trial.
+139,surface,vehicle_cargo,0,%,Targeted deposit approach and recovery,J139-R002 frame 152,Direct display observation; limited to this trial.
+139,surface,vitality,100,%,Targeted deposit approach and recovery,J139-R002 frame 152,Direct display observation; limited to this trial.
+139,surface,vehicle_energy,89,%,Targeted deposit approach and recovery,J139-R002 frame 161,Direct display observation; limited to this trial.
+139,surface,vehicle_efficiency,13,%,Targeted deposit approach and recovery,J139-R002 frame 161,Direct display observation; limited to this trial.
+139,surface,ship_distance,9,km,Targeted deposit approach and recovery,J139-R002 frame 161,Direct display observation; limited to this trial.
+139,surface,vehicle_cargo,13,%,Targeted deposit approach and recovery,J139-R002 frame 161,Direct display observation; limited to this trial.
+139,surface,vitality,100,%,Targeted deposit approach and recovery,J139-R002 frame 161,Direct display observation; limited to this trial.
+139,surface,vehicle_energy,89,%,Targeted deposit approach and recovery,J139-R002 frame 176,Direct display observation; limited to this trial.
+139,surface,vehicle_efficiency,13,%,Targeted deposit approach and recovery,J139-R002 frame 176,Direct display observation; limited to this trial.
+139,surface,ship_distance,9,km,Targeted deposit approach and recovery,J139-R002 frame 176,Direct display observation; limited to this trial.
+139,surface,vehicle_cargo,0,%,Targeted deposit approach and recovery,J139-R002 frame 176,Direct display observation; limited to this trial.
+139,surface,vitality,100,%,Targeted deposit approach and recovery,J139-R002 frame 176,Direct display observation; limited to this trial.
+139,surface,vehicle_energy,89,%,Targeted deposit approach and recovery,J139-R002 frame 182,Direct display observation; limited to this trial.
+139,surface,vehicle_efficiency,13,%,Targeted deposit approach and recovery,J139-R002 frame 182,Direct display observation; limited to this trial.
+139,surface,ship_distance,9,km,Targeted deposit approach and recovery,J139-R002 frame 182,Direct display observation; limited to this trial.
+139,surface,vehicle_cargo,13,%,Targeted deposit approach and recovery,J139-R002 frame 182,Direct display observation; limited to this trial.
+139,surface,vitality,100,%,Targeted deposit approach and recovery,J139-R002 frame 182,Direct display observation; limited to this trial.
+139,surface,vehicle_energy,87,%,Targeted deposit approach and recovery,J139-R002 frame 189,Direct display observation; limited to this trial.
+139,surface,vehicle_efficiency,14,%,Targeted deposit approach and recovery,J139-R002 frame 189,Direct display observation; limited to this trial.
+139,surface,ship_distance,3,km,Targeted deposit approach and recovery,J139-R002 frame 189,Direct display observation; limited to this trial.
+139,surface,vehicle_cargo,13,%,Targeted deposit approach and recovery,J139-R002 frame 189,Direct display observation; limited to this trial.
+139,surface,vitality,100,%,Targeted deposit approach and recovery,J139-R002 frame 189,Direct display observation; limited to this trial.
+139,surface,vehicle_energy,85,%,Targeted deposit approach and recovery,J139-R002 frame 192,Direct display observation; limited to this trial.
+139,surface,vehicle_efficiency,14,%,Targeted deposit approach and recovery,J139-R002 frame 192,Direct display observation; limited to this trial.
+139,surface,ship_distance,0,km,Targeted deposit approach and recovery,J139-R002 frame 192,Direct display observation; limited to this trial.
+139,surface,vehicle_cargo,13,%,Targeted deposit approach and recovery,J139-R002 frame 192,Direct display observation; limited to this trial.
+139,surface,vitality,100,%,Targeted deposit approach and recovery,J139-R002 frame 192,Direct display observation; limited to this trial.
+139,mining,tungsten_surface_volume,6.7,m3,Observed cargo list; absence means no listed row at this location,J139-R002 frame 152,Direct display observation; limited to this trial.
+139,mining,tungsten_vehicle_volume,0,m3,Observed cargo list; absence means no listed row at this location,J139-R002 frame 152,Direct display observation; limited to this trial.
+139,mining,tungsten_display_value,340,display value,Same listed item through pickup/drop/recovery,J139-R002 frame 152,Direct display observation; limited to this trial.
+139,mining,tungsten_surface_volume,0,m3,Observed cargo list; absence means no listed row at this location,J139-R002 frame 161,Direct display observation; limited to this trial.
+139,mining,tungsten_vehicle_volume,6.7,m3,Observed cargo list; absence means no listed row at this location,J139-R002 frame 161,Direct display observation; limited to this trial.
+139,mining,tungsten_display_value,340,display value,Same listed item through pickup/drop/recovery,J139-R002 frame 161,Direct display observation; limited to this trial.
+139,mining,tungsten_surface_volume,6.7,m3,Observed cargo list; absence means no listed row at this location,J139-R002 frame 176,Direct display observation; limited to this trial.
+139,mining,tungsten_vehicle_volume,0,m3,Observed cargo list; absence means no listed row at this location,J139-R002 frame 176,Direct display observation; limited to this trial.
+139,mining,tungsten_display_value,340,display value,Same listed item through pickup/drop/recovery,J139-R002 frame 176,Direct display observation; limited to this trial.
+139,mining,tungsten_surface_volume,0,m3,Observed cargo list; absence means no listed row at this location,J139-R002 frame 182,Direct display observation; limited to this trial.
+139,mining,tungsten_vehicle_volume,6.7,m3,Observed cargo list; absence means no listed row at this location,J139-R002 frame 182,Direct display observation; limited to this trial.
+139,mining,tungsten_display_value,340,display value,Same listed item through pickup/drop/recovery,J139-R002 frame 182,Direct display observation; limited to this trial.
+139,mining,visible_quantity_selector,0,Boolean,Only whole pickup choice shown; no universal inference,J139-R002 frame 157,Direct display observation; limited to this trial.
+139,mining,visible_quantity_selector,0,Boolean,Only whole drop choice shown,J139-R002 frame 172,Direct display observation; limited to this trial.
+139,cargo,titanium_volume,1.1,m3,Ship inventory before and after; absent initial listed tungsten,J139-R002 frame 6,Direct display observation; limited to this trial.
+139,cargo,fuel_volume,13.4,m3,Ship inventory before and after; absent initial listed tungsten,J139-R002 frame 6,Direct display observation; limited to this trial.
+139,cargo,tungsten_volume,0,m3,Ship inventory before and after; absent initial listed tungsten,J139-R002 frame 6,Direct display observation; limited to this trial.
+139,cargo,titanium_volume,1.1,m3,Ship inventory before and after; absent initial listed tungsten,J139-R002 frame 207,Direct display observation; limited to this trial.
+139,cargo,fuel_volume,13.4,m3,Ship inventory before and after; absent initial listed tungsten,J139-R002 frame 207,Direct display observation; limited to this trial.
+139,cargo,tungsten_volume,6.7,m3,Ship inventory before and after; absent initial listed tungsten,J139-R002 frame 207,Direct display observation; limited to this trial.
+139,mining,net_tungsten_acquired,6.7,m3,Calculated final minus initial; no duplication on recapture,J139-R002 frame 207,Direct display observation; limited to this trial.
+139,exploration,energy,12.1,display units,Local orbit attempt,J139-R003 frame 6,Direct display observation; limited to this trial.
+139,exploration,cargo,13,%,Local orbit attempt,J139-R003 frame 6,Direct display observation; limited to this trial.
+139,exploration,x,123,display coordinate,Local orbit attempt,J139-R003 frame 6,Direct display observation; limited to this trial.
+139,exploration,y,107,display coordinate,Local orbit attempt,J139-R003 frame 6,Direct display observation; limited to this trial.
+139,exploration,damage_indicated,0,Boolean,Local orbit attempt,J139-R003 frame 6,Direct display observation; limited to this trial.
+139,exploration,energy,12.1,display units,Local orbit attempt,J139-R003 frame 29,Direct display observation; limited to this trial.
+139,exploration,cargo,13,%,Local orbit attempt,J139-R003 frame 29,Direct display observation; limited to this trial.
+139,exploration,x,123,display coordinate,Local orbit attempt,J139-R003 frame 29,Direct display observation; limited to this trial.
+139,exploration,y,107,display coordinate,Local orbit attempt,J139-R003 frame 29,Direct display observation; limited to this trial.
+139,exploration,damage_indicated,0,Boolean,Local orbit attempt,J139-R003 frame 29,Direct display observation; limited to this trial.
+139,exploration,landing_refused,1,Boolean,Explicit not in orbit response,J139-R003 frame 29,Direct display observation; limited to this trial.
+139,exploration,new_orbit_confirmed,0,Boolean,Failed bounded attempt,J139-R003 frame 63,Direct display observation; limited to this trial.
+139,sensor,energy,12,display units,Intact contact source,J139-R004 frame 9,Direct display observation; limited to this trial.
+139,sensor,cargo,12,%,Intact contact source,J139-R004 frame 9,Direct display observation; limited to this trial.
+139,sensor,x,125,display coordinate,Intact contact source,J139-R004 frame 9,Direct display observation; limited to this trial.
+139,sensor,y,94,display coordinate,Intact contact source,J139-R004 frame 9,Direct display observation; limited to this trial.
+139,sensor,damage_indicated,0,Boolean,Intact contact source,J139-R004 frame 9,Direct display observation; limited to this trial.
+139,sensor,usable_target_analysis,0,Boolean,"Live session failed target vs fresh valid transport; f19/f41 empty target, f46 analysis refusal",J139-R004 frame 19,Direct display observation; limited to this trial.
+139,sensor,usable_target_analysis,1,Boolean,"Live session failed target vs fresh valid transport; f19/f41 empty target, f46 analysis refusal",J139-R004 frame 34,Direct display observation; limited to this trial.
+139,sensor,usable_target_analysis,0,Boolean,"Live session failed target vs fresh valid transport; f19/f41 empty target, f46 analysis refusal",J139-R004 frame 41,Direct display observation; limited to this trial.
+139,sensor,usable_target_analysis,0,Boolean,"Live session failed target vs fresh valid transport; f19/f41 empty target, f46 analysis refusal",J139-R004 frame 46,Direct display observation; limited to this trial.
+139,sensor,usable_target_analysis,1,Boolean,"Live session failed target vs fresh valid transport; f19/f41 empty target, f46 analysis refusal",J139-R004 frame 58,Direct display observation; limited to this trial.
+139,sensor,target_mass,2000,tons,"Same transport fresh scan, displayed precision",J139-R004 frame 28,Direct display observation; limited to this trial.
+139,sensor,target_bio,0,display units,"Same transport fresh scan, displayed precision",J139-R004 frame 28,Direct display observation; limited to this trial.
+139,sensor,target_energy,0,display units,"Same transport fresh scan, displayed precision",J139-R004 frame 28,Direct display observation; limited to this trial.
+139,sensor,target_mass,2000,tons,"Same transport fresh scan, displayed precision",J139-R004 frame 58,Direct display observation; limited to this trial.
+139,sensor,target_bio,0,display units,"Same transport fresh scan, displayed precision",J139-R004 frame 58,Direct display observation; limited to this trial.
+139,sensor,target_energy,0,display units,"Same transport fresh scan, displayed precision",J139-R004 frame 58,Direct display observation; limited to this trial.
+139,sensor,target_relative_size,18,times own ship,Fresh transport analysis,J139-R004 frame 34,Direct display observation; limited to this trial.
+139,sensor,target_weapon_armed,0,Boolean,Fresh transport analysis,J139-R004 frame 34,Direct display observation; limited to this trial.
+139,sensor,target_shields_apparent,0,Boolean,Fresh transport analysis,J139-R004 frame 34,Direct display observation; limited to this trial.
+139,sensor,target_relative_size,18,times own ship,Fresh transport analysis,J139-R004 frame 58,Direct display observation; limited to this trial.
+139,sensor,target_weapon_armed,0,Boolean,Fresh transport analysis,J139-R004 frame 58,Direct display observation; limited to this trial.
+139,sensor,target_shields_apparent,0,Boolean,Fresh transport analysis,J139-R004 frame 58,Direct display observation; limited to this trial.
+139,cargo,tungsten_volume,6.7,m3,Fresh restart confirms final inventory,J139-R005 frame 6,Direct display observation; limited to this trial.
+139,cargo,titanium_volume,1.1,m3,Fresh restart confirms final inventory,J139-R005 frame 6,Direct display observation; limited to this trial.
+139,cargo,fuel_volume,13.4,m3,Fresh restart confirms final inventory,J139-R005 frame 6,Direct display observation; limited to this trial.
+139,checkpoint,restart_verified,1,Boolean,Independent normal save confirmation,J139-R005 frame 6,Direct display observation; limited to this trial.

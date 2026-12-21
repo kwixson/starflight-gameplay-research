@@ -1,0 +1,2 @@
+journal,archive_filename,research_title,archive_bytes,archive_sha256,zip_crc,run_logs,capture_records,hash_match,hash_mismatch,file_missing,key_attempts,first_utc,last_utc,archive_crc32
+139,Starflight_Journal_139.zip,"Reversible deposit handling, live sensor validity and adverse landing",2030140,51da710e873fab2c5760e210bd137e6da77b2b2a0d312a5ff15006292ea25457,pass,5,441,441,0,0,255,2026-12-21T10:25:17.583751+00:00,2026-12-21T10:31:10.407838+00:00,4fc518cf

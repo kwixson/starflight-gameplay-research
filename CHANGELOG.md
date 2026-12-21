@@ -1,5 +1,10 @@
 # Changelog
 
+## Journal 139 — 2026-12-21
+
+- Added one archive, 5 runs, 441 matching captures, 255 attempted inputs and 129 curated measurements; no new digest exceptions.
+- Reversible surface cargo, live sensor validity and adverse landing. See findings for limitations.
+
 ## Journal 138 — 2026-12-21
 
 - Added one archive, 8 runs, 286 matching captures, 357 attempted inputs and 168 curated measurements; no new digest exceptions.
