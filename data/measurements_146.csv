@@ -1,0 +1,174 @@
+journal,category,metric,value,unit,context,source_reference,qualification
+146,equipment,armor_class,3,index,Docked equipment state; armor 0 means none; no flight test,J146-R001 frame 39,Direct display observation; limited to this trial.
+146,equipment,mass,186,tons,Docked equipment state; armor 0 means none; no flight test,J146-R001 frame 39,Direct display observation; limited to this trial.
+146,equipment,acceleration,5,G displayed,Docked equipment state; armor 0 means none; no flight test,J146-R001 frame 39,Direct display observation; limited to this trial.
+146,equipment,balance,12928,MU,Docked equipment state; armor 0 means none; no flight test,J146-R001 frame 39,Direct display observation; limited to this trial.
+146,equipment,cargo_pods,0,count,Docked equipment state; armor 0 means none; no flight test,J146-R001 frame 39,Direct display observation; limited to this trial.
+146,equipment,engine_class,2,index,Docked equipment state; armor 0 means none; no flight test,J146-R001 frame 39,Direct display observation; limited to this trial.
+146,equipment,shield_class,1,index,Docked equipment state; armor 0 means none; no flight test,J146-R001 frame 39,Direct display observation; limited to this trial.
+146,equipment,fuel,13.4,m3,Docked equipment state; armor 0 means none; no flight test,J146-R001 frame 39,Direct display observation; limited to this trial.
+146,equipment,missile_launcher_installed,0,Boolean,Docked equipment state; armor 0 means none; no flight test,J146-R001 frame 39,Direct display observation; limited to this trial.
+146,equipment,laser_installed,0,Boolean,Docked equipment state; armor 0 means none; no flight test,J146-R001 frame 39,Direct display observation; limited to this trial.
+146,equipment,armor_class,0,index,Docked equipment state; armor 0 means none; no flight test,J146-R001 frame 49,Direct display observation; limited to this trial.
+146,equipment,mass,105,tons,Docked equipment state; armor 0 means none; no flight test,J146-R001 frame 49,Direct display observation; limited to this trial.
+146,equipment,acceleration,9,G displayed,Docked equipment state; armor 0 means none; no flight test,J146-R001 frame 49,Direct display observation; limited to this trial.
+146,equipment,balance,18828,MU,Docked equipment state; armor 0 means none; no flight test,J146-R001 frame 49,Direct display observation; limited to this trial.
+146,equipment,cargo_pods,0,count,Docked equipment state; armor 0 means none; no flight test,J146-R001 frame 49,Direct display observation; limited to this trial.
+146,equipment,engine_class,2,index,Docked equipment state; armor 0 means none; no flight test,J146-R001 frame 49,Direct display observation; limited to this trial.
+146,equipment,shield_class,1,index,Docked equipment state; armor 0 means none; no flight test,J146-R001 frame 49,Direct display observation; limited to this trial.
+146,equipment,fuel,13.4,m3,Docked equipment state; armor 0 means none; no flight test,J146-R001 frame 49,Direct display observation; limited to this trial.
+146,equipment,missile_launcher_installed,0,Boolean,Docked equipment state; armor 0 means none; no flight test,J146-R001 frame 49,Direct display observation; limited to this trial.
+146,equipment,laser_installed,0,Boolean,Docked equipment state; armor 0 means none; no flight test,J146-R001 frame 49,Direct display observation; limited to this trial.
+146,equipment,armor_class,1,index,Docked equipment state; armor 0 means none; no flight test,J146-R001 frame 64,Direct display observation; limited to this trial.
+146,equipment,mass,114,tons,Docked equipment state; armor 0 means none; no flight test,J146-R001 frame 64,Direct display observation; limited to this trial.
+146,equipment,acceleration,8,G displayed,Docked equipment state; armor 0 means none; no flight test,J146-R001 frame 64,Direct display observation; limited to this trial.
+146,equipment,balance,17328,MU,Docked equipment state; armor 0 means none; no flight test,J146-R001 frame 64,Direct display observation; limited to this trial.
+146,equipment,cargo_pods,0,count,Docked equipment state; armor 0 means none; no flight test,J146-R001 frame 64,Direct display observation; limited to this trial.
+146,equipment,engine_class,2,index,Docked equipment state; armor 0 means none; no flight test,J146-R001 frame 64,Direct display observation; limited to this trial.
+146,equipment,shield_class,1,index,Docked equipment state; armor 0 means none; no flight test,J146-R001 frame 64,Direct display observation; limited to this trial.
+146,equipment,fuel,13.4,m3,Docked equipment state; armor 0 means none; no flight test,J146-R001 frame 64,Direct display observation; limited to this trial.
+146,equipment,missile_launcher_installed,0,Boolean,Docked equipment state; armor 0 means none; no flight test,J146-R001 frame 64,Direct display observation; limited to this trial.
+146,equipment,laser_installed,0,Boolean,Docked equipment state; armor 0 means none; no flight test,J146-R001 frame 64,Direct display observation; limited to this trial.
+146,equipment,armor_class,1,index,Docked equipment state; armor 0 means none; no flight test,J146-R004 frame 4,Direct display observation; limited to this trial.
+146,equipment,mass,114,tons,Docked equipment state; armor 0 means none; no flight test,J146-R004 frame 4,Direct display observation; limited to this trial.
+146,equipment,acceleration,8,G displayed,Docked equipment state; armor 0 means none; no flight test,J146-R004 frame 4,Direct display observation; limited to this trial.
+146,equipment,balance,17328,MU,Docked equipment state; armor 0 means none; no flight test,J146-R004 frame 4,Direct display observation; limited to this trial.
+146,equipment,cargo_pods,0,count,Docked equipment state; armor 0 means none; no flight test,J146-R004 frame 4,Direct display observation; limited to this trial.
+146,equipment,engine_class,2,index,Docked equipment state; armor 0 means none; no flight test,J146-R004 frame 4,Direct display observation; limited to this trial.
+146,equipment,shield_class,1,index,Docked equipment state; armor 0 means none; no flight test,J146-R004 frame 4,Direct display observation; limited to this trial.
+146,equipment,fuel,13.4,m3,Docked equipment state; armor 0 means none; no flight test,J146-R004 frame 4,Direct display observation; limited to this trial.
+146,equipment,missile_launcher_installed,0,Boolean,Docked equipment state; armor 0 means none; no flight test,J146-R004 frame 4,Direct display observation; limited to this trial.
+146,equipment,laser_installed,0,Boolean,Docked equipment state; armor 0 means none; no flight test,J146-R004 frame 4,Direct display observation; limited to this trial.
+146,trade,armor_class3_sell_quote,5900,MU,Quote or balance difference versus preceding state,J146-R001 frame 45,Direct display observation; limited to this trial.
+146,trade,armor_class1_buy_quote,1500,MU,Quote or balance difference versus preceding state,J146-R001 frame 60,Direct display observation; limited to this trial.
+146,trade,realized_sale_credit,5900,MU,Quote or balance difference versus preceding state,J146-R001 frame 49,Direct display observation; limited to this trial.
+146,trade,realized_purchase_debit,1500,MU,Quote or balance difference versus preceding state,J146-R001 frame 64,Direct display observation; limited to this trial.
+146,trade,net_balance_change,4400,MU,Quote or balance difference versus preceding state,J146-R001 frame 64,Direct display observation; limited to this trial.
+146,equipment,net_mass_change,-72,tons,Calculated final minus initial (f39 to f64),J146-R001 frame 64,Direct display observation; limited to this trial.
+146,equipment,net_acceleration_change,3,G displayed,Calculated final minus initial (f39 to f64); not flight acceleration,J146-R001 frame 64,Direct display observation; limited to this trial.
+146,checkpoint,balance,16828,MU,"Incidental pod purchase from automatic input after verified f4; disposable verifier, not preserved",J146-R004 frame 6,Direct display observation; limited to this trial.
+146,checkpoint,cargo_pods,1,count,"Incidental pod purchase from automatic input after verified f4; disposable verifier, not preserved",J146-R004 frame 6,Direct display observation; limited to this trial.
+146,checkpoint,mass,124,tons,"Incidental pod purchase from automatic input after verified f4; disposable verifier, not preserved",J146-R004 frame 6,Direct display observation; limited to this trial.
+146,communication,x,116,display coordinate,"Historical inquiry and termination; status, not inferred underlying resources",J146-R002 frame 6,Direct display observation; limited to this trial.
+146,communication,y,146,display coordinate,"Historical inquiry and termination; status, not inferred underlying resources",J146-R002 frame 6,Direct display observation; limited to this trial.
+146,communication,energy,11.2,display units,"Historical inquiry and termination; status, not inferred underlying resources",J146-R002 frame 6,Direct display observation; limited to this trial.
+146,communication,cargo,27,%,"Historical inquiry and termination; status, not inferred underlying resources",J146-R002 frame 6,Direct display observation; limited to this trial.
+146,communication,damage_indicated,0,Boolean,"Historical inquiry and termination; status, not inferred underlying resources",J146-R002 frame 6,Direct display observation; limited to this trial.
+146,communication,shield_up,0,Boolean,"Historical inquiry and termination; status, not inferred underlying resources",J146-R002 frame 6,Direct display observation; limited to this trial.
+146,communication,weapons_armed,0,Boolean,"Historical inquiry and termination; status, not inferred underlying resources",J146-R002 frame 6,Direct display observation; limited to this trial.
+146,communication,x,116,display coordinate,"Historical inquiry and termination; status, not inferred underlying resources",J146-R002 frame 42,Direct display observation; limited to this trial.
+146,communication,y,146,display coordinate,"Historical inquiry and termination; status, not inferred underlying resources",J146-R002 frame 42,Direct display observation; limited to this trial.
+146,communication,energy,11.2,display units,"Historical inquiry and termination; status, not inferred underlying resources",J146-R002 frame 42,Direct display observation; limited to this trial.
+146,communication,cargo,27,%,"Historical inquiry and termination; status, not inferred underlying resources",J146-R002 frame 42,Direct display observation; limited to this trial.
+146,communication,damage_indicated,0,Boolean,"Historical inquiry and termination; status, not inferred underlying resources",J146-R002 frame 42,Direct display observation; limited to this trial.
+146,communication,shield_up,0,Boolean,"Historical inquiry and termination; status, not inferred underlying resources",J146-R002 frame 42,Direct display observation; limited to this trial.
+146,communication,weapons_armed,0,Boolean,"Historical inquiry and termination; status, not inferred underlying resources",J146-R002 frame 42,Direct display observation; limited to this trial.
+146,communication,x,116,display coordinate,"Historical inquiry and termination; status, not inferred underlying resources",J146-R002 frame 57,Direct display observation; limited to this trial.
+146,communication,y,146,display coordinate,"Historical inquiry and termination; status, not inferred underlying resources",J146-R002 frame 57,Direct display observation; limited to this trial.
+146,communication,energy,11.2,display units,"Historical inquiry and termination; status, not inferred underlying resources",J146-R002 frame 57,Direct display observation; limited to this trial.
+146,communication,cargo,27,%,"Historical inquiry and termination; status, not inferred underlying resources",J146-R002 frame 57,Direct display observation; limited to this trial.
+146,communication,damage_indicated,0,Boolean,"Historical inquiry and termination; status, not inferred underlying resources",J146-R002 frame 57,Direct display observation; limited to this trial.
+146,communication,shield_up,0,Boolean,"Historical inquiry and termination; status, not inferred underlying resources",J146-R002 frame 57,Direct display observation; limited to this trial.
+146,communication,weapons_armed,0,Boolean,"Historical inquiry and termination; status, not inferred underlying resources",J146-R002 frame 57,Direct display observation; limited to this trial.
+146,communication,x,116,display coordinate,"Historical inquiry and termination; status, not inferred underlying resources",J146-R002 frame 75,Direct display observation; limited to this trial.
+146,communication,y,146,display coordinate,"Historical inquiry and termination; status, not inferred underlying resources",J146-R002 frame 75,Direct display observation; limited to this trial.
+146,communication,energy,11.2,display units,"Historical inquiry and termination; status, not inferred underlying resources",J146-R002 frame 75,Direct display observation; limited to this trial.
+146,communication,cargo,27,%,"Historical inquiry and termination; status, not inferred underlying resources",J146-R002 frame 75,Direct display observation; limited to this trial.
+146,communication,damage_indicated,0,Boolean,"Historical inquiry and termination; status, not inferred underlying resources",J146-R002 frame 75,Direct display observation; limited to this trial.
+146,communication,shield_up,0,Boolean,"Historical inquiry and termination; status, not inferred underlying resources",J146-R002 frame 75,Direct display observation; limited to this trial.
+146,communication,weapons_armed,0,Boolean,"Historical inquiry and termination; status, not inferred underlying resources",J146-R002 frame 75,Direct display observation; limited to this trial.
+146,communication,x,116,display coordinate,"Historical inquiry and termination; status, not inferred underlying resources",J146-R002 frame 90,Direct display observation; limited to this trial.
+146,communication,y,146,display coordinate,"Historical inquiry and termination; status, not inferred underlying resources",J146-R002 frame 90,Direct display observation; limited to this trial.
+146,communication,energy,11.2,display units,"Historical inquiry and termination; status, not inferred underlying resources",J146-R002 frame 90,Direct display observation; limited to this trial.
+146,communication,cargo,27,%,"Historical inquiry and termination; status, not inferred underlying resources",J146-R002 frame 90,Direct display observation; limited to this trial.
+146,communication,damage_indicated,0,Boolean,"Historical inquiry and termination; status, not inferred underlying resources",J146-R002 frame 90,Direct display observation; limited to this trial.
+146,communication,shield_up,0,Boolean,"Historical inquiry and termination; status, not inferred underlying resources",J146-R002 frame 90,Direct display observation; limited to this trial.
+146,communication,weapons_armed,0,Boolean,"Historical inquiry and termination; status, not inferred underlying resources",J146-R002 frame 90,Direct display observation; limited to this trial.
+146,communication,x,116,display coordinate,"Historical inquiry and termination; status, not inferred underlying resources",J146-R005 frame 4,Direct display observation; limited to this trial.
+146,communication,y,145,display coordinate,"Historical inquiry and termination; status, not inferred underlying resources",J146-R005 frame 4,Direct display observation; limited to this trial.
+146,communication,energy,11.2,display units,"Historical inquiry and termination; status, not inferred underlying resources",J146-R005 frame 4,Direct display observation; limited to this trial.
+146,communication,cargo,27,%,"Historical inquiry and termination; status, not inferred underlying resources",J146-R005 frame 4,Direct display observation; limited to this trial.
+146,communication,damage_indicated,0,Boolean,"Historical inquiry and termination; status, not inferred underlying resources",J146-R005 frame 4,Direct display observation; limited to this trial.
+146,communication,shield_up,0,Boolean,"Historical inquiry and termination; status, not inferred underlying resources",J146-R005 frame 4,Direct display observation; limited to this trial.
+146,communication,weapons_armed,0,Boolean,"Historical inquiry and termination; status, not inferred underlying resources",J146-R005 frame 4,Direct display observation; limited to this trial.
+146,history,empire_topic_refusal,1,Boolean,Directly observed refusal; second inquiry incidental menu timing repeat,J146-R002 frame 42,Direct display observation; limited to this trial.
+146,history,empire_topic_refusal,1,Boolean,Directly observed refusal; second inquiry incidental menu timing repeat,J146-R002 frame 57,Direct display observation; limited to this trial.
+146,history,ancients_topic_claim,1,Boolean,Speaker asserted historical dominance and redirected to own race; uncorroborated testimony,J146-R002 frame 75,Direct display observation; limited to this trial.
+146,communication,termination_confirmed,1,Boolean,Explicit termination notice,J146-R002 frame 90,Direct display observation; limited to this trial.
+146,exploration,latitude,39,degrees N,Surface readout; different location/terrain/weather/time from earlier site,J146-R003 frame 69,Direct display observation; limited to this trial.
+146,exploration,longitude,15,degrees W,Surface readout; different location/terrain/weather/time from earlier site,J146-R003 frame 69,Direct display observation; limited to this trial.
+146,exploration,vehicle_energy,100,%,Surface readout; different location/terrain/weather/time from earlier site,J146-R003 frame 69,Direct display observation; limited to this trial.
+146,exploration,vehicle_efficiency,43,%,Surface readout; different location/terrain/weather/time from earlier site,J146-R003 frame 69,Direct display observation; limited to this trial.
+146,exploration,distance_to_ship,1,km displayed,Surface readout; different location/terrain/weather/time from earlier site,J146-R003 frame 69,Direct display observation; limited to this trial.
+146,exploration,vehicle_cargo,0,%,Surface readout; different location/terrain/weather/time from earlier site,J146-R003 frame 69,Direct display observation; limited to this trial.
+146,exploration,vitality,100,%,Surface readout; different location/terrain/weather/time from earlier site,J146-R003 frame 69,Direct display observation; limited to this trial.
+146,exploration,latitude,39,degrees N,Surface readout; different location/terrain/weather/time from earlier site,J146-R003 frame 77,Direct display observation; limited to this trial.
+146,exploration,longitude,15,degrees W,Surface readout; different location/terrain/weather/time from earlier site,J146-R003 frame 77,Direct display observation; limited to this trial.
+146,exploration,vehicle_energy,100,%,Surface readout; different location/terrain/weather/time from earlier site,J146-R003 frame 77,Direct display observation; limited to this trial.
+146,exploration,vehicle_efficiency,43,%,Surface readout; different location/terrain/weather/time from earlier site,J146-R003 frame 77,Direct display observation; limited to this trial.
+146,exploration,distance_to_ship,1,km displayed,Surface readout; different location/terrain/weather/time from earlier site,J146-R003 frame 77,Direct display observation; limited to this trial.
+146,exploration,vehicle_cargo,0,%,Surface readout; different location/terrain/weather/time from earlier site,J146-R003 frame 77,Direct display observation; limited to this trial.
+146,exploration,vitality,100,%,Surface readout; different location/terrain/weather/time from earlier site,J146-R003 frame 77,Direct display observation; limited to this trial.
+146,exploration,latitude,39,degrees N,Surface readout; different location/terrain/weather/time from earlier site,J146-R003 frame 92,Direct display observation; limited to this trial.
+146,exploration,longitude,15,degrees W,Surface readout; different location/terrain/weather/time from earlier site,J146-R003 frame 92,Direct display observation; limited to this trial.
+146,exploration,vehicle_energy,100,%,Surface readout; different location/terrain/weather/time from earlier site,J146-R003 frame 92,Direct display observation; limited to this trial.
+146,exploration,vehicle_efficiency,43,%,Surface readout; different location/terrain/weather/time from earlier site,J146-R003 frame 92,Direct display observation; limited to this trial.
+146,exploration,distance_to_ship,1,km displayed,Surface readout; different location/terrain/weather/time from earlier site,J146-R003 frame 92,Direct display observation; limited to this trial.
+146,exploration,vehicle_cargo,0,%,Surface readout; different location/terrain/weather/time from earlier site,J146-R003 frame 92,Direct display observation; limited to this trial.
+146,exploration,vitality,100,%,Surface readout; different location/terrain/weather/time from earlier site,J146-R003 frame 92,Direct display observation; limited to this trial.
+146,exploration,latitude,39,degrees N,Surface readout; different location/terrain/weather/time from earlier site,J146-R003 frame 108,Direct display observation; limited to this trial.
+146,exploration,longitude,15,degrees W,Surface readout; different location/terrain/weather/time from earlier site,J146-R003 frame 108,Direct display observation; limited to this trial.
+146,exploration,vehicle_energy,100,%,Surface readout; different location/terrain/weather/time from earlier site,J146-R003 frame 108,Direct display observation; limited to this trial.
+146,exploration,vehicle_efficiency,43,%,Surface readout; different location/terrain/weather/time from earlier site,J146-R003 frame 108,Direct display observation; limited to this trial.
+146,exploration,distance_to_ship,1,km displayed,Surface readout; different location/terrain/weather/time from earlier site,J146-R003 frame 108,Direct display observation; limited to this trial.
+146,exploration,vehicle_cargo,0,%,Surface readout; different location/terrain/weather/time from earlier site,J146-R003 frame 108,Direct display observation; limited to this trial.
+146,exploration,vitality,100,%,Surface readout; different location/terrain/weather/time from earlier site,J146-R003 frame 108,Direct display observation; limited to this trial.
+146,exploration,latitude,39,degrees N,Surface readout; different location/terrain/weather/time from earlier site,J146-R003 frame 116,Direct display observation; limited to this trial.
+146,exploration,longitude,15,degrees W,Surface readout; different location/terrain/weather/time from earlier site,J146-R003 frame 116,Direct display observation; limited to this trial.
+146,exploration,vehicle_energy,100,%,Surface readout; different location/terrain/weather/time from earlier site,J146-R003 frame 116,Direct display observation; limited to this trial.
+146,exploration,vehicle_efficiency,43,%,Surface readout; different location/terrain/weather/time from earlier site,J146-R003 frame 116,Direct display observation; limited to this trial.
+146,exploration,distance_to_ship,1,km displayed,Surface readout; different location/terrain/weather/time from earlier site,J146-R003 frame 116,Direct display observation; limited to this trial.
+146,exploration,vehicle_cargo,0,%,Surface readout; different location/terrain/weather/time from earlier site,J146-R003 frame 116,Direct display observation; limited to this trial.
+146,exploration,vitality,100,%,Surface readout; different location/terrain/weather/time from earlier site,J146-R003 frame 116,Direct display observation; limited to this trial.
+146,exploration,latitude,39,degrees N,Surface readout; different location/terrain/weather/time from earlier site,J146-R003 frame 123,Direct display observation; limited to this trial.
+146,exploration,longitude,15,degrees W,Surface readout; different location/terrain/weather/time from earlier site,J146-R003 frame 123,Direct display observation; limited to this trial.
+146,exploration,vehicle_energy,100,%,Surface readout; different location/terrain/weather/time from earlier site,J146-R003 frame 123,Direct display observation; limited to this trial.
+146,exploration,vehicle_efficiency,43,%,Surface readout; different location/terrain/weather/time from earlier site,J146-R003 frame 123,Direct display observation; limited to this trial.
+146,exploration,distance_to_ship,1,km displayed,Surface readout; different location/terrain/weather/time from earlier site,J146-R003 frame 123,Direct display observation; limited to this trial.
+146,exploration,vehicle_cargo,0,%,Surface readout; different location/terrain/weather/time from earlier site,J146-R003 frame 123,Direct display observation; limited to this trial.
+146,exploration,vitality,100,%,Surface readout; different location/terrain/weather/time from earlier site,J146-R003 frame 123,Direct display observation; limited to this trial.
+146,exploration,latitude,39,degrees N,Surface readout; different location/terrain/weather/time from earlier site,J146-R003 frame 128,Direct display observation; limited to this trial.
+146,exploration,longitude,15,degrees W,Surface readout; different location/terrain/weather/time from earlier site,J146-R003 frame 128,Direct display observation; limited to this trial.
+146,exploration,vehicle_energy,100,%,Surface readout; different location/terrain/weather/time from earlier site,J146-R003 frame 128,Direct display observation; limited to this trial.
+146,exploration,vehicle_efficiency,43,%,Surface readout; different location/terrain/weather/time from earlier site,J146-R003 frame 128,Direct display observation; limited to this trial.
+146,exploration,distance_to_ship,1,km displayed,Surface readout; different location/terrain/weather/time from earlier site,J146-R003 frame 128,Direct display observation; limited to this trial.
+146,exploration,vehicle_cargo,0,%,Surface readout; different location/terrain/weather/time from earlier site,J146-R003 frame 128,Direct display observation; limited to this trial.
+146,exploration,vitality,100,%,Surface readout; different location/terrain/weather/time from earlier site,J146-R003 frame 128,Direct display observation; limited to this trial.
+146,exploration,latitude,40,degrees N,Surface readout; different location/terrain/weather/time from earlier site,J146-R003 frame 134,Direct display observation; limited to this trial.
+146,exploration,longitude,15,degrees W,Surface readout; different location/terrain/weather/time from earlier site,J146-R003 frame 134,Direct display observation; limited to this trial.
+146,exploration,vehicle_energy,99,%,Surface readout; different location/terrain/weather/time from earlier site,J146-R003 frame 134,Direct display observation; limited to this trial.
+146,exploration,vehicle_efficiency,49,%,Surface readout; different location/terrain/weather/time from earlier site,J146-R003 frame 134,Direct display observation; limited to this trial.
+146,exploration,distance_to_ship,0,km displayed,Surface readout; different location/terrain/weather/time from earlier site,J146-R003 frame 134,Direct display observation; limited to this trial.
+146,exploration,vehicle_cargo,0,%,Surface readout; different location/terrain/weather/time from earlier site,J146-R003 frame 134,Direct display observation; limited to this trial.
+146,exploration,vitality,100,%,Surface readout; different location/terrain/weather/time from earlier site,J146-R003 frame 134,Direct display observation; limited to this trial.
+146,exploration,object_report,1,Boolean,LOOK own vehicle; blank output not proof of absence; counts only clear outcomes,J146-R003 frame 77,Direct display observation; limited to this trial.
+146,exploration,object_report,1,Boolean,LOOK own ship; blank output not proof of absence; counts only clear outcomes,J146-R003 frame 92,Direct display observation; limited to this trial.
+146,exploration,object_report,0,Boolean,LOOK nearby east tile; blank output not proof of absence; counts only clear outcomes,J146-R003 frame 108,Direct display observation; limited to this trial.
+146,exploration,object_report,1,Boolean,SCAN own ship; blank output not proof of absence; counts only clear outcomes,J146-R003 frame 116,Direct display observation; limited to this trial.
+146,exploration,object_report,0,Boolean,SCAN nearby east tile; blank output not proof of absence; counts only clear outcomes,J146-R003 frame 123,Direct display observation; limited to this trial.
+146,exploration,object_report,1,Boolean,SCAN own vehicle; blank output not proof of absence; counts only clear outcomes,J146-R003 frame 128,Direct display observation; limited to this trial.
+146,exploration,fuel_volume,12.5,m3,Landed ship fuel-only cargo and coordinates,J146-R003 frame 6,Direct display observation; limited to this trial.
+146,exploration,latitude,39,degrees N,Landed ship fuel-only cargo and coordinates,J146-R003 frame 6,Direct display observation; limited to this trial.
+146,exploration,longitude,62,degrees W,Landed ship fuel-only cargo and coordinates,J146-R003 frame 6,Direct display observation; limited to this trial.
+146,exploration,fuel_volume,12.1,m3,Landed ship fuel-only cargo and coordinates,J146-R003 frame 145,Direct display observation; limited to this trial.
+146,exploration,latitude,39,degrees N,Landed ship fuel-only cargo and coordinates,J146-R003 frame 145,Direct display observation; limited to this trial.
+146,exploration,longitude,15,degrees W,Landed ship fuel-only cargo and coordinates,J146-R003 frame 145,Direct display observation; limited to this trial.
+146,exploration,fuel_volume,12.1,m3,Landed ship fuel-only cargo and coordinates,J146-R006 frame 6,Direct display observation; limited to this trial.
+146,exploration,latitude,39,degrees N,Landed ship fuel-only cargo and coordinates,J146-R006 frame 6,Direct display observation; limited to this trial.
+146,exploration,longitude,15,degrees W,Landed ship fuel-only cargo and coordinates,J146-R006 frame 6,Direct display observation; limited to this trial.
+146,exploration,safe_landing_confirmed,1,Boolean,New site at same latitude; positive safe landing notice,J146-R003 frame 53,Direct display observation; limited to this trial.
+146,exploration,vehicle_refuel_notice,1,Boolean,"Return to ship at zero km, explicit refuel/transfer notice",J146-R003 frame 137,Direct display observation; limited to this trial.
+146,exploration,sortie_fuel_change,-0.4,m3,"Calculated between f6 and f145; launch, descent and transfer not isolated",J146-R003 frame 145,Direct display observation; limited to this trial.
+146,checkpoint,restart_verified,1,Boolean,Independent normal-save restart; verifier mutations after cited frame discarded,J146-R004 frame 4,Direct display observation; limited to this trial.
+146,checkpoint,restart_verified,1,Boolean,Independent normal-save restart; verifier mutations after cited frame discarded,J146-R005 frame 4,Direct display observation; limited to this trial.
+146,checkpoint,restart_verified,1,Boolean,Independent normal-save restart; verifier mutations after cited frame discarded,J146-R006 frame 6,Direct display observation; limited to this trial.

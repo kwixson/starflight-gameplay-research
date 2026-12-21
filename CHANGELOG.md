@@ -1,5 +1,10 @@
 # Changelog
 
+## Journal 146 — 2026-12-21
+
+- Added one archive, 6 runs, 373 matching captures, 178 attempted inputs and 173 curated measurements; no new digest exceptions.
+- Armor tradeoff, historical inquiries and surface identification. See findings for limitations.
+
 ## Journal 145 — 2026-12-21
 
 - Added one archive, 4 runs, 253 matching captures, 385 attempted inputs and 106 curated measurements; no new digest exceptions.

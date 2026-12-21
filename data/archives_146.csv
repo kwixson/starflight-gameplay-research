@@ -1,0 +1,2 @@
+journal,archive_filename,research_title,archive_bytes,archive_sha256,zip_crc,run_logs,capture_records,hash_match,hash_mismatch,file_missing,key_attempts,first_utc,last_utc,archive_crc32
+146,Starflight_Journal_146.zip,"Armor tradeoff, historical inquiries and surface identification",2646964,a55c9b8f97100adfb55e268e60f12fa676cd7f7f25aa5e93808f08d36ac2fcb1,pass,6,373,373,0,0,178,2026-12-21T17:22:09.272335+00:00,2026-12-21T17:29:08.953842+00:00,b0760ff0
