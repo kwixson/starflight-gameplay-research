@@ -1,0 +1,2 @@
+journal,archive_filename,research_title,archive_bytes,archive_sha256,zip_crc,run_logs,capture_records,hash_match,hash_mismatch,file_missing,key_attempts,first_utc,last_utc,archive_crc32
+143,Starflight_Journal_143.zip,"Low-fuel boarding, specimen/data separation and matched shield readiness",3545305,bb7019fc37dfe39d8d5de14b44b2103bc9758747afcd651b41ffa430851a6da2,pass,7,637,637,0,0,455,2026-12-21T14:28:27.402505+00:00,2026-12-21T14:39:03.283624+00:00,7c5fb510

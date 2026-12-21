@@ -1,0 +1,110 @@
+journal,category,metric,value,unit,context,source_reference,qualification
+143,trade,fuel_volume,13.4,m3,Trade inventory before/after fuel-only transaction,J143-R001 frame 20,Direct display observation; limited to this trial.
+143,trade,balance,6796,MU,Trade inventory before/after fuel-only transaction,J143-R001 frame 20,Direct display observation; limited to this trial.
+143,trade,aluminium_volume,1.0,m3,Trade inventory before/after fuel-only transaction,J143-R001 frame 20,Direct display observation; limited to this trial.
+143,trade,cobalt_volume,3.8,m3,Trade inventory before/after fuel-only transaction,J143-R001 frame 20,Direct display observation; limited to this trial.
+143,trade,titanium_volume,31.6,m3,Trade inventory before/after fuel-only transaction,J143-R001 frame 20,Direct display observation; limited to this trial.
+143,trade,fuel_volume,0.1,m3,Trade inventory before/after fuel-only transaction,J143-R001 frame 41,Direct display observation; limited to this trial.
+143,trade,balance,20096,MU,Trade inventory before/after fuel-only transaction,J143-R001 frame 41,Direct display observation; limited to this trial.
+143,trade,aluminium_volume,1.0,m3,Trade inventory before/after fuel-only transaction,J143-R001 frame 41,Direct display observation; limited to this trial.
+143,trade,cobalt_volume,3.8,m3,Trade inventory before/after fuel-only transaction,J143-R001 frame 41,Direct display observation; limited to this trial.
+143,trade,titanium_volume,31.6,m3,Trade inventory before/after fuel-only transaction,J143-R001 frame 41,Direct display observation; limited to this trial.
+143,trade,fuel_volume,0.1,m3,Trade inventory before/after fuel-only transaction,J143-R001 frame 112,Direct display observation; limited to this trial.
+143,trade,balance,20096,MU,Trade inventory before/after fuel-only transaction,J143-R001 frame 112,Direct display observation; limited to this trial.
+143,trade,aluminium_volume,1.0,m3,Trade inventory before/after fuel-only transaction,J143-R001 frame 112,Direct display observation; limited to this trial.
+143,trade,cobalt_volume,3.8,m3,Trade inventory before/after fuel-only transaction,J143-R001 frame 112,Direct display observation; limited to this trial.
+143,trade,titanium_volume,31.6,m3,Trade inventory before/after fuel-only transaction,J143-R001 frame 112,Direct display observation; limited to this trial.
+143,trade,fuel_volume,13.4,m3,Trade inventory before/after fuel-only transaction,J143-R001 frame 128,Direct display observation; limited to this trial.
+143,trade,balance,6796,MU,Trade inventory before/after fuel-only transaction,J143-R001 frame 128,Direct display observation; limited to this trial.
+143,trade,aluminium_volume,1.0,m3,Trade inventory before/after fuel-only transaction,J143-R001 frame 128,Direct display observation; limited to this trial.
+143,trade,cobalt_volume,3.8,m3,Trade inventory before/after fuel-only transaction,J143-R001 frame 128,Direct display observation; limited to this trial.
+143,trade,titanium_volume,31.6,m3,Trade inventory before/after fuel-only transaction,J143-R001 frame 128,Direct display observation; limited to this trial.
+143,trade,fuel_unit_quote,1000,MU/m3,"Displayed quote, sell then buy",J143-R001 frame 34,Direct display observation; limited to this trial.
+143,trade,fuel_unit_quote,1000,MU/m3,"Displayed quote, sell then buy",J143-R001 frame 124,Direct display observation; limited to this trial.
+143,trade,fuel_sale_volume,13.3,m3,Calculated f20 minus f41,J143-R001 frame 41,Direct display observation; limited to this trial.
+143,trade,balance_change,13300,MU,Calculated f41 minus f20,J143-R001 frame 41,Direct display observation; limited to this trial.
+143,trade,fuel_buy_volume,13.3,m3,Calculated f128 minus f112,J143-R001 frame 128,Direct display observation; limited to this trial.
+143,trade,net_cash_change,0,MU,Calculated f128 minus f20; specific trade round trip,J143-R001 frame 128,Direct display observation; limited to this trial.
+143,navigation,energy,0.1,display units,"Docked, no launch attempted",J143-R001 frame 88,Direct display observation; limited to this trial.
+143,navigation,cargo,73,%,"Docked, no launch attempted",J143-R001 frame 88,Direct display observation; limited to this trial.
+143,navigation,preflight_complete,1,Boolean,"Docked, no launch attempted",J143-R001 frame 88,Direct display observation; limited to this trial.
+143,navigation,damage_indicated,0,Boolean,"Docked, no launch attempted",J143-R001 frame 88,Direct display observation; limited to this trial.
+143,navigation,shield_up,0,Boolean,"Docked, no launch attempted",J143-R001 frame 88,Direct display observation; limited to this trial.
+143,navigation,weapons_armed,0,Boolean,"Docked, no launch attempted",J143-R001 frame 88,Direct display observation; limited to this trial.
+143,navigation,energy,13.4,display units,"Docked, no launch attempted",J143-R001 frame 154,Direct display observation; limited to this trial.
+143,navigation,cargo,99,%,"Docked, no launch attempted",J143-R001 frame 154,Direct display observation; limited to this trial.
+143,navigation,preflight_complete,1,Boolean,"Docked, no launch attempted",J143-R001 frame 154,Direct display observation; limited to this trial.
+143,navigation,damage_indicated,0,Boolean,"Docked, no launch attempted",J143-R001 frame 154,Direct display observation; limited to this trial.
+143,navigation,shield_up,0,Boolean,"Docked, no launch attempted",J143-R001 frame 154,Direct display observation; limited to this trial.
+143,navigation,weapons_armed,0,Boolean,"Docked, no launch attempted",J143-R001 frame 154,Direct display observation; limited to this trial.
+143,navigation,energy,13.4,display units,"Docked, no launch attempted",J143-R007 frame 6,Direct display observation; limited to this trial.
+143,navigation,cargo,99,%,"Docked, no launch attempted",J143-R007 frame 6,Direct display observation; limited to this trial.
+143,navigation,preflight_complete,1,Boolean,"Docked, no launch attempted",J143-R007 frame 6,Direct display observation; limited to this trial.
+143,navigation,damage_indicated,0,Boolean,"Docked, no launch attempted",J143-R007 frame 6,Direct display observation; limited to this trial.
+143,navigation,shield_up,0,Boolean,"Docked, no launch attempted",J143-R007 frame 6,Direct display observation; limited to this trial.
+143,navigation,weapons_armed,0,Boolean,"Docked, no launch attempted",J143-R007 frame 6,Direct display observation; limited to this trial.
+143,exploration,bio_data_volume,0.0,m3,Cargo list; quote not sale proceeds,J143-R002 frame 6,Direct display observation; limited to this trial.
+143,exploration,bio_data_quote,127,MU,Cargo list; quote not sale proceeds,J143-R002 frame 6,Direct display observation; limited to this trial.
+143,exploration,fuel_volume,12.1,m3,Cargo list; quote not sale proceeds,J143-R002 frame 6,Direct display observation; limited to this trial.
+143,exploration,bio_data_volume,0.0,m3,Cargo list; quote not sale proceeds,J143-R002 frame 83,Direct display observation; limited to this trial.
+143,exploration,bio_data_quote,127,MU,Cargo list; quote not sale proceeds,J143-R002 frame 83,Direct display observation; limited to this trial.
+143,exploration,fuel_volume,12.1,m3,Cargo list; quote not sale proceeds,J143-R002 frame 83,Direct display observation; limited to this trial.
+143,exploration,bio_data_volume,0.0,m3,Cargo list; quote not sale proceeds,J143-R005 frame 6,Direct display observation; limited to this trial.
+143,exploration,bio_data_quote,127,MU,Cargo list; quote not sale proceeds,J143-R005 frame 6,Direct display observation; limited to this trial.
+143,exploration,fuel_volume,12.1,m3,Cargo list; quote not sale proceeds,J143-R005 frame 6,Direct display observation; limited to this trial.
+143,exploration,specimen_volume,16.3,m3,Biological specimen selected; quote not realized,J143-R002 frame 39,Direct display observation; limited to this trial.
+143,exploration,specimen_quote,1017,MU,Biological specimen selected; quote not realized,J143-R002 frame 39,Direct display observation; limited to this trial.
+143,exploration,recorded_provenance_visible,1,Boolean,Record displayed; not proof of collection location,J143-R002 frame 47,Direct display observation; limited to this trial.
+143,exploration,recorded_provenance_visible,1,Boolean,Record displayed; not proof of collection location,J143-R002 frame 64,Direct display observation; limited to this trial.
+143,exploration,recorded_provenance_visible,1,Boolean,Record displayed; not proof of collection location,J143-R002 frame 96,Direct display observation; limited to this trial.
+143,exploration,specimen_listed,0,Boolean,"Full cargo list after discard, data retained",J143-R002 frame 83,Direct display observation; limited to this trial.
+143,exploration,specimen_listed,0,Boolean,"Full cargo list after discard, data retained",J143-R005 frame 6,Direct display observation; limited to this trial.
+143,exploration,retained_data_playback,1,Boolean,Playback after specimen disposal,J143-R002 frame 96,Direct display observation; limited to this trial.
+143,defense,energy,11.3,display units,Matched passive flight comparison after unequal setup; display refresh caveat,J143-R003 frame 37,Direct display observation; limited to this trial.
+143,defense,cargo,12,%,Matched passive flight comparison after unequal setup; display refresh caveat,J143-R003 frame 37,Direct display observation; limited to this trial.
+143,defense,shield_up,1,Boolean,Matched passive flight comparison after unequal setup; display refresh caveat,J143-R003 frame 37,Direct display observation; limited to this trial.
+143,defense,weapons_armed,0,Boolean,Matched passive flight comparison after unequal setup; display refresh caveat,J143-R003 frame 37,Direct display observation; limited to this trial.
+143,defense,damage_indicated,0,Boolean,Matched passive flight comparison after unequal setup; display refresh caveat,J143-R003 frame 37,Direct display observation; limited to this trial.
+143,defense,energy,11.0,display units,Matched passive flight comparison after unequal setup; display refresh caveat,J143-R003 frame 90,Direct display observation; limited to this trial.
+143,defense,cargo,12,%,Matched passive flight comparison after unequal setup; display refresh caveat,J143-R003 frame 90,Direct display observation; limited to this trial.
+143,defense,shield_up,1,Boolean,Matched passive flight comparison after unequal setup; display refresh caveat,J143-R003 frame 90,Direct display observation; limited to this trial.
+143,defense,weapons_armed,0,Boolean,Matched passive flight comparison after unequal setup; display refresh caveat,J143-R003 frame 90,Direct display observation; limited to this trial.
+143,defense,damage_indicated,0,Boolean,Matched passive flight comparison after unequal setup; display refresh caveat,J143-R003 frame 90,Direct display observation; limited to this trial.
+143,defense,energy,10.9,display units,Matched passive flight comparison after unequal setup; display refresh caveat,J143-R003 frame 114,Direct display observation; limited to this trial.
+143,defense,cargo,12,%,Matched passive flight comparison after unequal setup; display refresh caveat,J143-R003 frame 114,Direct display observation; limited to this trial.
+143,defense,shield_up,1,Boolean,Matched passive flight comparison after unequal setup; display refresh caveat,J143-R003 frame 114,Direct display observation; limited to this trial.
+143,defense,weapons_armed,0,Boolean,Matched passive flight comparison after unequal setup; display refresh caveat,J143-R003 frame 114,Direct display observation; limited to this trial.
+143,defense,damage_indicated,0,Boolean,Matched passive flight comparison after unequal setup; display refresh caveat,J143-R003 frame 114,Direct display observation; limited to this trial.
+143,defense,displayed_energy_depletion,0.4,display units,Calculated f37 minus f114; four displayed day-index increments; not rate,J143-R003 frame 114,Direct display observation; limited to this trial.
+143,defense,displayed_day_index_change,4,display day units,Calculated displayed date difference f37 to f114,J143-R003 frame 114,Direct display observation; limited to this trial.
+143,defense,energy,11.2,display units,Matched passive flight comparison after unequal setup; display refresh caveat,J143-R004 frame 37,Direct display observation; limited to this trial.
+143,defense,cargo,12,%,Matched passive flight comparison after unequal setup; display refresh caveat,J143-R004 frame 37,Direct display observation; limited to this trial.
+143,defense,shield_up,0,Boolean,Matched passive flight comparison after unequal setup; display refresh caveat,J143-R004 frame 37,Direct display observation; limited to this trial.
+143,defense,weapons_armed,0,Boolean,Matched passive flight comparison after unequal setup; display refresh caveat,J143-R004 frame 37,Direct display observation; limited to this trial.
+143,defense,damage_indicated,0,Boolean,Matched passive flight comparison after unequal setup; display refresh caveat,J143-R004 frame 37,Direct display observation; limited to this trial.
+143,defense,energy,11.2,display units,Matched passive flight comparison after unequal setup; display refresh caveat,J143-R004 frame 90,Direct display observation; limited to this trial.
+143,defense,cargo,12,%,Matched passive flight comparison after unequal setup; display refresh caveat,J143-R004 frame 90,Direct display observation; limited to this trial.
+143,defense,shield_up,0,Boolean,Matched passive flight comparison after unequal setup; display refresh caveat,J143-R004 frame 90,Direct display observation; limited to this trial.
+143,defense,weapons_armed,0,Boolean,Matched passive flight comparison after unequal setup; display refresh caveat,J143-R004 frame 90,Direct display observation; limited to this trial.
+143,defense,damage_indicated,0,Boolean,Matched passive flight comparison after unequal setup; display refresh caveat,J143-R004 frame 90,Direct display observation; limited to this trial.
+143,defense,energy,11.2,display units,Matched passive flight comparison after unequal setup; display refresh caveat,J143-R004 frame 114,Direct display observation; limited to this trial.
+143,defense,cargo,12,%,Matched passive flight comparison after unequal setup; display refresh caveat,J143-R004 frame 114,Direct display observation; limited to this trial.
+143,defense,shield_up,0,Boolean,Matched passive flight comparison after unequal setup; display refresh caveat,J143-R004 frame 114,Direct display observation; limited to this trial.
+143,defense,weapons_armed,0,Boolean,Matched passive flight comparison after unequal setup; display refresh caveat,J143-R004 frame 114,Direct display observation; limited to this trial.
+143,defense,damage_indicated,0,Boolean,Matched passive flight comparison after unequal setup; display refresh caveat,J143-R004 frame 114,Direct display observation; limited to this trial.
+143,defense,displayed_energy_depletion,0.0,display units,Calculated f37 minus f114; four displayed day-index increments; not rate,J143-R004 frame 114,Direct display observation; limited to this trial.
+143,defense,displayed_day_index_change,4,display day units,Calculated displayed date difference f37 to f114,J143-R004 frame 114,Direct display observation; limited to this trial.
+143,defense,energy,10.8,display units,"Within-run crossover, shield down",J143-R003 frame 134,Direct display observation; limited to this trial.
+143,defense,cargo,11,%,"Within-run crossover, shield down",J143-R003 frame 134,Direct display observation; limited to this trial.
+143,defense,shield_up,0,Boolean,"Within-run crossover, shield down",J143-R003 frame 134,Direct display observation; limited to this trial.
+143,defense,weapons_armed,0,Boolean,"Within-run crossover, shield down",J143-R003 frame 134,Direct display observation; limited to this trial.
+143,defense,damage_indicated,0,Boolean,"Within-run crossover, shield down",J143-R003 frame 134,Direct display observation; limited to this trial.
+143,defense,energy,10.8,display units,"Within-run crossover, shield down",J143-R003 frame 183,Direct display observation; limited to this trial.
+143,defense,cargo,11,%,"Within-run crossover, shield down",J143-R003 frame 183,Direct display observation; limited to this trial.
+143,defense,shield_up,0,Boolean,"Within-run crossover, shield down",J143-R003 frame 183,Direct display observation; limited to this trial.
+143,defense,weapons_armed,0,Boolean,"Within-run crossover, shield down",J143-R003 frame 183,Direct display observation; limited to this trial.
+143,defense,damage_indicated,0,Boolean,"Within-run crossover, shield down",J143-R003 frame 183,Direct display observation; limited to this trial.
+143,defense,displayed_energy_depletion,0,display units,Calculated f134 minus f183; shield lowered; display precision,J143-R003 frame 183,Direct display observation; limited to this trial.
+143,checkpoint,restart_verified,1,Boolean,"Independent normal-save restart, visible state verified",J143-R005 frame 6,Direct display observation; limited to this trial.
+143,checkpoint,restart_verified,1,Boolean,"Independent normal-save restart, visible state verified",J143-R006 frame 6,Direct display observation; limited to this trial.
+143,checkpoint,restart_verified,1,Boolean,"Independent normal-save restart, visible state verified",J143-R007 frame 6,Direct display observation; limited to this trial.

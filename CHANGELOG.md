@@ -1,5 +1,10 @@
 # Changelog
 
+## Journal 143 — 2026-12-21
+
+- Added one archive, 7 runs, 637 matching captures, 455 attempted inputs and 109 curated measurements; no new digest exceptions.
+- Low-fuel boarding, separate biological records and passive shield-state comparison. See findings for limitations.
+
 ## Journal 142 — 2026-12-21
 
 - Added one archive, 6 runs, 425 matching captures, 1,068 attempted inputs and 58 curated measurements; no new digest exceptions.
