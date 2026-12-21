@@ -1,0 +1,164 @@
+journal,category,metric,value,unit,context,source_reference,qualification
+150,exploration,sector_x,157,display coordinate,"Observed system status, before/after orbit or restart",J150-R001 frame 6,Direct display observation; limited to this trial.
+150,exploration,sector_y,98,display coordinate,"Observed system status, before/after orbit or restart",J150-R001 frame 6,Direct display observation; limited to this trial.
+150,exploration,energy,12.6,display units,"Observed system status, before/after orbit or restart",J150-R001 frame 6,Direct display observation; limited to this trial.
+150,exploration,cargo,12,%,"Observed system status, before/after orbit or restart",J150-R001 frame 6,Direct display observation; limited to this trial.
+150,exploration,damage_indicated,0,Boolean,"Observed system status, before/after orbit or restart",J150-R001 frame 6,Direct display observation; limited to this trial.
+150,exploration,shield_up,0,Boolean,"Observed system status, before/after orbit or restart",J150-R001 frame 6,Direct display observation; limited to this trial.
+150,exploration,weapons_armed,0,Boolean,"Observed system status, before/after orbit or restart",J150-R001 frame 6,Direct display observation; limited to this trial.
+150,exploration,sector_x,157,display coordinate,"Observed system status, before/after orbit or restart",J150-R001 frame 101,Direct display observation; limited to this trial.
+150,exploration,sector_y,98,display coordinate,"Observed system status, before/after orbit or restart",J150-R001 frame 101,Direct display observation; limited to this trial.
+150,exploration,energy,12.6,display units,"Observed system status, before/after orbit or restart",J150-R001 frame 101,Direct display observation; limited to this trial.
+150,exploration,cargo,12,%,"Observed system status, before/after orbit or restart",J150-R001 frame 101,Direct display observation; limited to this trial.
+150,exploration,damage_indicated,0,Boolean,"Observed system status, before/after orbit or restart",J150-R001 frame 101,Direct display observation; limited to this trial.
+150,exploration,shield_up,0,Boolean,"Observed system status, before/after orbit or restart",J150-R001 frame 101,Direct display observation; limited to this trial.
+150,exploration,weapons_armed,0,Boolean,"Observed system status, before/after orbit or restart",J150-R001 frame 101,Direct display observation; limited to this trial.
+150,exploration,sector_x,157,display coordinate,"Observed system status, before/after orbit or restart",J150-R006 frame 6,Direct display observation; limited to this trial.
+150,exploration,sector_y,98,display coordinate,"Observed system status, before/after orbit or restart",J150-R006 frame 6,Direct display observation; limited to this trial.
+150,exploration,energy,12.6,display units,"Observed system status, before/after orbit or restart",J150-R006 frame 6,Direct display observation; limited to this trial.
+150,exploration,cargo,12,%,"Observed system status, before/after orbit or restart",J150-R006 frame 6,Direct display observation; limited to this trial.
+150,exploration,damage_indicated,0,Boolean,"Observed system status, before/after orbit or restart",J150-R006 frame 6,Direct display observation; limited to this trial.
+150,exploration,shield_up,0,Boolean,"Observed system status, before/after orbit or restart",J150-R006 frame 6,Direct display observation; limited to this trial.
+150,exploration,weapons_armed,0,Boolean,"Observed system status, before/after orbit or restart",J150-R006 frame 6,Direct display observation; limited to this trial.
+150,exploration,sector_x,157,display coordinate,"Observed system status, before/after orbit or restart",J150-R007 frame 6,Direct display observation; limited to this trial.
+150,exploration,sector_y,98,display coordinate,"Observed system status, before/after orbit or restart",J150-R007 frame 6,Direct display observation; limited to this trial.
+150,exploration,energy,12.6,display units,"Observed system status, before/after orbit or restart",J150-R007 frame 6,Direct display observation; limited to this trial.
+150,exploration,cargo,12,%,"Observed system status, before/after orbit or restart",J150-R007 frame 6,Direct display observation; limited to this trial.
+150,exploration,damage_indicated,0,Boolean,"Observed system status, before/after orbit or restart",J150-R007 frame 6,Direct display observation; limited to this trial.
+150,exploration,shield_up,0,Boolean,"Observed system status, before/after orbit or restart",J150-R007 frame 6,Direct display observation; limited to this trial.
+150,exploration,weapons_armed,0,Boolean,"Observed system status, before/after orbit or restart",J150-R007 frame 6,Direct display observation; limited to this trial.
+150,exploration,sector_x,157,display coordinate,"Observed system status, before/after orbit or restart",J150-R007 frame 69,Direct display observation; limited to this trial.
+150,exploration,sector_y,98,display coordinate,"Observed system status, before/after orbit or restart",J150-R007 frame 69,Direct display observation; limited to this trial.
+150,exploration,energy,12.6,display units,"Observed system status, before/after orbit or restart",J150-R007 frame 69,Direct display observation; limited to this trial.
+150,exploration,cargo,12,%,"Observed system status, before/after orbit or restart",J150-R007 frame 69,Direct display observation; limited to this trial.
+150,exploration,damage_indicated,0,Boolean,"Observed system status, before/after orbit or restart",J150-R007 frame 69,Direct display observation; limited to this trial.
+150,exploration,shield_up,0,Boolean,"Observed system status, before/after orbit or restart",J150-R007 frame 69,Direct display observation; limited to this trial.
+150,exploration,weapons_armed,0,Boolean,"Observed system status, before/after orbit or restart",J150-R007 frame 69,Direct display observation; limited to this trial.
+150,exploration,orbit_established,1,Boolean,Actual orbital establishment confirmed; not just invitation,J150-R001 frame 73,Direct display observation; limited to this trial.
+150,exploration,orbit_established,1,Boolean,Actual orbital establishment confirmed; not just invitation,J150-R007 frame 44,Direct display observation; limited to this trial.
+150,exploration,orbit_index,3,index,Fresh analysis or cached report on restart; distinct planets,J150-R001 frame 96,Direct display observation; limited to this trial.
+150,exploration,gravity,16.8,G,Fresh analysis or cached report on restart; distinct planets,J150-R001 frame 96,Direct display observation; limited to this trial.
+150,exploration,orbit_index,3,index,Fresh analysis or cached report on restart; distinct planets,J150-R006 frame 6,Direct display observation; limited to this trial.
+150,exploration,gravity,16.8,G,Fresh analysis or cached report on restart; distinct planets,J150-R006 frame 6,Direct display observation; limited to this trial.
+150,exploration,orbit_index,4,index,Fresh analysis or cached report on restart; distinct planets,J150-R007 frame 65,Direct display observation; limited to this trial.
+150,exploration,gravity,0.96,G,Fresh analysis or cached report on restart; distinct planets,J150-R007 frame 65,Direct display observation; limited to this trial.
+150,exploration,orbit_index,4,index,Fresh analysis or cached report on restart; distinct planets,J150-R007 frame 69,Direct display observation; limited to this trial.
+150,exploration,gravity,0.96,G,Fresh analysis or cached report on restart; distinct planets,J150-R007 frame 69,Direct display observation; limited to this trial.
+150,exploration,reported_mass,5e+23,displayed tons,Fresh sensor report; indices not measured collected quantities,J150-R001 frame 90,Direct display observation; limited to this trial.
+150,exploration,bio_index,0,index,Fresh sensor report; indices not measured collected quantities,J150-R001 frame 90,Direct display observation; limited to this trial.
+150,exploration,mineral_index,20,index,Fresh sensor report; indices not measured collected quantities,J150-R001 frame 90,Direct display observation; limited to this trial.
+150,exploration,reported_mass,5e+21,displayed tons,Fresh sensor report; indices not measured collected quantities,J150-R007 frame 60,Direct display observation; limited to this trial.
+150,exploration,bio_index,0,index,Fresh sensor report; indices not measured collected quantities,J150-R007 frame 60,Direct display observation; limited to this trial.
+150,exploration,mineral_index,16,index,Fresh sensor report; indices not measured collected quantities,J150-R007 frame 60,Direct display observation; limited to this trial.
+150,exploration,landing_attempted,0,Boolean,"High gravity gas body; deliberate rejection of safe candidate, not game refusal",J150-R001 frame 96,Direct display observation; limited to this trial.
+150,exploration,outside_orbit_range_report,1,Boolean,Approach crossed range before correction; not a failed scan,J150-R007 frame 36,Direct display observation; limited to this trial.
+150,exploration,energy_delta,0,display units,Calculated R001 f101 minus f6; no claim of zero hidden use,J150-R001 frame 101,Direct display observation; limited to this trial.
+150,exploration,energy_delta,0,display units,Calculated R007 f69 minus f6; no claim of zero hidden use,J150-R007 frame 69,Direct display observation; limited to this trial.
+150,crew,energy,13.1,display units,Prior role preserved in source; no fresh skill measurement or flight,J150-R002 frame 6,Direct display observation; limited to this trial.
+150,crew,cargo,28,%,Prior role preserved in source; no fresh skill measurement or flight,J150-R002 frame 6,Direct display observation; limited to this trial.
+150,crew,damage_indicated,0,Boolean,Prior role preserved in source; no fresh skill measurement or flight,J150-R002 frame 6,Direct display observation; limited to this trial.
+150,crew,energy,13.1,display units,Prior role preserved in source; no fresh skill measurement or flight,J150-R002 frame 37,Direct display observation; limited to this trial.
+150,crew,cargo,28,%,Prior role preserved in source; no fresh skill measurement or flight,J150-R002 frame 37,Direct display observation; limited to this trial.
+150,crew,damage_indicated,0,Boolean,Prior role preserved in source; no fresh skill measurement or flight,J150-R002 frame 37,Direct display observation; limited to this trial.
+150,navigation,launch_confirmation_reached,1,Boolean,Operational comparison attempt reached confirmation only,J150-R002 frame 33,Direct display observation; limited to this trial.
+150,navigation,launch_completed,0,Boolean,Blocked by existing access gate; stopped without submitting response,J150-R002 frame 37,Direct display observation; limited to this trial.
+150,crew,energy,13.4,display units,Prior role preserved in source; no fresh skill measurement or flight,J150-R003 frame 6,Direct display observation; limited to this trial.
+150,crew,cargo,28,%,Prior role preserved in source; no fresh skill measurement or flight,J150-R003 frame 6,Direct display observation; limited to this trial.
+150,crew,damage_indicated,0,Boolean,Prior role preserved in source; no fresh skill measurement or flight,J150-R003 frame 6,Direct display observation; limited to this trial.
+150,crew,energy,13.4,display units,Prior role preserved in source; no fresh skill measurement or flight,J150-R003 frame 37,Direct display observation; limited to this trial.
+150,crew,cargo,28,%,Prior role preserved in source; no fresh skill measurement or flight,J150-R003 frame 37,Direct display observation; limited to this trial.
+150,crew,damage_indicated,0,Boolean,Prior role preserved in source; no fresh skill measurement or flight,J150-R003 frame 37,Direct display observation; limited to this trial.
+150,navigation,launch_confirmation_reached,1,Boolean,Operational comparison attempt reached confirmation only,J150-R003 frame 33,Direct display observation; limited to this trial.
+150,navigation,launch_completed,0,Boolean,Blocked by existing access gate; stopped without submitting response,J150-R003 frame 37,Direct display observation; limited to this trial.
+150,trade,balance,13780,MU,Displayed inventory and sum; absent cobalt indicated by complete list,J150-R004 frame 6,Direct display observation; limited to this trial.
+150,trade,aluminum_volume,1,m3,Displayed inventory and sum; absent cobalt indicated by complete list,J150-R004 frame 6,Direct display observation; limited to this trial.
+150,trade,cobalt_volume,4,m3,Displayed inventory and sum; absent cobalt indicated by complete list,J150-R004 frame 6,Direct display observation; limited to this trial.
+150,trade,titanium_volume,31.6,m3,Displayed inventory and sum; absent cobalt indicated by complete list,J150-R004 frame 6,Direct display observation; limited to this trial.
+150,trade,fuel_volume,13.4,m3,Displayed inventory and sum; absent cobalt indicated by complete list,J150-R004 frame 6,Direct display observation; limited to this trial.
+150,trade,total_volume,50,m3,Displayed inventory and sum; absent cobalt indicated by complete list,J150-R004 frame 6,Direct display observation; limited to this trial.
+150,trade,balance,10100,MU,Displayed inventory and sum; absent cobalt indicated by complete list,J150-R004 frame 45,Direct display observation; limited to this trial.
+150,trade,aluminum_volume,1,m3,Displayed inventory and sum; absent cobalt indicated by complete list,J150-R004 frame 45,Direct display observation; limited to this trial.
+150,trade,cobalt_volume,0,m3,Displayed inventory and sum; absent cobalt indicated by complete list,J150-R004 frame 45,Direct display observation; limited to this trial.
+150,trade,titanium_volume,31.6,m3,Displayed inventory and sum; absent cobalt indicated by complete list,J150-R004 frame 45,Direct display observation; limited to this trial.
+150,trade,fuel_volume,17.4,m3,Displayed inventory and sum; absent cobalt indicated by complete list,J150-R004 frame 45,Direct display observation; limited to this trial.
+150,trade,total_volume,50,m3,Displayed inventory and sum; absent cobalt indicated by complete list,J150-R004 frame 45,Direct display observation; limited to this trial.
+150,trade,balance,10100,MU,Displayed inventory and sum; absent cobalt indicated by complete list,J150-R005 frame 6,Direct display observation; limited to this trial.
+150,trade,aluminum_volume,1,m3,Displayed inventory and sum; absent cobalt indicated by complete list,J150-R005 frame 6,Direct display observation; limited to this trial.
+150,trade,cobalt_volume,0,m3,Displayed inventory and sum; absent cobalt indicated by complete list,J150-R005 frame 6,Direct display observation; limited to this trial.
+150,trade,titanium_volume,31.6,m3,Displayed inventory and sum; absent cobalt indicated by complete list,J150-R005 frame 6,Direct display observation; limited to this trial.
+150,trade,fuel_volume,17.4,m3,Displayed inventory and sum; absent cobalt indicated by complete list,J150-R005 frame 6,Direct display observation; limited to this trial.
+150,trade,total_volume,50,m3,Displayed inventory and sum; absent cobalt indicated by complete list,J150-R005 frame 6,Direct display observation; limited to this trial.
+150,trade,cobalt_sale_maximum,4,m3,Quantity prompt upper bound,J150-R004 frame 11,Direct display observation; limited to this trial.
+150,trade,cobalt_sale_quote,80,MU/m3,Displayed quote,J150-R004 frame 6,Direct display observation; limited to this trial.
+150,trade,balance,14100,MU,After full cobalt sale,J150-R004 frame 15,Direct display observation; limited to this trial.
+150,trade,sale_credit,320,MU,Calculated f15-f6,J150-R004 frame 15,Direct display observation; limited to this trial.
+150,trade,fuel_buy_quote,1000,MU/m3,Buy list,J150-R004 frame 20,Direct display observation; limited to this trial.
+150,trade,fuel_purchase_maximum,4,m3,Actual displayed capacity bound,J150-R004 frame 34,Direct display observation; limited to this trial.
+150,trade,fuel_volume,17.4,m3,Actual purchased volume included,J150-R004 frame 40,Direct display observation; limited to this trial.
+150,trade,balance,10100,MU,Balance after purchase,J150-R004 frame 40,Direct display observation; limited to this trial.
+150,trade,purchase_debit,4000,MU,Calculated f15 minus f40,J150-R004 frame 40,Direct display observation; limited to this trial.
+150,trade,further_purchase_refused_space,1,Boolean,Explicit capacity refusal,J150-R004 frame 40,Direct display observation; limited to this trial.
+150,trade,fuel_sell_quote,1000,MU/m3,Final sell list,J150-R004 frame 45,Direct display observation; limited to this trial.
+150,trade,net_balance_delta,-3680,MU,Calculated final less initial,J150-R004 frame 45,Direct display observation; limited to this trial.
+150,trade,fuel_volume_delta,4,m3,Calculated final less initial,J150-R004 frame 45,Direct display observation; limited to this trial.
+150,trade,cobalt_volume_delta,-4,m3,Calculated final less initial,J150-R004 frame 45,Direct display observation; limited to this trial.
+150,surface,latitude,6,degrees N,Bounded patch approach/return; no causal test of weather or color,J150-R007 frame 118,Direct display observation; limited to this trial.
+150,surface,longitude,11,degrees W,Bounded patch approach/return; no causal test of weather or color,J150-R007 frame 118,Direct display observation; limited to this trial.
+150,surface,vehicle_energy,100,%,Bounded patch approach/return; no causal test of weather or color,J150-R007 frame 118,Direct display observation; limited to this trial.
+150,surface,vehicle_efficiency,24,%,Bounded patch approach/return; no causal test of weather or color,J150-R007 frame 118,Direct display observation; limited to this trial.
+150,surface,distance_to_ship,1,km displayed,Bounded patch approach/return; no causal test of weather or color,J150-R007 frame 118,Direct display observation; limited to this trial.
+150,surface,vehicle_cargo,0,%,Bounded patch approach/return; no causal test of weather or color,J150-R007 frame 118,Direct display observation; limited to this trial.
+150,surface,vitality,100,%,Bounded patch approach/return; no causal test of weather or color,J150-R007 frame 118,Direct display observation; limited to this trial.
+150,surface,latitude,6,degrees N,Bounded patch approach/return; no causal test of weather or color,J150-R007 frame 129,Direct display observation; limited to this trial.
+150,surface,longitude,11,degrees W,Bounded patch approach/return; no causal test of weather or color,J150-R007 frame 129,Direct display observation; limited to this trial.
+150,surface,vehicle_energy,100,%,Bounded patch approach/return; no causal test of weather or color,J150-R007 frame 129,Direct display observation; limited to this trial.
+150,surface,vehicle_efficiency,24,%,Bounded patch approach/return; no causal test of weather or color,J150-R007 frame 129,Direct display observation; limited to this trial.
+150,surface,distance_to_ship,1,km displayed,Bounded patch approach/return; no causal test of weather or color,J150-R007 frame 129,Direct display observation; limited to this trial.
+150,surface,vehicle_cargo,0,%,Bounded patch approach/return; no causal test of weather or color,J150-R007 frame 129,Direct display observation; limited to this trial.
+150,surface,vitality,100,%,Bounded patch approach/return; no causal test of weather or color,J150-R007 frame 129,Direct display observation; limited to this trial.
+150,surface,latitude,6,degrees N,Bounded patch approach/return; no causal test of weather or color,J150-R007 frame 137,Direct display observation; limited to this trial.
+150,surface,longitude,10,degrees W,Bounded patch approach/return; no causal test of weather or color,J150-R007 frame 137,Direct display observation; limited to this trial.
+150,surface,vehicle_energy,99,%,Bounded patch approach/return; no causal test of weather or color,J150-R007 frame 137,Direct display observation; limited to this trial.
+150,surface,vehicle_efficiency,26,%,Bounded patch approach/return; no causal test of weather or color,J150-R007 frame 137,Direct display observation; limited to this trial.
+150,surface,distance_to_ship,2,km displayed,Bounded patch approach/return; no causal test of weather or color,J150-R007 frame 137,Direct display observation; limited to this trial.
+150,surface,vehicle_cargo,0,%,Bounded patch approach/return; no causal test of weather or color,J150-R007 frame 137,Direct display observation; limited to this trial.
+150,surface,vitality,100,%,Bounded patch approach/return; no causal test of weather or color,J150-R007 frame 137,Direct display observation; limited to this trial.
+150,surface,latitude,6,degrees N,Bounded patch approach/return; no causal test of weather or color,J150-R007 frame 145,Direct display observation; limited to this trial.
+150,surface,longitude,10,degrees W,Bounded patch approach/return; no causal test of weather or color,J150-R007 frame 145,Direct display observation; limited to this trial.
+150,surface,vehicle_energy,99,%,Bounded patch approach/return; no causal test of weather or color,J150-R007 frame 145,Direct display observation; limited to this trial.
+150,surface,vehicle_efficiency,27,%,Bounded patch approach/return; no causal test of weather or color,J150-R007 frame 145,Direct display observation; limited to this trial.
+150,surface,distance_to_ship,2,km displayed,Bounded patch approach/return; no causal test of weather or color,J150-R007 frame 145,Direct display observation; limited to this trial.
+150,surface,vehicle_cargo,0,%,Bounded patch approach/return; no causal test of weather or color,J150-R007 frame 145,Direct display observation; limited to this trial.
+150,surface,vitality,100,%,Bounded patch approach/return; no causal test of weather or color,J150-R007 frame 145,Direct display observation; limited to this trial.
+150,surface,latitude,6,degrees N,Bounded patch approach/return; no causal test of weather or color,J150-R007 frame 174,Direct display observation; limited to this trial.
+150,surface,longitude,11,degrees W,Bounded patch approach/return; no causal test of weather or color,J150-R007 frame 174,Direct display observation; limited to this trial.
+150,surface,vehicle_energy,98,%,Bounded patch approach/return; no causal test of weather or color,J150-R007 frame 174,Direct display observation; limited to this trial.
+150,surface,vehicle_efficiency,24,%,Bounded patch approach/return; no causal test of weather or color,J150-R007 frame 174,Direct display observation; limited to this trial.
+150,surface,distance_to_ship,0,km displayed,Bounded patch approach/return; no causal test of weather or color,J150-R007 frame 174,Direct display observation; limited to this trial.
+150,surface,vehicle_cargo,0,%,Bounded patch approach/return; no causal test of weather or color,J150-R007 frame 174,Direct display observation; limited to this trial.
+150,surface,vitality,100,%,Bounded patch approach/return; no causal test of weather or color,J150-R007 frame 174,Direct display observation; limited to this trial.
+150,surface,latitude,6,degrees N,Bounded patch approach/return; no causal test of weather or color,J150-R007 frame 175,Direct display observation; limited to this trial.
+150,surface,longitude,11,degrees W,Bounded patch approach/return; no causal test of weather or color,J150-R007 frame 175,Direct display observation; limited to this trial.
+150,surface,vehicle_energy,98,%,Bounded patch approach/return; no causal test of weather or color,J150-R007 frame 175,Direct display observation; limited to this trial.
+150,surface,vehicle_efficiency,24,%,Bounded patch approach/return; no causal test of weather or color,J150-R007 frame 175,Direct display observation; limited to this trial.
+150,surface,distance_to_ship,0,km displayed,Bounded patch approach/return; no causal test of weather or color,J150-R007 frame 175,Direct display observation; limited to this trial.
+150,surface,vehicle_cargo,0,%,Bounded patch approach/return; no causal test of weather or color,J150-R007 frame 175,Direct display observation; limited to this trial.
+150,surface,vitality,100,%,Bounded patch approach/return; no causal test of weather or color,J150-R007 frame 175,Direct display observation; limited to this trial.
+150,exploration,latitude,6,degrees N,Site selection then actual landed coordinates,J150-R007 frame 90,Direct display observation; limited to this trial.
+150,exploration,longitude,11,degrees W,Site selection then actual landed coordinates,J150-R007 frame 90,Direct display observation; limited to this trial.
+150,exploration,latitude,6,degrees N,Site selection then actual landed coordinates,J150-R007 frame 98,Direct display observation; limited to this trial.
+150,exploration,longitude,11,degrees W,Site selection then actual landed coordinates,J150-R007 frame 98,Direct display observation; limited to this trial.
+150,exploration,latitude,6,degrees N,Site selection then actual landed coordinates,J150-R007 frame 185,Direct display observation; limited to this trial.
+150,exploration,longitude,11,degrees W,Site selection then actual landed coordinates,J150-R007 frame 185,Direct display observation; limited to this trial.
+150,exploration,safe_landing_confirmed,1,Boolean,Actual safe descent displayed,J150-R007 frame 98,Direct display observation; limited to this trial.
+150,mining,surface_items_listed,0,count,Local lists empty at one sampled position; no regional inference,J150-R007 frame 129,Direct display observation; limited to this trial.
+150,mining,successful_pickups,0,count,No recognizable target and no pickup attempted,J150-R007 frame 185,Direct display observation; limited to this trial.
+150,surface,vehicle_energy_delta,-2,percentage points,Calculated from f174 minus f118,J150-R007 frame 174,Direct display observation; limited to this trial.
+150,surface,vehicle_refuel_notice,1,Boolean,Refueling and transfer notice at distance zero; not proof of ore collection,J150-R007 frame 175,Direct display observation; limited to this trial.
+150,mining,fuel_volume,12.4,m3,Landed fuel-only list after reboarding or independent restart,J150-R007 frame 185,Direct display observation; limited to this trial.
+150,mining,nonfuel_items_listed,0,count,"Complete landed cargo list, no newly acquired ore",J150-R007 frame 185,Direct display observation; limited to this trial.
+150,mining,fuel_volume,12.4,m3,Landed fuel-only list after reboarding or independent restart,J150-R008 frame 6,Direct display observation; limited to this trial.
+150,mining,nonfuel_items_listed,0,count,"Complete landed cargo list, no newly acquired ore",J150-R008 frame 6,Direct display observation; limited to this trial.
+150,checkpoint,restart_verified,1,Boolean,Independent normal-save restart; verifier not resaved,J150-R005 frame 6,Direct display observation; limited to this trial.
+150,checkpoint,restart_verified,1,Boolean,Independent normal-save restart; verifier not resaved,J150-R006 frame 6,Direct display observation; limited to this trial.
+150,checkpoint,restart_verified,1,Boolean,Independent normal-save restart; verifier not resaved,J150-R008 frame 6,Direct display observation; limited to this trial.
