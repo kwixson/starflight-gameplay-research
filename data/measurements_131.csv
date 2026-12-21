@@ -1,0 +1,95 @@
+journal,category,metric,value,unit,context,source_reference,qualification
+131,navigation,sector x,129,coordinate,Source after reboot,J131-R001 frame 6,Direct display; single branch observation
+131,navigation,sector y,122,coordinate,Source after reboot,J131-R001 frame 6,Direct display; single branch observation
+131,navigation,energy,17.64,display units,Source after reboot,J131-R001 frame 6,Direct display; single branch observation
+131,navigation,cargo,17,%,Source after reboot,J131-R001 frame 6,Direct display; single branch observation
+131,navigation,damage,0,reported damage,Source after reboot,J131-R001 frame 6,Direct display; single branch observation
+131,navigation,system x,129,coordinate,Reentered nearby system,J131-R001 frame 27,Direct display; single branch observation
+131,navigation,system y,123,coordinate,Reentered nearby system,J131-R001 frame 27,Direct display; single branch observation
+131,navigation,ecosphere minimum,3,orbit,Reentered nearby system,J131-R001 frame 27,Direct display; single branch observation
+131,navigation,ecosphere maximum,5,orbit,Reentered nearby system,J131-R001 frame 27,Direct display; single branch observation
+131,navigation,local marker displacement,0,pixels,Initial sampled frames 27–40,J131-R001 frame 40,"Measured marker bounds; no observed displacement, not a universal movement rule"
+131,navigation,local marker x change,12,pixels,Relative to f27,J131-R001 frame 59,Measured left bound of same candidate marker; screen coordinates only
+131,navigation,local marker y change,-10,pixels,Relative to f27,J131-R001 frame 59,Measured top bound; screen coordinates only
+131,exploration,orbit established,1,boolean,"Following approach, overshoot and controlled return",J131-R001 frame 112,Direct display; single branch observation
+131,sensors,bio,0,display units,Fresh planet scan,J131-R001 frame 131,"Sensor display, not actual surface yields"
+131,sensors,minerals,7,display units,Fresh planet scan,J131-R001 frame 131,"Sensor display, not actual surface yields"
+131,exploration,orbit,2,orbit,Planet analysis and status,J131-R001 frame 141,Direct display; single branch observation
+131,exploration,gravity,0.99,g,Planet analysis and status,J131-R001 frame 141,Direct display; single branch observation
+131,exploration,energy,17.4,display units,Planet analysis and status,J131-R001 frame 141,Direct display; single branch observation
+131,exploration,cargo,17,%,Planet analysis and status,J131-R001 frame 141,Direct display; single branch observation
+131,exploration,damage,0,reported damage,Planet analysis and status,J131-R001 frame 141,Direct display; single branch observation
+131,navigation,displayed energy decrease,0.24,display units,Source to completed orbit and survey,J131-R001 frame 141,Calculated from f6 and f141; combined sequence
+131,crew,filled roles,6,roles,Initial roles,J131-R002 frame 74,Direct display; single branch observation
+131,crew,distinct staff,3,people,Initial roles,J131-R002 frame 74,Direct display; single branch observation
+131,crew,captain science skill,59,display units,Initial roles,J131-R002 frame 74,Direct display; single branch observation
+131,crew,captain navigation skill,30,display units,Initial roles,J131-R002 frame 74,Direct display; single branch observation
+131,crew,captain engineering skill,30,display units,Initial roles,J131-R002 frame 74,Direct display; single branch observation
+131,crew,filled roles,6,roles,After reassignment,J131-R002 frame 95,Direct display; single branch observation
+131,crew,distinct staff,3,people,After reassignment,J131-R002 frame 95,Direct display; single branch observation
+131,crew,roles held by android,1,roles,After reassignment,J131-R002 frame 95,Direct display; single branch observation
+131,crew,navigation skill,150,display units,Staff file immediately before deletion,J131-R002 frame 121,Direct display; single branch observation
+131,crew,engineering skill,100,display units,Staff file immediately before deletion,J131-R002 frame 121,Direct display; single branch observation
+131,crew,vitality,100,%,Staff file immediately before deletion,J131-R002 frame 121,Direct display; single branch observation
+131,crew,personnel file empty,1,boolean,After deletion of remaining navigator,J131-R002 frame 127,Direct display; single branch observation
+131,crew,preflight allowed,0,boolean,One previously assigned navigator deleted,J131-R002 frame 141,Explicit referral to crew assignment; specific vacancy screen not yet checked
+131,surface,latitude,58,degrees S,Southern site disembarkation,J131-R003 frame 78,Direct display; single branch observation
+131,surface,longitude,46,degrees E,Southern site disembarkation,J131-R003 frame 78,Direct display; single branch observation
+131,surface,vehicle energy,100,%,Southern site disembarkation,J131-R003 frame 78,Direct display; single branch observation
+131,surface,efficiency,14,%,Southern site disembarkation,J131-R003 frame 78,Direct display; single branch observation
+131,surface,vitality,100,%,Southern site disembarkation,J131-R003 frame 78,Direct display; single branch observation
+131,surface,vehicle cargo,0,%,Southern site disembarkation,J131-R003 frame 78,Direct display; single branch observation
+131,surface,distance to ship,1,km,Southern site disembarkation,J131-R003 frame 78,Direct display; single branch observation
+131,surface,latitude,58,degrees S,Eastward sample,J131-R003 frame 86,Direct display; single branch observation
+131,surface,longitude,47,degrees E,Eastward sample,J131-R003 frame 86,Direct display; single branch observation
+131,surface,vehicle energy,97,%,Eastward sample,J131-R003 frame 86,Direct display; single branch observation
+131,surface,distance to ship,4,km,Eastward sample,J131-R003 frame 86,Direct display; single branch observation
+131,surface,vehicle energy,96,%,Eastward endpoint,J131-R003 frame 90,Direct display; single branch observation
+131,surface,distance to ship,6,km,Eastward endpoint,J131-R003 frame 90,Direct display; single branch observation
+131,surface,vitality,100,%,Eastward endpoint,J131-R003 frame 90,Direct display; single branch observation
+131,mining,visible cargo item entries,0,entries,Ground and vehicle list,J131-R003 frame 95,"No listed items in this sample, not proof of no resources on planet"
+131,surface,latitude,57,degrees S,Return overshoot,J131-R003 frame 109,Direct display; single branch observation
+131,surface,longitude,46,degrees E,Return overshoot,J131-R003 frame 109,Direct display; single branch observation
+131,surface,vehicle energy,93,%,Return overshoot,J131-R003 frame 109,Direct display; single branch observation
+131,surface,distance to ship,4,km,Return overshoot,J131-R003 frame 109,Direct display; single branch observation
+131,surface,latitude,58,degrees S,Return correction,J131-R003 frame 114,Direct display; single branch observation
+131,surface,longitude,46,degrees E,Return correction,J131-R003 frame 114,Direct display; single branch observation
+131,surface,vehicle energy,92,%,Return correction,J131-R003 frame 114,Direct display; single branch observation
+131,surface,distance to ship,2,km,Return correction,J131-R003 frame 114,Direct display; single branch observation
+131,surface,vehicle energy,91,%,Reached ship,J131-R003 frame 119,Direct display; single branch observation
+131,surface,vitality,100,%,Reached ship,J131-R003 frame 119,Direct display; single branch observation
+131,surface,vehicle cargo,0,%,Reached ship,J131-R003 frame 119,Direct display; single branch observation
+131,surface,distance to ship,0,km,Reached ship,J131-R003 frame 119,Direct display; single branch observation
+131,surface,latitude,58,degrees S,"Reboarded, cargo inspected",J131-R003 frame 133,Direct display; single branch observation
+131,surface,longitude,46,degrees E,"Reboarded, cargo inspected",J131-R003 frame 133,Direct display; single branch observation
+131,surface,fuel,13.0,m3,"Reboarded, cargo inspected",J131-R003 frame 133,Direct display; single branch observation
+131,surface,displayed vehicle energy decrease,9,percentage points,Full return route,J131-R003 frame 119,Calculated from f78 and f119
+131,repair,hull efficiency,53,%,Original hull repair in progress,J131-R004 frame 17,Direct display; single branch observation
+131,repair,estimated repair duration,2,days,Original hull repair in progress,J131-R004 frame 17,Direct display; single branch observation
+131,repair,hull repair active,1,boolean,Original hull repair in progress,J131-R004 frame 17,Direct display; single branch observation
+131,repair,sensor efficiency,39,%,Proposed sensor job,J131-R004 frame 21,Direct display; single branch observation
+131,repair,estimated repair duration,3,days,Proposed sensor job,J131-R004 frame 21,Direct display; single branch observation
+131,repair,sensors operative,1,boolean,Proposed sensor job,J131-R004 frame 21,Direct display; single branch observation
+131,repair,switch confirmation requested,1,boolean,Attempt sensor repair while hull active,J131-R004 frame 26,Direct display; single branch observation
+131,repair,titanium requested,4,m3,Affirmative switch outcome,J131-R004 frame 32,Explicit report; no claim of actual titanium consumption
+131,repair,repair ceased,1,boolean,Affirmative switch outcome,J131-R004 frame 32,Explicit report; no claim of actual titanium consumption
+131,repair,hull efficiency,53,%,Hull checked after failed switch,J131-R004 frame 37,Direct display; single branch observation
+131,repair,estimated repair duration,2,days,Hull checked after failed switch,J131-R004 frame 37,Direct display; single branch observation
+131,repair,hull active indicator,0,boolean,Hull checked after failed switch,J131-R004 frame 37,Direct display; single branch observation
+131,repair,hull efficiency,54,%,Original job restarted,J131-R004 frame 47,Direct display; single branch observation
+131,repair,estimated repair duration,2,days,Original job restarted,J131-R004 frame 47,Direct display; single branch observation
+131,repair,hull repair active,1,boolean,Original job restarted,J131-R004 frame 47,Direct display; single branch observation
+131,repair,sensor efficiency,39,%,Sensors after restart,J131-R004 frame 51,Direct display; single branch observation
+131,repair,sensor repair active indicator,0,boolean,Sensors after restart,J131-R004 frame 51,Direct display; single branch observation
+131,repair,hull efficiency,54,%,Verified reboot and explicit no-switch,J131-R005 frame 12,Direct display; single branch observation
+131,repair,estimated repair duration,2,days,Verified reboot and explicit no-switch,J131-R005 frame 12,Direct display; single branch observation
+131,repair,hull repair active,1,boolean,Verified reboot and explicit no-switch,J131-R005 frame 12,Direct display; single branch observation
+131,validation,gameplay state restored,0,boolean,"Premature save-pair copy, DOS prompt only",J131-R006 frame 6,Failed verification; excluded from saved pairs and superseded by proper normal save
+131,exploration,system x,129,coordinate,Independent reboot of orbital save,J131-R007 frame 6,"Persisted displayed state; cached analysis, not fresh sensor reading"
+131,exploration,system y,123,coordinate,Independent reboot of orbital save,J131-R007 frame 6,"Persisted displayed state; cached analysis, not fresh sensor reading"
+131,exploration,energy,17.4,display units,Independent reboot of orbital save,J131-R007 frame 6,"Persisted displayed state; cached analysis, not fresh sensor reading"
+131,exploration,cargo,17,%,Independent reboot of orbital save,J131-R007 frame 6,"Persisted displayed state; cached analysis, not fresh sensor reading"
+131,exploration,orbit,2,orbit,Independent reboot of orbital save,J131-R007 frame 6,"Persisted displayed state; cached analysis, not fresh sensor reading"
+131,surface,latitude,58,degrees S,Independent reboot of proper southern save,J131-R008 frame 6,Direct display; single branch observation
+131,surface,longitude,46,degrees E,Independent reboot of proper southern save,J131-R008 frame 6,Direct display; single branch observation
+131,surface,fuel,13.0,m3,Independent reboot of proper southern save,J131-R008 frame 6,Direct display; single branch observation

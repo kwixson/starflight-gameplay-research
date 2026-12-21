@@ -1,5 +1,10 @@
 # Changelog
 
+## Journal 131 — 2026-12-20
+
+- Added one archive, 8 runs, 585 matching captures, 822 attempted inputs and 94 curated measurements; no new digest exceptions.
+- New orbital survey, personnel readiness, southern surface return and repair switch observations. See findings for observed outcomes and limitations.
+
 ## Journal 130 — 2026-12-20
 
 - Added one archive, 6 runs, 533 matching captures, 378 attempted inputs and 105 curated measurements; no new exceptions.
