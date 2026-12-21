@@ -1,0 +1,2 @@
+journal,archive_filename,research_title,archive_bytes,archive_sha256,zip_crc,run_logs,capture_records,hash_match,hash_mismatch,file_missing,key_attempts,first_utc,last_utc,archive_crc32
+134,Starflight_Journal_134.zip,"Surface storm injury, sensor refresh, hostile contact and crew trial",1455765,a4997df09ac9b8506ca7ddc9a1addf576229b264d5f98c2268c47449bc3ec7c2,pass,5,255,255,0,0,191,2026-12-21T05:28:00.276418+00:00,2026-12-21T05:37:35.980342+00:00,594ad04d

@@ -1,0 +1,61 @@
+journal,category,metric,value,unit,context,source_reference,qualification
+134,exploration,energy,18.0,display units,"Initial orbital status, 156×94",J134-R001 frame 6,Direct display observation; limited to this trial.
+134,exploration,cargo,18,%,"Initial orbital status, 156×94",J134-R001 frame 6,Direct display observation; limited to this trial.
+134,exploration,landing_latitude,0,degrees,Distinct site,J134-R001 frame 37,Direct display observation; limited to this trial.
+134,exploration,landing_longitude,179,degrees east,Distinct site,J134-R001 frame 37,Direct display observation; limited to this trial.
+134,surface,vehicle_energy,100,%,Windstorm at disembarkation,J134-R001 frame 45,"Direct display; storm association, exact cause unresolved."
+134,surface,vehicle_efficiency,14,%,Windstorm at disembarkation,J134-R001 frame 45,"Direct display; storm association, exact cause unresolved."
+134,surface,vitality,100,%,Windstorm at disembarkation,J134-R001 frame 45,"Direct display; storm association, exact cause unresolved."
+134,surface,vehicle_efficiency,7,%,Windstorm at disembarkation,J134-R001 frame 46,"Direct display; storm association, exact cause unresolved."
+134,surface,vitality,21,%,Windstorm at disembarkation,J134-R001 frame 46,"Direct display; storm association, exact cause unresolved."
+134,surface,vehicle_efficiency,7,%,Windstorm at disembarkation,J134-R001 frame 47,"Direct display; storm association, exact cause unresolved."
+134,surface,vitality,21,%,Windstorm at disembarkation,J134-R001 frame 47,"Direct display; storm association, exact cause unresolved."
+134,surface,vehicle_energy,98,%,"Windstorm, withdrawal",J134-R001 frame 51,"Direct display; storm association, exact cause unresolved."
+134,surface,vitality,21,%,"Windstorm, withdrawal",J134-R001 frame 51,"Direct display; storm association, exact cause unresolved."
+134,surface,vitality_change,-79,percentage points,"Passive interval f45–46, no deliberate outbound movement",J134-R001 frame 46,Calculated 21−100; no mechanism or rate inferred.
+134,surface,vehicle_cargo,0,%,Before withdrawal,J134-R001 frame 45,Direct display observation; limited to this trial.
+134,exploration,fuel_cargo,17.8,m3,After reboarding,J134-R001 frame 60,Different panel from initial energy; no calibrated consumption inferred.
+134,crew,vitality,22,display units,Fresh exam,J134-R001 frame 77,Direct display observation; limited to this trial.
+134,crew,durability,6,display units,Fresh exam,J134-R001 frame 77,Direct display observation; limited to this trial.
+134,crew,active_treatment,0,Boolean,Fresh exam,J134-R001 frame 77,Direct display observation; limited to this trial.
+134,crew,vitality,22,display units,Fresh exam,J134-R001 frame 87,Direct display observation; limited to this trial.
+134,crew,durability,6,display units,Fresh exam,J134-R001 frame 87,Direct display observation; limited to this trial.
+134,crew,active_treatment,1,Boolean,Fresh exam,J134-R001 frame 87,Direct display observation; limited to this trial.
+134,crew,vitality,22,display units,Fresh exam,J134-R001 frame 123,Direct display observation; limited to this trial.
+134,crew,durability,6,display units,Fresh exam,J134-R001 frame 123,Direct display observation; limited to this trial.
+134,crew,active_treatment,1,Boolean,Fresh exam,J134-R001 frame 123,Direct display observation; limited to this trial.
+134,crew,vitality,22,display units,Fresh exam,J134-R005 frame 9,Direct display observation; limited to this trial.
+134,crew,durability,6,display units,Fresh exam,J134-R005 frame 9,Direct display observation; limited to this trial.
+134,crew,active_treatment,1,Boolean,Fresh exam,J134-R005 frame 9,Direct display observation; limited to this trial.
+134,crew,vitality_change,0,display units,f87 to f123,J134-R001 frame 123,"Calculated; short interval, not recovery rate."
+134,exploration,save_restart_verified,1,Boolean,Orbital medical state and treatment visible after restart,J134-R005 frame 9,Direct display observation; limited to this trial.
+134,defense,energy,12.9,display units,Orbit 123×101,J134-R002 frame 10,Direct display observation; limited to this trial.
+134,defense,cargo,13,%,Orbit 123×101,J134-R002 frame 10,Direct display observation; limited to this trial.
+134,science,orbit_number,2,index,Fresh scan followed by analysis,J134-R002 frame 18,Direct display observation; limited to this trial.
+134,science,gravity,2.5,G,Fresh scan followed by analysis,J134-R002 frame 18,Direct display observation; limited to this trial.
+134,science,analysis_success,1,Boolean,Fresh scan followed by analysis,J134-R002 frame 18,Direct display observation; limited to this trial.
+134,science,orbit_number,2,index,Fresh scan followed by analysis,J134-R002 frame 49,Direct display observation; limited to this trial.
+134,science,gravity,2.5,G,Fresh scan followed by analysis,J134-R002 frame 49,Direct display observation; limited to this trial.
+134,science,analysis_success,1,Boolean,Fresh scan followed by analysis,J134-R002 frame 49,Direct display observation; limited to this trial.
+134,science,mass,1e+22,tons,Orbital sensor result,J134-R002 frame 45,Direct display observation; limited to this trial.
+134,science,bio,34,display units,Orbital sensor result,J134-R002 frame 45,Direct display observation; limited to this trial.
+134,science,min,20,display units,Orbital sensor result,J134-R002 frame 45,Direct display observation; limited to this trial.
+134,science,analysis_success,0,Boolean,Persistent displayed sensor summary; current reading required,J134-R002 frame 42,Negative trial; consumption versus expiry not isolated.
+134,science,analysis_success,0,Boolean,Persistent displayed sensor summary; current reading required,J134-R002 frame 51,Negative trial; consumption versus expiry not isolated.
+134,science,host_elapsed,1.846,seconds,Fresh analysis success f49 to subsequent refusal f51,J134-R002 frame 51,"Capture UTC difference, not game time."
+134,defense,shield_activation_success,0,Boolean,Hardware absent,J134-R002 frame 29,"Negative equipment test, not equipped defense."
+134,defense,weapon_arming_success,0,Boolean,Hardware absent,J134-R002 frame 32,"Negative equipment test, not equipped defense."
+134,contact,energy,11.2,display units,"116×146, hostile branch",J134-R003 frame 6,Direct display observation; limited to this trial.
+134,contact,cargo,27,%,"116×146, hostile branch",J134-R003 frame 6,Direct display observation; limited to this trial.
+134,contact,damage_indicated,0,Boolean,"116×146, hostile branch",J134-R003 frame 6,Direct display observation; limited to this trial.
+134,contact,energy,11.2,display units,"116×146, hostile branch",J134-R003 frame 13,Direct display observation; limited to this trial.
+134,contact,cargo,27,%,"116×146, hostile branch",J134-R003 frame 13,Direct display observation; limited to this trial.
+134,contact,damage_indicated,0,Boolean,"116×146, hostile branch",J134-R003 frame 13,Direct display observation; limited to this trial.
+134,contact,energy,11.2,display units,"116×146, hostile branch",J134-R003 frame 18,Direct display observation; limited to this trial.
+134,contact,cargo,27,%,"116×146, hostile branch",J134-R003 frame 18,Direct display observation; limited to this trial.
+134,contact,damage_indicated,0,Boolean,"116×146, hostile branch",J134-R003 frame 18,Direct display observation; limited to this trial.
+134,contact,opponent_arming_notice,1,Boolean,After hostile posture and statement,J134-R003 frame 13,Confounded by two inputs and elapsed time; no shots observed.
+134,contact,termination_observed,1,Boolean,"Manual termination, contact still visible",J134-R003 frame 18,Direct display observation; limited to this trial.
+134,crew,analysis_success,0,Boolean,"Docked trained science role, current target reading unavailable",J134-R004 frame 11,Negative trial; skill-performance comparison not possible.
+134,crew,analysis_success,0,Boolean,"Docked trained science role, current target reading unavailable",J134-R004 frame 17,Negative trial; skill-performance comparison not possible.
+134,crew,launch_observed,0,Boolean,"Stopped before challenge, no launch",J134-R004 frame 46,Aborted trial; no comparison result.

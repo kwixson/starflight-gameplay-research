@@ -1,5 +1,10 @@
 # Changelog
 
+## Journal 134 — 2026-12-21
+
+- Added one archive, 5 runs, 255 matching captures, 191 attempted inputs and 60 curated measurements; no new digest exceptions.
+- Distinct site surface injury and verified medical checkpoint, current sensor reading control, hostile communication and bounded science-officer trial. See findings for limitations.
+
 ## Journal 133 — 2026-12-20
 
 - Added one archive, 7 runs, 229 matching captures, 351 attempted inputs and 107 curated measurements; no new digest exceptions.
