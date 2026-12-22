@@ -1,5 +1,10 @@
 # Changelog
 
+## Journal 153 — 2026-12-21
+
+- Added one archive, 4 runs, 206 matching captures, 448 attempted inputs and 66 curated measurements; no new digest exceptions.
+- Reciprocal biological record removal and distinct frozen-world orbit. See findings for limitations.
+
 ## Journal 152 — 2026-12-21
 
 - Added one archive, 4 runs, 197 matching captures, 218 attempted inputs and 128 curated measurements; no new digest exceptions.

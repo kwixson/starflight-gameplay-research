@@ -1,0 +1,5 @@
+journal,run_id,source_folder,first_utc,last_utc,capture_records,passive_captures,key_attempts,hash_match,hash_mismatch,file_missing,utc_nondecreasing
+153,J153-R001,biological,2026-12-22T00:22:32.099418+00:00,2026-12-22T00:26:39.875290+00:00,82,46,40,82,0,0,true
+153,J153-R002,orbit,2026-12-22T00:22:32.110357+00:00,2026-12-22T00:29:01.779080+00:00,112,66,392,112,0,0,true
+153,J153-R003,verifyBio,2026-12-22T00:28:16.566088+00:00,2026-12-22T00:28:34.705267+00:00,6,2,8,6,0,0,true
+153,J153-R004,verifyOrbit,2026-12-22T00:29:10.992553+00:00,2026-12-22T00:29:29.079051+00:00,6,2,8,6,0,0,true

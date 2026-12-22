@@ -1,0 +1,67 @@
+journal,category,metric,value,unit,context,source_reference,qualification
+153,cargo,fuel_volume,12.1,m3,Before information-only removal,J153-R001 frame 30,Direct display observation; limited to this trial.
+153,cargo,fuel_quote,1000,MU,Before information-only removal,J153-R001 frame 30,Listed quote; no transaction.
+153,cargo,physical_specimen_volume,16.3,m3,Before information-only removal,J153-R001 frame 30,Direct display observation; limited to this trial.
+153,cargo,physical_specimen_quote,1017,MU,Before information-only removal,J153-R001 frame 30,Listed quote; no transaction.
+153,cargo,information_entry_present,1,boolean,Before information-only removal,J153-R001 frame 30,Direct display observation; limited to this trial.
+153,cargo,fuel_volume,12.1,m3,After information-only removal,J153-R001 frame 54,Direct display observation; limited to this trial.
+153,cargo,fuel_quote,1000,MU,After information-only removal,J153-R001 frame 54,Listed quote; no transaction.
+153,cargo,physical_specimen_volume,16.3,m3,After information-only removal,J153-R001 frame 54,Direct display observation; limited to this trial.
+153,cargo,physical_specimen_quote,1017,MU,After information-only removal,J153-R001 frame 54,Listed quote; no transaction.
+153,cargo,information_entry_present,0,boolean,After information-only removal,J153-R001 frame 54,Direct display observation; limited to this trial.
+153,cargo,fuel_volume,12.1,m3,Independent restart after removal,J153-R003 frame 6,Direct display observation; limited to this trial.
+153,cargo,fuel_quote,1000,MU,Independent restart after removal,J153-R003 frame 6,Listed quote; no transaction.
+153,cargo,physical_specimen_volume,16.3,m3,Independent restart after removal,J153-R003 frame 6,Direct display observation; limited to this trial.
+153,cargo,physical_specimen_quote,1017,MU,Independent restart after removal,J153-R003 frame 6,Listed quote; no transaction.
+153,cargo,information_entry_present,0,boolean,Independent restart after removal,J153-R003 frame 6,Direct display observation; limited to this trial.
+153,cargo,information_volume,0.0,m3,Before removal,J153-R001 frame 30,Direct display observation; limited to this trial.
+153,cargo,information_quote,127,MU,Before removal,J153-R001 frame 30,Listed quote; no transaction.
+153,biological_record,record_sector_x,118,sector,Information playback before erase,J153-R001 frame 38,"Displayed record provenance, not independently visited."
+153,biological_record,record_sector_y,146,sector,Information playback before erase,J153-R001 frame 38,"Displayed record provenance, not independently visited."
+153,biological_record,record_planet,5,ordinal,Information playback before erase,J153-R001 frame 38,"Displayed record provenance, not independently visited."
+153,biological_record,record_latitude,-90,degrees,Information playback before erase,J153-R001 frame 38,"Displayed record provenance, not independently visited."
+153,biological_record,record_longitude,-180,degrees,Information playback before erase,J153-R001 frame 38,"Displayed record provenance, not independently visited."
+153,biological_record,record_sector_x,118,sector,Physical specimen description after erase,J153-R001 frame 66,"Displayed record provenance, not independently visited."
+153,biological_record,record_sector_y,146,sector,Physical specimen description after erase,J153-R001 frame 66,"Displayed record provenance, not independently visited."
+153,biological_record,record_planet,5,ordinal,Physical specimen description after erase,J153-R001 frame 66,"Displayed record provenance, not independently visited."
+153,biological_record,record_latitude,-90,degrees,Physical specimen description after erase,J153-R001 frame 66,"Displayed record provenance, not independently visited."
+153,biological_record,record_longitude,-180,degrees,Physical specimen description after erase,J153-R001 frame 66,"Displayed record provenance, not independently visited."
+153,cargo,physical_specimen_volume_change,0.0,m3,Erase only; compare R001 f30/f54,J153-R001 frame 54,No observed volume change.
+153,cargo,physical_specimen_quote_change,0,MU,Erase only; compare R001 f30/f54,J153-R001 frame 54,No observed quote change; not a sale.
+153,exploration,latitude,44,degrees,Original landing-site position,J153-R001 frame 6,Direct display observation; limited to this trial.
+153,exploration,longitude,-2,degrees,Original landing-site position,J153-R001 frame 6,Direct display observation; limited to this trial.
+153,exploration,latitude,44,degrees,Reboot landing-site position,J153-R003 frame 6,Direct display observation; limited to this trial.
+153,exploration,longitude,-2,degrees,Reboot landing-site position,J153-R003 frame 6,Direct display observation; limited to this trial.
+153,navigation,sector_x,157,sector,Starting orbit 3,J153-R002 frame 6,Status display; no claim about hidden state or finer fuel precision.
+153,navigation,sector_y,98,sector,Starting orbit 3,J153-R002 frame 6,Status display; no claim about hidden state or finer fuel precision.
+153,navigation,energy,12.6,displayed units,Starting orbit 3,J153-R002 frame 6,Status display; no claim about hidden state or finer fuel precision.
+153,navigation,cargo_capacity_used,12,percent,Starting orbit 3,J153-R002 frame 6,Status display; no claim about hidden state or finer fuel precision.
+153,navigation,damage_present,0,boolean,Starting orbit 3,J153-R002 frame 6,Status display; no claim about hidden state or finer fuel precision.
+153,navigation,shields_raised,0,boolean,Starting orbit 3,J153-R002 frame 6,Status display; no claim about hidden state or finer fuel precision.
+153,navigation,weapons_armed,0,boolean,Starting orbit 3,J153-R002 frame 6,Status display; no claim about hidden state or finer fuel precision.
+153,navigation,sector_x,157,sector,Arrival orbit 6,J153-R002 frame 99,Status display; no claim about hidden state or finer fuel precision.
+153,navigation,sector_y,98,sector,Arrival orbit 6,J153-R002 frame 99,Status display; no claim about hidden state or finer fuel precision.
+153,navigation,energy,12.6,displayed units,Arrival orbit 6,J153-R002 frame 99,Status display; no claim about hidden state or finer fuel precision.
+153,navigation,cargo_capacity_used,12,percent,Arrival orbit 6,J153-R002 frame 99,Status display; no claim about hidden state or finer fuel precision.
+153,navigation,damage_present,0,boolean,Arrival orbit 6,J153-R002 frame 99,Status display; no claim about hidden state or finer fuel precision.
+153,navigation,shields_raised,0,boolean,Arrival orbit 6,J153-R002 frame 99,Status display; no claim about hidden state or finer fuel precision.
+153,navigation,weapons_armed,0,boolean,Arrival orbit 6,J153-R002 frame 99,Status display; no claim about hidden state or finer fuel precision.
+153,navigation,sector_x,157,sector,Restart cached orbit 6,J153-R004 frame 6,Status display; no claim about hidden state or finer fuel precision.
+153,navigation,sector_y,98,sector,Restart cached orbit 6,J153-R004 frame 6,Status display; no claim about hidden state or finer fuel precision.
+153,navigation,energy,12.6,displayed units,Restart cached orbit 6,J153-R004 frame 6,Status display; no claim about hidden state or finer fuel precision.
+153,navigation,cargo_capacity_used,12,percent,Restart cached orbit 6,J153-R004 frame 6,Status display; no claim about hidden state or finer fuel precision.
+153,navigation,damage_present,0,boolean,Restart cached orbit 6,J153-R004 frame 6,Status display; no claim about hidden state or finer fuel precision.
+153,navigation,shields_raised,0,boolean,Restart cached orbit 6,J153-R004 frame 6,Status display; no claim about hidden state or finer fuel precision.
+153,navigation,weapons_armed,0,boolean,Restart cached orbit 6,J153-R004 frame 6,Status display; no claim about hidden state or finer fuel precision.
+153,exploration,orbit_number,3,ordinal,Starting cached gas analysis,J153-R002 frame 6,Direct display observation; limited to this trial.
+153,exploration,gravity,16.8,G,Starting cached gas analysis,J153-R002 frame 6,Direct display observation; limited to this trial.
+153,exploration,orbit_number,6,ordinal,Fresh frozen-world analysis,J153-R002 frame 95,Direct display observation; limited to this trial.
+153,exploration,gravity,3.7,G,Fresh frozen-world analysis,J153-R002 frame 95,Direct display observation; limited to this trial.
+153,exploration,orbit_number,6,ordinal,Reboot cached frozen-world analysis,J153-R004 frame 6,Direct display observation; limited to this trial.
+153,exploration,gravity,3.7,G,Reboot cached frozen-world analysis,J153-R004 frame 6,Direct display observation; limited to this trial.
+153,exploration,mass,2e+22,tons,Fresh orbit 6 sensor,J153-R002 frame 89,Direct display observation; limited to this trial.
+153,exploration,bio_indicator,0,displayed index,Fresh orbit 6 sensor,J153-R002 frame 89,Direct display observation; limited to this trial.
+153,exploration,mineral_indicator,6,displayed index,Fresh orbit 6 sensor,J153-R002 frame 89,Direct display observation; limited to this trial.
+153,exploration,landing_attempted,0,boolean,High gravity and very violent weather; intentionally not landed,J153-R002 frame 95,"Decision, not evidence of landing damage."
+153,navigation,maneuver_activation_failed,1,boolean,Initial inactive input; f21–23,J153-R002 frame 23,No observed movement before explicit activation; bounded failed attempt.
+153,navigation,orbit_established,1,boolean,New outer orbital target,J153-R002 frame 73,Direct display observation; limited to this trial.
