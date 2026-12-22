@@ -1,5 +1,12 @@
 # Changelog
 
+## Journal 173 — 2026-12-22
+
+- Added one archive, 7 runs, 774 matching captures, 595 attempted inputs, 133 curated observations and no new digest exceptions.
+- Realized class-two armor upgrade cost 1,700 MU net; displayed ship mass increased 27 tons and acceleration declined from 7G to 6G.
+- Paired continued-treatment and reselected-treatment branches each gained two vitality points over ascent; no untreated control established.
+- New volcanic excursion had reversible displayed local efficiency changes from 14% to 73% and back, with nine points of vehicle energy consumed and no ore recovered. Three normal saves reopened independently.
+
 ## Journal 172 — 2026-12-22
 
 - Added one archive, 4 runs, 487 matching captures, 623 attempted inputs, 114 curated observations and no new digest exceptions.

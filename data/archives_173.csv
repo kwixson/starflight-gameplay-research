@@ -1,0 +1,2 @@
+journal,archive_filename,research_title,archive_bytes,archive_sha256,zip_crc,run_logs,capture_records,hash_match,hash_mismatch,file_missing,key_attempts,first_utc,last_utc,archive_crc32
+173,Starflight_Journal_173.zip,"Armor upgrade economics, treatment continuation comparison, and volcanic terrain excursion",4155576,9b3de96a557cd00c50886f77c98aa652ba7aa73ffa613bf43575557a46740eab,pass,7,774,774,0,0,595,2026-12-22T20:22:16.421804+00:00,2026-12-22T20:29:54.972090+00:00,b805f995

@@ -1,0 +1,134 @@
+journal,category,metric,value,unit,context,source_reference,qualification
+173,trade,balance,710,MU,Bank at source,J173-R001 frame 12,Direct display observation; limited to this trial.
+173,trade,cobalt_available,74.5,m3,Cobalt sale quantity quote,J173-R001 frame 64,Direct display observation; limited to this trial.
+173,trade,unit_price,80,MU/m3,Cobalt sale quantity quote,J173-R001 frame 64,Direct display observation; limited to this trial.
+173,trade,cobalt_remaining,34.5,m3,After actual sale,J173-R001 frame 70,Direct display observation; limited to this trial.
+173,trade,fuel,10,m3,After actual sale,J173-R001 frame 70,Direct display observation; limited to this trial.
+173,trade,specimens,4.6,m3,After actual sale,J173-R001 frame 70,Direct display observation; limited to this trial.
+173,trade,balance,3910,MU,After actual sale,J173-R001 frame 70,Direct display observation; limited to this trial.
+173,trade,cobalt_sold,40,m3,Sale arithmetic,J173-R001 frame 70,"Calculated from f12, f64, f70; credit independently displayed at f205."
+173,trade,credit,3200,MU,Sale arithmetic,J173-R001 frame 70,"Calculated from f12, f64, f70; credit independently displayed at f205."
+173,equipment,armor_class,1,class,Before upgrade,J173-R001 frame 94,Direct display observation; limited to this trial.
+173,equipment,mass,129,displayed tons,Before upgrade,J173-R001 frame 94,Direct display observation; limited to this trial.
+173,equipment,acceleration,7,displayed G,Before upgrade,J173-R001 frame 94,Direct display observation; limited to this trial.
+173,equipment,engine_class,2,class,Before upgrade,J173-R001 frame 94,Direct display observation; limited to this trial.
+173,equipment,pods,2,count,Before upgrade,J173-R001 frame 94,Direct display observation; limited to this trial.
+173,equipment,shield_class,0,class,Before upgrade,J173-R001 frame 94,Direct display observation; limited to this trial.
+173,equipment,weapon_class,0,class,Before upgrade,J173-R001 frame 94,Direct display observation; limited to this trial.
+173,equipment,fuel,10,m3,Before upgrade,J173-R001 frame 94,Direct display observation; limited to this trial.
+173,equipment,balance,3910,MU,Before upgrade,J173-R001 frame 94,Direct display observation; limited to this trial.
+173,equipment,armor_class2_buy_quote,3100,MU,Installed class one,J173-R001 frame 106,Direct display observation; limited to this trial.
+173,equipment,direct_upgrade_success,0,boolean,Attempt to buy with existing armor,J173-R001 frame 109,Failed trial: interface required removal of existing equipment first.
+173,equipment,armor_class1_sale_quote,1400,MU,Installed class one,J173-R001 frame 130,Direct display observation; limited to this trial.
+173,equipment,armor_class,0,class,After removal,J173-R001 frame 139,Direct display observation; limited to this trial.
+173,equipment,mass,120,displayed tons,After removal,J173-R001 frame 139,Direct display observation; limited to this trial.
+173,equipment,acceleration,8,displayed G,After removal,J173-R001 frame 139,Direct display observation; limited to this trial.
+173,equipment,balance,5310,MU,After removal,J173-R001 frame 139,Direct display observation; limited to this trial.
+173,equipment,armor_class2_buy_quote,3100,MU,After removal,J173-R001 frame 164,Direct display observation; limited to this trial.
+173,equipment,armor_class,2,class,After purchase,J173-R001 frame 170,Direct display observation; limited to this trial.
+173,equipment,mass,156,displayed tons,After purchase,J173-R001 frame 170,Direct display observation; limited to this trial.
+173,equipment,acceleration,6,displayed G,After purchase,J173-R001 frame 170,Direct display observation; limited to this trial.
+173,equipment,engine_class,2,class,After purchase,J173-R001 frame 170,Direct display observation; limited to this trial.
+173,equipment,pods,2,count,After purchase,J173-R001 frame 170,Direct display observation; limited to this trial.
+173,equipment,shield_class,0,class,After purchase,J173-R001 frame 170,Direct display observation; limited to this trial.
+173,equipment,weapon_class,0,class,After purchase,J173-R001 frame 170,Direct display observation; limited to this trial.
+173,equipment,fuel,10,m3,After purchase,J173-R001 frame 170,Direct display observation; limited to this trial.
+173,equipment,balance,2210,MU,After purchase,J173-R001 frame 170,Direct display observation; limited to this trial.
+173,equipment,net_upgrade_cost,1700,MU,Computed class-one to class-two change,J173-R001 frame 170,Calculated from f94 and f170; displayed statistics not combat dynamics.
+173,equipment,mass_change,27,displayed tons,Computed class-one to class-two change,J173-R001 frame 170,Calculated from f94 and f170; displayed statistics not combat dynamics.
+173,equipment,acceleration_change,-1,displayed G,Computed class-one to class-two change,J173-R001 frame 170,Calculated from f94 and f170; displayed statistics not combat dynamics.
+173,trade,trade_credit,3200,MU,Bank verifies net transactions,J173-R001 frame 205,Direct display observation; limited to this trial.
+173,trade,configuration_debit,1700,MU,Bank verifies net transactions,J173-R001 frame 205,Direct display observation; limited to this trial.
+173,trade,balance,2210,MU,Bank verifies net transactions,J173-R001 frame 205,Direct display observation; limited to this trial.
+173,crew,vitality,63,%,Matched landed treatment start,J173-R002 frame 12,Direct display observation; limited to this trial.
+173,crew,durability,6,displayed,Matched landed treatment start,J173-R002 frame 12,Direct display observation; limited to this trial.
+173,crew,treatment_active,1,boolean,Matched landed treatment start,J173-R002 frame 12,Direct display observation; limited to this trial.
+173,crew,vitality,63,%,Matched landed treatment start,J173-R003 frame 12,Direct display observation; limited to this trial.
+173,crew,durability,6,displayed,Matched landed treatment start,J173-R003 frame 12,Direct display observation; limited to this trial.
+173,crew,treatment_active,1,boolean,Matched landed treatment start,J173-R003 frame 12,Direct display observation; limited to this trial.
+173,crew,continued_treatment,1,boolean,Declined stop prompt,J173-R002 frame 29,Direct display observation; limited to this trial.
+173,crew,untreated_control_established,0,boolean,Affirmative stop prompt followed by sole-crew chooser,J173-R003 frame 29,Failed to establish untreated control; chooser was still open after attempted exit.
+173,crew,treatment_restarted,1,boolean,Same crew member chosen,J173-R003 frame 53,Direct display observation; limited to this trial.
+173,crew,vitality,63,%,Pre-ascent exam,J173-R002 frame 38,Direct display observation; limited to this trial.
+173,crew,durability,6,displayed,Pre-ascent exam,J173-R002 frame 38,Direct display observation; limited to this trial.
+173,crew,treatment_active,1,boolean,Pre-ascent exam,J173-R002 frame 38,Direct display observation; limited to this trial.
+173,crew,vitality,63,%,Pre-ascent exam,J173-R003 frame 62,Direct display observation; limited to this trial.
+173,crew,durability,6,displayed,Pre-ascent exam,J173-R003 frame 62,Direct display observation; limited to this trial.
+173,crew,treatment_active,1,boolean,Pre-ascent exam,J173-R003 frame 62,Direct display observation; limited to this trial.
+173,navigation,energy,11.5,displayed,Post-ascent status,J173-R002 frame 101,Direct display observation; limited to this trial.
+173,navigation,cargo,11,%,Post-ascent status,J173-R002 frame 101,Direct display observation; limited to this trial.
+173,navigation,damage,none,status,Post-ascent status,J173-R002 frame 101,Direct display observation; limited to this trial.
+173,navigation,energy,11.5,displayed,Post-ascent status,J173-R003 frame 125,Direct display observation; limited to this trial.
+173,navigation,cargo,11,%,Post-ascent status,J173-R003 frame 125,Direct display observation; limited to this trial.
+173,navigation,damage,none,status,Post-ascent status,J173-R003 frame 125,Direct display observation; limited to this trial.
+173,crew,vitality,65,%,Post-ascent exam,J173-R002 frame 117,Direct display observation; limited to this trial.
+173,crew,durability,6,displayed,Post-ascent exam,J173-R002 frame 117,Direct display observation; limited to this trial.
+173,crew,treatment_active,1,boolean,Post-ascent exam,J173-R002 frame 117,Direct display observation; limited to this trial.
+173,crew,vitality_change,2,percentage points,Landed to orbit,J173-R002 frame 117,Calculated from matched start and post-ascent display; no untreated comparator.
+173,crew,vitality,65,%,Post-ascent exam,J173-R003 frame 141,Direct display observation; limited to this trial.
+173,crew,durability,6,displayed,Post-ascent exam,J173-R003 frame 141,Direct display observation; limited to this trial.
+173,crew,treatment_active,1,boolean,Post-ascent exam,J173-R003 frame 141,Direct display observation; limited to this trial.
+173,crew,vitality_change,2,percentage points,Landed to orbit,J173-R003 frame 141,Calculated from matched start and post-ascent display; no untreated comparator.
+173,exploration,energy,11.2,displayed,Orbital status before descent,J173-R004 frame 6,Direct display observation; limited to this trial.
+173,exploration,cargo,11,%,Orbital status before descent,J173-R004 frame 6,Direct display observation; limited to this trial.
+173,exploration,damage,none,status,Orbital status before descent,J173-R004 frame 6,Direct display observation; limited to this trial.
+173,surface,latitude,19,degrees N,Safe volcanic landing site,J173-R004 frame 53,Direct display observation; limited to this trial.
+173,surface,longitude,11,degrees E,Safe volcanic landing site,J173-R004 frame 53,Direct display observation; limited to this trial.
+173,surface,energy,100,%,Vehicle departure,J173-R004 frame 75,Direct display observation; limited to this trial.
+173,surface,efficiency,14,%,Vehicle departure,J173-R004 frame 75,Direct display observation; limited to this trial.
+173,surface,vitality,100,%,Vehicle departure,J173-R004 frame 75,Direct display observation; limited to this trial.
+173,surface,cargo,0,%,Vehicle departure,J173-R004 frame 75,Direct display observation; limited to this trial.
+173,surface,ship_distance,1,km,Vehicle departure,J173-R004 frame 75,Direct display observation; limited to this trial.
+173,surface,gravity,0.23,G,Local sensor display,J173-R004 frame 81,Direct display observation; limited to this trial.
+173,surface,latitude,19,degrees N,Volcanic trail checkpoint,J173-R004 frame 103,Direct display observation; limited to this trial.
+173,surface,longitude,11,degrees E,Volcanic trail checkpoint,J173-R004 frame 103,Direct display observation; limited to this trial.
+173,surface,energy,97,%,Volcanic trail checkpoint,J173-R004 frame 103,Direct display observation; limited to this trial.
+173,surface,efficiency,14,%,Volcanic trail checkpoint,J173-R004 frame 103,Direct display observation; limited to this trial.
+173,surface,ship_distance,4,km,Volcanic trail checkpoint,J173-R004 frame 103,Direct display observation; limited to this trial.
+173,surface,vitality,100,%,Volcanic trail checkpoint,J173-R004 frame 103,Direct display observation; limited to this trial.
+173,surface,latitude,19,degrees N,Volcanic trail checkpoint,J173-R004 frame 109,Direct display observation; limited to this trial.
+173,surface,longitude,12,degrees E,Volcanic trail checkpoint,J173-R004 frame 109,Direct display observation; limited to this trial.
+173,surface,energy,96,%,Volcanic trail checkpoint,J173-R004 frame 109,Direct display observation; limited to this trial.
+173,surface,efficiency,73,%,Volcanic trail checkpoint,J173-R004 frame 109,Direct display observation; limited to this trial.
+173,surface,ship_distance,8,km,Volcanic trail checkpoint,J173-R004 frame 109,Direct display observation; limited to this trial.
+173,surface,vitality,100,%,Volcanic trail checkpoint,J173-R004 frame 109,Direct display observation; limited to this trial.
+173,surface,latitude,19,degrees N,Volcanic trail checkpoint,J173-R004 frame 131,Direct display observation; limited to this trial.
+173,surface,longitude,11,degrees E,Volcanic trail checkpoint,J173-R004 frame 131,Direct display observation; limited to this trial.
+173,surface,energy,94,%,Volcanic trail checkpoint,J173-R004 frame 131,Direct display observation; limited to this trial.
+173,surface,efficiency,14,%,Volcanic trail checkpoint,J173-R004 frame 131,Direct display observation; limited to this trial.
+173,surface,ship_distance,4,km,Volcanic trail checkpoint,J173-R004 frame 131,Direct display observation; limited to this trial.
+173,surface,vitality,100,%,Volcanic trail checkpoint,J173-R004 frame 131,Direct display observation; limited to this trial.
+173,surface,latitude,19,degrees N,Volcanic trail checkpoint,J173-R004 frame 135,Direct display observation; limited to this trial.
+173,surface,longitude,11,degrees E,Volcanic trail checkpoint,J173-R004 frame 135,Direct display observation; limited to this trial.
+173,surface,energy,92,%,Volcanic trail checkpoint,J173-R004 frame 135,Direct display observation; limited to this trial.
+173,surface,efficiency,14,%,Volcanic trail checkpoint,J173-R004 frame 135,Direct display observation; limited to this trial.
+173,surface,ship_distance,1,km,Volcanic trail checkpoint,J173-R004 frame 135,Direct display observation; limited to this trial.
+173,surface,vitality,100,%,Volcanic trail checkpoint,J173-R004 frame 135,Direct display observation; limited to this trial.
+173,surface,latitude,20,degrees N,Volcanic trail checkpoint,J173-R004 frame 138,Direct display observation; limited to this trial.
+173,surface,longitude,11,degrees E,Volcanic trail checkpoint,J173-R004 frame 138,Direct display observation; limited to this trial.
+173,surface,energy,91,%,Volcanic trail checkpoint,J173-R004 frame 138,Direct display observation; limited to this trial.
+173,surface,efficiency,14,%,Volcanic trail checkpoint,J173-R004 frame 138,Direct display observation; limited to this trial.
+173,surface,ship_distance,0,km,Volcanic trail checkpoint,J173-R004 frame 138,Direct display observation; limited to this trial.
+173,surface,vitality,100,%,Volcanic trail checkpoint,J173-R004 frame 138,Direct display observation; limited to this trial.
+173,mining,ground_list_items,0,count,Inspection at yellow patch,J173-R004 frame 120,Direct display observation; limited to this trial.
+173,mining,vehicle_list_items,0,count,Inspection at yellow patch,J173-R004 frame 120,Direct display observation; limited to this trial.
+173,surface,vehicle_energy_change,-9,percentage points,Round trip,J173-R004 frame 138,Calculated from f75 and f138; movement and time effects not isolated.
+173,surface,efficiency_change,59,percentage points,Red to yellow patch then back,J173-R004 frame 109,"Calculated from f103 and f109; reversed at f131. Color association, not terrain causality."
+173,mining,fuel,11.2,m3,Ship cargo after returning,J173-R004 frame 153,Direct display observation; limited to this trial.
+173,crew,vitality,65,%,Independent orbital reopen exam,J173-R006 frame 12,Direct display observation; limited to this trial.
+173,crew,durability,6,displayed,Independent orbital reopen exam,J173-R006 frame 12,Direct display observation; limited to this trial.
+173,crew,treatment_active,1,boolean,Independent orbital reopen exam,J173-R006 frame 12,Direct display observation; limited to this trial.
+173,crew,energy,11.5,displayed,Independent orbital reopen exam,J173-R006 frame 12,Direct display observation; limited to this trial.
+173,crew,cargo,11,%,Independent orbital reopen exam,J173-R006 frame 12,Direct display observation; limited to this trial.
+173,trade,cobalt_remaining,34.5,m3,Independent station reopen,J173-R005 frame 37,Direct display observation; limited to this trial.
+173,trade,fuel,10,m3,Independent station reopen,J173-R005 frame 37,Direct display observation; limited to this trial.
+173,trade,specimens,4.6,m3,Independent station reopen,J173-R005 frame 37,Direct display observation; limited to this trial.
+173,trade,balance,2210,MU,Independent station reopen,J173-R005 frame 37,Direct display observation; limited to this trial.
+173,equipment,armor_class,2,class,Independent configuration reopen,J173-R005 frame 62,Direct display observation; limited to this trial.
+173,equipment,engine_class,2,class,Independent configuration reopen,J173-R005 frame 62,Direct display observation; limited to this trial.
+173,equipment,mass,156,displayed tons,Independent configuration reopen,J173-R005 frame 62,Direct display observation; limited to this trial.
+173,equipment,acceleration,6,displayed G,Independent configuration reopen,J173-R005 frame 62,Direct display observation; limited to this trial.
+173,equipment,balance,2210,MU,Independent configuration reopen,J173-R005 frame 62,Direct display observation; limited to this trial.
+173,surface,latitude,19,degrees N,Independent landed reopen,J173-R007 frame 6,Direct display observation; limited to this trial.
+173,surface,longitude,11,degrees E,Independent landed reopen,J173-R007 frame 6,Direct display observation; limited to this trial.
+173,surface,fuel,11.2,m3,Independent landed reopen,J173-R007 frame 6,Direct display observation; limited to this trial.
