@@ -1,5 +1,12 @@
 # Changelog
 
+## Journal 170 — 2026-12-22
+
+- Added one archive, 6 runs, 990 matching captures, 1,336 attempted inputs and 133 curated observations; no new digest exceptions.
+- Matched initial cargo and purchase requests after alternative investments: additional cargo pod increased the displayed quantity limit; larger second request on unexpanded branch was only partially filled.
+- Three medicine training sessions increased displayed skill by 27 while vitality remained 79%.
+- Affirmative fuel tribute followed by continued alien exchange and nonhostile termination; net fuel change matched requested quantity, but timing and causal effect not isolated. Three normal saves independently reopened.
+
 ## Journal 169 — 2026-12-22
 
 - Added one archive, 6 runs, 648 matching captures, 603 attempted inputs and 142 curated observations; no new digest exceptions.

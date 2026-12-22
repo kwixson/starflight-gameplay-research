@@ -1,0 +1,134 @@
+journal,category,metric,value,unit,context,source_reference,qualification
+170,trade,balance,25570,MU,reopened baseline bank,J170-R001 frame 12,Direct display observation; limited to this trial.
+170,trade,historical_receipt,192,MU,reopened baseline bank,J170-R001 frame 12,Direct display observation; limited to this trial.
+170,equipment,pods,1,count,configuration display,J170-R001 frame 81,"Displayed stats, not measured flight dynamics."
+170,equipment,mass,110,tons,configuration display,J170-R001 frame 81,"Displayed stats, not measured flight dynamics."
+170,equipment,acceleration,9,G,configuration display,J170-R001 frame 81,"Displayed stats, not measured flight dynamics."
+170,equipment,engine_class,2,class,configuration display,J170-R001 frame 81,"Displayed stats, not measured flight dynamics."
+170,equipment,fuel_volume,2.0,m3,configuration display,J170-R001 frame 81,"Displayed stats, not measured flight dynamics."
+170,equipment,balance,25570,MU,configuration display,J170-R001 frame 81,"Displayed stats, not measured flight dynamics."
+170,equipment,pods,2,count,configuration display,J170-R001 frame 93,"Displayed stats, not measured flight dynamics."
+170,equipment,mass,120,tons,configuration display,J170-R001 frame 93,"Displayed stats, not measured flight dynamics."
+170,equipment,acceleration,8,G,configuration display,J170-R001 frame 93,"Displayed stats, not measured flight dynamics."
+170,equipment,engine_class,2,class,configuration display,J170-R001 frame 93,"Displayed stats, not measured flight dynamics."
+170,equipment,fuel_volume,2.0,m3,configuration display,J170-R001 frame 93,"Displayed stats, not measured flight dynamics."
+170,equipment,balance,25070,MU,configuration display,J170-R001 frame 93,"Displayed stats, not measured flight dynamics."
+170,equipment,pod_quote,500,MU,purchase prompt,J170-R001 frame 87,Direct display observation; limited to this trial.
+170,equipment,pod_debit,500,MU,f81 balance minus f93,J170-R001 frame 93,Calculated and corroborated at f212.
+170,trade,cobalt_buy_quote,160,MU/m3,purchase list,J170-R001 frame 132,Direct display observation; limited to this trial.
+170,trade,cobalt_quantity_maximum,143.4,m3,initial quantity prompt,J170-R001 frame 152,Direct display observation; limited to this trial.
+170,trade,cobalt_volume,60.0,m3,first purchase,J170-R001 frame 158,Direct display observation; limited to this trial.
+170,trade,balance,15470,MU,first purchase,J170-R001 frame 158,Direct display observation; limited to this trial.
+170,trade,cobalt_quantity_maximum,83.4,m3,second quantity prompt,J170-R001 frame 163,Direct display observation; limited to this trial.
+170,trade,cobalt_volume,110.0,m3,after second request 50 m3,J170-R001 frame 169,Direct display observation; limited to this trial.
+170,trade,balance,7470,MU,after second request 50 m3,J170-R001 frame 169,Direct display observation; limited to this trial.
+170,trade,second_actual_purchase,50.0,m3,f169 minus f158 volume,J170-R001 frame 169,Calculated volume increase.
+170,cargo,cobalt_volume,110.0,m3,sell list after both purchases,J170-R001 frame 187,Direct display observation; limited to this trial.
+170,cargo,cobalt_sell_quote,80,MU/m3,sell list after both purchases,J170-R001 frame 187,Direct display observation; limited to this trial.
+170,cargo,fuel_volume,2.0,m3,sell list after both purchases,J170-R001 frame 187,Direct display observation; limited to this trial.
+170,cargo,specimen_volume,4.6,m3,sell list after both purchases,J170-R001 frame 187,Direct display observation; limited to this trial.
+170,cargo,specimen_quote,1540,MU,sell list after both purchases,J170-R001 frame 187,Direct display observation; limited to this trial.
+170,cargo,balance,7470,MU,sell list after both purchases,J170-R001 frame 187,Direct display observation; limited to this trial.
+170,cargo,listed_volume_sum,116.6,m3,"cobalt, fuel and specimen",J170-R001 frame 187,Calculated from displayed items; expanded pod not filled.
+170,trade,configuration_debit,500,MU,bank ledger,J170-R001 frame 212,Direct display observation; limited to this trial.
+170,trade,depot_debit,17600,MU,bank ledger,J170-R001 frame 212,Direct display observation; limited to this trial.
+170,trade,balance,7470,MU,bank ledger,J170-R001 frame 212,Direct display observation; limited to this trial.
+170,trade,balance,25570,MU,identical starting pair bank,J170-R002 frame 12,Direct display observation; limited to this trial.
+170,crew,vitality,79,percent,before training,J170-R002 frame 27,Direct display observation; limited to this trial.
+170,crew,learning,9,display units,before training,J170-R002 frame 27,Direct display observation; limited to this trial.
+170,crew,durability,6,display units,before training,J170-R002 frame 27,Direct display observation; limited to this trial.
+170,crew,medicine,30,skill points,before training,J170-R002 frame 27,Direct display observation; limited to this trial.
+170,crew,science,250,skill points,before training,J170-R002 frame 27,Direct display observation; limited to this trial.
+170,crew,navigation,200,skill points,before training,J170-R002 frame 27,Direct display observation; limited to this trial.
+170,crew,engineering,30,skill points,before training,J170-R002 frame 27,Direct display observation; limited to this trial.
+170,crew,communications,200,skill points,before training,J170-R002 frame 27,Direct display observation; limited to this trial.
+170,crew,session_quote,300,MU/session,medicine course quote,J170-R002 frame 42,Direct display observation; limited to this trial.
+170,crew,maximum_sessions,19,count,medicine course quote,J170-R002 frame 42,Direct display observation; limited to this trial.
+170,crew,medicine,57,skill points,after three requested sessions,J170-R002 frame 48,Direct display observation; limited to this trial.
+170,crew,vitality,79,percent,after three requested sessions,J170-R002 frame 48,Direct display observation; limited to this trial.
+170,crew,learning,9,display units,after three requested sessions,J170-R002 frame 48,Direct display observation; limited to this trial.
+170,crew,durability,6,display units,after three requested sessions,J170-R002 frame 48,Direct display observation; limited to this trial.
+170,crew,medicine_skill_gain,27,skill points,f48 minus f27,J170-R002 frame 48,Computed gain across three sessions; efficacy untested.
+170,crew,skill_gain_per_session,9,skill points/session,27 divided by 3,J170-R002 frame 48,"Calculated mean, limited to this learning value/trial."
+170,crew,balance,24670,MU,"renewed quote, zero canceled",J170-R002 frame 59,Direct display observation; limited to this trial.
+170,crew,maximum_sessions,16,count,"renewed quote, zero canceled",J170-R002 frame 59,Direct display observation; limited to this trial.
+170,crew,training_debit,900,MU,f12 minus f59,J170-R002 frame 59,Calculated and corroborated by bank f192.
+170,trade,cobalt_buy_quote,160,MU/m3,purchase list,J170-R002 frame 112,Direct display observation; limited to this trial.
+170,trade,cobalt_quantity_maximum,93.4,m3,initial quantity prompt,J170-R002 frame 132,Direct display observation; limited to this trial.
+170,trade,cobalt_volume,60.0,m3,first purchase,J170-R002 frame 138,Direct display observation; limited to this trial.
+170,trade,balance,15070,MU,first purchase,J170-R002 frame 138,Direct display observation; limited to this trial.
+170,trade,cobalt_quantity_maximum,33.4,m3,second quantity prompt,J170-R002 frame 143,Direct display observation; limited to this trial.
+170,trade,cobalt_volume,93.4,m3,after second request 50 m3,J170-R002 frame 149,Bigger attempted quantity did not fully execute; cause not isolated.
+170,trade,balance,9726,MU,after second request 50 m3,J170-R002 frame 149,Bigger attempted quantity did not fully execute; cause not isolated.
+170,trade,second_actual_purchase,33.4,m3,f149 minus f138,J170-R002 frame 149,"Calculated, not the requested amount; cash sufficient for 50."
+170,trade,second_actual_debit,5344,MU,f149 minus f138,J170-R002 frame 149,"Calculated, not the requested amount; cash sufficient for 50."
+170,cargo,cobalt_volume,93.4,m3,sell list after both purchases,J170-R002 frame 167,Direct display observation; limited to this trial.
+170,cargo,cobalt_sell_quote,80,MU/m3,sell list after both purchases,J170-R002 frame 167,Direct display observation; limited to this trial.
+170,cargo,fuel_volume,2.0,m3,sell list after both purchases,J170-R002 frame 167,Direct display observation; limited to this trial.
+170,cargo,specimen_volume,4.6,m3,sell list after both purchases,J170-R002 frame 167,Direct display observation; limited to this trial.
+170,cargo,specimen_quote,1540,MU,sell list after both purchases,J170-R002 frame 167,Direct display observation; limited to this trial.
+170,cargo,balance,9726,MU,sell list after both purchases,J170-R002 frame 167,Direct display observation; limited to this trial.
+170,cargo,listed_volume_sum,100.0,m3,"cobalt, fuel and specimen",J170-R002 frame 167,Calculated from displayed items.
+170,trade,personnel_debit,900,MU,bank ledger,J170-R002 frame 192,Direct display observation; limited to this trial.
+170,trade,depot_debit,14944,MU,bank ledger,J170-R002 frame 192,Direct display observation; limited to this trial.
+170,trade,balance,9726,MU,bank ledger,J170-R002 frame 192,Direct display observation; limited to this trial.
+170,cargo,initial_maximum_difference,50.0,m3,R001 f152 minus R002 f132,J170-R002 frame 132,Controlled starting pair; investment type and cost differ.
+170,cargo,accepted_second_difference,16.6,m3,R001 f169 minus R002 f149 (equal first quantity),J170-R002 frame 149,"Calculated difference, not the full quoted extra storage."
+170,cargo,inferred_nominal_volume,150.0,m3,R001 f152 prompt max plus inherited volume 6.6,J170-R001 frame 152,Inference; not filled to this limit.
+170,cargo,inferred_nominal_volume,100.0,m3,R002 f132 prompt max plus inherited volume 6.6,J170-R002 frame 132,Inference corroborated by actual listed total at f167; not universal.
+170,cargo,sector_x,118,coordinate,initial local checkpoint,J170-R003 frame 6,Direct display observation; limited to this trial.
+170,cargo,sector_y,146,coordinate,initial local checkpoint,J170-R003 frame 6,Direct display observation; limited to this trial.
+170,cargo,fuel_volume,11.9,m3,initial local checkpoint,J170-R003 frame 6,Direct display observation; limited to this trial.
+170,cargo,bio_data_volume,0.0,m3,initial local checkpoint,J170-R003 frame 6,Direct display observation; limited to this trial.
+170,cargo,bio_data_quote,127,MU,initial local checkpoint,J170-R003 frame 6,Direct display observation; limited to this trial.
+170,communication,requested_fuel,3.0,units,alien request,J170-R003 frame 65,Paraphrased request; subsequent net debit matched quantity.
+170,communication,affirmative_response_sent,1,boolean,continuing encounter,J170-R003 frame 84,Direct display observation; limited to this trial.
+170,communication,historical_topic_response_observed,1,boolean,"fictional faction opinion, paraphrased in findings",J170-R003 frame 247,Speaker claim only; not independently corroborated.
+170,communication,encounter_ended,1,boolean,explicit end after further inquiry,J170-R003 frame 275,No observed weapons fire in this branch; no causal rule.
+170,cargo,fuel_volume,8.9,m3,after encounter,J170-R003 frame 310,Direct display observation; limited to this trial.
+170,cargo,bio_data_volume,0.0,m3,after encounter,J170-R003 frame 310,Direct display observation; limited to this trial.
+170,cargo,bio_data_quote,127,MU,after encounter,J170-R003 frame 310,Direct display observation; limited to this trial.
+170,cargo,net_fuel_change,-3.0,m3,f310 minus f6,J170-R003 frame 310,Matches requested amount; exact timing and other actions not isolated.
+170,cargo,specimen_volume,16.3,m3,specimen after encounter,J170-R003 frame 315,Direct display observation; limited to this trial.
+170,cargo,specimen_quote,1017,MU,specimen after encounter,J170-R003 frame 315,Direct display observation; limited to this trial.
+170,combat,sector_x,118,coordinate,status after contact,J170-R003 frame 340,Observed status only; no deliberate combat.
+170,combat,sector_y,146,coordinate,status after contact,J170-R003 frame 340,Observed status only; no deliberate combat.
+170,combat,energy,8.9,display units,status after contact,J170-R003 frame 340,Observed status only; no deliberate combat.
+170,combat,cargo,25,percent,status after contact,J170-R003 frame 340,Observed status only; no deliberate combat.
+170,combat,armed,0,boolean,status after contact,J170-R003 frame 340,Observed status only; no deliberate combat.
+170,combat,shield_up,0,boolean,status after contact,J170-R003 frame 340,Observed status only; no deliberate combat.
+170,combat,damage_reported,0,boolean,status after contact,J170-R003 frame 340,Observed status only; no deliberate combat.
+170,trade,balance,7470,MU,fresh expanded-pod pair bank,J170-R004 frame 12,Direct display observation; limited to this trial.
+170,cargo,cobalt_volume,110.0,m3,fresh expanded-pod pair sale list,J170-R004 frame 37,Direct display observation; limited to this trial.
+170,cargo,fuel_volume,2.0,m3,fresh expanded-pod pair sale list,J170-R004 frame 37,Direct display observation; limited to this trial.
+170,cargo,specimen_volume,4.6,m3,fresh expanded-pod pair sale list,J170-R004 frame 37,Direct display observation; limited to this trial.
+170,equipment,pods,2,count,fresh expanded-pod configuration,J170-R004 frame 62,Direct display observation; limited to this trial.
+170,equipment,mass,120,tons,fresh expanded-pod configuration,J170-R004 frame 62,Direct display observation; limited to this trial.
+170,equipment,acceleration,8,G,fresh expanded-pod configuration,J170-R004 frame 62,Direct display observation; limited to this trial.
+170,equipment,engine_class,2,class,fresh expanded-pod configuration,J170-R004 frame 62,Direct display observation; limited to this trial.
+170,equipment,fuel_volume,2.0,m3,fresh expanded-pod configuration,J170-R004 frame 62,Direct display observation; limited to this trial.
+170,equipment,balance,7470,MU,fresh expanded-pod configuration,J170-R004 frame 62,Direct display observation; limited to this trial.
+170,trade,balance,9726,MU,fresh trained pair bank,J170-R005 frame 12,Direct display observation; limited to this trial.
+170,cargo,cobalt_volume,93.4,m3,fresh trained pair sale list,J170-R005 frame 37,Direct display observation; limited to this trial.
+170,cargo,fuel_volume,2.0,m3,fresh trained pair sale list,J170-R005 frame 37,Direct display observation; limited to this trial.
+170,cargo,specimen_volume,4.6,m3,fresh trained pair sale list,J170-R005 frame 37,Direct display observation; limited to this trial.
+170,crew,medicine,57,skill points,fresh trained pair personnel,J170-R005 frame 62,Direct display observation; limited to this trial.
+170,crew,vitality,79,percent,fresh trained pair personnel,J170-R005 frame 62,Direct display observation; limited to this trial.
+170,equipment,pods,1,count,fresh trained pair configuration,J170-R005 frame 81,Direct display observation; limited to this trial.
+170,equipment,mass,110,tons,fresh trained pair configuration,J170-R005 frame 81,Direct display observation; limited to this trial.
+170,equipment,acceleration,9,G,fresh trained pair configuration,J170-R005 frame 81,Direct display observation; limited to this trial.
+170,equipment,engine_class,2,class,fresh trained pair configuration,J170-R005 frame 81,Direct display observation; limited to this trial.
+170,equipment,fuel_volume,2.0,m3,fresh trained pair configuration,J170-R005 frame 81,Direct display observation; limited to this trial.
+170,equipment,balance,9726,MU,fresh trained pair configuration,J170-R005 frame 81,Direct display observation; limited to this trial.
+170,combat,sector_x,118,coordinate,fresh tribute pair status,J170-R006 frame 6,Direct display observation; limited to this trial.
+170,combat,sector_y,146,coordinate,fresh tribute pair status,J170-R006 frame 6,Direct display observation; limited to this trial.
+170,combat,energy,8.9,display units,fresh tribute pair status,J170-R006 frame 6,Direct display observation; limited to this trial.
+170,combat,cargo,25,percent,fresh tribute pair status,J170-R006 frame 6,Direct display observation; limited to this trial.
+170,combat,armed,0,boolean,fresh tribute pair status,J170-R006 frame 6,Direct display observation; limited to this trial.
+170,combat,shield_up,0,boolean,fresh tribute pair status,J170-R006 frame 6,Direct display observation; limited to this trial.
+170,combat,damage_reported,0,boolean,fresh tribute pair status,J170-R006 frame 6,Direct display observation; limited to this trial.
+170,cargo,fuel_volume,8.9,m3,fresh tribute pair inventory,J170-R006 frame 26,Direct display observation; limited to this trial.
+170,cargo,bio_data_volume,0.0,m3,fresh tribute pair inventory,J170-R006 frame 26,Direct display observation; limited to this trial.
+170,cargo,bio_data_quote,127,MU,fresh tribute pair inventory,J170-R006 frame 26,Direct display observation; limited to this trial.
+170,cargo,specimen_volume,16.3,m3,fresh tribute pair specimen,J170-R006 frame 31,Direct display observation; limited to this trial.
+170,cargo,specimen_quote,1017,MU,fresh tribute pair specimen,J170-R006 frame 31,Direct display observation; limited to this trial.
