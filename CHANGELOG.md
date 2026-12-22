@@ -1,5 +1,12 @@
 # Changelog
 
+## Journal 174 — 2026-12-22
+
+- Added one archive, 7 runs, 924 matching captures, 953 attempted inputs, 155 curated observations, and no new digest exceptions.
+- Financed class-one shields while retaining class-two armor; mass increased five displayed tons, acceleration stayed at 6G.
+- Android crew created and assigned to engineering; training explicitly refused. A healthy second crew member allowed treatment cessation for a wounded first member; no elapsed-time healing comparison.
+- New southern volcanic corridor remained at 14% displayed efficiency, energy fell ten points, no ore recovered. Bounded alternate route and hail unsuccessful. Three normal saves independently reopened.
+
 ## Journal 173 — 2026-12-22
 
 - Added one archive, 7 runs, 774 matching captures, 595 attempted inputs, 133 curated observations and no new digest exceptions.

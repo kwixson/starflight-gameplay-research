@@ -1,0 +1,156 @@
+journal,category,metric,value,unit,context,source_reference,qualification
+174,trade,balance,2210,MU,Initial bank,J174-R001 frame 12,Direct display observation; limited to this trial.
+174,trade,cobalt_available,34.5,m3,Cobalt sale prompt,J174-R001 frame 64,Direct display observation; limited to this trial.
+174,trade,cobalt_sell_quote,80,MU/m3,Cobalt sale prompt,J174-R001 frame 64,Direct display observation; limited to this trial.
+174,trade,balance,2210,MU,Cobalt sale prompt,J174-R001 frame 64,Direct display observation; limited to this trial.
+174,trade,cobalt_remaining,9.5,m3,After cobalt sale,J174-R001 frame 70,Direct display observation; limited to this trial.
+174,trade,fuel,10,m3,After cobalt sale,J174-R001 frame 70,Direct display observation; limited to this trial.
+174,trade,specimens,4.6,m3,After cobalt sale,J174-R001 frame 70,Direct display observation; limited to this trial.
+174,trade,balance,4210,MU,After cobalt sale,J174-R001 frame 70,Direct display observation; limited to this trial.
+174,trade,cobalt_sold,25,m3,Calculated sale outcome,J174-R001 frame 70,Calculated from f64 and f70; credited amount independently displayed in bank f155.
+174,trade,credit,2000,MU,Calculated sale outcome,J174-R001 frame 70,Calculated from f64 and f70; credited amount independently displayed in bank f155.
+174,equipment,armor_class,2,class,Armored configuration before shield purchase,J174-R001 frame 94,Direct display observation; limited to this trial.
+174,equipment,shield_class,0,class,Armored configuration before shield purchase,J174-R001 frame 94,Direct display observation; limited to this trial.
+174,equipment,engine_class,2,class,Armored configuration before shield purchase,J174-R001 frame 94,Direct display observation; limited to this trial.
+174,equipment,pods,2,count,Armored configuration before shield purchase,J174-R001 frame 94,Direct display observation; limited to this trial.
+174,equipment,mass,156,displayed tons,Armored configuration before shield purchase,J174-R001 frame 94,Direct display observation; limited to this trial.
+174,equipment,acceleration,6,displayed G,Armored configuration before shield purchase,J174-R001 frame 94,Direct display observation; limited to this trial.
+174,equipment,fuel,10,m3,Armored configuration before shield purchase,J174-R001 frame 94,Direct display observation; limited to this trial.
+174,equipment,balance,4210,MU,Armored configuration before shield purchase,J174-R001 frame 94,Direct display observation; limited to this trial.
+174,equipment,shield_class1_buy_quote,4000,MU,Class two armor installed,J174-R001 frame 107,Direct display observation; limited to this trial.
+174,equipment,armor_class,2,class,Successful shield purchase,J174-R001 frame 113,Direct display observation; limited to this trial.
+174,equipment,shield_class,1,class,Successful shield purchase,J174-R001 frame 113,Direct display observation; limited to this trial.
+174,equipment,engine_class,2,class,Successful shield purchase,J174-R001 frame 113,Direct display observation; limited to this trial.
+174,equipment,pods,2,count,Successful shield purchase,J174-R001 frame 113,Direct display observation; limited to this trial.
+174,equipment,mass,161,displayed tons,Successful shield purchase,J174-R001 frame 113,Direct display observation; limited to this trial.
+174,equipment,acceleration,6,displayed G,Successful shield purchase,J174-R001 frame 113,Direct display observation; limited to this trial.
+174,equipment,fuel,10,m3,Successful shield purchase,J174-R001 frame 113,Direct display observation; limited to this trial.
+174,equipment,balance,210,MU,Successful shield purchase,J174-R001 frame 113,Direct display observation; limited to this trial.
+174,equipment,purchase_debit,4000,MU,Calculated shield increment,J174-R001 frame 113,Calculated from f94 and f113; no combat or shield activation test.
+174,equipment,mass_change,5,displayed tons,Calculated shield increment,J174-R001 frame 113,Calculated from f94 and f113; no combat or shield activation test.
+174,equipment,acceleration_change,0,displayed G,Calculated shield increment,J174-R001 frame 113,Calculated from f94 and f113; no combat or shield activation test.
+174,trade,trade_credit,2000,MU,Bank confirmed separate visits,J174-R001 frame 155,Direct display observation; limited to this trial.
+174,trade,configuration_debit,4000,MU,Bank confirmed separate visits,J174-R001 frame 155,Direct display observation; limited to this trial.
+174,trade,balance,210,MU,Bank confirmed separate visits,J174-R001 frame 155,Direct display observation; limited to this trial.
+174,crew,vitality,79,%,Initial human personnel file,J174-R002 frame 27,Direct display observation; limited to this trial.
+174,crew,science,250,skill,Initial human personnel file,J174-R002 frame 27,Direct display observation; limited to this trial.
+174,crew,navigation,200,skill,Initial human personnel file,J174-R002 frame 27,Direct display observation; limited to this trial.
+174,crew,engineering,30,skill,Initial human personnel file,J174-R002 frame 27,Direct display observation; limited to this trial.
+174,crew,communications,200,skill,Initial human personnel file,J174-R002 frame 27,Direct display observation; limited to this trial.
+174,crew,medicine,57,skill,Initial human personnel file,J174-R002 frame 27,Direct display observation; limited to this trial.
+174,crew,learning_rate,9,displayed,Initial human personnel file,J174-R002 frame 27,Direct display observation; limited to this trial.
+174,crew,durability,6,displayed,Initial human personnel file,J174-R002 frame 27,Direct display observation; limited to this trial.
+174,crew,vitality,100,%,New android file selected for training,J174-R002 frame 55,"Direct display; training refused for android, no session or skill selection allowed in this trial."
+174,crew,engineering,100,skill,New android file selected for training,J174-R002 frame 55,"Direct display; training refused for android, no session or skill selection allowed in this trial."
+174,crew,navigation,50,skill,New android file selected for training,J174-R002 frame 55,"Direct display; training refused for android, no session or skill selection allowed in this trial."
+174,crew,science,50,skill,New android file selected for training,J174-R002 frame 55,"Direct display; training refused for android, no session or skill selection allowed in this trial."
+174,crew,communications,0,skill,New android file selected for training,J174-R002 frame 55,"Direct display; training refused for android, no session or skill selection allowed in this trial."
+174,crew,medicine,20,skill,New android file selected for training,J174-R002 frame 55,"Direct display; training refused for android, no session or skill selection allowed in this trial."
+174,crew,learning_rate,0,displayed,New android file selected for training,J174-R002 frame 55,"Direct display; training refused for android, no session or skill selection allowed in this trial."
+174,crew,durability,10,displayed,New android file selected for training,J174-R002 frame 55,"Direct display; training refused for android, no session or skill selection allowed in this trial."
+174,crew,training_available,0,boolean,New android file selected for training,J174-R002 frame 55,"Direct display; training refused for android, no session or skill selection allowed in this trial."
+174,crew,assigned_file,2,file index,Engineering assignment replacement,J174-R002 frame 101,Direct display observation; limited to this trial.
+174,crew,distinct_members,2,count,Engineering assignment replacement,J174-R002 frame 101,Direct display observation; limited to this trial.
+174,crew,human_role_count,5,count,Engineering assignment replacement,J174-R002 frame 101,Direct display observation; limited to this trial.
+174,crew,engineer_file2_confirmed,1,boolean,Boarded without launch; engineer menu,J174-R002 frame 123,Direct display observation; limited to this trial.
+174,crew,vitality,100,%,Android examination,J174-R002 frame 153,Direct display observation; limited to this trial.
+174,crew,durability,10,displayed,Android examination,J174-R002 frame 153,Direct display observation; limited to this trial.
+174,crew,wounded,0,boolean,Android examination,J174-R002 frame 153,Direct display observation; limited to this trial.
+174,crew,human_treatment_started,1,boolean,Doctor selection of wounded human,J174-R002 frame 167,Direct display observation; limited to this trial.
+174,crew,switch_prompt_shown,1,boolean,Treatment selected while active,J174-R002 frame 173,Direct display observation; limited to this trial.
+174,crew,healthy_android_treatment_refused,1,boolean,After affirmative stop prompt and selecting other crew,J174-R002 frame 188,Direct display observation; limited to this trial.
+174,crew,vitality,79,%,Human examined after switch and refusal,J174-R002 frame 200,Moderate wound and no active-treatment indication after explicit stop sequence; no elapsed-time efficacy comparison.
+174,crew,durability,6,displayed,Human examined after switch and refusal,J174-R002 frame 200,Moderate wound and no active-treatment indication after explicit stop sequence; no elapsed-time efficacy comparison.
+174,crew,wounded,1,boolean,Human examined after switch and refusal,J174-R002 frame 200,Moderate wound and no active-treatment indication after explicit stop sequence; no elapsed-time efficacy comparison.
+174,crew,treatment_active_indication,0,boolean,Human examined after switch and refusal,J174-R002 frame 200,Moderate wound and no active-treatment indication after explicit stop sequence; no elapsed-time efficacy comparison.
+174,navigation,energy,2,displayed,Docked state,J174-R002 frame 200,Direct display observation; limited to this trial.
+174,navigation,cargo,100,%,Docked state,J174-R002 frame 200,Direct display observation; limited to this trial.
+174,navigation,damage,none,status,Docked state,J174-R002 frame 200,Direct display observation; limited to this trial.
+174,exploration,energy,11.2,displayed,Orbit start,J174-R003 frame 6,Direct display observation; limited to this trial.
+174,exploration,cargo,11,%,Orbit start,J174-R003 frame 6,Direct display observation; limited to this trial.
+174,exploration,gravity,0.23,G,Orbit start,J174-R003 frame 6,Direct display observation; limited to this trial.
+174,exploration,orbit,2,index,Orbit start,J174-R003 frame 6,Direct display observation; limited to this trial.
+174,surface,latitude,50,degrees S,Southern landing confirmed,J174-R003 frame 69,Direct display observation; limited to this trial.
+174,surface,longitude,133,degrees W,Southern landing confirmed,J174-R003 frame 69,Direct display observation; limited to this trial.
+174,surface,energy,100,%,Vehicle departure,J174-R003 frame 91,Direct display observation; limited to this trial.
+174,surface,efficiency,14,%,Vehicle departure,J174-R003 frame 91,Direct display observation; limited to this trial.
+174,surface,cargo,0,%,Vehicle departure,J174-R003 frame 91,Direct display observation; limited to this trial.
+174,surface,vitality,100,%,Vehicle departure,J174-R003 frame 91,Direct display observation; limited to this trial.
+174,surface,ship_distance,1,km,Vehicle departure,J174-R003 frame 91,Direct display observation; limited to this trial.
+174,surface,local_sky,overcast,status,Local surface observation,J174-R003 frame 97,Direct display observation; limited to this trial.
+174,surface,gravity,0.23,G,Local surface observation,J174-R003 frame 97,Direct display observation; limited to this trial.
+174,surface,latitude,50,degrees S,Southern red-terrain excursion,J174-R003 frame 130,Direct display observation; limited to this trial.
+174,surface,longitude,132,degrees W,Southern red-terrain excursion,J174-R003 frame 130,Direct display observation; limited to this trial.
+174,surface,energy,97,%,Southern red-terrain excursion,J174-R003 frame 130,Direct display observation; limited to this trial.
+174,surface,efficiency,14,%,Southern red-terrain excursion,J174-R003 frame 130,Direct display observation; limited to this trial.
+174,surface,ship_distance,4,km,Southern red-terrain excursion,J174-R003 frame 130,Direct display observation; limited to this trial.
+174,surface,vitality,100,%,Southern red-terrain excursion,J174-R003 frame 130,Direct display observation; limited to this trial.
+174,surface,latitude,50,degrees S,Southern red-terrain excursion,J174-R003 frame 133,Direct display observation; limited to this trial.
+174,surface,longitude,131,degrees W,Southern red-terrain excursion,J174-R003 frame 133,Direct display observation; limited to this trial.
+174,surface,energy,95,%,Southern red-terrain excursion,J174-R003 frame 133,Direct display observation; limited to this trial.
+174,surface,efficiency,14,%,Southern red-terrain excursion,J174-R003 frame 133,Direct display observation; limited to this trial.
+174,surface,ship_distance,8,km,Southern red-terrain excursion,J174-R003 frame 133,Direct display observation; limited to this trial.
+174,surface,vitality,100,%,Southern red-terrain excursion,J174-R003 frame 133,Direct display observation; limited to this trial.
+174,surface,latitude,50,degrees S,Southern red-terrain excursion,J174-R003 frame 155,Direct display observation; limited to this trial.
+174,surface,longitude,132,degrees W,Southern red-terrain excursion,J174-R003 frame 155,Direct display observation; limited to this trial.
+174,surface,energy,93,%,Southern red-terrain excursion,J174-R003 frame 155,Direct display observation; limited to this trial.
+174,surface,efficiency,14,%,Southern red-terrain excursion,J174-R003 frame 155,Direct display observation; limited to this trial.
+174,surface,ship_distance,4,km,Southern red-terrain excursion,J174-R003 frame 155,Direct display observation; limited to this trial.
+174,surface,vitality,100,%,Southern red-terrain excursion,J174-R003 frame 155,Direct display observation; limited to this trial.
+174,surface,latitude,50,degrees S,Southern red-terrain excursion,J174-R003 frame 159,Direct display observation; limited to this trial.
+174,surface,longitude,133,degrees W,Southern red-terrain excursion,J174-R003 frame 159,Direct display observation; limited to this trial.
+174,surface,energy,91,%,Southern red-terrain excursion,J174-R003 frame 159,Direct display observation; limited to this trial.
+174,surface,efficiency,14,%,Southern red-terrain excursion,J174-R003 frame 159,Direct display observation; limited to this trial.
+174,surface,ship_distance,1,km,Southern red-terrain excursion,J174-R003 frame 159,Direct display observation; limited to this trial.
+174,surface,vitality,100,%,Southern red-terrain excursion,J174-R003 frame 159,Direct display observation; limited to this trial.
+174,surface,latitude,50,degrees S,Southern red-terrain excursion,J174-R003 frame 162,Direct display observation; limited to this trial.
+174,surface,longitude,133,degrees W,Southern red-terrain excursion,J174-R003 frame 162,Direct display observation; limited to this trial.
+174,surface,energy,90,%,Southern red-terrain excursion,J174-R003 frame 162,Direct display observation; limited to this trial.
+174,surface,efficiency,14,%,Southern red-terrain excursion,J174-R003 frame 162,Direct display observation; limited to this trial.
+174,surface,ship_distance,0,km,Southern red-terrain excursion,J174-R003 frame 162,Direct display observation; limited to this trial.
+174,surface,vitality,100,%,Southern red-terrain excursion,J174-R003 frame 162,Direct display observation; limited to this trial.
+174,mining,ground_list_items,0,count,Cargo inspection at outer excursion point,J174-R003 frame 144,Bounded negative prospect; not proof absence of deposits on planet.
+174,mining,vehicle_list_items,0,count,Cargo inspection at outer excursion point,J174-R003 frame 144,Bounded negative prospect; not proof absence of deposits on planet.
+174,surface,vehicle_energy_change,-10,percentage points,Round trip,J174-R003 frame 162,Calculated from f91 and f162; not a causal estimate of terrain cost.
+174,mining,fuel,11.2,m3,Reboarded ship cargo,J174-R003 frame 177,Direct display observation; limited to this trial.
+174,navigation,sector_x,145,coordinate,Source local system,J174-R004 frame 6,Direct display observation; limited to this trial.
+174,navigation,sector_y,107,coordinate,Source local system,J174-R004 frame 6,Direct display observation; limited to this trial.
+174,navigation,energy,11.9,displayed,Source local system,J174-R004 frame 6,Direct display observation; limited to this trial.
+174,navigation,cargo,11,%,Source local system,J174-R004 frame 6,Direct display observation; limited to this trial.
+174,navigation,sector_x,146,coordinate,Interstellar exit,J174-R004 frame 35,Direct display observation; limited to this trial.
+174,navigation,sector_y,106,coordinate,Interstellar exit,J174-R004 frame 35,Direct display observation; limited to this trial.
+174,navigation,position_x,146,coordinate,"Selected forecast, not traveled",J174-R004 frame 97,Displayed forecast only; target not reached.
+174,navigation,position_y,106,coordinate,"Selected forecast, not traveled",J174-R004 frame 97,Displayed forecast only; target not reached.
+174,navigation,destination_x,143,coordinate,"Selected forecast, not traveled",J174-R004 frame 97,Displayed forecast only; target not reached.
+174,navigation,destination_y,116,coordinate,"Selected forecast, not traveled",J174-R004 frame 97,Displayed forecast only; target not reached.
+174,navigation,projected_distance,9,displayed,"Selected forecast, not traveled",J174-R004 frame 97,Displayed forecast only; target not reached.
+174,navigation,projected_fuel,3,displayed,"Selected forecast, not traveled",J174-R004 frame 97,Displayed forecast only; target not reached.
+174,navigation,sector_x,145,coordinate,Reentered original system,J174-R004 frame 109,Direct display observation; limited to this trial.
+174,navigation,sector_y,107,coordinate,Reentered original system,J174-R004 frame 109,Direct display observation; limited to this trial.
+174,communication,hail_recipient_available,0,boolean,Bounded attempt after local motion reports,J174-R004 frame 174,"Failed trial; no recipient offered, not proof of absence of all nearby objects."
+174,navigation,sector_x,145,coordinate,End status after unsuccessful route,J174-R004 frame 199,Direct display observation; limited to this trial.
+174,navigation,sector_y,107,coordinate,End status after unsuccessful route,J174-R004 frame 199,Direct display observation; limited to this trial.
+174,navigation,energy,11.6,displayed,End status after unsuccessful route,J174-R004 frame 199,Direct display observation; limited to this trial.
+174,navigation,cargo,11,%,End status after unsuccessful route,J174-R004 frame 199,Direct display observation; limited to this trial.
+174,navigation,damage,none,status,End status after unsuccessful route,J174-R004 frame 199,Direct display observation; limited to this trial.
+174,navigation,planned_destination_reached,0,boolean,End status after unsuccessful route,J174-R004 frame 199,Direct display observation; limited to this trial.
+174,navigation,energy_change,-0.3,displayed,"Unsuccessful route, reentry, other actions",J174-R004 frame 199,Calculated from f6 and f199; no measured cost for planned route.
+174,trade,cobalt_remaining,9.5,m3,Independent station reopen,J174-R005 frame 37,Direct display observation; limited to this trial.
+174,trade,fuel,10,m3,Independent station reopen,J174-R005 frame 37,Direct display observation; limited to this trial.
+174,trade,specimens,4.6,m3,Independent station reopen,J174-R005 frame 37,Direct display observation; limited to this trial.
+174,trade,balance,210,MU,Independent station reopen,J174-R005 frame 37,Direct display observation; limited to this trial.
+174,equipment,armor_class,2,class,Independent configuration reopen,J174-R005 frame 62,Direct display observation; limited to this trial.
+174,equipment,shield_class,1,class,Independent configuration reopen,J174-R005 frame 62,Direct display observation; limited to this trial.
+174,equipment,mass,161,displayed tons,Independent configuration reopen,J174-R005 frame 62,Direct display observation; limited to this trial.
+174,equipment,acceleration,6,displayed G,Independent configuration reopen,J174-R005 frame 62,Direct display observation; limited to this trial.
+174,equipment,balance,210,MU,Independent configuration reopen,J174-R005 frame 62,Direct display observation; limited to this trial.
+174,crew,vitality,79,%,Independent human examination,J174-R006 frame 12,Direct display observation; limited to this trial.
+174,crew,durability,6,displayed,Independent human examination,J174-R006 frame 12,Direct display observation; limited to this trial.
+174,crew,treatment_active_indication,0,boolean,Independent human examination,J174-R006 frame 12,Direct display observation; limited to this trial.
+174,crew,vitality,100,%,Independent android examination,J174-R006 frame 25,Direct display observation; limited to this trial.
+174,crew,durability,10,displayed,Independent android examination,J174-R006 frame 25,Direct display observation; limited to this trial.
+174,crew,wounded,0,boolean,Independent android examination,J174-R006 frame 25,Direct display observation; limited to this trial.
+174,crew,engineer_file2_confirmed,1,boolean,Reopened engineering assignment,J174-R006 frame 44,Direct display observation; limited to this trial.
+174,surface,latitude,50,degrees S,Independent southern landed reopen,J174-R007 frame 6,Direct display observation; limited to this trial.
+174,surface,longitude,133,degrees W,Independent southern landed reopen,J174-R007 frame 6,Direct display observation; limited to this trial.
+174,surface,fuel,11.2,m3,Independent southern landed reopen,J174-R007 frame 6,Direct display observation; limited to this trial.

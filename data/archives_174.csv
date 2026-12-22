@@ -1,0 +1,2 @@
+journal,archive_filename,research_title,archive_bytes,archive_sha256,zip_crc,run_logs,capture_records,hash_match,hash_mismatch,file_missing,key_attempts,first_utc,last_utc,archive_crc32
+174,Starflight_Journal_174.zip,"Class-two armored shield investment, android recruitment and treatment cessation, and southern volcanic excursion",4744325,d89cff7c44b319168687af0e1c81dfead220e421da27a0866210e01f3b85dde1,pass,7,924,924,0,0,953,2026-12-22T21:25:16.385632+00:00,2026-12-22T21:32:53.702184+00:00,7d79ed10
