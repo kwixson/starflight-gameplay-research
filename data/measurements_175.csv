@@ -1,0 +1,125 @@
+journal,category,metric,value,unit,context,source_reference,qualification
+175,defense,shield_raised,0,boolean,Initial docked boarding,J175-R001 frame 36,Direct display observation; limited to this trial.
+175,defense,displayed_energy,10,m3,Initial docked boarding,J175-R001 frame 36,Direct display observation; limited to this trial.
+175,defense,cargo_fill,16,percent,Initial docked boarding,J175-R001 frame 36,Direct display observation; limited to this trial.
+175,defense,weapon_armed,0,boolean,Initial docked boarding,J175-R001 frame 36,Direct display observation; limited to this trial.
+175,defense,damage_indicated,0,boolean,Initial docked boarding,J175-R001 frame 36,Direct display observation; limited to this trial.
+175,defense,shield_raised,1,boolean,First shield activation,J175-R001 frame 48,Direct display observation; limited to this trial.
+175,defense,displayed_energy,10,m3,First shield activation,J175-R001 frame 48,Direct display observation; limited to this trial.
+175,defense,cargo_fill,16,percent,First shield activation,J175-R001 frame 48,Direct display observation; limited to this trial.
+175,defense,weapon_armed,0,boolean,First shield activation,J175-R001 frame 48,Direct display observation; limited to this trial.
+175,defense,damage_indicated,0,boolean,First shield activation,J175-R001 frame 48,Direct display observation; limited to this trial.
+175,defense,shield_raised,1,boolean,Ten passive captures later,J175-R001 frame 58,Direct display observation; limited to this trial.
+175,defense,displayed_energy,10,m3,Ten passive captures later,J175-R001 frame 58,Direct display observation; limited to this trial.
+175,defense,cargo_fill,16,percent,Ten passive captures later,J175-R001 frame 58,Direct display observation; limited to this trial.
+175,defense,weapon_armed,0,boolean,Ten passive captures later,J175-R001 frame 58,Direct display observation; limited to this trial.
+175,defense,damage_indicated,0,boolean,Ten passive captures later,J175-R001 frame 58,Direct display observation; limited to this trial.
+175,defense,shield_raised,1,boolean,Fresh status after down/up cycle,J175-R001 frame 108,Direct display observation; limited to this trial.
+175,defense,displayed_energy,10,m3,Fresh status after down/up cycle,J175-R001 frame 108,Direct display observation; limited to this trial.
+175,defense,cargo_fill,16,percent,Fresh status after down/up cycle,J175-R001 frame 108,Direct display observation; limited to this trial.
+175,defense,weapon_armed,0,boolean,Fresh status after down/up cycle,J175-R001 frame 108,Direct display observation; limited to this trial.
+175,defense,damage_indicated,0,boolean,Fresh status after down/up cycle,J175-R001 frame 108,Direct display observation; limited to this trial.
+175,defense,filled_component_bars,5,count,Engineer damage panel,J175-R001 frame 74,"Direct visible bar state, not numeric damage efficiency."
+175,defense,blank_weapon_rows,2,count,Engineer damage panel,J175-R001 frame 74,"Direct visible bar state, not numeric damage efficiency."
+175,defense,shield_raised,0,boolean,Explicit lowering confirmation,J175-R001 frame 89,Direct display observation; limited to this trial.
+175,defense,shield_raised,1,boolean,Second raising confirmation,J175-R001 frame 94,Direct display observation; limited to this trial.
+175,defense,displayed_energy_change,0,m3,Docked f36 to f108,J175-R001 frame 108,Computed displayed difference only; no elapsed game-date advance or in-flight draw measured.
+175,defense,shield_raised,1,boolean,Independent reopen docked,J175-R005 frame 6,Direct display observation; limited to this trial.
+175,defense,displayed_energy,10,m3,Independent reopen docked,J175-R005 frame 6,Direct display observation; limited to this trial.
+175,defense,cargo_fill,16,percent,Independent reopen docked,J175-R005 frame 6,Direct display observation; limited to this trial.
+175,defense,weapon_armed,0,boolean,Independent reopen docked,J175-R005 frame 6,Direct display observation; limited to this trial.
+175,defense,damage_indicated,0,boolean,Independent reopen docked,J175-R005 frame 6,Direct display observation; limited to this trial.
+175,crew,vitality,79,percent,Human initial exam,J175-R002 frame 12,Direct display observation; limited to this trial.
+175,crew,durability,6,stat,Human initial exam,J175-R002 frame 12,Direct display observation; limited to this trial.
+175,crew,treatment_indicated,0,boolean,Human initial exam,J175-R002 frame 12,Direct display observation; limited to this trial.
+175,crew,vitality,100,percent,Android initial exam,J175-R002 frame 25,Direct display observation; limited to this trial.
+175,crew,durability,10,stat,Android initial exam,J175-R002 frame 25,Direct display observation; limited to this trial.
+175,crew,treatment_indicated,0,boolean,Android initial exam,J175-R002 frame 25,Direct display observation; limited to this trial.
+175,crew,vitality,79,percent,Human after provisioning,J175-R002 frame 214,Direct display observation; limited to this trial.
+175,crew,durability,6,stat,Human after provisioning,J175-R002 frame 214,Direct display observation; limited to this trial.
+175,crew,treatment_indicated,0,boolean,Human after provisioning,J175-R002 frame 214,Direct display observation; limited to this trial.
+175,engineering,hull_efficiency,100,percent,Android engineer hull check,J175-R002 frame 54,Direct display observation; limited to this trial.
+175,engineering,hull_damaged,0,boolean,Android engineer hull check,J175-R002 frame 54,Direct display observation; limited to this trial.
+175,engineering,repair_needed,0,boolean,Engine repair action with android engineer,J175-R002 frame 62,Explicit no repair needed; repair performance unmeasured.
+175,trade,balance,9726,MU,Initial sale list,J175-R002 frame 98,Direct display observation; limited to this trial.
+175,trade,cobalt,93.4,m3,Initial sale list,J175-R002 frame 98,Direct display observation; limited to this trial.
+175,trade,cobalt_quote,80,MU/m3,Initial sale list,J175-R002 frame 98,Direct display observation; limited to this trial.
+175,trade,fuel,2,m3,Initial sale list,J175-R002 frame 98,Direct display observation; limited to this trial.
+175,trade,fuel_quote,1000,MU/m3,Initial sale list,J175-R002 frame 98,Direct display observation; limited to this trial.
+175,trade,specimen,4.6,m3,Initial sale list,J175-R002 frame 98,Direct display observation; limited to this trial.
+175,trade,specimen_quote,1540,MU,Initial sale list,J175-R002 frame 98,Direct display observation; limited to this trial.
+175,trade,net_recruitment_related_balance_change,0,MU,J174 R002 f12 to J175 R002 f98,J175-R002 frame 98,Computed from earlier and reopened balances; no individual recruitment or training fee isolated.
+175,trade,balance,11326,MU,After sale,J175-R002 frame 137,Direct display observation; limited to this trial.
+175,trade,cobalt,73.4,m3,After sale,J175-R002 frame 137,Direct display observation; limited to this trial.
+175,trade,fuel,2,m3,After sale,J175-R002 frame 137,Direct display observation; limited to this trial.
+175,trade,specimen,4.6,m3,After sale,J175-R002 frame 137,Direct display observation; limited to this trial.
+175,trade,cobalt_sold,20,m3,Calculated sale,J175-R002 frame 137,Computed from f98 and f137.
+175,trade,receipt,1600,MU,Calculated sale,J175-R002 frame 137,Computed from f98 and f137.
+175,trade,fuel_purchase_max,11.3,m3,Fuel purchase prompt,J175-R002 frame 170,Direct display observation; limited to this trial.
+175,trade,balance,11326,MU,Fuel purchase prompt,J175-R002 frame 170,Direct display observation; limited to this trial.
+175,trade,fuel_quote,1000,MU/m3,Fuel purchase prompt,J175-R002 frame 170,Direct display observation; limited to this trial.
+175,trade,fuel,10,m3,After fuel buy,J175-R002 frame 177,Direct display observation; limited to this trial.
+175,trade,balance,3326,MU,After fuel buy,J175-R002 frame 177,Direct display observation; limited to this trial.
+175,trade,fuel_bought,8,m3,Calculated transaction outcomes,J175-R002 frame 177,Calculated from f98 f137 f177.
+175,trade,fuel_debit,8000,MU,Calculated transaction outcomes,J175-R002 frame 177,Calculated from f98 f137 f177.
+175,trade,net_balance_change,-6400,MU,Calculated transaction outcomes,J175-R002 frame 177,Calculated from f98 f137 f177.
+175,crew,energy,10,m3,Reboarded provisioned mixed crew,J175-R002 frame 201,Direct display observation; limited to this trial.
+175,crew,cargo_fill,88,percent,Reboarded provisioned mixed crew,J175-R002 frame 201,Direct display observation; limited to this trial.
+175,crew,damage_indicated,0,boolean,Reboarded provisioned mixed crew,J175-R002 frame 201,Direct display observation; limited to this trial.
+175,crew,vitality_change,0,percentage points,Computed provisioning changes,J175-R002 frame 214,Compared with f12. No causal healing estimate.
+175,crew,cargo_fill_change,-12,percentage points,Computed provisioning changes,J175-R002 frame 214,Compared with f12. No causal healing estimate.
+175,crew,elapsed_game_date_change,0,displayed date increments,Computed provisioning changes,J175-R002 frame 214,Compared with f12. No causal healing estimate.
+175,crew,energy,10,m3,Independently reopened provisioned source,J175-R006 frame 6,Direct display observation; limited to this trial.
+175,crew,cargo_fill,88,percent,Independently reopened provisioned source,J175-R006 frame 6,Direct display observation; limited to this trial.
+175,crew,vitality,79,percent,Reopened human,J175-R006 frame 12,Direct display observation; limited to this trial.
+175,crew,durability,6,stat,Reopened human,J175-R006 frame 12,Direct display observation; limited to this trial.
+175,crew,treatment_indicated,0,boolean,Reopened human,J175-R006 frame 12,Direct display observation; limited to this trial.
+175,crew,vitality,100,percent,Reopened android,J175-R006 frame 25,Direct display observation; limited to this trial.
+175,crew,durability,10,stat,Reopened android,J175-R006 frame 25,Direct display observation; limited to this trial.
+175,crew,treatment_indicated,0,boolean,Reopened android,J175-R006 frame 25,Direct display observation; limited to this trial.
+175,exploration,latitude,46,degrees N,Starting site,J175-R003 frame 6,Direct display observation; limited to this trial.
+175,exploration,longitude,112,degrees E,Starting site,J175-R003 frame 6,Direct display observation; limited to this trial.
+175,exploration,latitude,-10,degrees N,New safe landing,J175-R003 frame 99,Direct display observation; limited to this trial.
+175,exploration,longitude,90,degrees E,New safe landing,J175-R003 frame 99,Direct display observation; limited to this trial.
+175,exploration,latitude,-10,degrees N,Reboarded site,J175-R003 frame 189,Direct display observation; limited to this trial.
+175,exploration,longitude,90,degrees E,Reboarded site,J175-R003 frame 189,Direct display observation; limited to this trial.
+175,exploration,vehicle_energy,100,percent,Windstorm disembark,J175-R003 frame 113,Direct display observation; limited to this trial.
+175,exploration,efficiency,17,percent,Windstorm disembark,J175-R003 frame 113,Direct display observation; limited to this trial.
+175,exploration,vehicle_cargo,0,percent,Windstorm disembark,J175-R003 frame 113,Direct display observation; limited to this trial.
+175,exploration,crew_vitality,100,percent,Windstorm disembark,J175-R003 frame 113,Direct display observation; limited to this trial.
+175,exploration,ship_locator_lost,1,boolean,Windstorm disembark,J175-R003 frame 113,Direct display observation; limited to this trial.
+175,exploration,gravity,0.44,G,Windstorm environment,J175-R003 frame 124,Direct display observation; limited to this trial.
+175,exploration,vehicle_energy,99,percent,After one north move,J175-R003 frame 171,Direct display observation; limited to this trial.
+175,exploration,efficiency,15,percent,After one north move,J175-R003 frame 171,Direct display observation; limited to this trial.
+175,exploration,vehicle_cargo,0,percent,After one north move,J175-R003 frame 171,Direct display observation; limited to this trial.
+175,exploration,crew_vitality,100,percent,After one north move,J175-R003 frame 171,Direct display observation; limited to this trial.
+175,exploration,ship_locator_lost,1,boolean,After one north move,J175-R003 frame 171,Direct display observation; limited to this trial.
+175,exploration,return_success,1,boolean,Transfer/refuel followed by shipboard reentry,J175-R003 frame 178,Direct display observation; limited to this trial.
+175,mining,iron,8.1,m3,Starting minerals,J175-R003 frame 6,Direct display observation; limited to this trial.
+175,mining,cobalt,6.7,m3,Starting minerals,J175-R003 frame 6,Direct display observation; limited to this trial.
+175,mining,zinc,8.9,m3,Starting minerals,J175-R003 frame 6,Direct display observation; limited to this trial.
+175,mining,magnesium,3.5,m3,Starting minerals,J175-R003 frame 6,Direct display observation; limited to this trial.
+175,mining,iron,8.1,m3,After aborted prospect,J175-R003 frame 189,Direct display observation; limited to this trial.
+175,mining,cobalt,6.7,m3,After aborted prospect,J175-R003 frame 189,Direct display observation; limited to this trial.
+175,mining,zinc,8.9,m3,After aborted prospect,J175-R003 frame 189,Direct display observation; limited to this trial.
+175,mining,magnesium,3.5,m3,After aborted prospect,J175-R003 frame 189,Direct display observation; limited to this trial.
+175,exploration,fuel,11.5,m3,After reboard,J175-R003 frame 205,Direct display observation; limited to this trial.
+175,exploration,net_fuel_change,-0.2,m3,Relocation and excursion,J175-R003 frame 205,Computed from J171 R007 f12 and J175 R003 f205; not isolated cost.
+175,exploration,latitude,-10,degrees N,Independent reopen at new site,J175-R007 frame 6,Direct display observation; limited to this trial.
+175,exploration,longitude,90,degrees E,Independent reopen at new site,J175-R007 frame 6,Direct display observation; limited to this trial.
+175,exploration,iron,8.1,m3,Independent reopen at new site,J175-R007 frame 6,Direct display observation; limited to this trial.
+175,exploration,cobalt,6.7,m3,Independent reopen at new site,J175-R007 frame 6,Direct display observation; limited to this trial.
+175,exploration,zinc,8.9,m3,Independent reopen at new site,J175-R007 frame 6,Direct display observation; limited to this trial.
+175,exploration,magnesium,3.5,m3,Independent reopen at new site,J175-R007 frame 6,Direct display observation; limited to this trial.
+175,exploration,fuel,11.5,m3,Reopened cargo,J175-R007 frame 21,Direct display observation; limited to this trial.
+175,communication,sector_x,118,coordinate,Initial story checkpoint,J175-R004 frame 6,Direct display observation; limited to this trial.
+175,communication,sector_y,146,coordinate,Initial story checkpoint,J175-R004 frame 6,Direct display observation; limited to this trial.
+175,communication,fuel_energy,5.9,m3,Initial story checkpoint,J175-R004 frame 6,Direct display observation; limited to this trial.
+175,communication,cargo_fill,22,percent,Initial story checkpoint,J175-R004 frame 6,Direct display observation; limited to this trial.
+175,communication,damage_indicated,0,boolean,Initial story checkpoint,J175-R004 frame 6,Direct display observation; limited to this trial.
+175,communication,sector_x,118,coordinate,After bounded hail,J175-R004 frame 39,Direct display observation; limited to this trial.
+175,communication,sector_y,146,coordinate,After bounded hail,J175-R004 frame 39,Direct display observation; limited to this trial.
+175,communication,fuel_energy,5.9,m3,After bounded hail,J175-R004 frame 39,Direct display observation; limited to this trial.
+175,communication,cargo_fill,22,percent,After bounded hail,J175-R004 frame 39,Direct display observation; limited to this trial.
+175,communication,damage_indicated,0,boolean,After bounded hail,J175-R004 frame 39,Direct display observation; limited to this trial.
+175,communication,recipient_found,0,boolean,Explicit no recipient on one outbound hail,J175-R004 frame 39,Failed trial; no general absence of alien contact inferred.

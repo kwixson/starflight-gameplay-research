@@ -1,5 +1,12 @@
 # Changelog
 
+## Journal 175 — 2026-12-22
+
+- Added one archive, 7 runs, 712 matching captures, 396 attempted inputs, 124 curated observations, and no new digest exceptions.
+- Raised, lowered and raised equipped shield with class-two armor while docked; shield-up status persisted on reopen.
+- Android engineer inspected intact hull and engine; mixed untreated crew provisioned from 2 to 10 displayed fuel, with 88% final cargo. No game-date advance or treatment-rate test.
+- Aborted new south-latitude prospect in a windstorm; physically recovered ship despite lost locator. Bounded hail failed. Three matched saves independently reopened.
+
 ## Journal 174 — 2026-12-22
 
 - Added one archive, 7 runs, 924 matching captures, 953 attempted inputs, 155 curated observations, and no new digest exceptions.
