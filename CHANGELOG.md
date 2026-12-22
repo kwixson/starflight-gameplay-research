@@ -1,5 +1,10 @@
 # Changelog
 
+## Journal 155 — 2026-12-21
+
+- Added one archive, 4 runs, 326 matching captures, 372 attempted inputs and 129 curated measurements; no new digest exceptions.
+- Crew file reuse after paid training and a different approach to a known stellar system. See findings for limitations.
+
 ## Journal 154 — 2026-12-21
 
 - Added one archive, 4 runs, 336 matching captures, 214 attempted inputs and 99 curated measurements; no new digest exceptions.

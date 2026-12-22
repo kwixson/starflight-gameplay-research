@@ -1,0 +1,130 @@
+journal,category,metric,value,unit,context,source_reference,qualification
+155,crew,science_skill,59,displayed points,Original file one,J155-R001 frame 6,Direct display observation; limited to this trial.
+155,crew,navigation_skill,30,displayed points,Original file one,J155-R001 frame 6,Direct display observation; limited to this trial.
+155,crew,engineering_skill,57,displayed points,Original file one,J155-R001 frame 6,Direct display observation; limited to this trial.
+155,crew,communications_skill,30,displayed points,Original file one,J155-R001 frame 6,Direct display observation; limited to this trial.
+155,crew,medicine_skill,57,displayed points,Original file one,J155-R001 frame 6,Direct display observation; limited to this trial.
+155,crew,vitality,100,percent,Original file one,J155-R001 frame 6,Direct display observation; limited to this trial.
+155,crew,durability,6,displayed units,Original file one,J155-R001 frame 6,Direct display observation; limited to this trial.
+155,crew,learning_rate,9,displayed points,Original file one,J155-R001 frame 6,Direct display observation; limited to this trial.
+155,crew,science_skill,50,displayed points,New unassigned file four,J155-R001 frame 26,Direct display observation; limited to this trial.
+155,crew,navigation_skill,30,displayed points,New unassigned file four,J155-R001 frame 26,Direct display observation; limited to this trial.
+155,crew,engineering_skill,30,displayed points,New unassigned file four,J155-R001 frame 26,Direct display observation; limited to this trial.
+155,crew,communications_skill,30,displayed points,New unassigned file four,J155-R001 frame 26,Direct display observation; limited to this trial.
+155,crew,medicine_skill,30,displayed points,New unassigned file four,J155-R001 frame 26,Direct display observation; limited to this trial.
+155,crew,vitality,100,percent,New unassigned file four,J155-R001 frame 26,Direct display observation; limited to this trial.
+155,crew,durability,6,displayed units,New unassigned file four,J155-R001 frame 26,Direct display observation; limited to this trial.
+155,crew,learning_rate,9,displayed points,New unassigned file four,J155-R001 frame 26,Direct display observation; limited to this trial.
+155,crew,science_skill,59,displayed points,File four after one paid science session,J155-R001 frame 37,Direct display observation; limited to this trial.
+155,crew,navigation_skill,30,displayed points,File four after one paid science session,J155-R001 frame 37,Direct display observation; limited to this trial.
+155,crew,engineering_skill,30,displayed points,File four after one paid science session,J155-R001 frame 37,Direct display observation; limited to this trial.
+155,crew,communications_skill,30,displayed points,File four after one paid science session,J155-R001 frame 37,Direct display observation; limited to this trial.
+155,crew,medicine_skill,30,displayed points,File four after one paid science session,J155-R001 frame 37,Direct display observation; limited to this trial.
+155,crew,vitality,100,percent,File four after one paid science session,J155-R001 frame 37,Direct display observation; limited to this trial.
+155,crew,durability,6,displayed units,File four after one paid science session,J155-R001 frame 37,Direct display observation; limited to this trial.
+155,crew,learning_rate,9,displayed points,File four after one paid science session,J155-R001 frame 37,Direct display observation; limited to this trial.
+155,crew,science_skill,50,displayed points,Replacement in file four,J155-R001 frame 55,Direct display observation; limited to this trial.
+155,crew,navigation_skill,30,displayed points,Replacement in file four,J155-R001 frame 55,Direct display observation; limited to this trial.
+155,crew,engineering_skill,30,displayed points,Replacement in file four,J155-R001 frame 55,Direct display observation; limited to this trial.
+155,crew,communications_skill,30,displayed points,Replacement in file four,J155-R001 frame 55,Direct display observation; limited to this trial.
+155,crew,medicine_skill,30,displayed points,Replacement in file four,J155-R001 frame 55,Direct display observation; limited to this trial.
+155,crew,vitality,100,percent,Replacement in file four,J155-R001 frame 55,Direct display observation; limited to this trial.
+155,crew,durability,6,displayed units,Replacement in file four,J155-R001 frame 55,Direct display observation; limited to this trial.
+155,crew,learning_rate,9,displayed points,Replacement in file four,J155-R001 frame 55,Direct display observation; limited to this trial.
+155,crew,science_skill,59,displayed points,Independent restart original file one,J155-R003 frame 23,Direct display observation; limited to this trial.
+155,crew,navigation_skill,30,displayed points,Independent restart original file one,J155-R003 frame 23,Direct display observation; limited to this trial.
+155,crew,engineering_skill,57,displayed points,Independent restart original file one,J155-R003 frame 23,Direct display observation; limited to this trial.
+155,crew,communications_skill,30,displayed points,Independent restart original file one,J155-R003 frame 23,Direct display observation; limited to this trial.
+155,crew,medicine_skill,57,displayed points,Independent restart original file one,J155-R003 frame 23,Direct display observation; limited to this trial.
+155,crew,vitality,100,percent,Independent restart original file one,J155-R003 frame 23,Direct display observation; limited to this trial.
+155,crew,durability,6,displayed units,Independent restart original file one,J155-R003 frame 23,Direct display observation; limited to this trial.
+155,crew,learning_rate,9,displayed points,Independent restart original file one,J155-R003 frame 23,Direct display observation; limited to this trial.
+155,crew,science_skill,50,displayed points,Independent restart replacement file four,J155-R003 frame 29,Direct display observation; limited to this trial.
+155,crew,navigation_skill,30,displayed points,Independent restart replacement file four,J155-R003 frame 29,Direct display observation; limited to this trial.
+155,crew,engineering_skill,30,displayed points,Independent restart replacement file four,J155-R003 frame 29,Direct display observation; limited to this trial.
+155,crew,communications_skill,30,displayed points,Independent restart replacement file four,J155-R003 frame 29,Direct display observation; limited to this trial.
+155,crew,medicine_skill,30,displayed points,Independent restart replacement file four,J155-R003 frame 29,Direct display observation; limited to this trial.
+155,crew,vitality,100,percent,Independent restart replacement file four,J155-R003 frame 29,Direct display observation; limited to this trial.
+155,crew,durability,6,displayed units,Independent restart replacement file four,J155-R003 frame 29,Direct display observation; limited to this trial.
+155,crew,learning_rate,9,displayed points,Independent restart replacement file four,J155-R003 frame 29,Direct display observation; limited to this trial.
+155,crew,file_occupied,0,boolean,Fourth file before first creation,J155-R001 frame 16,Direct display observation; limited to this trial.
+155,crew,file_occupied,0,boolean,Fourth file after confirmed deletion,J155-R001 frame 45,Direct display observation; limited to this trial.
+155,crew,training_quote_balance,15445,MU,"After first creation, before training",J155-R001 frame 33,Direct display observation; limited to this trial.
+155,crew,training_price,300,MU per session,"After first creation, before training",J155-R001 frame 33,Direct display observation; limited to this trial.
+155,crew,training_max_sessions,20,sessions,"After first creation, before training",J155-R001 frame 33,Direct display observation; limited to this trial.
+155,crew,training_quote_balance,15145,MU,After deletion and recreation,J155-R001 frame 61,Direct display observation; limited to this trial.
+155,crew,training_price,300,MU per session,After deletion and recreation,J155-R001 frame 61,Direct display observation; limited to this trial.
+155,crew,training_max_sessions,20,sessions,After deletion and recreation,J155-R001 frame 61,Direct display observation; limited to this trial.
+155,crew,training_quote_balance,15145,MU,Independent restart quote,J155-R003 frame 35,Direct display observation; limited to this trial.
+155,crew,training_price,300,MU per session,Independent restart quote,J155-R003 frame 35,Direct display observation; limited to this trial.
+155,crew,training_max_sessions,20,sessions,Independent restart quote,J155-R003 frame 35,Direct display observation; limited to this trial.
+155,crew,paid_training_sessions,1,count,First provisional file,J155-R001 frame 37,One session entered and resulting skill read.
+155,crew,science_gain,9,points,f37 minus f26,J155-R001 frame 37,Calculated display change.
+155,crew,training_gain_retained_after_recreation,0,points,f55 versus f26,J155-R001 frame 55,"Calculated difference between fresh same-species files, not universal reset rule."
+155,crew,net_balance_change,-300,MU,"f61 minus f33, encompassing training, deletion and recreation",J155-R001 frame 61,Calculated combined change; individual fees or refunds not separately isolated.
+155,crew,preflight_complete,1,boolean,Preflight after replacement,J155-R001 frame 128,Docked status only; no launch or operational skill accuracy test.
+155,crew,energy,13.4,displayed units,Preflight after replacement,J155-R001 frame 128,Docked status only; no launch or operational skill accuracy test.
+155,crew,cargo_capacity_used,14,percent,Preflight after replacement,J155-R001 frame 128,Docked status only; no launch or operational skill accuracy test.
+155,crew,damage_present,0,boolean,Preflight after replacement,J155-R001 frame 128,Docked status only; no launch or operational skill accuracy test.
+155,crew,shields_raised,0,boolean,Preflight after replacement,J155-R001 frame 128,Docked status only; no launch or operational skill accuracy test.
+155,crew,weapons_armed,0,boolean,Preflight after replacement,J155-R001 frame 128,Docked status only; no launch or operational skill accuracy test.
+155,crew,preflight_complete,1,boolean,Independent restart,J155-R003 frame 6,Docked status only; no launch or operational skill accuracy test.
+155,crew,energy,13.4,displayed units,Independent restart,J155-R003 frame 6,Docked status only; no launch or operational skill accuracy test.
+155,crew,cargo_capacity_used,14,percent,Independent restart,J155-R003 frame 6,Docked status only; no launch or operational skill accuracy test.
+155,crew,damage_present,0,boolean,Independent restart,J155-R003 frame 6,Docked status only; no launch or operational skill accuracy test.
+155,crew,shields_raised,0,boolean,Independent restart,J155-R003 frame 6,Docked status only; no launch or operational skill accuracy test.
+155,crew,weapons_armed,0,boolean,Independent restart,J155-R003 frame 6,Docked status only; no launch or operational skill accuracy test.
+155,navigation,destination_x,150,sector units,Adjacent cursor,J155-R002 frame 55,"Map quotation, not travel or realized fuel."
+155,navigation,destination_y,112,sector units,Adjacent cursor,J155-R002 frame 55,"Map quotation, not travel or realized fuel."
+155,navigation,forecast_distance,0,displayed units,Adjacent cursor,J155-R002 frame 55,"Map quotation, not travel or realized fuel."
+155,navigation,forecast_fuel,0,displayed units,Adjacent cursor,J155-R002 frame 55,"Map quotation, not travel or realized fuel."
+155,navigation,destination_x,246,sector units,Untraveled cursor overshoot,J155-R002 frame 59,"Map quotation, not travel or realized fuel."
+155,navigation,destination_y,165,sector units,Untraveled cursor overshoot,J155-R002 frame 59,"Map quotation, not travel or realized fuel."
+155,navigation,forecast_distance,109,displayed units,Untraveled cursor overshoot,J155-R002 frame 59,"Map quotation, not travel or realized fuel."
+155,navigation,forecast_fuel,52,displayed units,Untraveled cursor overshoot,J155-R002 frame 59,"Map quotation, not travel or realized fuel."
+155,navigation,destination_x,143,sector units,Selected route into previously visited system,J155-R002 frame 75,"Map quotation, not travel or realized fuel."
+155,navigation,destination_y,115,sector units,Selected route into previously visited system,J155-R002 frame 75,"Map quotation, not travel or realized fuel."
+155,navigation,forecast_distance,6,displayed units,Selected route into previously visited system,J155-R002 frame 75,"Map quotation, not travel or realized fuel."
+155,navigation,forecast_fuel,2,displayed units,Selected route into previously visited system,J155-R002 frame 75,"Map quotation, not travel or realized fuel."
+155,navigation,sector_x,149,sector units,Recorded route,J155-R002 frame 6,Direct display observation; limited to this trial.
+155,navigation,sector_y,113,sector units,Recorded route,J155-R002 frame 6,Direct display observation; limited to this trial.
+155,navigation,sector_x,149,sector units,Recorded route,J155-R002 frame 80,Direct display observation; limited to this trial.
+155,navigation,sector_y,112,sector units,Recorded route,J155-R002 frame 80,Direct display observation; limited to this trial.
+155,navigation,sector_x,149,sector units,Recorded route,J155-R002 frame 83,Direct display observation; limited to this trial.
+155,navigation,sector_y,113,sector units,Recorded route,J155-R002 frame 83,Direct display observation; limited to this trial.
+155,navigation,sector_x,147,sector units,Recorded route,J155-R002 frame 86,Direct display observation; limited to this trial.
+155,navigation,sector_y,114,sector units,Recorded route,J155-R002 frame 86,Direct display observation; limited to this trial.
+155,navigation,sector_x,146,sector units,Recorded route,J155-R002 frame 89,Direct display observation; limited to this trial.
+155,navigation,sector_y,115,sector units,Recorded route,J155-R002 frame 89,Direct display observation; limited to this trial.
+155,navigation,sector_x,144,sector units,Recorded route,J155-R002 frame 92,Direct display observation; limited to this trial.
+155,navigation,sector_y,115,sector units,Recorded route,J155-R002 frame 92,Direct display observation; limited to this trial.
+155,navigation,sector_x,143,sector units,Recorded route,J155-R002 frame 96,Direct display observation; limited to this trial.
+155,navigation,sector_y,115,sector units,Recorded route,J155-R002 frame 96,Direct display observation; limited to this trial.
+155,navigation,energy,23.04,displayed units,Initial checkpoint,J155-R002 frame 6,Direct display observation; limited to this trial.
+155,navigation,cargo_capacity_used,23,percent,Initial checkpoint,J155-R002 frame 6,Direct display observation; limited to this trial.
+155,navigation,damage_present,0,boolean,Initial checkpoint,J155-R002 frame 6,Direct display observation; limited to this trial.
+155,navigation,shields_raised,0,boolean,Initial checkpoint,J155-R002 frame 6,Direct display observation; limited to this trial.
+155,navigation,weapons_armed,0,boolean,Initial checkpoint,J155-R002 frame 6,Direct display observation; limited to this trial.
+155,navigation,energy,22.44,displayed units,Map exit,J155-R002 frame 80,Direct display observation; limited to this trial.
+155,navigation,cargo_capacity_used,22,percent,Map exit,J155-R002 frame 80,Direct display observation; limited to this trial.
+155,navigation,damage_present,0,boolean,Map exit,J155-R002 frame 80,Direct display observation; limited to this trial.
+155,navigation,shields_raised,0,boolean,Map exit,J155-R002 frame 80,Direct display observation; limited to this trial.
+155,navigation,weapons_armed,0,boolean,Map exit,J155-R002 frame 80,Direct display observation; limited to this trial.
+155,navigation,energy,19.5,displayed units,Fresh arrival status,J155-R002 frame 129,Direct display observation; limited to this trial.
+155,navigation,cargo_capacity_used,19,percent,Fresh arrival status,J155-R002 frame 129,Direct display observation; limited to this trial.
+155,navigation,damage_present,0,boolean,Fresh arrival status,J155-R002 frame 129,Direct display observation; limited to this trial.
+155,navigation,shields_raised,0,boolean,Fresh arrival status,J155-R002 frame 129,Direct display observation; limited to this trial.
+155,navigation,weapons_armed,0,boolean,Fresh arrival status,J155-R002 frame 129,Direct display observation; limited to this trial.
+155,navigation,energy,19.5,displayed units,Independent restart,J155-R004 frame 6,Direct display observation; limited to this trial.
+155,navigation,cargo_capacity_used,19,percent,Independent restart,J155-R004 frame 6,Direct display observation; limited to this trial.
+155,navigation,damage_present,0,boolean,Independent restart,J155-R004 frame 6,Direct display observation; limited to this trial.
+155,navigation,shields_raised,0,boolean,Independent restart,J155-R004 frame 6,Direct display observation; limited to this trial.
+155,navigation,weapons_armed,0,boolean,Independent restart,J155-R004 frame 6,Direct display observation; limited to this trial.
+155,exploration,stellar_spectral_class,G,class,Stellar entry,J155-R002 frame 96,Direct display observation; limited to this trial.
+155,exploration,ecosphere_inner_index,3,index,Stellar entry,J155-R002 frame 96,Direct display observation; limited to this trial.
+155,exploration,ecosphere_outer_index,5,index,Stellar entry,J155-R002 frame 96,Direct display observation; limited to this trial.
+155,exploration,stellar_spectral_class,G,class,Independent restart cached stellar information,J155-R004 frame 6,Direct display observation; limited to this trial.
+155,exploration,ecosphere_inner_index,3,index,Independent restart cached stellar information,J155-R004 frame 6,Direct display observation; limited to this trial.
+155,exploration,ecosphere_outer_index,5,index,Independent restart cached stellar information,J155-R004 frame 6,Direct display observation; limited to this trial.
+155,navigation,displayed_energy_change_since_map_exit,-2.94,displayed units,f129 minus f80,J155-R002 frame 129,Calculated; not isolated fuel cost or forecast calibration.
+155,navigation,displayed_energy_change_since_start,-3.54,displayed units,f129 minus f6,J155-R002 frame 129,Calculated combined change including incidental maneuver.

@@ -1,0 +1,5 @@
+journal,run_id,source_folder,first_utc,last_utc,capture_records,passive_captures,key_attempts,hash_match,hash_mismatch,file_missing,utc_nondecreasing
+155,J155-R001,crew,2026-12-22T02:28:20.245534+00:00,2026-12-22T02:34:26.453280+00:00,140,79,200,140,0,0,true
+155,J155-R002,transit,2026-12-22T02:28:20.304506+00:00,2026-12-22T02:35:05.737538+00:00,141,87,138,141,0,0,true
+155,J155-R003,verifyCrew,2026-12-22T02:35:18.076907+00:00,2026-12-22T02:36:25.944468+00:00,39,22,26,39,0,0,true
+155,J155-R004,verifyTransit,2026-12-22T02:35:18.102830+00:00,2026-12-22T02:35:36.734142+00:00,6,2,8,6,0,0,true
