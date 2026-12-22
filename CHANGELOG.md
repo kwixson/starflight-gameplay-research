@@ -1,5 +1,10 @@
 # Changelog
 
+## Journal 166 — 2026-12-22
+
+- Added one archive, 4 runs, 368 matching captures, 165 attempted inputs and 50 curated measurements; no new digest exceptions.
+- A failed unaided return exhausted fuel; emergency retrieval preserved a previously recorded data-only cargo entry, with no sale demonstrated. Healthy crew examination cycling and both treatment refusals were observed. Two normal saves reopened; see findings for limitations.
+
 ## Journal 165 — 2026-12-22
 
 - Added one archive, 4 runs, 264 matching captures, 164 attempted inputs and 56 curated measurements; no new digest exceptions.

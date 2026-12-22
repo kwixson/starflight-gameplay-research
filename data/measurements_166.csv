@@ -1,0 +1,51 @@
+journal,category,metric,value,unit,context,source_reference,qualification
+166,exploration,landing_latitude,17,deg N,source landed site,J166-R001 frame 6,Direct display observation; limited to this trial.
+166,exploration,landing_longitude,162,deg E,source landed site,J166-R001 frame 6,Direct display observation; limited to this trial.
+166,cargo,fuel,12.3,displayed volume,initial manifest,J166-R001 frame 6,Direct display observation; limited to this trial.
+166,biology,data_rows,1,count,initial inherited data row,J166-R001 frame 6,Direct display observation; limited to this trial.
+166,cargo,data_volume,0.0,displayed volume,initial inherited data row,J166-R001 frame 6,Direct display observation; limited to this trial.
+166,economy,data_quote,18,MU,inherited quote; not sale,J166-R001 frame 6,Direct display observation; limited to this trial.
+166,navigation,surface_launch_success,1,boolean,confirmed orbital view after launch,J166-R001 frame 23,Direct display observation; limited to this trial.
+166,navigation,sector_x,123,coordinate,local system after leaving orbit,J166-R001 frame 42,Direct display observation; limited to this trial.
+166,navigation,sector_y,101,coordinate,local system after leaving orbit,J166-R001 frame 42,Direct display observation; limited to this trial.
+166,exploration,stellar_ecosphere_min,2,orbit index,local system after leaving orbit,J166-R001 frame 42,Direct display observation; limited to this trial.
+166,exploration,stellar_ecosphere_max,4,orbit index,local system after leaving orbit,J166-R001 frame 42,Direct display observation; limited to this trial.
+166,engineering,hull_efficiency,100,percent,fresh damage examination,J166-R001 frame 117,Direct display observation; limited to this trial.
+166,engineering,engine_repair_needed,0,boolean,explicit no repair needed response,J166-R001 frame 123,Direct display observation; limited to this trial.
+166,navigation,sector_x,135,coordinate,overshot normal return target; not planned route,J166-R001 frame 136,Direct display observation; limited to this trial.
+166,navigation,sector_y,101,coordinate,overshot normal return target,J166-R001 frame 136,Direct display observation; limited to this trial.
+166,ship,energy,4.0,displayed units,overshot normal return target,J166-R001 frame 136,Direct display observation; limited to this trial.
+166,navigation,sector_x,148,coordinate,fuel exhaustion,J166-R001 frame 139,Direct display observation; limited to this trial.
+166,navigation,sector_y,101,coordinate,fuel exhaustion,J166-R001 frame 139,Direct display observation; limited to this trial.
+166,ship,energy,0.0,displayed units,fuel exhaustion,J166-R001 frame 139,Direct display observation; limited to this trial.
+166,ship,cargo_gauge,0,percent,fuel exhaustion,J166-R001 frame 139,Direct display observation; limited to this trial.
+166,ship,damage_indicated,0,boolean,fuel exhaustion,J166-R001 frame 139,Direct display observation; limited to this trial.
+166,navigation,unaided_return_success,0,boolean,overshot during coarse input; fuel exhausted,J166-R001 frame 139,Failed trial; not proof route impossible.
+166,cargo,fuel,0.0,displayed volume,before rescue,J166-R001 frame 157,Direct display observation; limited to this trial.
+166,biology,data_rows,1,count,before rescue despite cargo gauge zero,J166-R001 frame 157,Direct display observation; limited to this trial.
+166,cargo,data_volume,0.0,displayed volume,before rescue,J166-R001 frame 157,Direct display observation; limited to this trial.
+166,economy,data_quote,18,MU,before rescue; not realized sale,J166-R001 frame 157,Direct display observation; limited to this trial.
+166,navigation,retrieval_success,1,boolean,emergency recovery; not unaided travel,J166-R001 frame 190,Direct display observation; limited to this trial.
+166,navigation,sector_x,125,coordinate,after emergency retrieval,J166-R001 frame 190,Direct display observation; limited to this trial.
+166,navigation,sector_y,100,coordinate,after emergency retrieval,J166-R001 frame 190,Direct display observation; limited to this trial.
+166,cargo,fuel,0.0,displayed volume,after rescue,J166-R001 frame 202,Direct display observation; limited to this trial.
+166,biology,data_rows,1,count,after rescue,J166-R001 frame 202,Direct display observation; limited to this trial.
+166,cargo,data_volume,0.0,displayed volume,after rescue,J166-R001 frame 202,Direct display observation; limited to this trial.
+166,economy,data_quote,18,MU,after rescue; not realized sale,J166-R001 frame 202,Direct display observation; limited to this trial.
+166,biology,specimen_rows,0,count,after rescue,J166-R001 frame 202,Direct display observation; limited to this trial.
+166,biology,data_rows,1,count,independent restart after rescue,J166-R003 frame 6,Direct display observation; limited to this trial.
+166,cargo,fuel,0.0,displayed volume,independent restart after rescue,J166-R003 frame 6,Direct display observation; limited to this trial.
+166,economy,data_quote,18,MU,independent restart after rescue,J166-R003 frame 6,Direct display observation; limited to this trial.
+166,economy,depot_entry_success,0,boolean,label reached then one entry attempt,J166-R003 frame 42,Bounded failure; no sale or balance observed.
+166,crew,medical_vitality,100,displayed units,first member human; healthy,J166-R002 frame 30,Direct display observation; limited to this trial.
+166,crew,durability,6,displayed units,first member human; healthy,J166-R002 frame 30,Direct display observation; limited to this trial.
+166,crew,medical_vitality,100,displayed units,second member Velox; healthy,J166-R002 frame 37,Direct display observation; limited to this trial.
+166,crew,durability,8,displayed units,second member Velox; healthy,J166-R002 frame 37,Direct display observation; limited to this trial.
+166,crew,treatment_needed,0,boolean,second member; explicit no need,J166-R002 frame 45,Direct display observation; limited to this trial.
+166,crew,distinct_exam_targets,2,count,two consecutive selections cycle from first to second to first,J166-R002 frame 57,Observed menu cycle; not universal roster rule.
+166,crew,treatment_needed,0,boolean,first member; explicit no need,J166-R002 frame 65,Direct display observation; limited to this trial.
+166,crew,treatment_needed,0,boolean,first member; independent restart confirmed,J166-R004 frame 9,Direct display observation; limited to this trial.
+166,crew,medical_vitality,100,displayed units,second member independent restart,J166-R004 frame 16,Direct display observation; limited to this trial.
+166,crew,durability,8,displayed units,second member independent restart,J166-R004 frame 16,Direct display observation; limited to this trial.
+166,crew,medical_vitality,100,displayed units,first member independent restart,J166-R004 frame 21,Direct display observation; limited to this trial.
+166,crew,durability,6,displayed units,first member independent restart,J166-R004 frame 21,Direct display observation; limited to this trial.

@@ -1,0 +1,5 @@
+journal,run_id,source_folder,first_utc,last_utc,capture_records,passive_captures,key_attempts,hash_match,hash_mismatch,file_missing,utc_nondecreasing
+166,J166-R001,returnRadial,2026-12-22T13:23:52.879185+00:00,2026-12-22T13:32:58.382925+00:00,221,106,1439,221,0,0,true
+166,J166-R002,mixedCrew,2026-12-22T13:23:52.883218+00:00,2026-12-22T13:28:32.375374+00:00,84,45,43,84,0,0,true
+166,J166-R003,verifyRadial,2026-12-22T13:33:44.728561+00:00,2026-12-22T13:35:28.568417+00:00,42,20,119,42,0,0,true
+166,J166-R004,verifyCrew,2026-12-22T13:28:58.952313+00:00,2026-12-22T13:30:47.530032+00:00,21,10,15,21,0,0,true

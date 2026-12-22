@@ -1,0 +1,2 @@
+journal,archive_filename,research_title,archive_bytes,archive_sha256,zip_crc,run_logs,capture_records,hash_match,hash_mismatch,file_missing,key_attempts,first_utc,last_utc,archive_crc32
+166,Starflight_Journal_166.zip,Rescued biological record and mixed-crew health control,2158597,1b0a279769e974365e1df7243dab19855e21a875e503f7d5e39e8d27b18bfe65,pass,4,368,368,0,0,1616,2026-12-22T13:23:52.879185+00:00,2026-12-22T13:35:28.568417+00:00,2baee3b9
