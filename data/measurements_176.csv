@@ -1,0 +1,63 @@
+journal,category,metric,value,unit,context,source_reference,qualification
+176,crew,vitality,79,percent,Human file at initial personnel assignment,J176-R001 frame 102,Direct display observation; limited to this trial.
+176,crew,medicine_skill,57,points,Human file at initial personnel assignment,J176-R001 frame 102,Direct display observation; limited to this trial.
+176,crew,durability,6,points,Human file at initial personnel assignment,J176-R001 frame 102,Direct display observation; limited to this trial.
+176,crew,engineering_skill,30,points,Human file at initial personnel assignment,J176-R001 frame 102,Direct display observation; limited to this trial.
+176,crew,vitality,100,percent,Android file and completed assignment,J176-R001 frame 120,Direct display observation; limited to this trial.
+176,crew,medicine_skill,20,points,Android file and completed assignment,J176-R001 frame 120,Direct display observation; limited to this trial.
+176,crew,durability,10,points,Android file and completed assignment,J176-R001 frame 120,Direct display observation; limited to this trial.
+176,crew,engineering_skill,100,points,Android file and completed assignment,J176-R001 frame 120,Direct display observation; limited to this trial.
+176,crew,assigned_roles,2,count,Android file and completed assignment,J176-R001 frame 120,Direct display observation; limited to this trial.
+176,crew,patient_vitality,79,percent,Android doctor examination of human,J176-R001 frame 155,Direct display observation; limited to this trial.
+176,crew,patient_durability,6,points,Android doctor examination of human,J176-R001 frame 155,Direct display observation; limited to this trial.
+176,crew,displayed_fuel,10,m3,Android doctor examination of human,J176-R001 frame 155,Direct display observation; limited to this trial.
+176,crew,cargo_fill,88,percent,Android doctor examination of human,J176-R001 frame 155,Direct display observation; limited to this trial.
+176,trade,balance,25570,MU,Before isolated specimen sale,J176-R002 frame 37,Direct display observation; limited to this trial.
+176,trade,specimen_volume,4.6,m3,Before isolated specimen sale,J176-R002 frame 37,Direct display observation; limited to this trial.
+176,trade,specimen_quote,1540,MU,Before isolated specimen sale,J176-R002 frame 37,Direct display observation; limited to this trial.
+176,trade,fuel_volume,2,m3,Before isolated specimen sale,J176-R002 frame 37,Direct display observation; limited to this trial.
+176,trade,balance,27110,MU,After isolated specimen sale,J176-R002 frame 55,Direct display observation; limited to this trial.
+176,trade,specimen_present,0,boolean,After isolated specimen sale,J176-R002 frame 55,Direct display observation; limited to this trial.
+176,trade,fuel_volume,2,m3,After isolated specimen sale,J176-R002 frame 55,Direct display observation; limited to this trial.
+176,trade,realized_specimen_proceeds,1540,MU,After minus before balance; entire specimen lot sold,J176-R002 frame 55,"Computed 27110 - 25570; matches displayed quote, not quote multiplied by volume."
+176,trade,balance,27110,MU,Independent save reopen and sell list,J176-R005 frame 11,Direct display observation; limited to this trial.
+176,trade,specimen_present,0,boolean,Independent save reopen and sell list,J176-R005 frame 11,Direct display observation; limited to this trial.
+176,trade,fuel_volume,2,m3,Independent save reopen and sell list,J176-R005 frame 11,Direct display observation; limited to this trial.
+176,prospecting,tungsten_volume,7.7,m3,Starting cargo at prior locality,J176-R003 frame 6,Direct display observation; limited to this trial.
+176,prospecting,chromium_volume,8.9,m3,Starting cargo at prior locality,J176-R003 frame 6,Direct display observation; limited to this trial.
+176,prospecting,promethium_volume,4.3,m3,Starting cargo at prior locality,J176-R003 frame 6,Direct display observation; limited to this trial.
+176,prospecting,fuel_volume,13.4,m3,Starting cargo at prior locality,J176-R003 frame 6,Direct display observation; limited to this trial.
+176,prospecting,latitude,27,deg north,New site after rover disembarkation,J176-R003 frame 161,Direct display observation; limited to this trial.
+176,prospecting,longitude,8,deg west,New site after rover disembarkation,J176-R003 frame 161,Direct display observation; limited to this trial.
+176,prospecting,rover_energy,100,percent,New site after rover disembarkation,J176-R003 frame 161,Direct display observation; limited to this trial.
+176,prospecting,rover_efficiency,18,percent,New site after rover disembarkation,J176-R003 frame 161,Direct display observation; limited to this trial.
+176,prospecting,rover_cargo_fill,0,percent,New site after rover disembarkation,J176-R003 frame 161,Direct display observation; limited to this trial.
+176,prospecting,crew_vitality,100,percent,New site after rover disembarkation,J176-R003 frame 161,Direct display observation; limited to this trial.
+176,prospecting,ship_distance,1,km,New site after rover disembarkation,J176-R003 frame 161,Direct display observation; limited to this trial.
+176,prospecting,surface_gravity,0.04,G,"New locality weather clear, extreme heat and dry rock/soil",J176-R003 frame 170,Direct display observation; limited to this trial.
+176,prospecting,tungsten_volume,7.7,m3,Reboarded cargo; zero observed collection,J176-R003 frame 188,Direct display observation; limited to this trial.
+176,prospecting,chromium_volume,8.9,m3,Reboarded cargo; zero observed collection,J176-R003 frame 188,Direct display observation; limited to this trial.
+176,prospecting,promethium_volume,4.3,m3,Reboarded cargo; zero observed collection,J176-R003 frame 188,Direct display observation; limited to this trial.
+176,prospecting,fuel_volume,13.4,m3,Reboarded cargo; zero observed collection,J176-R003 frame 188,Direct display observation; limited to this trial.
+176,exploration,orbit,7,index,Orbital analysis before aborting all-blue map,J176-R004 frame 6,Direct display observation; limited to this trial.
+176,exploration,gravity,1.07,G,Orbital analysis before aborting all-blue map,J176-R004 frame 6,Direct display observation; limited to this trial.
+176,exploration,cargo_fill,11,percent,Orbital analysis before aborting all-blue map,J176-R004 frame 6,Direct display observation; limited to this trial.
+176,exploration,energy,11.2,m3,Orbital analysis before aborting all-blue map,J176-R004 frame 6,Direct display observation; limited to this trial.
+176,exploration,mineral_indicator,26,display units,Orbital sensor readings,J176-R004 frame 24,Direct display observation; limited to this trial.
+176,exploration,biological_indicator,0,display units,Orbital sensor readings,J176-R004 frame 24,Direct display observation; limited to this trial.
+176,exploration,landing_attempted,0,boolean,"All-blue global map, no new dry site identified",J176-R004 frame 46,Bounded abort; map color alone does not prove absence of dry terrain.
+176,crew,treatment_initiated,1,boolean,Android doctor starts care for wounded human,J176-R001 frame 166,Direct display observation; limited to this trial.
+176,crew,patient_vitality,79,percent,Re-examination after treatment start,J176-R001 frame 175,Direct display observation; limited to this trial.
+176,crew,active_treatment,1,boolean,Re-examination after treatment start,J176-R001 frame 175,Direct display observation; limited to this trial.
+176,crew,displayed_fuel,10,m3,Re-examination after treatment start,J176-R001 frame 175,Direct display observation; limited to this trial.
+176,crew,cargo_fill,88,percent,Re-examination after treatment start,J176-R001 frame 175,Direct display observation; limited to this trial.
+176,prospecting,latitude,27,deg north,Independent save reopen at new site,J176-R006 frame 6,Direct display observation; limited to this trial.
+176,prospecting,longitude,8,deg west,Independent save reopen at new site,J176-R006 frame 6,Direct display observation; limited to this trial.
+176,prospecting,tungsten_volume,7.7,m3,Independent save reopen at new site,J176-R006 frame 6,Direct display observation; limited to this trial.
+176,prospecting,chromium_volume,8.9,m3,Independent save reopen at new site,J176-R006 frame 6,Direct display observation; limited to this trial.
+176,prospecting,promethium_volume,4.3,m3,Independent save reopen at new site,J176-R006 frame 6,Direct display observation; limited to this trial.
+176,prospecting,fuel_volume,13.4,m3,Independent save reopen at new site,J176-R006 frame 6,Direct display observation; limited to this trial.
+176,crew,patient_vitality,79,percent,Independent reopen and re-examination,J176-R007 frame 10,Direct display observation; limited to this trial.
+176,crew,active_treatment,1,boolean,Independent reopen and re-examination,J176-R007 frame 10,Direct display observation; limited to this trial.
+176,crew,displayed_fuel,10,m3,Independent reopen and re-examination,J176-R007 frame 10,Direct display observation; limited to this trial.
+176,crew,cargo_fill,88,percent,Independent reopen and re-examination,J176-R007 frame 10,Direct display observation; limited to this trial.

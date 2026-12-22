@@ -1,5 +1,11 @@
 # Changelog
 
+## Journal 176 — 2026-12-22
+
+- Added one archive, 7 runs, 611 matching captures, 526 attempted inputs, 62 curated observations, and no digest exceptions.
+- Healthy android assigned engineering and medicine; initiated treatment of wounded human, no elapsed-time rate.
+- Isolated sale of 4.6 m3 specimen realized 1540 MU, retained fuel. New rocky site safely landed and reboarded; no ore collected.
+
 ## Journal 175 — 2026-12-22
 
 - Added one archive, 7 runs, 712 matching captures, 396 attempted inputs, 124 curated observations, and no new digest exceptions.
