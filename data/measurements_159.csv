@@ -1,0 +1,72 @@
+journal,category,metric,value,unit,context,source_reference,qualification
+159,exploration,system_x,156,coordinate,System before local approach,J159-R001 frame 6,Direct display observation; limited to this trial.
+159,exploration,system_y,94,coordinate,System before local approach,J159-R001 frame 6,Direct display observation; limited to this trial.
+159,exploration,stellar_class,B,class,System before local approach,J159-R001 frame 6,Direct display observation; limited to this trial.
+159,exploration,ecosphere_min,6,orbit label,System before local approach,J159-R001 frame 6,Direct display observation; limited to this trial.
+159,exploration,ecosphere_max,8,orbit label,System before local approach,J159-R001 frame 6,Direct display observation; limited to this trial.
+159,exploration,visible_rings,2,count,System before local approach,J159-R001 frame 6,Direct display observation; limited to this trial.
+159,navigation,starmap_available,0,boolean,Attempted from local system,J159-R001 frame 32,Failed trial; unavailable in current context.
+159,exploration,mass_coefficient,1,10^21 displayed tons,"156×94 orbit 2, fresh sensor reading",J159-R001 frame 109,Direct display observation; limited to this trial.
+159,exploration,bio_index,0,displayed index,"156×94 orbit 2, fresh sensor reading",J159-R001 frame 109,Direct display observation; limited to this trial.
+159,exploration,mineral_index,3,displayed index,"156×94 orbit 2, fresh sensor reading",J159-R001 frame 109,Direct display observation; limited to this trial.
+159,exploration,atmosphere,chlorine compounds,displayed composition,"156×94 orbit 2, fresh sensor reading",J159-R001 frame 109,Direct display observation; limited to this trial.
+159,exploration,hydrosphere,sulfur compounds,displayed composition,"156×94 orbit 2, fresh sensor reading",J159-R001 frame 109,Direct display observation; limited to this trial.
+159,exploration,lithosphere,nickel; molybdenum; zinc,displayed labels,"156×94 orbit 2, fresh sensor reading",J159-R001 frame 109,Direct display observation; limited to this trial.
+159,exploration,mass_coefficient,6,10^21 displayed tons,"156×94 orbit 7, fresh sensor reading",J159-R005 frame 72,Direct display observation; limited to this trial.
+159,exploration,bio_index,0,displayed index,"156×94 orbit 7, fresh sensor reading",J159-R005 frame 72,Direct display observation; limited to this trial.
+159,exploration,mineral_index,26,displayed index,"156×94 orbit 7, fresh sensor reading",J159-R005 frame 72,Direct display observation; limited to this trial.
+159,exploration,atmosphere,nitrogen and oxygen,displayed composition,"156×94 orbit 7, fresh sensor reading",J159-R005 frame 72,Direct display observation; limited to this trial.
+159,exploration,hydrosphere,methanol and ethanol,displayed composition,"156×94 orbit 7, fresh sensor reading",J159-R005 frame 72,Direct display observation; limited to this trial.
+159,exploration,lithosphere,cobalt; zinc; cobalt,displayed labels,"156×94 orbit 7, fresh sensor reading",J159-R005 frame 72,Direct display observation; limited to this trial.
+159,exploration,orbit,2,label,156×94 orbit 2,J159-R001 frame 120,Direct display observation; limited to this trial.
+159,exploration,surface,molten,class,156×94 orbit 2,J159-R001 frame 120,Direct display observation; limited to this trial.
+159,exploration,gravity,0.23,G,156×94 orbit 2,J159-R001 frame 120,Direct display observation; limited to this trial.
+159,exploration,atmosphere_density,very thin,class,156×94 orbit 2,J159-R001 frame 120,Direct display observation; limited to this trial.
+159,exploration,temperature,inferno,class range,156×94 orbit 2,J159-R001 frame 120,Direct display observation; limited to this trial.
+159,exploration,global_weather,none,class,156×94 orbit 2,J159-R001 frame 120,Direct display observation; limited to this trial.
+159,ship,energy,11.2,displayed units,156×94 orbit 2,J159-R001 frame 120,Direct display observation; limited to this trial.
+159,ship,cargo,11,percent,156×94 orbit 2,J159-R001 frame 120,Direct display observation; limited to this trial.
+159,ship,damage,0,visible damage flag,156×94 orbit 2,J159-R001 frame 120,Direct display observation; limited to this trial.
+159,exploration,orbit,7,label,156×94 orbit 7,J159-R005 frame 83,Direct display observation; limited to this trial.
+159,exploration,surface,rock,class,156×94 orbit 7,J159-R005 frame 83,Direct display observation; limited to this trial.
+159,exploration,gravity,1.07,G,156×94 orbit 7,J159-R005 frame 83,Direct display observation; limited to this trial.
+159,exploration,atmosphere_density,thin,class,156×94 orbit 7,J159-R005 frame 83,Direct display observation; limited to this trial.
+159,exploration,temperature,arctic to tropical,class range,156×94 orbit 7,J159-R005 frame 83,Direct display observation; limited to this trial.
+159,exploration,global_weather,calm,class,156×94 orbit 7,J159-R005 frame 83,Direct display observation; limited to this trial.
+159,ship,energy,11.2,displayed units,156×94 orbit 7,J159-R005 frame 83,Direct display observation; limited to this trial.
+159,ship,cargo,11,percent,156×94 orbit 7,J159-R005 frame 83,Direct display observation; limited to this trial.
+159,ship,damage,0,visible damage flag,156×94 orbit 7,J159-R005 frame 83,Direct display observation; limited to this trial.
+159,exploration,orbit,2,label,156×94 orbit 2 restart,J159-R004 frame 6,Direct display observation; limited to this trial.
+159,exploration,surface,molten,class,156×94 orbit 2 restart,J159-R004 frame 6,Direct display observation; limited to this trial.
+159,exploration,gravity,0.23,G,156×94 orbit 2 restart,J159-R004 frame 6,Direct display observation; limited to this trial.
+159,exploration,atmosphere_density,very thin,class,156×94 orbit 2 restart,J159-R004 frame 6,Direct display observation; limited to this trial.
+159,exploration,temperature,inferno,class range,156×94 orbit 2 restart,J159-R004 frame 6,Direct display observation; limited to this trial.
+159,exploration,global_weather,none,class,156×94 orbit 2 restart,J159-R004 frame 6,Direct display observation; limited to this trial.
+159,ship,energy,11.2,displayed units,156×94 orbit 2 restart,J159-R004 frame 6,Direct display observation; limited to this trial.
+159,ship,cargo,11,percent,156×94 orbit 2 restart,J159-R004 frame 6,Direct display observation; limited to this trial.
+159,ship,damage,0,visible damage flag,156×94 orbit 2 restart,J159-R004 frame 6,Direct display observation; limited to this trial.
+159,exploration,orbit,7,label,156×94 orbit 7 restart,J159-R006 frame 6,Direct display observation; limited to this trial.
+159,exploration,surface,rock,class,156×94 orbit 7 restart,J159-R006 frame 6,Direct display observation; limited to this trial.
+159,exploration,gravity,1.07,G,156×94 orbit 7 restart,J159-R006 frame 6,Direct display observation; limited to this trial.
+159,exploration,atmosphere_density,thin,class,156×94 orbit 7 restart,J159-R006 frame 6,Direct display observation; limited to this trial.
+159,exploration,temperature,arctic to tropical,class range,156×94 orbit 7 restart,J159-R006 frame 6,Direct display observation; limited to this trial.
+159,exploration,global_weather,calm,class,156×94 orbit 7 restart,J159-R006 frame 6,Direct display observation; limited to this trial.
+159,ship,energy,11.2,displayed units,156×94 orbit 7 restart,J159-R006 frame 6,Direct display observation; limited to this trial.
+159,ship,cargo,11,percent,156×94 orbit 7 restart,J159-R006 frame 6,Direct display observation; limited to this trial.
+159,ship,damage,0,visible damage flag,156×94 orbit 7 restart,J159-R006 frame 6,Direct display observation; limited to this trial.
+159,ship,energy,11.2,displayed units,R005 starting orbit2 checkpoint,J159-R005 frame 6,Direct display observation; limited to this trial.
+159,ship,cargo,11,percent,R005 starting orbit2 checkpoint,J159-R005 frame 6,Direct display observation; limited to this trial.
+159,ship,displayed_energy_delta,0,displayed units,R005 orbit2 to orbit7,J159-R005 frame 83,"f6 baseline 11.20; display resolution only, not internal fuel use."
+159,exploration,mineral_index_difference,23,displayed index points,Orbit7 minus orbit2 at 156×94,J159-R005 frame 72,Compared with R001 f109; not mining yield.
+159,mining,zinc_cargo,8.9,displayed quantity,54N134W before recommendation or after restart,J159-R002 frame 6,Direct display observation; limited to this trial.
+159,mining,magnesium_cargo,1.7,displayed quantity,54N134W before recommendation or after restart,J159-R002 frame 6,Direct display observation; limited to this trial.
+159,mining,fuel,12.3,displayed quantity,54N134W before recommendation or after restart,J159-R002 frame 6,Direct display observation; limited to this trial.
+159,mining,zinc_cargo,8.9,displayed quantity,54N134W before recommendation or after restart,J159-R003 frame 18,Direct display observation; limited to this trial.
+159,mining,magnesium_cargo,1.7,displayed quantity,54N134W before recommendation or after restart,J159-R003 frame 18,Direct display observation; limited to this trial.
+159,mining,fuel,12.3,displayed quantity,54N134W before recommendation or after restart,J159-R003 frame 18,Direct display observation; limited to this trial.
+159,colony,recommendation_logged,1,boolean,Previously surveyed rocky planet; recommendation accepted,J159-R002 frame 25,Submission only; no depot adjudication or reward tested.
+159,colony,duplicate_rejected,1,boolean,"Second attempt, same landed site",J159-R002 frame 35,Explicit rejection; no second name-entry stage.
+159,colony,duplicate_rejected,1,boolean,After normal save/restart,J159-R003 frame 13,Explicit rejection; persistent recorded state.
+159,checkpoint,reopened_visible_state,1,boolean,logged colony branch,J159-R003 frame 18,Matched pair independently booted; no verifier resave.
+159,checkpoint,reopened_visible_state,1,boolean,inner orbital branch,J159-R004 frame 6,Matched pair independently booted; no verifier resave.
+159,checkpoint,reopened_visible_state,1,boolean,outer orbital branch,J159-R006 frame 6,Matched pair independently booted; no verifier resave.

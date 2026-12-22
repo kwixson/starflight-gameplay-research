@@ -1,5 +1,10 @@
 # Changelog
 
+## Journal 159 — 2026-12-22
+
+- Added one archive, 6 runs, 319 matching captures, 894 attempted inputs and 71 curated measurements; no new digest exceptions.
+- Compared two orbital prospects and confirmed duplicate colony recommendation rejection after normal save and restart. See findings for limitations.
+
 ## Journal 158 — 2026-12-22
 
 - Added one archive, 4 runs, 278 matching captures, 274 attempted inputs and 138 curated measurements; no new digest exceptions.
