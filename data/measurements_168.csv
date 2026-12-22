@@ -1,0 +1,103 @@
+journal,category,metric,value,unit,context,source_reference,qualification
+168,cargo,latitude,39,deg N,starting site,J168-R001 frame 6,Direct display observation; limited to this trial.
+168,cargo,longitude,15,deg W,starting site,J168-R001 frame 6,Direct display observation; limited to this trial.
+168,cargo,fuel_volume,12.1,m3,starting site,J168-R001 frame 6,Direct display observation; limited to this trial.
+168,exploration,latitude,33,deg N,new selected site,J168-R001 frame 50,Direct display observation; limited to this trial.
+168,exploration,longitude,20,deg E,new selected site,J168-R001 frame 50,Direct display observation; limited to this trial.
+168,exploration,vehicle_energy,100,percent,disembark,J168-R001 frame 76,Direct display observation; limited to this trial.
+168,exploration,vehicle_efficiency,14,percent,disembark,J168-R001 frame 76,Direct display observation; limited to this trial.
+168,exploration,crew_vitality,100,percent,disembark,J168-R001 frame 76,Direct display observation; limited to this trial.
+168,exploration,vehicle_cargo,0,percent,disembark,J168-R001 frame 76,Direct display observation; limited to this trial.
+168,exploration,ship_distance,1,km,disembark,J168-R001 frame 76,Direct display observation; limited to this trial.
+168,exploration,gravity,1.05,G,fresh site map,J168-R001 frame 82,Direct display observation; limited to this trial.
+168,exploration,latitude,32,deg N,southerly blue-colored path,J168-R001 frame 101,Direct display observation; limited to this trial.
+168,exploration,longitude,20,deg E,southerly blue-colored path,J168-R001 frame 101,Direct display observation; limited to this trial.
+168,exploration,vehicle_energy,97,percent,southerly blue-colored path,J168-R001 frame 101,Direct display observation; limited to this trial.
+168,exploration,vehicle_efficiency,14,percent,southerly blue-colored path,J168-R001 frame 101,Direct display observation; limited to this trial.
+168,exploration,ship_distance,5,km,southerly blue-colored path,J168-R001 frame 101,Direct display observation; limited to this trial.
+168,exploration,latitude,34,deg N,mixed path,J168-R001 frame 109,Direct display observation; limited to this trial.
+168,exploration,longitude,19,deg E,mixed path,J168-R001 frame 109,Direct display observation; limited to this trial.
+168,exploration,vehicle_energy,94,percent,mixed path,J168-R001 frame 109,Direct display observation; limited to this trial.
+168,exploration,vehicle_efficiency,14,percent,mixed path,J168-R001 frame 109,Direct display observation; limited to this trial.
+168,exploration,ship_distance,5,km,mixed path,J168-R001 frame 109,Direct display observation; limited to this trial.
+168,exploration,latitude,34,deg N,green-colored path,J168-R001 frame 140,Direct display observation; limited to this trial.
+168,exploration,longitude,19,deg E,green-colored path,J168-R001 frame 140,Direct display observation; limited to this trial.
+168,exploration,vehicle_energy,94,percent,green-colored path,J168-R001 frame 140,Direct display observation; limited to this trial.
+168,exploration,vehicle_efficiency,75,percent,green-colored path,J168-R001 frame 140,Direct display observation; limited to this trial.
+168,exploration,ship_distance,8,km,green-colored path,J168-R001 frame 140,Direct display observation; limited to this trial.
+168,exploration,vehicle_efficiency,75,percent,fresh map after short transit,J168-R001 frame 148,Direct display observation; limited to this trial.
+168,exploration,vehicle_energy_change,-3,percentage points,f101 minus f76,J168-R001 frame 101,Observed display difference; not an isolated rate.
+168,exploration,vehicle_energy_change,0,percentage points,f140 minus f109,J168-R001 frame 140,Observed display difference only; direction and location differ from prior transit.
+168,exploration,vehicle_energy,92,percent,return to ship vicinity,J168-R001 frame 166,Direct display observation; limited to this trial.
+168,exploration,vehicle_efficiency,14,percent,return to ship vicinity,J168-R001 frame 166,Direct display observation; limited to this trial.
+168,exploration,crew_vitality,100,percent,return to ship vicinity,J168-R001 frame 166,Direct display observation; limited to this trial.
+168,exploration,vehicle_cargo,0,percent,return to ship vicinity,J168-R001 frame 166,Direct display observation; limited to this trial.
+168,exploration,ship_distance,1,km,return to ship vicinity,J168-R001 frame 166,Direct display observation; limited to this trial.
+168,cargo,fuel_volume,11.7,m3,reboarded at new site,J168-R001 frame 181,Direct display observation; limited to this trial.
+168,cargo,latitude,33,deg N,reboarded at new site,J168-R001 frame 181,Direct display observation; limited to this trial.
+168,cargo,longitude,20,deg E,reboarded at new site,J168-R001 frame 181,Direct display observation; limited to this trial.
+168,navigation,fuel_volume_change,-0.4,m3,f181 minus f6,J168-R001 frame 181,Whole relocation plus activity; not isolated flight cost.
+168,cargo,zinc_volume,8.9,m3,initial landed stock,J168-R002 frame 6,Direct display observation; limited to this trial.
+168,cargo,magnesium_volume,3.5,m3,initial landed stock,J168-R002 frame 6,Direct display observation; limited to this trial.
+168,cargo,fuel_volume,12.1,m3,initial landed stock,J168-R002 frame 6,Direct display observation; limited to this trial.
+168,exploration,latitude,1,deg N,selected new site,J168-R002 frame 50,Direct display observation; limited to this trial.
+168,exploration,longitude,148,deg E,selected new site,J168-R002 frame 50,Direct display observation; limited to this trial.
+168,exploration,vehicle_energy,100,percent,new site disembark,J168-R002 frame 76,Direct display observation; limited to this trial.
+168,exploration,vehicle_efficiency,18,percent,new site disembark,J168-R002 frame 76,Direct display observation; limited to this trial.
+168,exploration,ship_distance,1,km,new site disembark,J168-R002 frame 76,Direct display observation; limited to this trial.
+168,exploration,vehicle_cargo,0,percent,new site disembark,J168-R002 frame 76,Direct display observation; limited to this trial.
+168,exploration,crew_vitality,100,percent,new site disembark,J168-R002 frame 76,Direct display observation; limited to this trial.
+168,exploration,gravity,0.44,G,new site map,J168-R002 frame 82,Direct display observation; limited to this trial.
+168,mining,vehicle_energy,98,percent,en route to marker,J168-R002 frame 101,Direct display observation; limited to this trial.
+168,mining,vehicle_efficiency,20,percent,en route to marker,J168-R002 frame 101,Direct display observation; limited to this trial.
+168,mining,ship_distance,5,km,en route to marker,J168-R002 frame 101,Direct display observation; limited to this trial.
+168,mining,latitude,3,deg N,adjacent to marker,J168-R002 frame 105,Direct display observation; limited to this trial.
+168,mining,longitude,146,deg E,adjacent to marker,J168-R002 frame 105,Direct display observation; limited to this trial.
+168,mining,vehicle_energy,96,percent,adjacent to marker,J168-R002 frame 105,Direct display observation; limited to this trial.
+168,mining,vehicle_efficiency,19,percent,adjacent to marker,J168-R002 frame 105,Direct display observation; limited to this trial.
+168,mining,ship_distance,10,km,adjacent to marker,J168-R002 frame 105,Direct display observation; limited to this trial.
+168,mining,crew_vitality,100,percent,adjacent to marker,J168-R002 frame 105,Direct display observation; limited to this trial.
+168,mining,ground_cobalt_volume,6.7,m3,ground inventory same tile,J168-R002 frame 113,Direct display observation; limited to this trial.
+168,mining,cobalt_unit_quote,80,MU/m3,ground inventory same tile,J168-R002 frame 113,Direct display observation; limited to this trial.
+168,mining,look_cobalt_display_volume,6,m3,same tile before collection,J168-R002 frame 126,Whole quantity displayed; not an exact measurement.
+168,mining,scan_cobalt_display_volume,6,m3,same tile before collection,J168-R002 frame 136,Whole quantity displayed; not an exact measurement.
+168,mining,cargo_vs_inspection_display_difference,0.7,m3,f113 minus f136,J168-R002 frame 136,Computed from displays; insufficient to infer general rounding.
+168,mining,vehicle_cobalt_volume,6.7,m3,after pickup,J168-R002 frame 152,Direct display observation; limited to this trial.
+168,mining,vehicle_cargo,13,percent,after pickup,J168-R002 frame 152,Direct display observation; limited to this trial.
+168,mining,vehicle_energy,96,percent,after pickup,J168-R002 frame 152,Direct display observation; limited to this trial.
+168,mining,crew_vitality,100,percent,after pickup,J168-R002 frame 152,Direct display observation; limited to this trial.
+168,mining,ground_cobalt_listed,0,boolean,after pickup,J168-R002 frame 152,Direct display observation; limited to this trial.
+168,mining,look_cobalt_listed,0,boolean,repeat same-site inquiry after pickup,J168-R002 frame 164,Direct display observation; limited to this trial.
+168,mining,scan_cobalt_listed,0,boolean,repeat same-site inquiry after pickup,J168-R002 frame 174,Direct display observation; limited to this trial.
+168,mining,vehicle_energy,93,percent,return vicinity,J168-R002 frame 183,Direct display observation; limited to this trial.
+168,mining,vehicle_efficiency,18,percent,return vicinity,J168-R002 frame 183,Direct display observation; limited to this trial.
+168,mining,crew_vitality,100,percent,return vicinity,J168-R002 frame 183,Direct display observation; limited to this trial.
+168,mining,ship_distance,1,km,return vicinity,J168-R002 frame 183,Direct display observation; limited to this trial.
+168,mining,vehicle_cargo,13,percent,return vicinity,J168-R002 frame 183,Direct display observation; limited to this trial.
+168,cargo,cobalt_volume,6.7,m3,reboarded ship inventory,J168-R002 frame 198,Direct display observation; limited to this trial.
+168,cargo,cobalt_unit_quote,80,MU/m3,reboarded ship inventory,J168-R002 frame 198,Direct display observation; limited to this trial.
+168,cargo,zinc_volume,8.9,m3,reboarded ship inventory,J168-R002 frame 198,Direct display observation; limited to this trial.
+168,cargo,magnesium_volume,3.5,m3,reboarded ship inventory,J168-R002 frame 198,Direct display observation; limited to this trial.
+168,cargo,fuel_volume,11.9,m3,reboarded ship inventory,J168-R002 frame 198,Direct display observation; limited to this trial.
+168,mining,cobalt_nominal_value,536,MU,6.7 times 80,J168-R002 frame 198,Calculated nominal appraisal; no sale.
+168,navigation,fuel_volume_change,-0.2,m3,f198 minus f6,J168-R002 frame 198,Whole relocation and activity; not an isolated rate.
+168,exploration,sector_x,175,coordinate,story checkpoint state,J168-R003 frame 6,Direct display observation; limited to this trial.
+168,exploration,sector_y,94,coordinate,story checkpoint state,J168-R003 frame 6,Direct display observation; limited to this trial.
+168,exploration,ecosphere_inner,1,orbit index,story checkpoint state,J168-R003 frame 6,Direct display observation; limited to this trial.
+168,exploration,ecosphere_outer,3,orbit index,story checkpoint state,J168-R003 frame 6,Direct display observation; limited to this trial.
+168,exploration,displayed_energy,12,units,story checkpoint state,J168-R003 frame 6,Direct display observation; limited to this trial.
+168,exploration,cargo_percent,12,percent,story checkpoint state,J168-R003 frame 6,Direct display observation; limited to this trial.
+168,exploration,damage_present,0,boolean,story checkpoint state,J168-R003 frame 6,Direct display observation; limited to this trial.
+168,exploration,shield_up,0,boolean,story checkpoint state,J168-R003 frame 6,Direct display observation; limited to this trial.
+168,exploration,armed,0,boolean,story checkpoint state,J168-R003 frame 6,Direct display observation; limited to this trial.
+168,cargo,fuel_volume,12,m3,only disclosed cargo,J168-R003 frame 23,Direct display observation; limited to this trial.
+168,story,visible_log_entries,0,count,opened ship journal on this checkpoint,J168-R003 frame 31,Blank visible area; not proof of absence elsewhere.
+168,cargo,latitude,33,deg N,independently reopened coastal save,J168-R004 frame 6,Direct display observation; limited to this trial.
+168,cargo,longitude,20,deg E,independently reopened coastal save,J168-R004 frame 6,Direct display observation; limited to this trial.
+168,cargo,fuel_volume,11.7,m3,independently reopened coastal save,J168-R004 frame 6,Direct display observation; limited to this trial.
+168,cargo,latitude,1,deg N,independently reopened cobalt save,J168-R005 frame 6,Direct display observation; limited to this trial.
+168,cargo,longitude,148,deg E,independently reopened cobalt save,J168-R005 frame 6,Direct display observation; limited to this trial.
+168,cargo,cobalt_volume,6.7,m3,independently reopened cobalt save,J168-R005 frame 6,Direct display observation; limited to this trial.
+168,cargo,zinc_volume,8.9,m3,independently reopened cobalt save,J168-R005 frame 6,Direct display observation; limited to this trial.
+168,cargo,magnesium_volume,3.5,m3,independently reopened cobalt save,J168-R005 frame 6,Direct display observation; limited to this trial.
+168,cargo,fuel_volume,11.9,m3,independently reopened cobalt save,J168-R005 frame 6,Direct display observation; limited to this trial.

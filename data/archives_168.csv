@@ -1,0 +1,2 @@
+journal,archive_filename,research_title,archive_bytes,archive_sha256,zip_crc,run_logs,capture_records,hash_match,hash_mismatch,file_missing,key_attempts,first_utc,last_utc,archive_crc32
+168,Starflight_Journal_168.zip,Coastal transit and cobalt inspection precision; retrospective trade audit,2434190,9575c8a0c6c4ffa92da81ce41e92b462d886532e70ba7cb946eeff533dd840ed,pass,5,472,472,0,0,224,2026-12-22T15:25:53.234921+00:00,2026-12-22T15:34:15.742947+00:00,bccad847

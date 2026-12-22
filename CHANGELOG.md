@@ -1,5 +1,11 @@
 # Changelog
 
+## Journal 168 — 2026-12-22
+
+- Added one archive, 5 runs, 472 matching captures, 224 attempted inputs and 102 curated measurements; no new digest exceptions.
+- Observed within-site efficiency variation, 6.7 m3 cobalt collection with whole-quantity inspection displays, and confirmed two normal saves reopened. Short story-context check found no visible ship-log entries.
+- Rechecked Journal 12 sale evidence separately from new gameplay, confirming a historical 1,732 MU combined receipt. No new sale in Journal 168.
+
 ## Journal 167 — 2026-12-22
 
 - Added one archive, 6 runs, 701 matching captures, 335 attempted inputs and 92 curated measurements; no new digest exceptions.
