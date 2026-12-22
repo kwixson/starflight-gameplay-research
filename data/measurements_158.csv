@@ -1,0 +1,139 @@
+journal,category,metric,value,unit,context,source_reference,qualification
+158,mining,latitude,74,degrees,north positive; old landing,J158-R001 frame 6,Direct display observation; limited to this trial.
+158,mining,longitude,-174,degrees,east positive; old landing,J158-R001 frame 6,Direct display observation; limited to this trial.
+158,mining,latitude,54,degrees,north positive; new safe landing,J158-R001 frame 48,Direct display observation; limited to this trial.
+158,mining,longitude,-134,degrees,east positive; new safe landing,J158-R001 frame 48,Direct display observation; limited to this trial.
+158,mining,latitude,53,degrees,north positive; zinc deposit,J158-R001 frame 90,Direct display observation; limited to this trial.
+158,mining,longitude,-134,degrees,east positive; zinc deposit,J158-R001 frame 90,Direct display observation; limited to this trial.
+158,mining,latitude,54,degrees,north positive; reloaded new landing,J158-R003 frame 6,Direct display observation; limited to this trial.
+158,mining,longitude,-134,degrees,east positive; reloaded new landing,J158-R003 frame 6,Direct display observation; limited to this trial.
+158,mining,vehicle_energy,100,percent,alternative site traverse and return,J158-R001 frame 53,Direct display observation; limited to this trial.
+158,mining,vehicle_efficiency,20,percent,alternative site traverse and return,J158-R001 frame 53,Direct display observation; limited to this trial.
+158,mining,vehicle_cargo_used,0,percent,alternative site traverse and return,J158-R001 frame 53,Direct display observation; limited to this trial.
+158,mining,ship_distance,1,km,alternative site traverse and return,J158-R001 frame 53,Direct display observation; limited to this trial.
+158,mining,crew_vitality,100,percent,alternative site traverse and return,J158-R001 frame 53,Direct display observation; limited to this trial.
+158,mining,vehicle_energy,97,percent,alternative site traverse and return,J158-R001 frame 64,Direct display observation; limited to this trial.
+158,mining,vehicle_efficiency,21,percent,alternative site traverse and return,J158-R001 frame 64,Direct display observation; limited to this trial.
+158,mining,vehicle_cargo_used,0,percent,alternative site traverse and return,J158-R001 frame 64,Direct display observation; limited to this trial.
+158,mining,ship_distance,5,km,alternative site traverse and return,J158-R001 frame 64,Direct display observation; limited to this trial.
+158,mining,crew_vitality,100,percent,alternative site traverse and return,J158-R001 frame 64,Direct display observation; limited to this trial.
+158,mining,vehicle_energy,95,percent,alternative site traverse and return,J158-R001 frame 80,Direct display observation; limited to this trial.
+158,mining,vehicle_efficiency,18,percent,alternative site traverse and return,J158-R001 frame 80,Direct display observation; limited to this trial.
+158,mining,vehicle_cargo_used,0,percent,alternative site traverse and return,J158-R001 frame 80,Direct display observation; limited to this trial.
+158,mining,ship_distance,9,km,alternative site traverse and return,J158-R001 frame 80,Direct display observation; limited to this trial.
+158,mining,crew_vitality,100,percent,alternative site traverse and return,J158-R001 frame 80,Direct display observation; limited to this trial.
+158,mining,vehicle_energy,94,percent,alternative site traverse and return,J158-R001 frame 90,Direct display observation; limited to this trial.
+158,mining,vehicle_efficiency,17,percent,alternative site traverse and return,J158-R001 frame 90,Direct display observation; limited to this trial.
+158,mining,vehicle_cargo_used,0,percent,alternative site traverse and return,J158-R001 frame 90,Direct display observation; limited to this trial.
+158,mining,ship_distance,11,km,alternative site traverse and return,J158-R001 frame 90,Direct display observation; limited to this trial.
+158,mining,crew_vitality,100,percent,alternative site traverse and return,J158-R001 frame 90,Direct display observation; limited to this trial.
+158,mining,vehicle_energy,94,percent,alternative site traverse and return,J158-R001 frame 98,Direct display observation; limited to this trial.
+158,mining,vehicle_efficiency,17,percent,alternative site traverse and return,J158-R001 frame 98,Direct display observation; limited to this trial.
+158,mining,vehicle_cargo_used,17,percent,alternative site traverse and return,J158-R001 frame 98,Direct display observation; limited to this trial.
+158,mining,ship_distance,11,km,alternative site traverse and return,J158-R001 frame 98,Direct display observation; limited to this trial.
+158,mining,crew_vitality,100,percent,alternative site traverse and return,J158-R001 frame 98,Direct display observation; limited to this trial.
+158,mining,vehicle_energy,90,percent,alternative site traverse and return,J158-R001 frame 104,Direct display observation; limited to this trial.
+158,mining,vehicle_efficiency,20,percent,alternative site traverse and return,J158-R001 frame 104,Direct display observation; limited to this trial.
+158,mining,vehicle_cargo_used,17,percent,alternative site traverse and return,J158-R001 frame 104,Direct display observation; limited to this trial.
+158,mining,ship_distance,1,km,alternative site traverse and return,J158-R001 frame 104,Direct display observation; limited to this trial.
+158,mining,crew_vitality,100,percent,alternative site traverse and return,J158-R001 frame 104,Direct display observation; limited to this trial.
+158,mining,collectible_listed,0,boolean,orange terrain patch,J158-R001 frame 72,No collectible listed at sampled patch; not a general mapping claim.
+158,mining,collectible_listed,1,boolean,separate black marker,J158-R001 frame 90,Direct display observation; limited to this trial.
+158,mining,zinc_volume,8.9,volume,surface deposit before pickup,J158-R001 frame 90,Direct display observation; limited to this trial.
+158,trade,zinc_quote,140,MU/volume,surface deposit before pickup,J158-R001 frame 90,Direct display observation; limited to this trial.
+158,mining,zinc_volume,8.9,volume,vehicle list after pickup,J158-R001 frame 98,Direct display observation; limited to this trial.
+158,mining,deposit_marker_visible,0,boolean,after pickup,J158-R001 frame 98,Direct display observation; limited to this trial.
+158,mining,zinc_volume,0,volume,original landed ship cargo,J158-R001 frame 6,Inventory display; zero means no zinc row listed.
+158,mining,magnesium_volume,1.7,volume,original landed ship cargo,J158-R001 frame 6,Direct displayed volume.
+158,mining,fuel_volume,12.5,volume,original landed ship cargo,J158-R001 frame 6,Direct displayed volume.
+158,trade,magnesium_quote,200,MU/volume,original landed ship cargo,J158-R001 frame 6,"Displayed quote, not a realized trade."
+158,trade,fuel_quote,1000,MU/volume,original landed ship cargo,J158-R001 frame 6,"Displayed quote, not a realized trade."
+158,mining,zinc_volume,8.9,volume,ship cargo after return,J158-R001 frame 117,Direct displayed volume.
+158,mining,magnesium_volume,1.7,volume,ship cargo after return,J158-R001 frame 117,Direct displayed volume.
+158,mining,fuel_volume,12.3,volume,ship cargo after return,J158-R001 frame 117,Direct displayed volume.
+158,trade,magnesium_quote,200,MU/volume,ship cargo after return,J158-R001 frame 117,"Displayed quote, not a realized trade."
+158,trade,fuel_quote,1000,MU/volume,ship cargo after return,J158-R001 frame 117,"Displayed quote, not a realized trade."
+158,trade,zinc_quote,140,MU/volume,ship cargo after return,J158-R001 frame 117,"Displayed quote, not a realized trade."
+158,mining,zinc_volume,8.9,volume,independent reopened ship cargo,J158-R003 frame 6,Direct displayed volume.
+158,mining,magnesium_volume,1.7,volume,independent reopened ship cargo,J158-R003 frame 6,Direct displayed volume.
+158,mining,fuel_volume,12.3,volume,independent reopened ship cargo,J158-R003 frame 6,Direct displayed volume.
+158,trade,magnesium_quote,200,MU/volume,independent reopened ship cargo,J158-R003 frame 6,"Displayed quote, not a realized trade."
+158,trade,fuel_quote,1000,MU/volume,independent reopened ship cargo,J158-R003 frame 6,"Displayed quote, not a realized trade."
+158,trade,zinc_quote,140,MU/volume,independent reopened ship cargo,J158-R003 frame 6,"Displayed quote, not a realized trade."
+158,mining,fuel_change,-0.2,volume,original versus after reboarding,J158-R001 frame 117,Derived from frames 6 and 117; includes relocation and associated actions; not isolated cost.
+158,checkpoint,normal_save_completed,1,boolean,alternative landing,J158-R001 frame 131,Direct display observation; limited to this trial.
+158,checkpoint,reopened_inventory_matches,1,boolean,independent boot,J158-R003 frame 6,Direct display observation; limited to this trial.
+158,communication,friendly_transmission_observed,1,boolean,initial contact,J158-R002 frame 24,Direct display observation; limited to this trial.
+158,communication,new_two_way_report_observed,0,boolean,encounter ended,J158-R002 frame 36,No new response identified; not a universal contact result.
+158,exploration,sector_x,150,sector coordinate,alternative transit,J158-R002 frame 6,Direct display observation; limited to this trial.
+158,exploration,sector_y,98,sector coordinate,alternative transit,J158-R002 frame 6,Direct display observation; limited to this trial.
+158,ship,energy,15.4,display units,alternative transit,J158-R002 frame 6,Direct display observation; limited to this trial.
+158,ship,cargo_used,15,percent,alternative transit,J158-R002 frame 6,Direct display observation; limited to this trial.
+158,ship,damage_reported,0,boolean,alternative transit,J158-R002 frame 6,Direct display observation; limited to this trial.
+158,exploration,sector_x,151,sector coordinate,alternative transit,J158-R002 frame 66,Direct display observation; limited to this trial.
+158,exploration,sector_y,97,sector coordinate,alternative transit,J158-R002 frame 66,Direct display observation; limited to this trial.
+158,ship,energy,15.25,display units,alternative transit,J158-R002 frame 66,Direct display observation; limited to this trial.
+158,ship,cargo_used,15,percent,alternative transit,J158-R002 frame 66,Direct display observation; limited to this trial.
+158,ship,damage_reported,0,boolean,alternative transit,J158-R002 frame 66,Direct display observation; limited to this trial.
+158,exploration,sector_x,153,sector coordinate,alternative transit,J158-R002 frame 70,Direct display observation; limited to this trial.
+158,exploration,sector_y,94,sector coordinate,alternative transit,J158-R002 frame 70,Direct display observation; limited to this trial.
+158,ship,energy,15.25,display units,alternative transit,J158-R002 frame 70,Direct display observation; limited to this trial.
+158,ship,cargo_used,15,percent,alternative transit,J158-R002 frame 70,Direct display observation; limited to this trial.
+158,ship,damage_reported,0,boolean,alternative transit,J158-R002 frame 70,Direct display observation; limited to this trial.
+158,exploration,sector_x,154,sector coordinate,alternative transit,J158-R002 frame 74,Direct display observation; limited to this trial.
+158,exploration,sector_y,93,sector coordinate,alternative transit,J158-R002 frame 74,Direct display observation; limited to this trial.
+158,ship,energy,13.45,display units,alternative transit,J158-R002 frame 74,Direct display observation; limited to this trial.
+158,ship,cargo_used,13,percent,alternative transit,J158-R002 frame 74,Direct display observation; limited to this trial.
+158,ship,damage_reported,0,boolean,alternative transit,J158-R002 frame 74,Direct display observation; limited to this trial.
+158,exploration,sector_x,155,sector coordinate,alternative transit,J158-R002 frame 79,Direct display observation; limited to this trial.
+158,exploration,sector_y,92,sector coordinate,alternative transit,J158-R002 frame 79,Direct display observation; limited to this trial.
+158,ship,energy,13.45,display units,alternative transit,J158-R002 frame 79,Direct display observation; limited to this trial.
+158,ship,cargo_used,13,percent,alternative transit,J158-R002 frame 79,Direct display observation; limited to this trial.
+158,ship,damage_reported,0,boolean,alternative transit,J158-R002 frame 79,Direct display observation; limited to this trial.
+158,exploration,sector_x,155,sector coordinate,alternative transit,J158-R002 frame 85,Direct display observation; limited to this trial.
+158,exploration,sector_y,91,sector coordinate,alternative transit,J158-R002 frame 85,Direct display observation; limited to this trial.
+158,ship,energy,12.5,display units,alternative transit,J158-R002 frame 85,Direct display observation; limited to this trial.
+158,ship,cargo_used,12,percent,alternative transit,J158-R002 frame 85,Direct display observation; limited to this trial.
+158,ship,damage_reported,0,boolean,alternative transit,J158-R002 frame 85,Direct display observation; limited to this trial.
+158,exploration,sector_x,156,sector coordinate,alternative transit,J158-R002 frame 90,Direct display observation; limited to this trial.
+158,exploration,sector_y,92,sector coordinate,alternative transit,J158-R002 frame 90,Direct display observation; limited to this trial.
+158,ship,energy,12.45,display units,alternative transit,J158-R002 frame 90,Direct display observation; limited to this trial.
+158,ship,cargo_used,12,percent,alternative transit,J158-R002 frame 90,Direct display observation; limited to this trial.
+158,ship,damage_reported,0,boolean,alternative transit,J158-R002 frame 90,Direct display observation; limited to this trial.
+158,exploration,sector_x,156,sector coordinate,alternative transit,J158-R002 frame 94,Direct display observation; limited to this trial.
+158,exploration,sector_y,94,sector coordinate,alternative transit,J158-R002 frame 94,Direct display observation; limited to this trial.
+158,ship,energy,12.45,display units,alternative transit,J158-R002 frame 94,Direct display observation; limited to this trial.
+158,ship,cargo_used,12,percent,alternative transit,J158-R002 frame 94,Direct display observation; limited to this trial.
+158,ship,damage_reported,0,boolean,alternative transit,J158-R002 frame 94,Direct display observation; limited to this trial.
+158,navigation,destination_x,155,sector coordinate,starmap alternative route,J158-R002 frame 52,Direct display observation; limited to this trial.
+158,navigation,destination_y,91,sector coordinate,starmap alternative route,J158-R002 frame 52,Direct display observation; limited to this trial.
+158,navigation,predicted_distance,7,display units,starmap alternative route,J158-R002 frame 52,Direct display observation; limited to this trial.
+158,navigation,predicted_fuel,2,display units,starmap alternative route,J158-R002 frame 52,Direct display observation; limited to this trial.
+158,exploration,system_entry_confirmed,0,boolean,planned coordinate 155 x 91,J158-R002 frame 85,Negative trial at displayed coordinate; no system panel.
+158,navigation,energy_change,-2.9,display units,original position to planned coordinate,J158-R002 frame 85,Derived from frames 6 and 85; not isolated movement cost; route not controlled.
+158,exploration,sector_x,156,sector coordinate,new system entry,J158-R002 frame 98,Direct display observation; limited to this trial.
+158,exploration,sector_y,94,sector coordinate,new system entry,J158-R002 frame 98,Direct display observation; limited to this trial.
+158,exploration,system_entry_confirmed,1,boolean,new system entry,J158-R002 frame 98,Visible system panel; rings do not establish individual planet classifications.
+158,exploration,spectral_class,B,class label,new system entry,J158-R002 frame 98,Visible system panel; rings do not establish individual planet classifications.
+158,exploration,ecosphere_inner,6,orbit label,new system entry,J158-R002 frame 98,Visible system panel; rings do not establish individual planet classifications.
+158,exploration,ecosphere_outer,8,orbit label,new system entry,J158-R002 frame 98,Visible system panel; rings do not establish individual planet classifications.
+158,exploration,visible_orbital_rings,2,count,new system entry,J158-R002 frame 98,Visible system panel; rings do not establish individual planet classifications.
+158,exploration,slightly_unstable_report,1,boolean,new system entry,J158-R002 frame 98,Visible system panel; rings do not establish individual planet classifications.
+158,exploration,sector_x,156,sector coordinate,pre-save stellar display,J158-R002 frame 114,Direct display observation; limited to this trial.
+158,exploration,sector_y,94,sector coordinate,pre-save stellar display,J158-R002 frame 114,Direct display observation; limited to this trial.
+158,exploration,system_entry_confirmed,1,boolean,pre-save stellar display,J158-R002 frame 114,Visible system panel; rings do not establish individual planet classifications.
+158,exploration,spectral_class,B,class label,pre-save stellar display,J158-R002 frame 114,Visible system panel; rings do not establish individual planet classifications.
+158,exploration,ecosphere_inner,6,orbit label,pre-save stellar display,J158-R002 frame 114,Visible system panel; rings do not establish individual planet classifications.
+158,exploration,ecosphere_outer,8,orbit label,pre-save stellar display,J158-R002 frame 114,Visible system panel; rings do not establish individual planet classifications.
+158,exploration,visible_orbital_rings,2,count,pre-save stellar display,J158-R002 frame 114,Visible system panel; rings do not establish individual planet classifications.
+158,exploration,slightly_unstable_report,1,boolean,pre-save stellar display,J158-R002 frame 114,Visible system panel; rings do not establish individual planet classifications.
+158,exploration,sector_x,156,sector coordinate,independent reopened stellar display,J158-R004 frame 6,Direct display observation; limited to this trial.
+158,exploration,sector_y,94,sector coordinate,independent reopened stellar display,J158-R004 frame 6,Direct display observation; limited to this trial.
+158,exploration,system_entry_confirmed,1,boolean,independent reopened stellar display,J158-R004 frame 6,Visible system panel; rings do not establish individual planet classifications.
+158,exploration,spectral_class,B,class label,independent reopened stellar display,J158-R004 frame 6,Visible system panel; rings do not establish individual planet classifications.
+158,exploration,ecosphere_inner,6,orbit label,independent reopened stellar display,J158-R004 frame 6,Visible system panel; rings do not establish individual planet classifications.
+158,exploration,ecosphere_outer,8,orbit label,independent reopened stellar display,J158-R004 frame 6,Visible system panel; rings do not establish individual planet classifications.
+158,exploration,visible_orbital_rings,2,count,independent reopened stellar display,J158-R004 frame 6,Visible system panel; rings do not establish individual planet classifications.
+158,exploration,slightly_unstable_report,1,boolean,independent reopened stellar display,J158-R004 frame 6,Visible system panel; rings do not establish individual planet classifications.
+158,checkpoint,normal_save_completed,1,boolean,new system,J158-R002 frame 129,Direct display observation; limited to this trial.
+158,checkpoint,reopened_stellar_display_matches,1,boolean,independent boot,J158-R004 frame 6,Direct display observation; limited to this trial.

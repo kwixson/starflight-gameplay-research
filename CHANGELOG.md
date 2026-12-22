@@ -1,5 +1,10 @@
 # Changelog
 
+## Journal 158 — 2026-12-22
+
+- Added one archive, 4 runs, 278 matching captures, 274 attempted inputs and 138 curated measurements; no new digest exceptions.
+- Recovered zinc 8.9 at a distinct landing site, independently reopened the inventory, and reached a new B-class system after a failed planned-coordinate arrival. See findings for limitations.
+
 ## Journal 157 — 2026-12-21
 
 - Added one archive, 4 runs, 253 matching captures, 199 attempted inputs and 92 curated measurements; no new digest exceptions.
