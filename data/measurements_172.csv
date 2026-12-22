@@ -1,0 +1,115 @@
+journal,category,metric,value,unit,context,source_reference,qualification
+172,exploration,sector_x,175,coordinate,Local signal inquiry start,J172-R001 frame 6,Direct display observation; limited to this trial.
+172,exploration,sector_y,94,coordinate,Local signal inquiry start,J172-R001 frame 6,Direct display observation; limited to this trial.
+172,exploration,energy,12,displayed,Local signal inquiry start,J172-R001 frame 6,Direct display observation; limited to this trial.
+172,exploration,cargo,12,%,Local signal inquiry start,J172-R001 frame 6,Direct display observation; limited to this trial.
+172,exploration,ecosphere_min,1,index,Local signal inquiry start,J172-R001 frame 6,Direct display observation; limited to this trial.
+172,exploration,ecosphere_max,3,index,Local signal inquiry start,J172-R001 frame 6,Direct display observation; limited to this trial.
+172,exploration,damage,none,status,Local signal inquiry start,J172-R001 frame 6,Direct display observation; limited to this trial.
+172,exploration,stellar_class,M,class,Local signal inquiry start,J172-R001 frame 6,Direct display observation; limited to this trial.
+172,exploration,sensor_target_found,0,boolean,Upper-right region targeted,J172-R001 frame 36,Failed trial; cursor near point but exact hit not proven; no target reported.
+172,communication,hail_recipient_available,0,boolean,At reported distress sector in local space,J172-R001 frame 70,"Failed trial; explicit no recipient response, not global absence of distress signal."
+172,navigation,starmap_opened,0,boolean,At reported distress sector,J172-R001 frame 90,Failed trial; navigation indicated not in hyperspace.
+172,trade,balance,2310,MU,Initial bank,J172-R002 frame 12,Direct display observation; limited to this trial.
+172,trade,cobalt,74.5,m3,Initial cargo,J172-R002 frame 42,Direct display observation; limited to this trial.
+172,trade,fuel,10,m3,Initial cargo,J172-R002 frame 42,Direct display observation; limited to this trial.
+172,trade,specimen,4.6,m3,Initial cargo,J172-R002 frame 42,Direct display observation; limited to this trial.
+172,equipment,pods,2,count,Initial configuration,J172-R002 frame 62,Direct display observation; limited to this trial.
+172,equipment,engine_class,2,class,Initial configuration,J172-R002 frame 62,Direct display observation; limited to this trial.
+172,equipment,armor_class,0,class,Initial configuration,J172-R002 frame 62,Direct display observation; limited to this trial.
+172,equipment,shield_class,0,class,Initial configuration,J172-R002 frame 62,Direct display observation; limited to this trial.
+172,equipment,mass,120,displayed tons,Initial configuration,J172-R002 frame 62,Direct display observation; limited to this trial.
+172,equipment,acceleration,8,displayed G,Initial configuration,J172-R002 frame 62,Direct display observation; limited to this trial.
+172,equipment,fuel,10,m3,Initial configuration,J172-R002 frame 62,Direct display observation; limited to this trial.
+172,equipment,balance,2310,MU,Initial configuration,J172-R002 frame 62,Direct display observation; limited to this trial.
+172,equipment,shield_buy_quote,4000,MU,Unaffordable shield class one,J172-R002 frame 75,Direct display observation; limited to this trial.
+172,equipment,balance,2310,MU,Unaffordable shield class one,J172-R002 frame 75,Direct display observation; limited to this trial.
+172,equipment,shield_class,0,class,Unsuccessful shield purchase,J172-R002 frame 79,Directly observed insufficient funds; equipment and balance unchanged.
+172,equipment,balance,2310,MU,Unsuccessful shield purchase,J172-R002 frame 79,Directly observed insufficient funds; equipment and balance unchanged.
+172,equipment,purchase_success,0,boolean,Unsuccessful shield purchase,J172-R002 frame 79,Directly observed insufficient funds; equipment and balance unchanged.
+172,equipment,armor_buy_quote,1500,MU,Class one quote,J172-R002 frame 89,Direct display observation; limited to this trial.
+172,equipment,armor_class,1,class,After first armor purchase,J172-R002 frame 97,Direct display observation; limited to this trial.
+172,equipment,balance,810,MU,After first armor purchase,J172-R002 frame 97,Direct display observation; limited to this trial.
+172,equipment,mass,129,displayed tons,After first armor purchase,J172-R002 frame 97,Direct display observation; limited to this trial.
+172,equipment,acceleration,7,displayed G,After first armor purchase,J172-R002 frame 97,Direct display observation; limited to this trial.
+172,equipment,fuel,10,m3,After first armor purchase,J172-R002 frame 97,Direct display observation; limited to this trial.
+172,equipment,pods,2,count,After first armor purchase,J172-R002 frame 97,Direct display observation; limited to this trial.
+172,equipment,engine_class,2,class,After first armor purchase,J172-R002 frame 97,Direct display observation; limited to this trial.
+172,equipment,debit,1500,MU,Calculated changes after first armor purchase,J172-R002 frame 97,Calculated from R002 f62 and f97; displayed statistics not dynamics.
+172,equipment,mass_change,9,displayed tons,Calculated changes after first armor purchase,J172-R002 frame 97,Calculated from R002 f62 and f97; displayed statistics not dynamics.
+172,equipment,acceleration_change,-1,displayed G,Calculated changes after first armor purchase,J172-R002 frame 97,Calculated from R002 f62 and f97; displayed statistics not dynamics.
+172,equipment,armor_sell_quote,1400,MU,Class one quote,J172-R002 frame 119,Direct display observation; limited to this trial.
+172,equipment,armor_class,0,class,After actual armor resale,J172-R002 frame 125,Direct display observation; limited to this trial.
+172,equipment,balance,2210,MU,After actual armor resale,J172-R002 frame 125,Direct display observation; limited to this trial.
+172,equipment,mass,120,displayed tons,After actual armor resale,J172-R002 frame 125,Direct display observation; limited to this trial.
+172,equipment,acceleration,8,displayed G,After actual armor resale,J172-R002 frame 125,Direct display observation; limited to this trial.
+172,trade,resale_receipt,1400,MU,Calculated realized purchase and resale difference,J172-R002 frame 125,"Calculated from R002 f62, f97, f125; percentage rounded."
+172,trade,roundtrip_loss,100,MU,Calculated realized purchase and resale difference,J172-R002 frame 125,"Calculated from R002 f62, f97, f125; percentage rounded."
+172,trade,roundtrip_loss_pct,6.67,%,Calculated realized purchase and resale difference,J172-R002 frame 125,"Calculated from R002 f62, f97, f125; percentage rounded."
+172,equipment,armor_class,1,class,After armor repurchase,J172-R002 frame 152,Direct display observation; limited to this trial.
+172,equipment,balance,710,MU,After armor repurchase,J172-R002 frame 152,Direct display observation; limited to this trial.
+172,equipment,mass,129,displayed tons,After armor repurchase,J172-R002 frame 152,Direct display observation; limited to this trial.
+172,equipment,acceleration,7,displayed G,After armor repurchase,J172-R002 frame 152,Direct display observation; limited to this trial.
+172,equipment,fuel,10,m3,After armor repurchase,J172-R002 frame 152,Direct display observation; limited to this trial.
+172,trade,configuration_debit,1600,MU,Bank after configuration visit,J172-R002 frame 187,Direct display observation; limited to this trial.
+172,trade,balance,710,MU,Bank after configuration visit,J172-R002 frame 187,Direct display observation; limited to this trial.
+172,mining,iron,8.1,m3,Ship cargo on reopen,J172-R003 frame 6,Direct display observation; limited to this trial.
+172,mining,cobalt,6.7,m3,Ship cargo on reopen,J172-R003 frame 6,Direct display observation; limited to this trial.
+172,mining,zinc,8.9,m3,Ship cargo on reopen,J172-R003 frame 6,Direct display observation; limited to this trial.
+172,mining,magnesium,3.5,m3,Ship cargo on reopen,J172-R003 frame 6,Direct display observation; limited to this trial.
+172,surface,latitude,46,degrees N,Empty vehicle departure,J172-R003 frame 18,Direct display observation; limited to this trial.
+172,surface,longitude,112,degrees E,Empty vehicle departure,J172-R003 frame 18,Direct display observation; limited to this trial.
+172,surface,energy,100,%,Empty vehicle departure,J172-R003 frame 18,Direct display observation; limited to this trial.
+172,surface,efficiency,20,%,Empty vehicle departure,J172-R003 frame 18,Direct display observation; limited to this trial.
+172,surface,vehicle_cargo,0,%,Empty vehicle departure,J172-R003 frame 18,Direct display observation; limited to this trial.
+172,surface,vitality,100,%,Empty vehicle departure,J172-R003 frame 18,Direct display observation; limited to this trial.
+172,surface,ship_distance,1,km,Empty vehicle departure,J172-R003 frame 18,Direct display observation; limited to this trial.
+172,surface,latitude,47,degrees N,Four northwest attempts,J172-R003 frame 41,Direct display observation; limited to this trial.
+172,surface,longitude,111,degrees E,Four northwest attempts,J172-R003 frame 41,Direct display observation; limited to this trial.
+172,surface,energy,98,%,Four northwest attempts,J172-R003 frame 41,Direct display observation; limited to this trial.
+172,surface,efficiency,19,%,Four northwest attempts,J172-R003 frame 41,Direct display observation; limited to this trial.
+172,surface,ship_distance,5,km,Four northwest attempts,J172-R003 frame 41,Direct display observation; limited to this trial.
+172,surface,energy,97,%,Three west attempts,J172-R003 frame 43,Direct display observation; limited to this trial.
+172,surface,efficiency,22,%,Three west attempts,J172-R003 frame 43,Direct display observation; limited to this trial.
+172,surface,ship_distance,7,km,Three west attempts,J172-R003 frame 43,Direct display observation; limited to this trial.
+172,mining,latitude,47,degrees N,Matched site after north attempt,J172-R003 frame 56,Direct observation; compare J171-R004 frame 218 showing 8.1 m3 iron in same visible site. Hidden coordinates not independently decoded.
+172,mining,longitude,111,degrees E,Matched site after north attempt,J172-R003 frame 56,Direct observation; compare J171-R004 frame 218 showing 8.1 m3 iron in same visible site. Hidden coordinates not independently decoded.
+172,mining,energy,96,%,Matched site after north attempt,J172-R003 frame 56,Direct observation; compare J171-R004 frame 218 showing 8.1 m3 iron in same visible site. Hidden coordinates not independently decoded.
+172,mining,efficiency,22,%,Matched site after north attempt,J172-R003 frame 56,Direct observation; compare J171-R004 frame 218 showing 8.1 m3 iron in same visible site. Hidden coordinates not independently decoded.
+172,mining,ship_distance,8,km,Matched site after north attempt,J172-R003 frame 56,Direct observation; compare J171-R004 frame 218 showing 8.1 m3 iron in same visible site. Hidden coordinates not independently decoded.
+172,mining,ground_list_items,0,count,Matched site after north attempt,J172-R003 frame 56,Direct observation; compare J171-R004 frame 218 showing 8.1 m3 iron in same visible site. Hidden coordinates not independently decoded.
+172,mining,vehicle_list_items,0,count,Matched site after north attempt,J172-R003 frame 56,Direct observation; compare J171-R004 frame 218 showing 8.1 m3 iron in same visible site. Hidden coordinates not independently decoded.
+172,mining,vitality,100,%,Matched site after north attempt,J172-R003 frame 56,Direct observation; compare J171-R004 frame 218 showing 8.1 m3 iron in same visible site. Hidden coordinates not independently decoded.
+172,mining,resource_marker_visible,0,boolean,Matched site after north attempt,J172-R003 frame 56,Direct observation; compare J171-R004 frame 218 showing 8.1 m3 iron in same visible site. Hidden coordinates not independently decoded.
+172,mining,material_found_by_look,0,boolean,Previously collected site,J172-R003 frame 68,"Failed material detection, only own vehicle identified."
+172,mining,material_found_by_scan,0,boolean,Previously collected site,J172-R003 frame 77,"Failed material detection, only own vehicle identified."
+172,surface,latitude,46,degrees N,Return adjacent to ship,J172-R003 frame 91,Direct display observation; limited to this trial.
+172,surface,longitude,112,degrees E,Return adjacent to ship,J172-R003 frame 91,Direct display observation; limited to this trial.
+172,surface,energy,93,%,Return adjacent to ship,J172-R003 frame 91,Direct display observation; limited to this trial.
+172,surface,efficiency,20,%,Return adjacent to ship,J172-R003 frame 91,Direct display observation; limited to this trial.
+172,surface,ship_distance,1,km,Return adjacent to ship,J172-R003 frame 91,Direct display observation; limited to this trial.
+172,surface,vitality,100,%,Return adjacent to ship,J172-R003 frame 91,Direct display observation; limited to this trial.
+172,surface,vehicle_cargo,0,%,Return adjacent to ship,J172-R003 frame 91,Direct display observation; limited to this trial.
+172,surface,energy,93,%,Return onto ship,J172-R003 frame 104,Direct display observation; limited to this trial.
+172,surface,efficiency,19,%,Return onto ship,J172-R003 frame 104,Direct display observation; limited to this trial.
+172,surface,ship_distance,0,km,Return onto ship,J172-R003 frame 104,Direct display observation; limited to this trial.
+172,surface,vehicle_energy_change,-7,percentage points,Empty round trip,J172-R003 frame 104,"Calculated from f18 and f104; same displayed change as earlier loaded return, not a causal energy model."
+172,mining,iron,8.1,m3,Cargo after reboarding,J172-R003 frame 118,Direct display observation; limited to this trial.
+172,mining,cobalt,6.7,m3,Cargo after reboarding,J172-R003 frame 118,Direct display observation; limited to this trial.
+172,mining,zinc,8.9,m3,Cargo after reboarding,J172-R003 frame 118,Direct display observation; limited to this trial.
+172,mining,magnesium,3.5,m3,Cargo after reboarding,J172-R003 frame 118,Direct display observation; limited to this trial.
+172,mining,new_iron_collected,0,m3,Difference in ship cargo after matched depletion excursion,J172-R003 frame 118,"Calculated from f6 and f118, no additional collection observed."
+172,surface,ship_fuel,11.7,m3,After empty return,J172-R003 frame 124,Displayed unchanged vs J171-R007 frame 12; sub-display cost not excluded.
+172,trade,balance,710,MU,Independently reopened bank,J172-R004 frame 12,Direct display observation; limited to this trial.
+172,trade,configuration_debit,1600,MU,Independently reopened bank,J172-R004 frame 12,Direct display observation; limited to this trial.
+172,trade,cobalt,74.5,m3,Independently reopened depot,J172-R004 frame 37,Direct display observation; limited to this trial.
+172,trade,fuel,10,m3,Independently reopened depot,J172-R004 frame 37,Direct display observation; limited to this trial.
+172,trade,specimen,4.6,m3,Independently reopened depot,J172-R004 frame 37,Direct display observation; limited to this trial.
+172,equipment,armor_class,1,class,Independently reopened configuration,J172-R004 frame 62,Direct display observation; limited to this trial.
+172,equipment,mass,129,displayed tons,Independently reopened configuration,J172-R004 frame 62,Direct display observation; limited to this trial.
+172,equipment,acceleration,7,displayed G,Independently reopened configuration,J172-R004 frame 62,Direct display observation; limited to this trial.
+172,equipment,fuel,10,m3,Independently reopened configuration,J172-R004 frame 62,Direct display observation; limited to this trial.
+172,equipment,balance,710,MU,Independently reopened configuration,J172-R004 frame 62,Direct display observation; limited to this trial.
+172,equipment,pods,2,count,Independently reopened configuration,J172-R004 frame 62,Direct display observation; limited to this trial.
+172,equipment,engine_class,2,class,Independently reopened configuration,J172-R004 frame 62,Direct display observation; limited to this trial.
+172,equipment,shield_class,0,class,Independently reopened configuration,J172-R004 frame 62,Direct display observation; limited to this trial.

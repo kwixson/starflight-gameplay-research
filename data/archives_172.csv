@@ -1,0 +1,2 @@
+journal,archive_filename,research_title,archive_bytes,archive_sha256,zip_crc,run_logs,capture_records,hash_match,hash_mismatch,file_missing,key_attempts,first_utc,last_utc,archive_crc32
+172,Starflight_Journal_172.zip,"Armor investment and resale, depletion persistence, and bounded local signal inquiry",2282331,a5fb00c1af0ceb0abce3f8e6800de16e0a998413a3bab2710e7771cfd96d6400,pass,4,487,487,0,0,623,2026-12-22T19:28:20.600325+00:00,2026-12-22T19:34:06.071104+00:00,9b7924ae

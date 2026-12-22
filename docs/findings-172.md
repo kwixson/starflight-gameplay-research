@@ -1,0 +1,15 @@
+# Journal 172 — Defensive equipment, resource depletion, and a bounded local inquiry
+
+Three gameplay trials from verified earlier save pairs, followed by an independent reopen of one new normal save. 487 timestamped captures were independently hash-checked, with 623 attempted inputs and 114 curated observations; no new digest exceptions. References below identify the journal, run and frame. See the accompanying numbered data partitions. Statistics are screen readings and arithmetic, not reconstructed mechanics.
+
+## Defensive equipment economics
+
+J172-R002 f62: 2,310 MU, two cargo pods, class-two engine, no armor or shields, 120 displayed tons, 8 displayed G, fuel 10.0 m³. At f75 a class-one shield quoted 4,000 MU; purchase failed for insufficient funds and the balance and equipment remained unchanged (f79). Class-one armor quoted 1,500 MU (f89); actual purchase yielded 810 MU, 129 displayed tons and 7 displayed G (f97). Armor resale quoted 1,400 MU (f119); actual sale returned 1,400 MU, restoring mass and acceleration to the initial readings and leaving 2,210 MU (f125). The realized round trip cost 100 MU (approximately 6.67% of the purchase price). Repurchase left 710 MU and class-one armor (f152); bank subsequently showed a single net configuration debit of 1,600 MU (f187). Independent reopen verified account, cargo and configuration (J172-R004 f12, f37, f62). No armor effectiveness, flight dynamics or combat outcome tested. Fuel and other listed equipment unchanged.
+
+## Persistent depletion across reopening
+
+Revisited a previously collected iron deposit (J171-R004 f218, f255, f284) from a normal save. The matched outbound route and visible land configuration placed the vehicle at 47° N, 111° E, 8 km southeast locator to the ship, energy 96%, efficiency 22% (J172-R003 f56). Both ground and vehicle inventories were empty, while the earlier frame showed 8.1 m³ on the ground. Look and Scan identified only the vehicle (f68, f77). After the empty return and reboarding (f104, f106), ship minerals including 8.1 m³ iron remained unchanged (f118; initial f6). Displayed ship fuel 11.7 m³ (f124) matched the earlier reopened state. Vehicle energy changed by seven percentage points, the same displayed change in the earlier loaded return; neither fuel granularity nor other uncontrolled differences permit a general energy or respawn law. One matched visible site supports persistence of depletion across this save/reopen, not a proof of hidden-coordinate identity.
+
+## A limited negative signal inquiry
+
+A recent received fictional faction claim referred to an earlier visited region (J171-R002 f124; J83/J168 checkpoint). Reopened at 175 × 94 (J172-R001 f6). A sensor attempt near the upper-right local display point did not obtain a target (f36; exact hit not established); an actual hail attempt returned no available recipient (f70); the star map was unavailable in this local state (f90). No recovered signal, rescue or new contact. This failed bounded trial does not invalidate the faction claim or establish absence of a signal throughout the region. Further inquiry requires a genuinely different trigger or source evidence.

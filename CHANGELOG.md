@@ -1,5 +1,12 @@
 # Changelog
 
+## Journal 172 — 2026-12-22
+
+- Added one archive, 4 runs, 487 matching captures, 623 attempted inputs, 114 curated observations and no new digest exceptions.
+- Class-one armor purchased for 1,500 MU, resold for 1,400 MU, and repurchased; inadequate funds prevented shield purchase. One normal save independently reopened.
+- Previously collected iron site remained empty on matched-route revisit after reboot; no new iron collected.
+- Bounded sensor, hail and map attempts at the earlier story clue location yielded no new recipient or signal detection. Not a refutation of the story clue.
+
 ## Journal 171 — 2026-12-22
 
 - Added one archive, 7 runs, 933 canonical matching captures, 560 canonical attempted inputs and 169 curated observations. A scratch overlap incident excluded 70 ambiguous raw lines (25 overwritten-image digest mismatches); auditable dispositions recorded, original extant private evidence preserved, fresh independent branch completed.
