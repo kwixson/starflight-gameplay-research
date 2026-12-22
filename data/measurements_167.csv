@@ -1,0 +1,93 @@
+journal,category,metric,value,unit,context,source_reference,qualification
+167,cargo,fuel_volume,12.1,m3,landed biological source,J167-R001 frame 6,Direct display observation; limited to this trial.
+167,cargo,biological_data_volume,0,m3,landed biological source,J167-R001 frame 6,Direct display observation; limited to this trial.
+167,cargo,biological_data_quote,127,MU,landed biological source,J167-R001 frame 6,Direct display observation; limited to this trial.
+167,exploration,sector_x,118,coordinate,local system after ascent,J167-R001 frame 110,Direct display observation; limited to this trial.
+167,exploration,sector_y,146,coordinate,local system after ascent,J167-R001 frame 110,Direct display observation; limited to this trial.
+167,exploration,ecosphere_inner,4,orbit index,local system after ascent,J167-R001 frame 110,Direct display observation; limited to this trial.
+167,exploration,ecosphere_outer,6,orbit index,local system after ascent,J167-R001 frame 110,Direct display observation; limited to this trial.
+167,navigation,local_starmap_available,0,boolean,explicit refusal in local space,J167-R001 frame 174,Direct display observation; limited to this trial.
+167,cargo,specimen_volume,16.3,m3,local space after ascent,J167-R001 frame 197,Direct display observation; limited to this trial.
+167,cargo,specimen_quote,1017,MU,local space after ascent,J167-R001 frame 197,Direct display observation; limited to this trial.
+167,cargo,fuel_volume,11.9,m3,local space after ascent,J167-R001 frame 197,Direct display observation; limited to this trial.
+167,cargo,biological_data_volume,0,m3,data entry retained,J167-R001 frame 201,"Fuel difference versus frame 6 includes ascent and local activity, not an isolated cost."
+167,cargo,biological_data_quote,127,MU,data entry retained,J167-R001 frame 201,"Fuel difference versus frame 6 includes ascent and local activity, not an isolated cost."
+167,cargo,fuel_volume_change,-0.2,m3,data entry retained,J167-R001 frame 201,"Fuel difference versus frame 6 includes ascent and local activity, not an isolated cost."
+167,navigation,sector_x,131,coordinate,initial local F system,J167-R002 frame 6,Direct display observation; limited to this trial.
+167,navigation,sector_y,116,coordinate,initial local F system,J167-R002 frame 6,Direct display observation; limited to this trial.
+167,navigation,displayed_energy,13,units,initial local F system,J167-R002 frame 6,Direct display observation; limited to this trial.
+167,navigation,cargo_percent,13,percent,initial local F system,J167-R002 frame 6,Direct display observation; limited to this trial.
+167,navigation,damage_present,0,boolean,initial local F system,J167-R002 frame 6,Direct display observation; limited to this trial.
+167,navigation,shield_up,0,boolean,initial local F system,J167-R002 frame 6,Direct display observation; limited to this trial.
+167,navigation,armed,0,boolean,initial local F system,J167-R002 frame 6,Direct display observation; limited to this trial.
+167,exploration,sensor_target_identified,0,boolean,sensor activation did not identify target,J167-R002 frame 22,Direct display observation; limited to this trial.
+167,exploration,visible_orbit_rings,2,count,local map,J167-R002 frame 35,Direct display observation; limited to this trial.
+167,communication,hail_contact_available,0,boolean,explicit no available contact on this occasion,J167-R002 frame 88,Direct display observation; limited to this trial.
+167,navigation,local_starmap_available,0,boolean,explicit refusal in local space,J167-R002 frame 136,Direct display observation; limited to this trial.
+167,navigation,sector_x,131,coordinate,final local F system,J167-R002 frame 175,Direct display observation; limited to this trial.
+167,navigation,sector_y,116,coordinate,final local F system,J167-R002 frame 175,Direct display observation; limited to this trial.
+167,navigation,displayed_energy,13,units,final local F system,J167-R002 frame 175,Direct display observation; limited to this trial.
+167,navigation,cargo_percent,13,percent,final local F system,J167-R002 frame 175,Direct display observation; limited to this trial.
+167,navigation,damage_present,0,boolean,final local F system,J167-R002 frame 175,Direct display observation; limited to this trial.
+167,navigation,shield_up,0,boolean,final local F system,J167-R002 frame 175,Direct display observation; limited to this trial.
+167,navigation,armed,0,boolean,final local F system,J167-R002 frame 175,Direct display observation; limited to this trial.
+167,navigation,displayed_energy_change,0,units,local movement interval f6–175,J167-R002 frame 175,"Observed display difference only, not proof of zero exact cost."
+167,mining,zinc_volume,8.9,m3,before site relocation,J167-R003 frame 6,Direct display observation; limited to this trial.
+167,mining,magnesium_volume,1.7,m3,before site relocation,J167-R003 frame 6,Direct display observation; limited to this trial.
+167,mining,fuel_volume,12.3,m3,before site relocation,J167-R003 frame 6,Direct display observation; limited to this trial.
+167,exploration,latitude,20,deg N,selected destination,J167-R003 frame 50,Direct display observation; limited to this trial.
+167,exploration,longitude,108,deg W,selected destination,J167-R003 frame 50,Direct display observation; limited to this trial.
+167,exploration,vehicle_energy,100,percent,new site disembark,J167-R003 frame 76,Direct display observation; limited to this trial.
+167,exploration,vehicle_efficiency,23,percent,new site disembark,J167-R003 frame 76,Direct display observation; limited to this trial.
+167,exploration,vehicle_cargo,0,percent,new site disembark,J167-R003 frame 76,Direct display observation; limited to this trial.
+167,exploration,crew_vitality,100,percent,new site disembark,J167-R003 frame 76,Direct display observation; limited to this trial.
+167,exploration,ship_distance,1,km,new site disembark,J167-R003 frame 76,Direct display observation; limited to this trial.
+167,exploration,gravity,0.44,G,new site local map,J167-R003 frame 82,Direct display observation; limited to this trial.
+167,mining,latitude,18,deg N,en route to discrete marker,J167-R003 frame 103,Direct display observation; limited to this trial.
+167,mining,longitude,107,deg W,en route to discrete marker,J167-R003 frame 103,Direct display observation; limited to this trial.
+167,mining,vehicle_energy,97,percent,en route to discrete marker,J167-R003 frame 103,Direct display observation; limited to this trial.
+167,mining,vehicle_efficiency,27,percent,en route to discrete marker,J167-R003 frame 103,Direct display observation; limited to this trial.
+167,mining,ship_distance,12,km,en route to discrete marker,J167-R003 frame 103,Direct display observation; limited to this trial.
+167,mining,latitude,17,deg N,adjacent deposit,J167-R003 frame 111,Direct display observation; limited to this trial.
+167,mining,longitude,107,deg W,adjacent deposit,J167-R003 frame 111,Direct display observation; limited to this trial.
+167,mining,vehicle_energy,94,percent,adjacent deposit,J167-R003 frame 111,Direct display observation; limited to this trial.
+167,mining,vehicle_efficiency,18,percent,adjacent deposit,J167-R003 frame 111,Direct display observation; limited to this trial.
+167,mining,ship_distance,15,km,adjacent deposit,J167-R003 frame 111,Direct display observation; limited to this trial.
+167,mining,crew_vitality,100,percent,adjacent deposit,J167-R003 frame 111,Direct display observation; limited to this trial.
+167,mining,ground_magnesium_volume,1.8,m3,positive magnesium deposit,J167-R003 frame 120,Direct display observation; limited to this trial.
+167,mining,magnesium_unit_quote,200,MU/m3,positive magnesium deposit,J167-R003 frame 120,Direct display observation; limited to this trial.
+167,mining,vehicle_magnesium_volume,1.8,m3,collected deposit,J167-R003 frame 131,Direct display observation; limited to this trial.
+167,mining,vehicle_cargo,3,percent,collected deposit,J167-R003 frame 131,Direct display observation; limited to this trial.
+167,mining,crew_vitality,100,percent,collected deposit,J167-R003 frame 131,Direct display observation; limited to this trial.
+167,mining,ship_distance,0,km,back at ship,J167-R003 frame 158,Direct display observation; limited to this trial.
+167,mining,vehicle_energy,89,percent,back at ship,J167-R003 frame 158,Direct display observation; limited to this trial.
+167,mining,vehicle_efficiency,22,percent,back at ship,J167-R003 frame 158,Direct display observation; limited to this trial.
+167,mining,vehicle_cargo,3,percent,back at ship,J167-R003 frame 158,Direct display observation; limited to this trial.
+167,mining,crew_vitality,100,percent,back at ship,J167-R003 frame 158,Direct display observation; limited to this trial.
+167,mining,magnesium_volume,3.5,m3,reboarded ship,J167-R003 frame 170,Direct display observation; limited to this trial.
+167,mining,zinc_volume,8.9,m3,reboarded ship,J167-R003 frame 170,Direct display observation; limited to this trial.
+167,mining,fuel_volume,12.1,m3,reboarded ship,J167-R003 frame 170,Direct display observation; limited to this trial.
+167,mining,magnesium_unit_quote,200,MU/m3,reboarded ship,J167-R003 frame 170,Direct display observation; limited to this trial.
+167,mining,magnesium_volume_gain,1.8,m3,f170 minus f6,J167-R003 frame 170,Calculated from observed amounts; matches deposit.
+167,mining,magnesium_appraisal_gain,360,MU,1.8 m3 times unit quote200,J167-R003 frame 170,"Nominal appraisal only, not sale."
+167,mining,vehicle_energy_change,-11,percentage points,f158 minus f76,J167-R003 frame 158,Whole trip; not an isolated rate.
+167,cargo,specimen_volume,16.3,m3,independent restart,J167-R004 frame 13,Direct display observation; limited to this trial.
+167,cargo,specimen_quote,1017,MU,independent restart,J167-R004 frame 13,Direct display observation; limited to this trial.
+167,cargo,fuel_volume,11.9,m3,independent restart,J167-R004 frame 13,Direct display observation; limited to this trial.
+167,cargo,biological_data_volume,0,m3,independent restart,J167-R004 frame 16,Direct display observation; limited to this trial.
+167,cargo,biological_data_quote,127,MU,independent restart,J167-R004 frame 16,Direct display observation; limited to this trial.
+167,communication,live_contact_observed,1,boolean,new contact at 118×146 following restart,J167-R004 frame 32,Direct display observation; limited to this trial.
+167,communication,requested_tribute,3,apparent fuel units,partially translated request,J167-R004 frame 57,Interpreted request; not actual payment.
+167,communication,opponent_armed_report,1,boolean,after terminating without affirmative payment,J167-R004 frame 68,Chronology only; not proof of deterministic policy.
+167,combat,incoming_missile_report,1,boolean,adverse follow-up,J167-R004 frame 79,"Report present; no count, magnitude, or exact causal attribution."
+167,combat,crew_injury_report,1,boolean,adverse follow-up,J167-R004 frame 79,"Report present; no count, magnitude, or exact causal attribution."
+167,combat,shield_installed,0,boolean,adverse follow-up,J167-R004 frame 79,"Report present; no count, magnitude, or exact causal attribution."
+167,navigation,displayed_energy,13,units,independent restart,J167-R005 frame 6,Direct display observation; limited to this trial.
+167,navigation,cargo_percent,13,percent,independent restart,J167-R005 frame 6,Direct display observation; limited to this trial.
+167,navigation,sector_x,131,coordinate,independent restart,J167-R005 frame 6,Direct display observation; limited to this trial.
+167,navigation,sector_y,116,coordinate,independent restart,J167-R005 frame 6,Direct display observation; limited to this trial.
+167,navigation,damage_present,0,boolean,independent restart,J167-R005 frame 6,Direct display observation; limited to this trial.
+167,mining,magnesium_volume,3.5,m3,independent restart,J167-R006 frame 6,Direct display observation; limited to this trial.
+167,mining,zinc_volume,8.9,m3,independent restart,J167-R006 frame 6,Direct display observation; limited to this trial.
+167,mining,fuel_volume,12.1,m3,independent restart,J167-R006 frame 6,Direct display observation; limited to this trial.
+167,mining,magnesium_unit_quote,200,MU/m3,independent restart,J167-R006 frame 6,Direct display observation; limited to this trial.

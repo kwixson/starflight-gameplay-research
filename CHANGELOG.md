@@ -1,5 +1,11 @@
 # Changelog
 
+## Journal 167 — 2026-12-22
+
+- Added one archive, 6 runs, 701 matching captures, 335 attempted inputs and 92 curated measurements; no new digest exceptions.
+- Added a second magnesium deposit and verified combined stock, local-space starmap refusals, and an adverse contact after restart; no station sale or new orbit established. Three normal saves independently reopened.
+- Documentation correction: Journal 166 had 1,616 attempted inputs, not 165 as listed below. The archive/run/capture inventories and cumulative totals already contain the correct count; historical records are retained.
+
 ## Journal 166 — 2026-12-22
 
 - Added one archive, 4 runs, 368 matching captures, 165 attempted inputs and 50 curated measurements; no new digest exceptions.
