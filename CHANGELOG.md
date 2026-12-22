@@ -1,5 +1,12 @@
 # Changelog
 
+## Journal 169 — 2026-12-22
+
+- Added one archive, 6 runs, 648 matching captures, 603 attempted inputs and 142 curated observations; no new digest exceptions.
+- Selective biological data sale credited 192 MU, leaving the specimen and fuel aboard; independently reopened bank and inventory. Two unowned artifacts could be analyzed without displayed account change.
+- Aborted matched terrain experiment due to a storm; treatment status persisted through normal save. A bounded alternate mining corridor yielded no collection.
+- Clarified Journal 168 retrospective: historical Journal 12 sale-list end did not establish absence of all cargo; fresh post-sale inspection found fuel remaining. The historical 1,732 MU receipt is unchanged.
+
 ## Journal 168 — 2026-12-22
 
 - Added one archive, 5 runs, 472 matching captures, 224 attempted inputs and 102 curated measurements; no new digest exceptions.

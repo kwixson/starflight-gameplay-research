@@ -1,0 +1,143 @@
+journal,category,metric,value,unit,context,source_reference,qualification
+169,trade,balance,27110,MU,reopened historical combined-sale ledger,J169-R001 frame 6,Historical transactions re-observed on fresh boot; interest period untested.
+169,trade,trade_receipt,1732,MU,reopened historical combined-sale ledger,J169-R001 frame 6,Historical transactions re-observed on fresh boot; interest period untested.
+169,trade,recommendation_bonus,50000,MU,reopened historical combined-sale ledger,J169-R001 frame 6,Historical transactions re-observed on fresh boot; interest period untested.
+169,trade,retrieval_fine,32000,MU,reopened historical combined-sale ledger,J169-R001 frame 6,Historical transactions re-observed on fresh boot; interest period untested.
+169,trade,displayed_interest_rate,12,percent,reopened historical combined-sale ledger,J169-R001 frame 6,Historical transactions re-observed on fresh boot; interest period untested.
+169,trade,element_entries,6,count,complete post-combined-sale purchase listing,J169-R001 frame 30,Display entries not proven stock quantities.
+169,trade,artifact_entries,2,count,complete post-combined-sale purchase listing,J169-R001 frame 30,Display entries not proven stock quantities.
+169,trade,biology_entries,0,count,complete post-combined-sale purchase listing,J169-R001 frame 30,Display entries not proven stock quantities.
+169,trade,zero_volume_element_entries,5,count,complete post-combined-sale purchase listing,J169-R001 frame 30,Display entries not proven stock quantities.
+169,trade,artifact_1_buy_quote,30000,MU,complete post-combined-sale purchase listing,J169-R001 frame 30,Display entries not proven stock quantities.
+169,trade,artifact_2_buy_quote,6000,MU,complete post-combined-sale purchase listing,J169-R001 frame 30,Display entries not proven stock quantities.
+169,trade,sell_entries,1,count,full sell listing before analysis,J169-R001 frame 38,Direct display observation; limited to this trial.
+169,trade,fuel_volume,2.0,m3,full sell listing before analysis,J169-R001 frame 38,Direct display observation; limited to this trial.
+169,trade,artifact_entries,0,count,full sell listing before analysis,J169-R001 frame 38,Direct display observation; limited to this trial.
+169,trade,biology_entries,0,count,full sell listing before analysis,J169-R001 frame 38,Direct display observation; limited to this trial.
+169,trade,artifact_entries,2,count,analysis listing on ship without artifact cargo,J169-R001 frame 46,Direct display observation; limited to this trial.
+169,trade,artifact_1_analysis_quote,15000,MU,analysis listing on ship without artifact cargo,J169-R001 frame 46,Direct display observation; limited to this trial.
+169,trade,artifact_2_analysis_quote,3000,MU,analysis listing on ship without artifact cargo,J169-R001 frame 46,Direct display observation; limited to this trial.
+169,trade,description_accessible,1,boolean,first unowned offer analyzed,J169-R001 frame 60,No actual artifact use or purchase.
+169,trade,balance,27110,MU,first unowned offer analyzed,J169-R001 frame 60,No actual artifact use or purchase.
+169,trade,description_accessible,1,boolean,second unowned offer analyzed,J169-R001 frame 69,No actual artifact use or purchase.
+169,trade,balance,27110,MU,second unowned offer analyzed,J169-R001 frame 69,No actual artifact use or purchase.
+169,trade,sell_entries,1,count,full sell listing after analysis,J169-R001 frame 79,Direct display observation; limited to this trial.
+169,trade,fuel_volume,2.0,m3,full sell listing after analysis,J169-R001 frame 79,Direct display observation; limited to this trial.
+169,trade,artifact_entries,0,count,full sell listing after analysis,J169-R001 frame 79,Direct display observation; limited to this trial.
+169,trade,balance,27110,MU,full sell listing after analysis,J169-R001 frame 79,Direct display observation; limited to this trial.
+169,trade,analysis_balance_change,0,MU,f79 minus f30,J169-R001 frame 79,No fee observed in this trial.
+169,cargo,latitude,33,deg N,coastal checkpoint,J169-R002 frame 6,Direct display observation; limited to this trial.
+169,cargo,longitude,20,deg E,coastal checkpoint,J169-R002 frame 6,Direct display observation; limited to this trial.
+169,cargo,fuel_volume,11.7,m3,coastal checkpoint,J169-R002 frame 6,Direct display observation; limited to this trial.
+169,exploration,vehicle_energy,100,percent,storm abort,J169-R002 frame 20,Uncontrolled storm; matched traversal abandoned.
+169,exploration,vehicle_efficiency,7,percent,storm abort,J169-R002 frame 20,Uncontrolled storm; matched traversal abandoned.
+169,exploration,vehicle_cargo,0,percent,storm abort,J169-R002 frame 20,Uncontrolled storm; matched traversal abandoned.
+169,exploration,crew_vitality,61,percent,storm abort,J169-R002 frame 20,Uncontrolled storm; matched traversal abandoned.
+169,exploration,ship_locator_available,0,boolean,storm abort,J169-R002 frame 20,Uncontrolled storm; matched traversal abandoned.
+169,exploration,gravity,1.05,G,storm abort,J169-R002 frame 20,Uncontrolled storm; matched traversal abandoned.
+169,cargo,fuel_volume,11.7,m3,after emergency reboard,J169-R002 frame 58,Direct display observation; limited to this trial.
+169,crew,vitality,62,percent,initial post-storm exam,J169-R002 frame 81,Direct display observation; limited to this trial.
+169,crew,durability,6,display units,initial post-storm exam,J169-R002 frame 81,Direct display observation; limited to this trial.
+169,crew,treatment_started,1,boolean,doctor initiated treatment,J169-R002 frame 118,Direct display observation; limited to this trial.
+169,crew,vitality,62,percent,first active-treatment re-exam,J169-R002 frame 136,Direct display observation; limited to this trial.
+169,crew,durability,6,display units,first active-treatment re-exam,J169-R002 frame 136,Direct display observation; limited to this trial.
+169,crew,treatment_active,1,boolean,first active-treatment re-exam,J169-R002 frame 136,Direct display observation; limited to this trial.
+169,crew,vitality,63,percent,later active-treatment re-exam before save,J169-R002 frame 164,Direct display observation; limited to this trial.
+169,crew,durability,6,display units,later active-treatment re-exam before save,J169-R002 frame 164,Direct display observation; limited to this trial.
+169,crew,treatment_active,1,boolean,later active-treatment re-exam before save,J169-R002 frame 164,Direct display observation; limited to this trial.
+169,crew,vitality_change,1,percentage point,f164 minus f136,J169-R002 frame 164,Display difference; no untreated or elapsed game-time control.
+169,cargo,latitude,43,deg N,reopened mining checkpoint,J169-R003 frame 6,Direct display observation; limited to this trial.
+169,cargo,longitude,19,deg W,reopened mining checkpoint,J169-R003 frame 6,Direct display observation; limited to this trial.
+169,cargo,tungsten_volume,7.7,m3,reopened mining checkpoint,J169-R003 frame 6,Direct display observation; limited to this trial.
+169,cargo,chromium_volume,8.9,m3,reopened mining checkpoint,J169-R003 frame 6,Direct display observation; limited to this trial.
+169,cargo,promethium_volume,4.3,m3,reopened mining checkpoint,J169-R003 frame 6,Direct display observation; limited to this trial.
+169,cargo,fuel_volume,13.4,m3,reopened mining checkpoint,J169-R003 frame 6,Direct display observation; limited to this trial.
+169,exploration,gravity,0.04,G,fresh corridor departure,J169-R003 frame 20,Direct display observation; limited to this trial.
+169,exploration,vehicle_energy,100,percent,fresh corridor departure,J169-R003 frame 20,Direct display observation; limited to this trial.
+169,exploration,vehicle_efficiency,16,percent,fresh corridor departure,J169-R003 frame 20,Direct display observation; limited to this trial.
+169,exploration,vehicle_cargo,0,percent,fresh corridor departure,J169-R003 frame 20,Direct display observation; limited to this trial.
+169,exploration,crew_vitality,100,percent,fresh corridor departure,J169-R003 frame 20,Direct display observation; limited to this trial.
+169,exploration,ship_distance,1,km,fresh corridor departure,J169-R003 frame 20,Direct display observation; limited to this trial.
+169,exploration,latitude,42,deg N,bounded mineral corridor,J169-R003 frame 40,Direct display observation; limited to this trial.
+169,exploration,longitude,17,deg W,bounded mineral corridor,J169-R003 frame 40,Direct display observation; limited to this trial.
+169,exploration,vehicle_energy,95,percent,bounded mineral corridor,J169-R003 frame 40,Direct display observation; limited to this trial.
+169,exploration,vehicle_efficiency,15,percent,bounded mineral corridor,J169-R003 frame 40,Direct display observation; limited to this trial.
+169,exploration,ship_distance,9,km,bounded mineral corridor,J169-R003 frame 40,Direct display observation; limited to this trial.
+169,exploration,crew_vitality,100,percent,bounded mineral corridor,J169-R003 frame 40,Direct display observation; limited to this trial.
+169,exploration,vehicle_cargo,0,percent,bounded mineral corridor,J169-R003 frame 40,Direct display observation; limited to this trial.
+169,exploration,latitude,42,deg N,bounded mineral corridor,J169-R003 frame 47,Direct display observation; limited to this trial.
+169,exploration,longitude,18,deg W,bounded mineral corridor,J169-R003 frame 47,Direct display observation; limited to this trial.
+169,exploration,vehicle_energy,91,percent,bounded mineral corridor,J169-R003 frame 47,Direct display observation; limited to this trial.
+169,exploration,vehicle_efficiency,15,percent,bounded mineral corridor,J169-R003 frame 47,Direct display observation; limited to this trial.
+169,exploration,ship_distance,9,km,bounded mineral corridor,J169-R003 frame 47,Direct display observation; limited to this trial.
+169,exploration,crew_vitality,100,percent,bounded mineral corridor,J169-R003 frame 47,Direct display observation; limited to this trial.
+169,exploration,vehicle_cargo,0,percent,bounded mineral corridor,J169-R003 frame 47,Direct display observation; limited to this trial.
+169,exploration,latitude,42,deg N,bounded mineral corridor,J169-R003 frame 62,Direct display observation; limited to this trial.
+169,exploration,longitude,18,deg W,bounded mineral corridor,J169-R003 frame 62,Direct display observation; limited to this trial.
+169,exploration,vehicle_energy,90,percent,bounded mineral corridor,J169-R003 frame 62,Direct display observation; limited to this trial.
+169,exploration,vehicle_efficiency,16,percent,bounded mineral corridor,J169-R003 frame 62,Direct display observation; limited to this trial.
+169,exploration,ship_distance,10,km,bounded mineral corridor,J169-R003 frame 62,Direct display observation; limited to this trial.
+169,exploration,crew_vitality,100,percent,bounded mineral corridor,J169-R003 frame 62,Direct display observation; limited to this trial.
+169,exploration,vehicle_cargo,0,percent,bounded mineral corridor,J169-R003 frame 62,Direct display observation; limited to this trial.
+169,exploration,latitude,43,deg N,bounded mineral corridor,J169-R003 frame 71,Direct display observation; limited to this trial.
+169,exploration,longitude,19,deg W,bounded mineral corridor,J169-R003 frame 71,Direct display observation; limited to this trial.
+169,exploration,vehicle_energy,87,percent,bounded mineral corridor,J169-R003 frame 71,Direct display observation; limited to this trial.
+169,exploration,vehicle_efficiency,17,percent,bounded mineral corridor,J169-R003 frame 71,Direct display observation; limited to this trial.
+169,exploration,ship_distance,3,km,bounded mineral corridor,J169-R003 frame 71,Direct display observation; limited to this trial.
+169,exploration,crew_vitality,100,percent,bounded mineral corridor,J169-R003 frame 71,Direct display observation; limited to this trial.
+169,exploration,vehicle_cargo,0,percent,bounded mineral corridor,J169-R003 frame 71,Direct display observation; limited to this trial.
+169,exploration,latitude,43,deg N,bounded mineral corridor,J169-R003 frame 77,Direct display observation; limited to this trial.
+169,exploration,longitude,19,deg W,bounded mineral corridor,J169-R003 frame 77,Direct display observation; limited to this trial.
+169,exploration,vehicle_energy,86,percent,bounded mineral corridor,J169-R003 frame 77,Direct display observation; limited to this trial.
+169,exploration,vehicle_efficiency,16,percent,bounded mineral corridor,J169-R003 frame 77,Direct display observation; limited to this trial.
+169,exploration,ship_distance,1,km,bounded mineral corridor,J169-R003 frame 77,Direct display observation; limited to this trial.
+169,exploration,crew_vitality,100,percent,bounded mineral corridor,J169-R003 frame 77,Direct display observation; limited to this trial.
+169,exploration,vehicle_cargo,0,percent,bounded mineral corridor,J169-R003 frame 77,Direct display observation; limited to this trial.
+169,mining,ground_entries,0,count,near-ship ground and vehicle inspection,J169-R003 frame 88,Negative local result; not a comprehensive survey.
+169,mining,vehicle_entries,0,count,near-ship ground and vehicle inspection,J169-R003 frame 88,Negative local result; not a comprehensive survey.
+169,mining,vehicle_energy,86,percent,near-ship ground and vehicle inspection,J169-R003 frame 88,Negative local result; not a comprehensive survey.
+169,mining,vehicle_efficiency,16,percent,near-ship ground and vehicle inspection,J169-R003 frame 88,Negative local result; not a comprehensive survey.
+169,mining,vehicle_cargo,0,percent,near-ship ground and vehicle inspection,J169-R003 frame 88,Negative local result; not a comprehensive survey.
+169,mining,crew_vitality,100,percent,near-ship ground and vehicle inspection,J169-R003 frame 88,Negative local result; not a comprehensive survey.
+169,exploration,vehicle_energy_change,-14,percentage points,f88 minus f20,J169-R003 frame 88,Entire bounded transit; no isolated rate.
+169,cargo,tungsten_volume,7.7,m3,final reboarded ship cargo,J169-R003 frame 110,Direct display observation; limited to this trial.
+169,cargo,chromium_volume,8.9,m3,final reboarded ship cargo,J169-R003 frame 110,Direct display observation; limited to this trial.
+169,cargo,promethium_volume,4.3,m3,final reboarded ship cargo,J169-R003 frame 110,Direct display observation; limited to this trial.
+169,cargo,fuel_volume,13.4,m3,final reboarded ship cargo,J169-R003 frame 110,Direct display observation; limited to this trial.
+169,trade,retrieval_fine,32000,MU,Operations arrival,J169-R004 frame 97,Direct display observation; limited to this trial.
+169,trade,recommendation_bonus,50000,MU,Operations recommendation reward,J169-R004 frame 102,Direct display observation; limited to this trial.
+169,trade,balance,25378,MU,full sell list before transaction,J169-R004 frame 142,Displayed quotes; no specimen sale in this run.
+169,trade,fuel_volume,2.0,m3,full sell list before transaction,J169-R004 frame 142,Displayed quotes; no specimen sale in this run.
+169,trade,fuel_quote,1000,MU,full sell list before transaction,J169-R004 frame 142,Displayed quotes; no specimen sale in this run.
+169,trade,bio_data_volume,0.0,m3,full sell list before transaction,J169-R004 frame 142,Displayed quotes; no specimen sale in this run.
+169,trade,bio_data_quote,192,MU,full sell list before transaction,J169-R004 frame 142,Displayed quotes; no specimen sale in this run.
+169,trade,specimen_volume,4.6,m3,full sell list before transaction,J169-R004 frame 142,Displayed quotes; no specimen sale in this run.
+169,trade,specimen_quote,1540,MU,full sell list before transaction,J169-R004 frame 142,Displayed quotes; no specimen sale in this run.
+169,trade,balance,25570,MU,immediately after data-only sale,J169-R004 frame 163,Direct display observation; limited to this trial.
+169,trade,specimen_volume,4.6,m3,immediately after data-only sale,J169-R004 frame 163,Direct display observation; limited to this trial.
+169,trade,specimen_quote,1540,MU,immediately after data-only sale,J169-R004 frame 163,Direct display observation; limited to this trial.
+169,trade,data_only_sale_credit,192,MU,f163 minus f142,J169-R004 frame 163,Computed receipt; later bank line corroborates.
+169,trade,element_entries,6,count,full purchase listing after data sale,J169-R004 frame 171,Direct display observation; limited to this trial.
+169,trade,artifact_entries,2,count,full purchase listing after data sale,J169-R004 frame 171,Direct display observation; limited to this trial.
+169,trade,biology_entries,0,count,full purchase listing after data sale,J169-R004 frame 171,Direct display observation; limited to this trial.
+169,trade,bio_data_listed,0,boolean,refreshed complete sell list,J169-R004 frame 179,Direct display observation; limited to this trial.
+169,trade,specimen_volume,4.6,m3,refreshed complete sell list,J169-R004 frame 179,Direct display observation; limited to this trial.
+169,trade,specimen_quote,1540,MU,refreshed complete sell list,J169-R004 frame 179,Direct display observation; limited to this trial.
+169,trade,fuel_volume,2.0,m3,refreshed complete sell list,J169-R004 frame 179,Direct display observation; limited to this trial.
+169,trade,balance,25570,MU,refreshed complete sell list,J169-R004 frame 179,Direct display observation; limited to this trial.
+169,trade,trade_receipt,192,MU,bank after selective sale,J169-R004 frame 200,Direct display observation; limited to this trial.
+169,trade,balance,25570,MU,bank after selective sale,J169-R004 frame 200,Direct display observation; limited to this trial.
+169,trade,displayed_interest_rate,12,percent,bank after selective sale,J169-R004 frame 200,Direct display observation; limited to this trial.
+169,trade,retrieval_fine,32000,MU,bank after selective sale,J169-R004 frame 200,Direct display observation; limited to this trial.
+169,trade,recommendation_bonus,50000,MU,bank after selective sale,J169-R004 frame 200,Direct display observation; limited to this trial.
+169,trade,combined_vs_selective_receipt_difference,1540,MU,historical R001 f6 receipt minus R004 f200 receipt,J169-R004 frame 200,Matches retained specimen quote; not a new specimen sale.
+169,crew,vitality,63,percent,independent normal save reopening,J169-R005 frame 12,Treatment state persisted; no isolated restart effect.
+169,crew,durability,6,display units,independent normal save reopening,J169-R005 frame 12,Treatment state persisted; no isolated restart effect.
+169,crew,treatment_active,1,boolean,independent normal save reopening,J169-R005 frame 12,Treatment state persisted; no isolated restart effect.
+169,trade,balance,25570,MU,independent normal save bank reopening,J169-R006 frame 12,Direct display observation; limited to this trial.
+169,trade,trade_receipt,192,MU,independent normal save bank reopening,J169-R006 frame 12,Direct display observation; limited to this trial.
+169,trade,balance,25570,MU,independent normal save full sell list,J169-R006 frame 37,Direct display observation; limited to this trial.
+169,trade,fuel_volume,2.0,m3,independent normal save full sell list,J169-R006 frame 37,Direct display observation; limited to this trial.
+169,trade,specimen_volume,4.6,m3,independent normal save full sell list,J169-R006 frame 37,Direct display observation; limited to this trial.
+169,trade,specimen_quote,1540,MU,independent normal save full sell list,J169-R006 frame 37,Direct display observation; limited to this trial.
+169,trade,bio_data_listed,0,boolean,independent normal save full sell list,J169-R006 frame 37,Direct display observation; limited to this trial.

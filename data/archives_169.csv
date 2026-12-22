@@ -1,0 +1,2 @@
+journal,archive_filename,research_title,archive_bytes,archive_sha256,zip_crc,run_logs,capture_records,hash_match,hash_mismatch,file_missing,key_attempts,first_utc,last_utc,archive_crc32
+169,Starflight_Journal_169.zip,"Selective biological data sale, unowned artifact analysis and landed treatment persistence",3313273,bc5b90ea4804c618ad244527528e1563f38560fc7a471145f4897ff49d252528,pass,6,648,648,0,0,603,2026-12-22T16:25:35.120361+00:00,2026-12-22T16:38:08.761449+00:00,6ff8dba5
