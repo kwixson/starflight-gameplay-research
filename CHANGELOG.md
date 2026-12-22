@@ -1,5 +1,10 @@
 # Changelog
 
+## Journal 154 — 2026-12-21
+
+- Added one archive, 4 runs, 336 matching captures, 214 attempted inputs and 99 curated measurements; no new digest exceptions.
+- Isolated laser readiness and repeated local surface-efficiency contrast. See findings for limitations.
+
 ## Journal 153 — 2026-12-21
 
 - Added one archive, 4 runs, 206 matching captures, 448 attempted inputs and 66 curated measurements; no new digest exceptions.

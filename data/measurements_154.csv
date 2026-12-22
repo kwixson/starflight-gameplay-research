@@ -1,0 +1,100 @@
+journal,category,metric,value,unit,context,source_reference,qualification
+154,equipment,missile_launcher_class,1,class (0 absent),Before launcher sale,J154-R001 frame 35,Docked configuration display; not measured flight performance.
+154,equipment,laser_class,1,class,Before launcher sale,J154-R001 frame 35,Docked configuration display; not measured flight performance.
+154,equipment,engine_class,1,class,Before launcher sale,J154-R001 frame 35,Docked configuration display; not measured flight performance.
+154,equipment,armor_class,1,class,Before launcher sale,J154-R001 frame 35,Docked configuration display; not measured flight performance.
+154,equipment,shield_class,1,class,Before launcher sale,J154-R001 frame 35,Docked configuration display; not measured flight performance.
+154,equipment,cargo_pods,1,count,Before launcher sale,J154-R001 frame 35,Docked configuration display; not measured flight performance.
+154,equipment,ship_mass,134,tons,Before launcher sale,J154-R001 frame 35,Docked configuration display; not measured flight performance.
+154,equipment,displayed_acceleration,3,G,Before launcher sale,J154-R001 frame 35,Docked configuration display; not measured flight performance.
+154,equipment,fuel_volume,21.3,m3,Before launcher sale,J154-R001 frame 35,Docked configuration display; not measured flight performance.
+154,equipment,balance,45,MU,Before launcher sale,J154-R001 frame 35,Docked configuration display; not measured flight performance.
+154,equipment,missile_launcher_class,0,class (0 absent),After launcher sale,J154-R001 frame 47,Docked configuration display; not measured flight performance.
+154,equipment,laser_class,1,class,After launcher sale,J154-R001 frame 47,Docked configuration display; not measured flight performance.
+154,equipment,engine_class,1,class,After launcher sale,J154-R001 frame 47,Docked configuration display; not measured flight performance.
+154,equipment,armor_class,1,class,After launcher sale,J154-R001 frame 47,Docked configuration display; not measured flight performance.
+154,equipment,shield_class,1,class,After launcher sale,J154-R001 frame 47,Docked configuration display; not measured flight performance.
+154,equipment,cargo_pods,1,count,After launcher sale,J154-R001 frame 47,Docked configuration display; not measured flight performance.
+154,equipment,ship_mass,129,tons,After launcher sale,J154-R001 frame 47,Docked configuration display; not measured flight performance.
+154,equipment,displayed_acceleration,3,G,After launcher sale,J154-R001 frame 47,Docked configuration display; not measured flight performance.
+154,equipment,fuel_volume,21.3,m3,After launcher sale,J154-R001 frame 47,Docked configuration display; not measured flight performance.
+154,equipment,balance,11445,MU,After launcher sale,J154-R001 frame 47,Docked configuration display; not measured flight performance.
+154,trade,launcher_sale_quote,11400,MU,Selected installed missile launcher,J154-R001 frame 44,Direct display observation; limited to this trial.
+154,trade,launcher_sale_credit,11400,MU,After minus before balance f47/f35,J154-R001 frame 47,Calculated realized credit from displayed balance.
+154,equipment,mass_change,-5,tons,After minus before sale f47/f35,J154-R001 frame 47,Calculated from configuration.
+154,readiness,energy,21.3,displayed units,Original docked status,J154-R001 frame 6,Direct display observation; limited to this trial.
+154,readiness,cargo_capacity_used,22,percent,Original docked status,J154-R001 frame 6,Direct display observation; limited to this trial.
+154,readiness,damage_present,0,boolean,Original docked status,J154-R001 frame 6,Direct display observation; limited to this trial.
+154,readiness,shields_raised,0,boolean,Original docked status,J154-R001 frame 6,Direct display observation; limited to this trial.
+154,readiness,weapons_armed,0,boolean,Original docked status,J154-R001 frame 6,Direct display observation; limited to this trial.
+154,readiness,energy,21.3,displayed units,Reboarded after sale,J154-R001 frame 64,Direct display observation; limited to this trial.
+154,readiness,cargo_capacity_used,22,percent,Reboarded after sale,J154-R001 frame 64,Direct display observation; limited to this trial.
+154,readiness,damage_present,0,boolean,Reboarded after sale,J154-R001 frame 64,Direct display observation; limited to this trial.
+154,readiness,shields_raised,0,boolean,Reboarded after sale,J154-R001 frame 64,Direct display observation; limited to this trial.
+154,readiness,weapons_armed,0,boolean,Reboarded after sale,J154-R001 frame 64,Direct display observation; limited to this trial.
+154,readiness,energy,21.3,displayed units,Laser-only armed,J154-R001 frame 78,Direct display observation; limited to this trial.
+154,readiness,cargo_capacity_used,22,percent,Laser-only armed,J154-R001 frame 78,Direct display observation; limited to this trial.
+154,readiness,damage_present,0,boolean,Laser-only armed,J154-R001 frame 78,Direct display observation; limited to this trial.
+154,readiness,shields_raised,0,boolean,Laser-only armed,J154-R001 frame 78,Direct display observation; limited to this trial.
+154,readiness,weapons_armed,1,boolean,Laser-only armed,J154-R001 frame 78,Direct display observation; limited to this trial.
+154,readiness,energy,21.3,displayed units,Fresh restart status,J154-R003 frame 40,Direct display observation; limited to this trial.
+154,readiness,cargo_capacity_used,22,percent,Fresh restart status,J154-R003 frame 40,Direct display observation; limited to this trial.
+154,readiness,damage_present,0,boolean,Fresh restart status,J154-R003 frame 40,Direct display observation; limited to this trial.
+154,readiness,shields_raised,0,boolean,Fresh restart status,J154-R003 frame 40,Direct display observation; limited to this trial.
+154,readiness,weapons_armed,1,boolean,Fresh restart status,J154-R003 frame 40,Direct display observation; limited to this trial.
+154,equipment,missile_launcher_present,0,boolean,Fresh component inspection,J154-R001 frame 101,Direct display observation; limited to this trial.
+154,equipment,missile_launcher_present,0,boolean,Fresh component inspection,J154-R003 frame 12,Direct display observation; limited to this trial.
+154,equipment,laser_efficiency,100,percent,Fresh component inspection,J154-R001 frame 103,Direct display observation; limited to this trial.
+154,equipment,laser_operative,1,boolean,Fresh component inspection,J154-R001 frame 103,Direct display observation; limited to this trial.
+154,equipment,laser_efficiency,100,percent,Fresh component inspection,J154-R003 frame 14,Direct display observation; limited to this trial.
+154,equipment,laser_operative,1,boolean,Fresh component inspection,J154-R003 frame 14,Direct display observation; limited to this trial.
+154,readiness,laser_only_armed,1,boolean,Explicit laser arming and armed status; launcher removed,J154-R001 frame 78,No firing or combat.
+154,crew,hull_repair_needed,0,boolean,Incidental inspection of healthy component in disposable verifier,J154-R003 frame 30,Direct display observation; limited to this trial.
+154,exploration,latitude,6,degrees,Original landed hold,J154-R002 frame 6,Direct display observation; limited to this trial.
+154,exploration,longitude,-11,degrees,Original landed hold,J154-R002 frame 6,Direct display observation; limited to this trial.
+154,cargo,fuel_volume,12.4,m3,Original landed hold,J154-R002 frame 6,Direct display observation; limited to this trial.
+154,exploration,latitude,68,degrees,Returned to new landed ship,J154-R002 frame 159,Direct display observation; limited to this trial.
+154,exploration,longitude,36,degrees,Returned to new landed ship,J154-R002 frame 159,Direct display observation; limited to this trial.
+154,cargo,fuel_volume,12.0,m3,Returned to new landed ship,J154-R002 frame 159,Direct display observation; limited to this trial.
+154,exploration,latitude,68,degrees,Independent restart,J154-R004 frame 6,Direct display observation; limited to this trial.
+154,exploration,longitude,36,degrees,Independent restart,J154-R004 frame 6,Direct display observation; limited to this trial.
+154,cargo,fuel_volume,12.0,m3,Independent restart,J154-R004 frame 6,Direct display observation; limited to this trial.
+154,exploration,new_site_latitude,68,degrees,Selected site,J154-R002 frame 53,Direct display observation; limited to this trial.
+154,exploration,new_site_longitude,36,degrees,Selected site,J154-R002 frame 53,Direct display observation; limited to this trial.
+154,exploration,safe_landing,1,boolean,Distinct polar site,J154-R002 frame 72,Direct display observation; limited to this trial.
+154,surface,vehicle_energy,100,percent,A1 initial grey vicinity,J154-R002 frame 79,Displayed sample; distance rounded and repeated locations inferred from visible layout and ship distance.
+154,surface,vehicle_efficiency,75,percent,A1 initial grey vicinity,J154-R002 frame 79,Displayed sample; distance rounded and repeated locations inferred from visible layout and ship distance.
+154,surface,ship_distance,1,km,A1 initial grey vicinity,J154-R002 frame 79,Displayed sample; distance rounded and repeated locations inferred from visible layout and ship distance.
+154,surface,vehicle_cargo,0,percent,A1 initial grey vicinity,J154-R002 frame 79,Displayed sample; distance rounded and repeated locations inferred from visible layout and ship distance.
+154,surface,crew_vitality,100,percent,A1 initial grey vicinity,J154-R002 frame 79,Displayed sample; distance rounded and repeated locations inferred from visible layout and ship distance.
+154,surface,vehicle_energy,99,percent,B1 blue vicinity east,J154-R002 frame 105,Displayed sample; distance rounded and repeated locations inferred from visible layout and ship distance.
+154,surface,vehicle_efficiency,43,percent,B1 blue vicinity east,J154-R002 frame 105,Displayed sample; distance rounded and repeated locations inferred from visible layout and ship distance.
+154,surface,ship_distance,5,km,B1 blue vicinity east,J154-R002 frame 105,Displayed sample; distance rounded and repeated locations inferred from visible layout and ship distance.
+154,surface,vehicle_cargo,0,percent,B1 blue vicinity east,J154-R002 frame 105,Displayed sample; distance rounded and repeated locations inferred from visible layout and ship distance.
+154,surface,crew_vitality,100,percent,B1 blue vicinity east,J154-R002 frame 105,Displayed sample; distance rounded and repeated locations inferred from visible layout and ship distance.
+154,surface,vehicle_energy,98,percent,A2 return,J154-R002 frame 122,Displayed sample; distance rounded and repeated locations inferred from visible layout and ship distance.
+154,surface,vehicle_efficiency,75,percent,A2 return,J154-R002 frame 122,Displayed sample; distance rounded and repeated locations inferred from visible layout and ship distance.
+154,surface,ship_distance,1,km,A2 return,J154-R002 frame 122,Displayed sample; distance rounded and repeated locations inferred from visible layout and ship distance.
+154,surface,vehicle_cargo,0,percent,A2 return,J154-R002 frame 122,Displayed sample; distance rounded and repeated locations inferred from visible layout and ship distance.
+154,surface,crew_vitality,100,percent,A2 return,J154-R002 frame 122,Displayed sample; distance rounded and repeated locations inferred from visible layout and ship distance.
+154,surface,vehicle_energy,97,percent,B2 repeated blue vicinity,J154-R002 frame 129,Displayed sample; distance rounded and repeated locations inferred from visible layout and ship distance.
+154,surface,vehicle_efficiency,43,percent,B2 repeated blue vicinity,J154-R002 frame 129,Displayed sample; distance rounded and repeated locations inferred from visible layout and ship distance.
+154,surface,ship_distance,5,km,B2 repeated blue vicinity,J154-R002 frame 129,Displayed sample; distance rounded and repeated locations inferred from visible layout and ship distance.
+154,surface,vehicle_cargo,0,percent,B2 repeated blue vicinity,J154-R002 frame 129,Displayed sample; distance rounded and repeated locations inferred from visible layout and ship distance.
+154,surface,crew_vitality,100,percent,B2 repeated blue vicinity,J154-R002 frame 129,Displayed sample; distance rounded and repeated locations inferred from visible layout and ship distance.
+154,surface,vehicle_energy,97,percent,A3 return,J154-R002 frame 146,Displayed sample; distance rounded and repeated locations inferred from visible layout and ship distance.
+154,surface,vehicle_efficiency,75,percent,A3 return,J154-R002 frame 146,Displayed sample; distance rounded and repeated locations inferred from visible layout and ship distance.
+154,surface,ship_distance,1,km,A3 return,J154-R002 frame 146,Displayed sample; distance rounded and repeated locations inferred from visible layout and ship distance.
+154,surface,vehicle_cargo,0,percent,A3 return,J154-R002 frame 146,Displayed sample; distance rounded and repeated locations inferred from visible layout and ship distance.
+154,surface,crew_vitality,100,percent,A3 return,J154-R002 frame 146,Displayed sample; distance rounded and repeated locations inferred from visible layout and ship distance.
+154,surface,vehicle_energy,97,percent,At ship before refuel,J154-R002 frame 148,Displayed sample; distance rounded and repeated locations inferred from visible layout and ship distance.
+154,surface,vehicle_efficiency,75,percent,At ship before refuel,J154-R002 frame 148,Displayed sample; distance rounded and repeated locations inferred from visible layout and ship distance.
+154,surface,ship_distance,0,km,At ship before refuel,J154-R002 frame 148,Displayed sample; distance rounded and repeated locations inferred from visible layout and ship distance.
+154,surface,vehicle_cargo,0,percent,At ship before refuel,J154-R002 frame 148,Displayed sample; distance rounded and repeated locations inferred from visible layout and ship distance.
+154,surface,crew_vitality,100,percent,At ship before refuel,J154-R002 frame 148,Displayed sample; distance rounded and repeated locations inferred from visible layout and ship distance.
+154,surface,gravity,0.96,G,Fresh A1 local map,J154-R002 frame 83,Direct display observation; limited to this trial.
+154,surface,gravity,0.96,G,Fresh B1 local map,J154-R002 frame 111,Direct display observation; limited to this trial.
+154,surface,efficiency_A_minus_B,32,percentage points,f79/f105 and f122/f129,J154-R002 frame 129,Calculated repeatable displayed contrast; not an isolated terrain effect.
+154,surface,vehicle_energy_change,-3,percentage points,Disembark f79 to return f148,J154-R002 frame 148,Calculated combined sortie expenditure.
+154,surface,listed_resource_count,0,count,B2 local surface list empty,J154-R002 frame 135,Only sampled list; not regional resource absence.
+154,cargo,fuel_change,-0.4,m3,Combined launch/descent/traverse/transfer f6 to f159,J154-R002 frame 159,"Calculated numerical difference, not isolated fuel cost."

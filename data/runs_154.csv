@@ -1,0 +1,5 @@
+journal,run_id,source_folder,first_utc,last_utc,capture_records,passive_captures,key_attempts,hash_match,hash_mismatch,file_missing,utc_nondecreasing
+154,J154-R001,laser,2026-12-22T01:24:19.982133+00:00,2026-12-22T01:28:34.612121+00:00,117,65,72,117,0,0,true
+154,J154-R002,frozen,2026-12-22T01:24:19.822870+00:00,2026-12-22T01:30:11.199762+00:00,173,100,105,173,0,0,true
+154,J154-R003,verifyLaser,2026-12-22T01:28:52.970996+00:00,2026-12-22T01:29:58.749208+00:00,40,15,29,40,0,0,true
+154,J154-R004,verifyFrozen,2026-12-22T01:30:26.064468+00:00,2026-12-22T01:30:44.206031+00:00,6,2,8,6,0,0,true
