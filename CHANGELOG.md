@@ -1,5 +1,12 @@
 # Changelog
 
+## Journal 171 — 2026-12-22
+
+- Added one archive, 7 runs, 933 canonical matching captures, 560 canonical attempted inputs and 169 curated observations. A scratch overlap incident excluded 70 ambiguous raw lines (25 overwritten-image digest mismatches); auditable dispositions recorded, original extant private evidence preserved, fresh independent branch completed.
+- Partial cobalt resale funded fuel; net debit 5,160 MU, 10.0 m³ fuel and 74.5 m³ cobalt persisted.
+- New general-topic alien reply pointed to previously visited distress-signal coordinates; renewed tribute request matched net 3.0 m³ fuel reduction. Fictional faction account, not corroborated story fact or causal diplomacy rule.
+- Fresh northern site yielded 8.1 m³ iron; Look and Scan showed 8 whole units. Crew remained at 100% and the cargo persisted on independent reopening.
+
 ## Journal 170 — 2026-12-22
 
 - Added one archive, 6 runs, 990 matching captures, 1,336 attempted inputs and 133 curated observations; no new digest exceptions.

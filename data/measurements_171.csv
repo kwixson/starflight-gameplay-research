@@ -1,0 +1,170 @@
+journal,category,metric,value,unit,context,source_reference,qualification
+171,trade,balance,7470,MU,starting account,J171-R001 frame 12,Direct display observation; limited to this trial.
+171,trade,prior_depot_debit,17600,MU,starting account,J171-R001 frame 12,Direct display observation; limited to this trial.
+171,cargo,cobalt_volume,110.0,m3,source cargo list,J171-R001 frame 37,Direct display observation; limited to this trial.
+171,cargo,cobalt_sell_quote,80,MU/m3,source cargo list,J171-R001 frame 37,Direct display observation; limited to this trial.
+171,cargo,fuel_volume,2.0,m3,source cargo list,J171-R001 frame 37,Direct display observation; limited to this trial.
+171,cargo,fuel_sell_quote,1000,MU/m3,source cargo list,J171-R001 frame 37,Direct display observation; limited to this trial.
+171,cargo,specimen_volume,4.6,m3,source cargo list,J171-R001 frame 37,Direct display observation; limited to this trial.
+171,cargo,specimen_quote,1540,MU,source cargo list,J171-R001 frame 37,Direct display observation; limited to this trial.
+171,cargo,balance,7470,MU,source cargo list,J171-R001 frame 37,Direct display observation; limited to this trial.
+171,trade,maximum_sale_prompt,110.0,m3,cobalt quantity prompt,J171-R001 frame 64,Direct display observation; limited to this trial.
+171,trade,cobalt_volume,74.5,m3,after partial sale,J171-R001 frame 70,Direct display observation; limited to this trial.
+171,trade,balance,10310,MU,after partial sale,J171-R001 frame 70,Direct display observation; limited to this trial.
+171,trade,fuel_volume,2.0,m3,after partial sale,J171-R001 frame 70,Direct display observation; limited to this trial.
+171,trade,specimen_volume,4.6,m3,after partial sale,J171-R001 frame 70,Direct display observation; limited to this trial.
+171,trade,actual_sale_quantity,35.5,m3,"f70 minus f37 (volume decline, balance increase)",J171-R001 frame 70,Calculated from actual inventory and balances; 35.5×80 corroborates.
+171,trade,actual_sale_receipt,2840,MU,"f70 minus f37 (volume decline, balance increase)",J171-R001 frame 70,Calculated from actual inventory and balances; 35.5×80 corroborates.
+171,trade,fuel_buy_quote,1000,MU/m3,buy list,J171-R001 frame 80,Direct display observation; limited to this trial.
+171,trade,maximum_fuel_purchase_prompt,10.3,m3,"funds 10310, larger inferred storage available",J171-R001 frame 104,"Display limit; cash limitation plausible, not isolated."
+171,trade,fuel_volume,10.0,m3,after fuel purchase,J171-R001 frame 110,Direct display observation; limited to this trial.
+171,trade,balance,2310,MU,after fuel purchase,J171-R001 frame 110,Direct display observation; limited to this trial.
+171,trade,actual_fuel_purchase,8.0,m3,f110 minus f70,J171-R001 frame 110,Computed from actual volume and balance.
+171,trade,actual_fuel_debit,8000,MU,f110 minus f70,J171-R001 frame 110,Computed from actual volume and balance.
+171,cargo,cobalt_volume,74.5,m3,final complete sell list,J171-R001 frame 120,Direct display observation; limited to this trial.
+171,cargo,cobalt_sell_quote,80,MU/m3,final complete sell list,J171-R001 frame 120,Direct display observation; limited to this trial.
+171,cargo,fuel_volume,10.0,m3,final complete sell list,J171-R001 frame 120,Direct display observation; limited to this trial.
+171,cargo,fuel_sell_quote,1000,MU/m3,final complete sell list,J171-R001 frame 120,Direct display observation; limited to this trial.
+171,cargo,specimen_volume,4.6,m3,final complete sell list,J171-R001 frame 120,Direct display observation; limited to this trial.
+171,cargo,specimen_quote,1540,MU,final complete sell list,J171-R001 frame 120,Direct display observation; limited to this trial.
+171,cargo,balance,2310,MU,final complete sell list,J171-R001 frame 120,Direct display observation; limited to this trial.
+171,cargo,listed_volume_sum,89.1,m3,sum final listed items,J171-R001 frame 120,Calculated; starting listed total 116.6.
+171,cargo,listed_volume_delta,-27.5,m3,f120 minus f37,J171-R001 frame 120,Calculated from displayed items.
+171,trade,net_depot_debit,5160,MU,final bank,J171-R001 frame 146,Aggregated visit receipt and purchase; bank confirms net.
+171,trade,balance,2310,MU,final bank,J171-R001 frame 146,Aggregated visit receipt and purchase; bank confirms net.
+171,combat,sector_x,118,coordinate,initial local status,J171-R002 frame 6,Direct display observation; limited to this trial.
+171,combat,sector_y,146,coordinate,initial local status,J171-R002 frame 6,Direct display observation; limited to this trial.
+171,combat,energy,8.9,display units,initial local status,J171-R002 frame 6,Direct display observation; limited to this trial.
+171,combat,cargo,25,percent,initial local status,J171-R002 frame 6,Direct display observation; limited to this trial.
+171,combat,armed,0,boolean,initial local status,J171-R002 frame 6,Direct display observation; limited to this trial.
+171,combat,shield_up,0,boolean,initial local status,J171-R002 frame 6,Direct display observation; limited to this trial.
+171,combat,damage_reported,0,boolean,initial local status,J171-R002 frame 6,Direct display observation; limited to this trial.
+171,exploration,target_identified,0,boolean,sensor attempt,J171-R002 frame 27,Negative attempt; no confirmed scan target or orbit.
+171,communication,visible_other_markers,3,count,unsolicited greeting,J171-R002 frame 43,Visible markers only; not hull identities.
+171,communication,deferential_posture_sent,1,boolean,posture response,J171-R002 frame 80,Direct display observation; limited to this trial.
+171,communication,fuel_requested,3.0,units,renewed request during new dialogue,J171-R002 frame 84,Incidental repeated demand after earlier J170 contact; no universal rule.
+171,communication,affirmative_response_sent,1,boolean,reply after request,J171-R002 frame 86,Direct display observation; limited to this trial.
+171,story,claimed_empire_age,100000,years,received faction claim,J171-R002 frame 91,Fictional speaker claim; not corroborated as fact.
+171,story,claimed_signal_sector_x,175,coordinate,received general-topic distress location clue,J171-R002 frame 124,"Fictional speaker claim; overlaps earlier checkpoint at J83 distressM2 and J168 R003, not a new visit or proven rescue."
+171,story,claimed_signal_sector_y,94,coordinate,received general-topic distress location clue,J171-R002 frame 124,"Fictional speaker claim; overlaps earlier checkpoint at J83 distressM2 and J168 R003, not a new visit or proven rescue."
+171,story,queen_topic_observed,1,boolean,own-species answer,J171-R002 frame 147,Paraphrased faction viewpoint; not corroborated.
+171,communication,encounter_terminated,1,boolean,voluntary termination,J171-R002 frame 166,Direct display observation; limited to this trial.
+171,cargo,fuel_volume,5.9,m3,after encounter,J171-R002 frame 209,Direct display observation; limited to this trial.
+171,cargo,data_volume,0.0,m3,after encounter,J171-R002 frame 209,Direct display observation; limited to this trial.
+171,cargo,data_quote,127,MU,after encounter,J171-R002 frame 209,Direct display observation; limited to this trial.
+171,cargo,specimen_volume,16.3,m3,after encounter,J171-R002 frame 214,Direct display observation; limited to this trial.
+171,cargo,specimen_quote,1017,MU,after encounter,J171-R002 frame 214,Direct display observation; limited to this trial.
+171,combat,sector_x,118,coordinate,after encounter status,J171-R002 frame 239,Direct display observation; limited to this trial.
+171,combat,sector_y,146,coordinate,after encounter status,J171-R002 frame 239,Direct display observation; limited to this trial.
+171,combat,energy,5.9,display units,after encounter status,J171-R002 frame 239,Direct display observation; limited to this trial.
+171,combat,cargo,22,percent,after encounter status,J171-R002 frame 239,Direct display observation; limited to this trial.
+171,combat,armed,0,boolean,after encounter status,J171-R002 frame 239,Direct display observation; limited to this trial.
+171,combat,shield_up,0,boolean,after encounter status,J171-R002 frame 239,Direct display observation; limited to this trial.
+171,combat,damage_reported,0,boolean,after encounter status,J171-R002 frame 239,Direct display observation; limited to this trial.
+171,cargo,net_fuel_change,-3.0,m3,prior reopened fuel8.9 minus post-encounter5.9,J171-R002 frame 209,Net reduction matches requested amount; exact timing and posture causality not isolated.
+171,cargo,latitude,1,deg N,initial checkpoint,J171-R003 frame 6,Direct display observation; limited to this trial.
+171,cargo,longitude,148,deg E,initial checkpoint,J171-R003 frame 6,Direct display observation; limited to this trial.
+171,cargo,cobalt_volume,6.7,m3,initial checkpoint,J171-R003 frame 6,Direct display observation; limited to this trial.
+171,cargo,zinc_volume,8.9,m3,initial checkpoint,J171-R003 frame 6,Direct display observation; limited to this trial.
+171,cargo,magnesium_volume,3.5,m3,initial checkpoint,J171-R003 frame 6,Direct display observation; limited to this trial.
+171,cargo,fuel_volume,11.9,m3,initial checkpoint,J171-R003 frame 6,Direct display observation; limited to this trial.
+171,exploration,vehicle_energy,100,percent,aborted storm outing,J171-R003 frame 13,Uncontrolled storm; emergency return.
+171,exploration,vehicle_efficiency,9,percent,aborted storm outing,J171-R003 frame 13,Uncontrolled storm; emergency return.
+171,exploration,vehicle_cargo,0,percent,aborted storm outing,J171-R003 frame 13,Uncontrolled storm; emergency return.
+171,exploration,crew_vitality,87,percent,aborted storm outing,J171-R003 frame 13,Uncontrolled storm; emergency return.
+171,exploration,ship_locator_available,0,boolean,aborted storm outing,J171-R003 frame 13,Uncontrolled storm; emergency return.
+171,exploration,gravity,0.44,G,storm site map,J171-R003 frame 19,Direct display observation; limited to this trial.
+171,cargo,cobalt_volume,6.7,m3,emergency reboard inventory,J171-R003 frame 57,Direct display observation; limited to this trial.
+171,cargo,zinc_volume,8.9,m3,emergency reboard inventory,J171-R003 frame 57,Direct display observation; limited to this trial.
+171,cargo,magnesium_volume,3.5,m3,emergency reboard inventory,J171-R003 frame 57,Direct display observation; limited to this trial.
+171,cargo,fuel_volume,11.9,m3,emergency reboard inventory,J171-R003 frame 57,Direct display observation; limited to this trial.
+171,exploration,orbital_land_option,1,boolean,last canonical frame,J171-R003 frame 106,Capture overlap after this point; later raw records excluded.
+171,cargo,latitude,1,deg N,fresh identical source after aborted trial,J171-R004 frame 6,Direct display observation; limited to this trial.
+171,cargo,longitude,148,deg E,fresh identical source after aborted trial,J171-R004 frame 6,Direct display observation; limited to this trial.
+171,cargo,fuel_volume,11.9,m3,fresh identical source after aborted trial,J171-R004 frame 6,Direct display observation; limited to this trial.
+171,exploration,latitude,46,deg N,selected northern site,J171-R004 frame 110,Direct display observation; limited to this trial.
+171,exploration,longitude,112,deg E,selected northern site,J171-R004 frame 110,Direct display observation; limited to this trial.
+171,exploration,landing_successful,1,boolean,different site,J171-R004 frame 172,Direct display observation; limited to this trial.
+171,exploration,latitude,46,deg N,northern site vehicle observations,J171-R004 frame 184,Display states during bounded trial; no universal movement or energy model.
+171,exploration,longitude,112,deg E,northern site vehicle observations,J171-R004 frame 184,Display states during bounded trial; no universal movement or energy model.
+171,exploration,vehicle_energy,100,percent,northern site vehicle observations,J171-R004 frame 184,Display states during bounded trial; no universal movement or energy model.
+171,exploration,vehicle_efficiency,20,percent,northern site vehicle observations,J171-R004 frame 184,Display states during bounded trial; no universal movement or energy model.
+171,exploration,ship_distance,1,km,northern site vehicle observations,J171-R004 frame 184,Display states during bounded trial; no universal movement or energy model.
+171,exploration,vehicle_cargo,0,percent,northern site vehicle observations,J171-R004 frame 184,Display states during bounded trial; no universal movement or energy model.
+171,exploration,crew_vitality,100,percent,northern site vehicle observations,J171-R004 frame 184,Display states during bounded trial; no universal movement or energy model.
+171,exploration,latitude,47,deg N,northern site vehicle observations,J171-R004 frame 203,Display states during bounded trial; no universal movement or energy model.
+171,exploration,longitude,111,deg E,northern site vehicle observations,J171-R004 frame 203,Display states during bounded trial; no universal movement or energy model.
+171,exploration,vehicle_energy,98,percent,northern site vehicle observations,J171-R004 frame 203,Display states during bounded trial; no universal movement or energy model.
+171,exploration,vehicle_efficiency,19,percent,northern site vehicle observations,J171-R004 frame 203,Display states during bounded trial; no universal movement or energy model.
+171,exploration,ship_distance,5,km,northern site vehicle observations,J171-R004 frame 203,Display states during bounded trial; no universal movement or energy model.
+171,exploration,vehicle_cargo,0,percent,northern site vehicle observations,J171-R004 frame 203,Display states during bounded trial; no universal movement or energy model.
+171,exploration,crew_vitality,100,percent,northern site vehicle observations,J171-R004 frame 203,Display states during bounded trial; no universal movement or energy model.
+171,exploration,latitude,47,deg N,northern site vehicle observations,J171-R004 frame 206,Display states during bounded trial; no universal movement or energy model.
+171,exploration,longitude,111,deg E,northern site vehicle observations,J171-R004 frame 206,Display states during bounded trial; no universal movement or energy model.
+171,exploration,vehicle_energy,97,percent,northern site vehicle observations,J171-R004 frame 206,Display states during bounded trial; no universal movement or energy model.
+171,exploration,vehicle_efficiency,22,percent,northern site vehicle observations,J171-R004 frame 206,Display states during bounded trial; no universal movement or energy model.
+171,exploration,ship_distance,7,km,northern site vehicle observations,J171-R004 frame 206,Display states during bounded trial; no universal movement or energy model.
+171,exploration,vehicle_cargo,0,percent,northern site vehicle observations,J171-R004 frame 206,Display states during bounded trial; no universal movement or energy model.
+171,exploration,crew_vitality,100,percent,northern site vehicle observations,J171-R004 frame 206,Display states during bounded trial; no universal movement or energy model.
+171,exploration,latitude,47,deg N,northern site vehicle observations,J171-R004 frame 218,Display states during bounded trial; no universal movement or energy model.
+171,exploration,longitude,111,deg E,northern site vehicle observations,J171-R004 frame 218,Display states during bounded trial; no universal movement or energy model.
+171,exploration,vehicle_energy,96,percent,northern site vehicle observations,J171-R004 frame 218,Display states during bounded trial; no universal movement or energy model.
+171,exploration,vehicle_efficiency,22,percent,northern site vehicle observations,J171-R004 frame 218,Display states during bounded trial; no universal movement or energy model.
+171,exploration,ship_distance,8,km,northern site vehicle observations,J171-R004 frame 218,Display states during bounded trial; no universal movement or energy model.
+171,exploration,vehicle_cargo,0,percent,northern site vehicle observations,J171-R004 frame 218,Display states during bounded trial; no universal movement or energy model.
+171,exploration,crew_vitality,100,percent,northern site vehicle observations,J171-R004 frame 218,Display states during bounded trial; no universal movement or energy model.
+171,exploration,latitude,47,deg N,northern site vehicle observations,J171-R004 frame 255,Display states during bounded trial; no universal movement or energy model.
+171,exploration,longitude,111,deg E,northern site vehicle observations,J171-R004 frame 255,Display states during bounded trial; no universal movement or energy model.
+171,exploration,vehicle_energy,96,percent,northern site vehicle observations,J171-R004 frame 255,Display states during bounded trial; no universal movement or energy model.
+171,exploration,vehicle_efficiency,22,percent,northern site vehicle observations,J171-R004 frame 255,Display states during bounded trial; no universal movement or energy model.
+171,exploration,ship_distance,8,km,northern site vehicle observations,J171-R004 frame 255,Display states during bounded trial; no universal movement or energy model.
+171,exploration,vehicle_cargo,16,percent,northern site vehicle observations,J171-R004 frame 255,Display states during bounded trial; no universal movement or energy model.
+171,exploration,crew_vitality,100,percent,northern site vehicle observations,J171-R004 frame 255,Display states during bounded trial; no universal movement or energy model.
+171,exploration,latitude,46,deg N,northern site vehicle observations,J171-R004 frame 267,Display states during bounded trial; no universal movement or energy model.
+171,exploration,longitude,112,deg E,northern site vehicle observations,J171-R004 frame 267,Display states during bounded trial; no universal movement or energy model.
+171,exploration,vehicle_energy,93,percent,northern site vehicle observations,J171-R004 frame 267,Display states during bounded trial; no universal movement or energy model.
+171,exploration,vehicle_efficiency,20,percent,northern site vehicle observations,J171-R004 frame 267,Display states during bounded trial; no universal movement or energy model.
+171,exploration,ship_distance,1,km,northern site vehicle observations,J171-R004 frame 267,Display states during bounded trial; no universal movement or energy model.
+171,exploration,vehicle_cargo,16,percent,northern site vehicle observations,J171-R004 frame 267,Display states during bounded trial; no universal movement or energy model.
+171,exploration,crew_vitality,100,percent,northern site vehicle observations,J171-R004 frame 267,Display states during bounded trial; no universal movement or energy model.
+171,exploration,gravity,0.44,G,overcast tropical northern site,J171-R004 frame 184,Direct display observation; limited to this trial.
+171,mining,ground_iron_volume,8.1,m3,ground inspection before pickup,J171-R004 frame 218,Direct display observation; limited to this trial.
+171,mining,iron_unit_quote,60,MU/m3,ground inspection before pickup,J171-R004 frame 218,Direct display observation; limited to this trial.
+171,mining,look_iron_volume,8,whole m3,"same site, stationary",J171-R004 frame 229,Direct display observation; limited to this trial.
+171,mining,scan_iron_volume,8,whole m3,"same site, stationary",J171-R004 frame 239,Direct display observation; limited to this trial.
+171,mining,inspection_volume_difference,0.1,m3,cargo 8.1 minus whole-unit display 8,J171-R004 frame 239,"Calculated; another material/quantity distinct from J168, not a universal rounding law."
+171,mining,ground_entries,0,count,after collection,J171-R004 frame 255,Direct display observation; limited to this trial.
+171,mining,vehicle_iron_volume,8.1,m3,after collection,J171-R004 frame 255,Direct display observation; limited to this trial.
+171,mining,vehicle_cargo,16,percent,after collection,J171-R004 frame 255,Direct display observation; limited to this trial.
+171,cargo,iron_volume,8.1,m3,reboarded ship,J171-R004 frame 284,Direct display observation; limited to this trial.
+171,cargo,cobalt_volume,6.7,m3,reboarded ship,J171-R004 frame 284,Direct display observation; limited to this trial.
+171,cargo,zinc_volume,8.9,m3,reboarded ship,J171-R004 frame 284,Direct display observation; limited to this trial.
+171,cargo,magnesium_volume,3.5,m3,reboarded ship,J171-R004 frame 284,Direct display observation; limited to this trial.
+171,cargo,mineral_volume_sum,27.2,m3,sum four displayed minerals,J171-R004 frame 284,Calculated.
+171,trade,potential_iron_value,486,MU,8.1 multiplied by quote60,J171-R004 frame 284,Calculated quote value; no sale.
+171,cargo,fuel_volume,11.7,m3,reboarded ship fuel,J171-R004 frame 290,"Net change across relocation and all activities, not isolated flight cost."
+171,cargo,net_fuel_change,-0.2,m3,reboarded ship fuel,J171-R004 frame 290,"Net change across relocation and all activities, not isolated flight cost."
+171,exploration,vehicle_energy_change,-7,percentage points,f267 minus f184,J171-R004 frame 267,"Computed bounded traversal and collection, not a general travel rate."
+171,trade,balance,2310,MU,fresh provisioned bank,J171-R005 frame 12,Direct display observation; limited to this trial.
+171,trade,net_depot_debit,5160,MU,fresh provisioned bank,J171-R005 frame 12,Direct display observation; limited to this trial.
+171,cargo,cobalt_volume,74.5,m3,fresh provisioned sale list,J171-R005 frame 37,Direct display observation; limited to this trial.
+171,cargo,fuel_volume,10.0,m3,fresh provisioned sale list,J171-R005 frame 37,Direct display observation; limited to this trial.
+171,cargo,specimen_volume,4.6,m3,fresh provisioned sale list,J171-R005 frame 37,Direct display observation; limited to this trial.
+171,cargo,balance,2310,MU,fresh provisioned sale list,J171-R005 frame 37,Direct display observation; limited to this trial.
+171,combat,sector_x,118,coordinate,fresh story clue status,J171-R006 frame 6,Direct display observation; limited to this trial.
+171,combat,sector_y,146,coordinate,fresh story clue status,J171-R006 frame 6,Direct display observation; limited to this trial.
+171,combat,energy,5.9,display units,fresh story clue status,J171-R006 frame 6,Direct display observation; limited to this trial.
+171,combat,cargo,22,percent,fresh story clue status,J171-R006 frame 6,Direct display observation; limited to this trial.
+171,combat,damage_reported,0,boolean,fresh story clue status,J171-R006 frame 6,Direct display observation; limited to this trial.
+171,cargo,fuel_volume,5.9,m3,fresh story pair fuel/data,J171-R006 frame 26,Direct display observation; limited to this trial.
+171,cargo,data_volume,0.0,m3,fresh story pair fuel/data,J171-R006 frame 26,Direct display observation; limited to this trial.
+171,cargo,data_quote,127,MU,fresh story pair fuel/data,J171-R006 frame 26,Direct display observation; limited to this trial.
+171,cargo,specimen_volume,16.3,m3,fresh story pair specimen,J171-R006 frame 31,Direct display observation; limited to this trial.
+171,cargo,specimen_quote,1017,MU,fresh story pair specimen,J171-R006 frame 31,Direct display observation; limited to this trial.
+171,cargo,latitude,46,deg N,fresh iron prospect,J171-R007 frame 6,Direct display observation; limited to this trial.
+171,cargo,longitude,112,deg E,fresh iron prospect,J171-R007 frame 6,Direct display observation; limited to this trial.
+171,cargo,iron_volume,8.1,m3,fresh iron prospect,J171-R007 frame 6,Direct display observation; limited to this trial.
+171,cargo,cobalt_volume,6.7,m3,fresh iron prospect,J171-R007 frame 6,Direct display observation; limited to this trial.
+171,cargo,zinc_volume,8.9,m3,fresh iron prospect,J171-R007 frame 6,Direct display observation; limited to this trial.
+171,cargo,magnesium_volume,3.5,m3,fresh iron prospect,J171-R007 frame 6,Direct display observation; limited to this trial.
+171,cargo,fuel_volume,11.7,m3,fresh iron prospect fuel,J171-R007 frame 12,Direct display observation; limited to this trial.
