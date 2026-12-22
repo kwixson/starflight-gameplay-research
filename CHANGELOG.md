@@ -1,5 +1,10 @@
 # Changelog
 
+## Journal 165 — 2026-12-22
+
+- Added one archive, 4 runs, 264 matching captures, 164 attempted inputs and 56 curated measurements; no new digest exceptions.
+- Radial recording acquired one data entry without physical collection, duplicate recording was rejected, and capture failed at positive vitality. A storm-associated lost navigation status did not prevent visual local reboarding. Both saves reopened; see findings for limitations.
+
 ## Journal 164 — 2026-12-22
 
 - Added one archive, 4 runs, 339 matching captures, 714 attempted inputs and 128 curated measurements; no new digest exceptions.

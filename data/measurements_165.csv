@@ -1,0 +1,57 @@
+journal,category,metric,value,unit,context,source_reference,qualification
+165,exploration,landing_latitude,17,deg N,radial branch,J165-R001 frame 6,Direct display observation; limited to this trial.
+165,exploration,landing_longitude,162,deg E,radial branch,J165-R001 frame 6,Direct display observation; limited to this trial.
+165,cargo,fuel,12.3,displayed volume,before departure,J165-R001 frame 6,Direct display observation; limited to this trial.
+165,vehicle,energy,100,percent,before investigation,J165-R001 frame 13,Direct display observation; limited to this trial.
+165,vehicle,efficiency,38,percent,before investigation,J165-R001 frame 13,Direct display observation; limited to this trial.
+165,crew,vitality,91,percent,before investigation,J165-R001 frame 13,Direct display observation; limited to this trial.
+165,vehicle,cargo_gauge,0,percent,before investigation,J165-R001 frame 13,Direct display observation; limited to this trial.
+165,navigation,ship_distance,1,km,ship north,J165-R001 frame 13,Direct display observation; limited to this trial.
+165,biology,nearby_lifeforms,1,count,single local radial entry,J165-R001 frame 16,Direct display observation; limited to this trial.
+165,biology,qualitative_look,1,boolean,adjacent same target; qualitative description,J165-R001 frame 23,Direct display observation; limited to this trial.
+165,biology,scan_height,3.26,m,same adjacent target,J165-R001 frame 37,Direct display observation; limited to this trial.
+165,biology,scan_carnivore,1,boolean,same adjacent target,J165-R001 frame 37,Direct display observation; limited to this trial.
+165,biology,record_success,1,boolean,biological data record,J165-R001 frame 53,Direct display observation; limited to this trial.
+165,biology,data_rows,1,count,vehicle manifest after record,J165-R001 frame 54,Direct display observation; limited to this trial.
+165,cargo,data_volume,0.0,displayed volume,radial data only,J165-R001 frame 54,Direct display observation; limited to this trial.
+165,economy,data_quote,18,MU,displayed valuation; not realized sale,J165-R001 frame 54,Direct display observation; limited to this trial.
+165,vehicle,cargo_gauge,0,percent,after data recording,J165-R001 frame 54,Direct display observation; limited to this trial.
+165,biology,capture_success,0,boolean,explicit failure,J165-R001 frame 59,"Failed trial, cause not established."
+165,crew,vitality,91,percent,failed capture,J165-R001 frame 59,Direct display observation; limited to this trial.
+165,biology,data_rows,1,count,after failed capture,J165-R001 frame 60,Direct display observation; limited to this trial.
+165,biology,duplicate_record_success,0,boolean,repeat rejected,J165-R001 frame 68,Direct display observation; limited to this trial.
+165,cargo,fuel,12.3,displayed volume,after return,J165-R001 frame 86,Direct display observation; limited to this trial.
+165,biology,data_rows,1,count,ship manifest,J165-R001 frame 86,Direct display observation; limited to this trial.
+165,biology,specimen_rows,0,count,ship manifest,J165-R001 frame 86,Direct display observation; limited to this trial.
+165,cargo,data_volume,0.0,displayed volume,ship manifest,J165-R001 frame 86,Direct display observation; limited to this trial.
+165,economy,data_quote,18,MU,ship manifest; no sale,J165-R001 frame 86,Direct display observation; limited to this trial.
+165,cargo,fuel,12.3,displayed volume,independent restart,J165-R003 frame 6,Direct display observation; limited to this trial.
+165,biology,data_rows,1,count,independent restart,J165-R003 frame 6,Direct display observation; limited to this trial.
+165,economy,data_quote,18,MU,independent restart,J165-R003 frame 6,Direct display observation; limited to this trial.
+165,exploration,landing_latitude,30,deg N,fungal branch,J165-R002 frame 6,Direct display observation; limited to this trial.
+165,exploration,landing_longitude,22,deg W,fungal branch,J165-R002 frame 6,Direct display observation; limited to this trial.
+165,cargo,fuel,12.5,displayed volume,inherited,J165-R002 frame 11,Direct display observation; limited to this trial.
+165,cargo,specimen_volume,16.3,displayed volume,inherited,J165-R002 frame 11,Direct display observation; limited to this trial.
+165,economy,specimen_quote,1017,MU,inherited; no sale,J165-R002 frame 11,Direct display observation; limited to this trial.
+165,vehicle,energy,100,percent,storm disembarkation,J165-R002 frame 18,Direct display observation; limited to this trial.
+165,vehicle,efficiency,11,percent,storm disembarkation,J165-R002 frame 18,Direct display observation; limited to this trial.
+165,navigation,ship_lost_status,1,boolean,visibly adjacent north,J165-R002 frame 18,Direct display observation; limited to this trial.
+165,crew,vitality,98,percent,storm disembarkation,J165-R002 frame 18,Direct display observation; limited to this trial.
+165,environment,thunderstorm,1,boolean,fresh terrain report,J165-R002 frame 21,Direct display observation; limited to this trial.
+165,environment,gravity,1.05,G,fresh terrain report,J165-R002 frame 21,Direct display observation; limited to this trial.
+165,crew,vitality,74,percent,map report,J165-R002 frame 21,Direct display observation; limited to this trial.
+165,crew,vitality_change,-24,percentage points,frame 18 to 21,J165-R002 frame 21,Calculated from two displayed samples; cause not isolated.
+165,navigation,ship_lost_status,1,boolean,after north movement,J165-R002 frame 65,Direct display observation; limited to this trial.
+165,vehicle,energy,99,percent,after north movement,J165-R002 frame 65,Direct display observation; limited to this trial.
+165,crew,vitality,74,percent,after north movement,J165-R002 frame 65,Direct display observation; limited to this trial.
+165,navigation,local_board_success,1,boolean,one north movement then boarding,J165-R002 frame 70,Observed despite previous lost readout; no general navigation rule.
+165,cargo,fuel,12.5,displayed volume,after return,J165-R002 frame 82,Direct display observation; limited to this trial.
+165,cargo,specimen_volume,16.3,displayed volume,after return; inherited,J165-R002 frame 82,Direct display observation; limited to this trial.
+165,crew,medical_vitality,75,displayed units,examination before treatment,J165-R002 frame 114,Direct display observation; limited to this trial.
+165,crew,durability,6,displayed units,examination before treatment,J165-R002 frame 114,Direct display observation; limited to this trial.
+165,crew,active_treatment,0,boolean,before treatment,J165-R002 frame 114,No treatment indication shown.
+165,crew,active_treatment,1,boolean,after initiating treatment,J165-R002 frame 127,Direct display observation; limited to this trial.
+165,crew,medical_vitality,75,displayed units,after initiating treatment,J165-R002 frame 127,Direct display observation; limited to this trial.
+165,crew,active_treatment,1,boolean,independent restart examination,J165-R004 frame 9,Direct display observation; limited to this trial.
+165,crew,medical_vitality,75,displayed units,independent restart examination,J165-R004 frame 9,Direct display observation; limited to this trial.
+165,crew,durability,6,displayed units,independent restart examination,J165-R004 frame 9,Direct display observation; limited to this trial.
