@@ -1,0 +1,5 @@
+journal,run_id,source_folder,first_utc,last_utc,capture_records,passive_captures,key_attempts,hash_match,hash_mismatch,file_missing,utc_nondecreasing
+160,J160-R001,surface,2026-12-22T07:19:59.454756+00:00,2026-12-22T07:25:13.473948+00:00,147,97,89,147,0,0,true
+160,J160-R002,return,2026-12-22T07:19:59.446783+00:00,2026-12-22T07:30:00.968411+00:00,280,184,1084,280,0,0,true
+160,J160-R003,verifySurface,2026-12-22T07:26:30.849179+00:00,2026-12-22T07:26:49.317858+00:00,6,2,8,6,0,0,true
+160,J160-R004,verifyReturn,2026-12-22T07:30:12.918633+00:00,2026-12-22T07:31:04.289951+00:00,14,9,9,14,0,0,true

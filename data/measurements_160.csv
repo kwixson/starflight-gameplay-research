@@ -1,0 +1,91 @@
+journal,category,metric,value,unit,context,source_reference,qualification
+160,exploration,orbital_gravity,1.07,G,"Rocky orbit 7, initial checkpoint",J160-R001 frame 6,Direct display observation; limited to this trial.
+160,exploration,orbital_energy,11.2,displayed units,Initial orbit7 156×94,J160-R001 frame 6,Direct display observation; limited to this trial.
+160,exploration,landing_latitude,-18,degrees,"Selected blue-map site, successful descent",J160-R001 frame 59,Direct display observation; limited to this trial.
+160,exploration,landing_longitude,27,degrees,"Selected blue-map site, successful descent",J160-R001 frame 59,Direct display observation; limited to this trial.
+160,exploration,safe_landing,1,boolean,Blue terrain site,J160-R001 frame 59,Observed successful descent; color alone does not identify environment.
+160,surface,latitude,-18,degrees,Blue corridor outbound and return,J160-R001 frame 77,Direct display observation; limited to this trial.
+160,surface,longitude,27,degrees,Blue corridor outbound and return,J160-R001 frame 77,Direct display observation; limited to this trial.
+160,surface,ship_distance,1,km,Blue corridor outbound and return,J160-R001 frame 77,Direct display observation; limited to this trial.
+160,surface,vehicle_energy,100,percent,Blue corridor outbound and return,J160-R001 frame 77,Direct display observation; limited to this trial.
+160,surface,vehicle_efficiency,14,percent,Blue corridor outbound and return,J160-R001 frame 77,Direct display observation; limited to this trial.
+160,surface,vehicle_cargo,0,percent,Blue corridor outbound and return,J160-R001 frame 77,Direct display observation; limited to this trial.
+160,surface,visible_crew_vitality,100,percent,Blue corridor outbound and return,J160-R001 frame 77,Direct display observation; limited to this trial.
+160,surface,latitude,-19,degrees,Blue corridor outbound and return,J160-R001 frame 84,Direct display observation; limited to this trial.
+160,surface,longitude,27,degrees,Blue corridor outbound and return,J160-R001 frame 84,Direct display observation; limited to this trial.
+160,surface,ship_distance,6,km,Blue corridor outbound and return,J160-R001 frame 84,Direct display observation; limited to this trial.
+160,surface,vehicle_energy,97,percent,Blue corridor outbound and return,J160-R001 frame 84,Direct display observation; limited to this trial.
+160,surface,vehicle_efficiency,14,percent,Blue corridor outbound and return,J160-R001 frame 84,Direct display observation; limited to this trial.
+160,surface,vehicle_cargo,0,percent,Blue corridor outbound and return,J160-R001 frame 84,Direct display observation; limited to this trial.
+160,surface,visible_crew_vitality,100,percent,Blue corridor outbound and return,J160-R001 frame 84,Direct display observation; limited to this trial.
+160,surface,latitude,-20,degrees,Blue corridor outbound and return,J160-R001 frame 88,Direct display observation; limited to this trial.
+160,surface,longitude,27,degrees,Blue corridor outbound and return,J160-R001 frame 88,Direct display observation; limited to this trial.
+160,surface,ship_distance,16,km,Blue corridor outbound and return,J160-R001 frame 88,Direct display observation; limited to this trial.
+160,surface,vehicle_energy,91,percent,Blue corridor outbound and return,J160-R001 frame 88,Direct display observation; limited to this trial.
+160,surface,vehicle_efficiency,14,percent,Blue corridor outbound and return,J160-R001 frame 88,Direct display observation; limited to this trial.
+160,surface,vehicle_cargo,0,percent,Blue corridor outbound and return,J160-R001 frame 88,Direct display observation; limited to this trial.
+160,surface,visible_crew_vitality,100,percent,Blue corridor outbound and return,J160-R001 frame 88,Direct display observation; limited to this trial.
+160,surface,latitude,-18,degrees,Blue corridor outbound and return,J160-R001 frame 104,Direct display observation; limited to this trial.
+160,surface,longitude,27,degrees,Blue corridor outbound and return,J160-R001 frame 104,Direct display observation; limited to this trial.
+160,surface,ship_distance,1,km,Blue corridor outbound and return,J160-R001 frame 104,Direct display observation; limited to this trial.
+160,surface,vehicle_energy,83,percent,Blue corridor outbound and return,J160-R001 frame 104,Direct display observation; limited to this trial.
+160,surface,vehicle_efficiency,14,percent,Blue corridor outbound and return,J160-R001 frame 104,Direct display observation; limited to this trial.
+160,surface,vehicle_cargo,0,percent,Blue corridor outbound and return,J160-R001 frame 104,Direct display observation; limited to this trial.
+160,surface,visible_crew_vitality,100,percent,Blue corridor outbound and return,J160-R001 frame 104,Direct display observation; limited to this trial.
+160,surface,latitude,-17,degrees,Blue corridor outbound and return,J160-R001 frame 117,Direct display observation; limited to this trial.
+160,surface,longitude,27,degrees,Blue corridor outbound and return,J160-R001 frame 117,Direct display observation; limited to this trial.
+160,surface,ship_distance,0,km,Blue corridor outbound and return,J160-R001 frame 117,Direct display observation; limited to this trial.
+160,surface,vehicle_energy,82,percent,Blue corridor outbound and return,J160-R001 frame 117,Direct display observation; limited to this trial.
+160,surface,vehicle_efficiency,14,percent,Blue corridor outbound and return,J160-R001 frame 117,Direct display observation; limited to this trial.
+160,surface,vehicle_cargo,0,percent,Blue corridor outbound and return,J160-R001 frame 117,Direct display observation; limited to this trial.
+160,surface,visible_crew_vitality,100,percent,Blue corridor outbound and return,J160-R001 frame 117,Direct display observation; limited to this trial.
+160,surface,distinct_deposit_established,0,boolean,"Look attempt selected own vehicle, no target confirmed",J160-R001 frame 96,Bounded negative corridor; not a global absence claim.
+160,surface,reboarded,1,boolean,Returned to ship and transferred/refueled,J160-R001 frame 117,Direct display observation; limited to this trial.
+160,mining,ship_fuel,11.0,displayed units,"After descent and bounded return, only fuel in list",J160-R001 frame 129,Direct display observation; limited to this trial.
+160,mining,fuel_quote,1000,MU per displayed quantity,"Cargo listing, not sale",J160-R001 frame 129,Direct display observation; limited to this trial.
+160,ship,displayed_fuel_delta,-0.2,displayed units,Compared R001 f6 and f129,J160-R001 frame 129,"Combined descent, excursion and refueling; not isolated cost."
+160,mining,ship_fuel,11.0,displayed units,Independent landed checkpoint reopen,J160-R003 frame 6,Direct display observation; limited to this trial.
+160,checkpoint,reopened_visible_state,1,boolean,Blue landing and cargo match,J160-R003 frame 6,Direct display observation; limited to this trial.
+160,navigation,system_x,157,coordinate,After leaving landed source and orbit,J160-R002 frame 83,Direct display observation; limited to this trial.
+160,navigation,system_y,98,coordinate,After leaving landed source and orbit,J160-R002 frame 83,Direct display observation; limited to this trial.
+160,navigation,stellar_class,M,class,After leaving landed source and orbit,J160-R002 frame 83,Direct display observation; limited to this trial.
+160,navigation,ecosphere_min,1,orbit label,After leaving landed source and orbit,J160-R002 frame 83,Direct display observation; limited to this trial.
+160,navigation,ecosphere_max,3,orbit label,After leaving landed source and orbit,J160-R002 frame 83,Direct display observation; limited to this trial.
+160,navigation,x,152,coordinate,Attempted return; changing displayed energy is not isolated route cost,J160-R002 frame 119,Direct display observation; limited to this trial.
+160,navigation,y,98,coordinate,Attempted return; changing displayed energy is not isolated route cost,J160-R002 frame 119,Direct display observation; limited to this trial.
+160,navigation,energy,10.7,displayed units,Attempted return; changing displayed energy is not isolated route cost,J160-R002 frame 119,Direct display observation; limited to this trial.
+160,navigation,cargo,21,percent,Attempted return; changing displayed energy is not isolated route cost,J160-R002 frame 119,Direct display observation; limited to this trial.
+160,navigation,x,135,coordinate,Attempted return; changing displayed energy is not isolated route cost,J160-R002 frame 123,Direct display observation; limited to this trial.
+160,navigation,y,98,coordinate,Attempted return; changing displayed energy is not isolated route cost,J160-R002 frame 123,Direct display observation; limited to this trial.
+160,navigation,energy,7.5,displayed units,Attempted return; changing displayed energy is not isolated route cost,J160-R002 frame 123,Direct display observation; limited to this trial.
+160,navigation,cargo,18,percent,Attempted return; changing displayed energy is not isolated route cost,J160-R002 frame 123,Direct display observation; limited to this trial.
+160,navigation,x,135,coordinate,Attempted return; changing displayed energy is not isolated route cost,J160-R002 frame 140,Direct display observation; limited to this trial.
+160,navigation,y,98,coordinate,Attempted return; changing displayed energy is not isolated route cost,J160-R002 frame 140,Direct display observation; limited to this trial.
+160,navigation,energy,3.95,displayed units,Attempted return; changing displayed energy is not isolated route cost,J160-R002 frame 140,Direct display observation; limited to this trial.
+160,navigation,cargo,14,percent,Attempted return; changing displayed energy is not isolated route cost,J160-R002 frame 140,Direct display observation; limited to this trial.
+160,navigation,x,125,coordinate,Attempted return; changing displayed energy is not isolated route cost,J160-R002 frame 143,Direct display observation; limited to this trial.
+160,navigation,y,98,coordinate,Attempted return; changing displayed energy is not isolated route cost,J160-R002 frame 143,Direct display observation; limited to this trial.
+160,navigation,energy,0,displayed units,Attempted return; changing displayed energy is not isolated route cost,J160-R002 frame 143,Direct display observation; limited to this trial.
+160,navigation,cargo,10,percent,Attempted return; changing displayed energy is not isolated route cost,J160-R002 frame 143,Direct display observation; limited to this trial.
+160,navigation,x,125,coordinate,Attempted return; changing displayed energy is not isolated route cost,J160-R002 frame 148,Direct display observation; limited to this trial.
+160,navigation,y,98,coordinate,Attempted return; changing displayed energy is not isolated route cost,J160-R002 frame 148,Direct display observation; limited to this trial.
+160,navigation,energy,0,displayed units,Attempted return; changing displayed energy is not isolated route cost,J160-R002 frame 148,Direct display observation; limited to this trial.
+160,navigation,cargo,10,percent,Attempted return; changing displayed energy is not isolated route cost,J160-R002 frame 148,Direct display observation; limited to this trial.
+160,navigation,fuel_exhausted,1,boolean,Ordinary travel ended before home,J160-R002 frame 143,Direct display observation; limited to this trial.
+160,navigation,northward_movement_confirmed,0,boolean,Ten attempts after zero energy,J160-R002 frame 148,No coordinate change at displayed precision; bounded failure.
+160,navigation,map_position_x,135,coordinate,"Old cursor destination, not home route",J160-R002 frame 132,Direct display observation; limited to this trial.
+160,navigation,map_position_y,98,coordinate,"Old cursor destination, not home route",J160-R002 frame 132,Direct display observation; limited to this trial.
+160,navigation,map_destination_x,157,coordinate,"Old cursor destination, not home route",J160-R002 frame 132,Direct display observation; limited to this trial.
+160,navigation,map_destination_y,98,coordinate,"Old cursor destination, not home route",J160-R002 frame 132,Direct display observation; limited to this trial.
+160,navigation,map_distance,21,displayed units,"Old cursor destination, not home route",J160-R002 frame 132,Direct display observation; limited to this trial.
+160,navigation,map_fuel_estimate,8,displayed units,"Old cursor destination, not home route",J160-R002 frame 132,Direct display observation; limited to this trial.
+160,communication,emergency_assistance_confirmed,1,boolean,Zero-fuel distress request confirmed,J160-R002 frame 180,Direct display observation; limited to this trial.
+160,communication,crew_stasis_reported,1,boolean,After emergency request,J160-R002 frame 180,Direct display observation; limited to this trial.
+160,communication,retrieval_completed,1,boolean,"Station airlock, crew revival explicitly reported",J160-R002 frame 195,Single observed positive emergency retrieval; not universal availability.
+160,navigation,retrieved_x,125,coordinate,Home-system arrival by emergency retrieval,J160-R002 frame 195,Direct display observation; limited to this trial.
+160,navigation,retrieved_y,100,coordinate,Home-system arrival by emergency retrieval,J160-R002 frame 195,Direct display observation; limited to this trial.
+160,location,station_disembarkation,1,boolean,Station concourse visible,J160-R002 frame 211,Direct display observation; limited to this trial.
+160,trade,depot_interior_reached,0,boolean,Labelled approach and entry trial,J160-R002 frame 239,No observed interior; no actual transaction or colony assessment.
+160,trade,bank_interior_reached,0,boolean,Labelled approach and entry trial,J160-R002 frame 262,No observed interior; no balance or retrieval charge determined.
+160,checkpoint,reopened_visible_state,1,boolean,Same station concourse Bank-labelled position,J160-R004 frame 6,Direct display observation; limited to this trial.
+160,trade,bank_interior_reached,0,boolean,One post-reboot entry trial,J160-R004 frame 14,No observed interior; reason unknown.

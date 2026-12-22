@@ -1,5 +1,10 @@
 # Changelog
 
+## Journal 160 — 2026-12-22
+
+- Added one archive, 4 runs, 447 matching captures, 1,190 attempted inputs and 90 curated measurements; no new digest exceptions.
+- Tested a blue-surface corridor with no confirmed deposit, then observed emergency retrieval after a failed normal return with zero fuel. Station entry trials did not reach interiors. See findings for limitations.
+
 ## Journal 159 — 2026-12-22
 
 - Added one archive, 6 runs, 319 matching captures, 894 attempted inputs and 71 curated measurements; no new digest exceptions.
