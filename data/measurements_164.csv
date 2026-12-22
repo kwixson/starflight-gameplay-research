@@ -1,0 +1,129 @@
+journal,category,metric,value,unit,context,source_reference,qualification
+164,exploration,sector_x,156,map coordinate,Verified source orbital status,J164-R001 frame 6,Direct display observation; limited to this trial.
+164,exploration,sector_y,94,map coordinate,Verified source orbital status,J164-R001 frame 6,Direct display observation; limited to this trial.
+164,exploration,orbit_index,7,orbit index,Verified source orbital status,J164-R001 frame 6,Direct display observation; limited to this trial.
+164,exploration,gravity,1.07,G,Verified source orbital status,J164-R001 frame 6,Direct display observation; limited to this trial.
+164,exploration,orbital_energy,11.2,display units,Verified source orbital status,J164-R001 frame 6,Direct display observation; limited to this trial.
+164,exploration,ship_cargo,11,percent,Verified source orbital status,J164-R001 frame 6,Direct display observation; limited to this trial.
+164,exploration,damage_indicated,0,boolean,Verified source orbital status,J164-R001 frame 6,Direct display observation; limited to this trial.
+164,exploration,latitude,90,degrees,Candidate site,J164-R001 frame 25,Northern/eastern positive sign convention.
+164,exploration,longitude,-180,degrees,Candidate site,J164-R001 frame 25,Northern/eastern positive sign convention.
+164,exploration,latitude,54,degrees,Candidate site,J164-R001 frame 43,Northern/eastern positive sign convention.
+164,exploration,longitude,-113,degrees,Candidate site,J164-R001 frame 43,Northern/eastern positive sign convention.
+164,exploration,latitude,54,degrees,Confirmed safe landing,J164-R001 frame 54,Northern/eastern positive sign convention.
+164,exploration,longitude,-113,degrees,Confirmed safe landing,J164-R001 frame 54,Northern/eastern positive sign convention.
+164,surface,latitude,54,degrees,Northern site east-and-return,J164-R001 frame 76,"Distance is ship-relative; coordinates coarse, east positive."
+164,surface,longitude,-113,degrees,Northern site east-and-return,J164-R001 frame 76,"Distance is ship-relative; coordinates coarse, east positive."
+164,surface,vehicle_energy,100,percent,Northern site east-and-return,J164-R001 frame 76,"Distance is ship-relative; coordinates coarse, east positive."
+164,surface,vehicle_efficiency,14,percent,Northern site east-and-return,J164-R001 frame 76,"Distance is ship-relative; coordinates coarse, east positive."
+164,surface,ship_distance,1,km,Northern site east-and-return,J164-R001 frame 76,"Distance is ship-relative; coordinates coarse, east positive."
+164,surface,vehicle_cargo,0,percent,Northern site east-and-return,J164-R001 frame 76,"Distance is ship-relative; coordinates coarse, east positive."
+164,surface,displayed_crew_vitality,100,percent,Northern site east-and-return,J164-R001 frame 76,"Distance is ship-relative; coordinates coarse, east positive."
+164,surface,latitude,54,degrees,Northern site east-and-return,J164-R001 frame 82,"Distance is ship-relative; coordinates coarse, east positive."
+164,surface,longitude,-113,degrees,Northern site east-and-return,J164-R001 frame 82,"Distance is ship-relative; coordinates coarse, east positive."
+164,surface,vehicle_energy,100,percent,Northern site east-and-return,J164-R001 frame 82,"Distance is ship-relative; coordinates coarse, east positive."
+164,surface,vehicle_efficiency,14,percent,Northern site east-and-return,J164-R001 frame 82,"Distance is ship-relative; coordinates coarse, east positive."
+164,surface,ship_distance,1,km,Northern site east-and-return,J164-R001 frame 82,"Distance is ship-relative; coordinates coarse, east positive."
+164,surface,vehicle_cargo,0,percent,Northern site east-and-return,J164-R001 frame 82,"Distance is ship-relative; coordinates coarse, east positive."
+164,surface,displayed_crew_vitality,100,percent,Northern site east-and-return,J164-R001 frame 82,"Distance is ship-relative; coordinates coarse, east positive."
+164,surface,latitude,54,degrees,Northern site east-and-return,J164-R001 frame 96,"Distance is ship-relative; coordinates coarse, east positive."
+164,surface,longitude,-112,degrees,Northern site east-and-return,J164-R001 frame 96,"Distance is ship-relative; coordinates coarse, east positive."
+164,surface,vehicle_energy,97,percent,Northern site east-and-return,J164-R001 frame 96,"Distance is ship-relative; coordinates coarse, east positive."
+164,surface,vehicle_efficiency,14,percent,Northern site east-and-return,J164-R001 frame 96,"Distance is ship-relative; coordinates coarse, east positive."
+164,surface,ship_distance,5,km,Northern site east-and-return,J164-R001 frame 96,"Distance is ship-relative; coordinates coarse, east positive."
+164,surface,vehicle_cargo,0,percent,Northern site east-and-return,J164-R001 frame 96,"Distance is ship-relative; coordinates coarse, east positive."
+164,surface,displayed_crew_vitality,100,percent,Northern site east-and-return,J164-R001 frame 96,"Distance is ship-relative; coordinates coarse, east positive."
+164,surface,latitude,54,degrees,Northern site east-and-return,J164-R001 frame 98,"Distance is ship-relative; coordinates coarse, east positive."
+164,surface,longitude,-111,degrees,Northern site east-and-return,J164-R001 frame 98,"Distance is ship-relative; coordinates coarse, east positive."
+164,surface,vehicle_energy,94,percent,Northern site east-and-return,J164-R001 frame 98,"Distance is ship-relative; coordinates coarse, east positive."
+164,surface,vehicle_efficiency,14,percent,Northern site east-and-return,J164-R001 frame 98,"Distance is ship-relative; coordinates coarse, east positive."
+164,surface,ship_distance,10,km,Northern site east-and-return,J164-R001 frame 98,"Distance is ship-relative; coordinates coarse, east positive."
+164,surface,vehicle_cargo,0,percent,Northern site east-and-return,J164-R001 frame 98,"Distance is ship-relative; coordinates coarse, east positive."
+164,surface,displayed_crew_vitality,100,percent,Northern site east-and-return,J164-R001 frame 98,"Distance is ship-relative; coordinates coarse, east positive."
+164,surface,latitude,54,degrees,Northern site east-and-return,J164-R001 frame 106,"Distance is ship-relative; coordinates coarse, east positive."
+164,surface,longitude,-111,degrees,Northern site east-and-return,J164-R001 frame 106,"Distance is ship-relative; coordinates coarse, east positive."
+164,surface,vehicle_energy,94,percent,Northern site east-and-return,J164-R001 frame 106,"Distance is ship-relative; coordinates coarse, east positive."
+164,surface,vehicle_efficiency,14,percent,Northern site east-and-return,J164-R001 frame 106,"Distance is ship-relative; coordinates coarse, east positive."
+164,surface,ship_distance,10,km,Northern site east-and-return,J164-R001 frame 106,"Distance is ship-relative; coordinates coarse, east positive."
+164,surface,vehicle_cargo,0,percent,Northern site east-and-return,J164-R001 frame 106,"Distance is ship-relative; coordinates coarse, east positive."
+164,surface,displayed_crew_vitality,100,percent,Northern site east-and-return,J164-R001 frame 106,"Distance is ship-relative; coordinates coarse, east positive."
+164,surface,latitude,54,degrees,Northern site east-and-return,J164-R001 frame 115,"Distance is ship-relative; coordinates coarse, east positive."
+164,surface,longitude,-113,degrees,Northern site east-and-return,J164-R001 frame 115,"Distance is ship-relative; coordinates coarse, east positive."
+164,surface,vehicle_energy,88,percent,Northern site east-and-return,J164-R001 frame 115,"Distance is ship-relative; coordinates coarse, east positive."
+164,surface,vehicle_efficiency,14,percent,Northern site east-and-return,J164-R001 frame 115,"Distance is ship-relative; coordinates coarse, east positive."
+164,surface,ship_distance,1,km,Northern site east-and-return,J164-R001 frame 115,"Distance is ship-relative; coordinates coarse, east positive."
+164,surface,vehicle_cargo,0,percent,Northern site east-and-return,J164-R001 frame 115,"Distance is ship-relative; coordinates coarse, east positive."
+164,surface,displayed_crew_vitality,100,percent,Northern site east-and-return,J164-R001 frame 115,"Distance is ship-relative; coordinates coarse, east positive."
+164,surface,latitude,54,degrees,Northern site east-and-return,J164-R001 frame 122,"Distance is ship-relative; coordinates coarse, east positive."
+164,surface,longitude,-113,degrees,Northern site east-and-return,J164-R001 frame 122,"Distance is ship-relative; coordinates coarse, east positive."
+164,surface,vehicle_energy,88,percent,Northern site east-and-return,J164-R001 frame 122,"Distance is ship-relative; coordinates coarse, east positive."
+164,surface,vehicle_efficiency,14,percent,Northern site east-and-return,J164-R001 frame 122,"Distance is ship-relative; coordinates coarse, east positive."
+164,surface,ship_distance,0,km,Northern site east-and-return,J164-R001 frame 122,"Distance is ship-relative; coordinates coarse, east positive."
+164,surface,vehicle_cargo,0,percent,Northern site east-and-return,J164-R001 frame 122,"Distance is ship-relative; coordinates coarse, east positive."
+164,surface,displayed_crew_vitality,100,percent,Northern site east-and-return,J164-R001 frame 122,"Distance is ship-relative; coordinates coarse, east positive."
+164,surface,local_temperature,temperate,class,Fresh local environmental map,J164-R001 frame 82,Displayed classification; not independent chemical measurement.
+164,surface,local_gravity,1.07,G,Fresh local environmental map,J164-R001 frame 82,Displayed classification; not independent chemical measurement.
+164,surface,local_weather,haze,class,Fresh local environmental map,J164-R001 frame 82,Displayed classification; not independent chemical measurement.
+164,surface,local_terrain,coarse red-toned sand,description,Fresh local environmental map,J164-R001 frame 82,Displayed classification; not independent chemical measurement.
+164,surface,atmospheric_components,nitrogen and oxygen,description,Fresh local environmental map,J164-R001 frame 82,Displayed classification; not independent chemical measurement.
+164,surface,hydrosphere_components,methanol and ethanol,description,Fresh local environmental map,J164-R001 frame 82,Displayed classification; not independent chemical measurement.
+164,surface,local_collectible_rows,0,count,Ground list at east endpoint,J164-R001 frame 106,"Bounded negative, not global resource absence."
+164,surface,energy_reduction,12,percentage points,Start f76 versus return f122,J164-R001 frame 122,Derived; path and time not isolated.
+164,surface,ship_fuel,11.0,cubic meter,"Landed manifest, fuel only",J164-R001 frame 138,Direct display observation; limited to this trial.
+164,surface,source_energy_minus_final_fuel,0.2,displayed numerical units,Orbital f6 versus cargo f138,J164-R001 frame 138,Comparison of different displayed fields; no isolated cost.
+164,checkpoint,ship_fuel,11.0,cubic meter,Reopened northern landed checkpoint,J164-R003 frame 6,Direct display observation; limited to this trial.
+164,checkpoint,latitude,54,degrees,Reopened northern landed checkpoint,J164-R003 frame 6,Direct display observation; limited to this trial.
+164,checkpoint,longitude,-113,degrees,Reopened northern landed checkpoint,J164-R003 frame 6,Direct display observation; limited to this trial.
+164,trade,account_balance,12045,MU,Bank or depot during zero-net control,J164-R002 frame 41,Direct display observation; limited to this trial.
+164,trade,account_balance,12045,MU,Bank or depot during zero-net control,J164-R002 frame 55,Direct display observation; limited to this trial.
+164,trade,account_balance,11545,MU,Bank or depot during zero-net control,J164-R002 frame 71,Direct display observation; limited to this trial.
+164,trade,account_balance,12045,MU,Bank or depot during zero-net control,J164-R002 frame 89,Direct display observation; limited to this trial.
+164,trade,account_balance,12045,MU,Bank or depot during zero-net control,J164-R002 frame 95,Direct display observation; limited to this trial.
+164,trade,account_balance,12045,MU,Bank or depot during zero-net control,J164-R002 frame 113,Direct display observation; limited to this trial.
+164,trade,account_balance,12045,MU,Bank or depot during zero-net control,J164-R002 frame 129,Direct display observation; limited to this trial.
+164,trade,account_balance,12045,MU,Bank or depot during zero-net control,J164-R002 frame 147,Direct display observation; limited to this trial.
+164,trade,fuel_volume,10.8,cubic meter,Observed fuel holding,J164-R002 frame 55,Direct display observation; limited to this trial.
+164,trade,fuel_volume,11.3,cubic meter,Observed fuel holding,J164-R002 frame 71,Direct display observation; limited to this trial.
+164,trade,fuel_volume,11.3,cubic meter,Observed fuel holding,J164-R002 frame 80,Direct display observation; limited to this trial.
+164,trade,fuel_volume,10.8,cubic meter,Observed fuel holding,J164-R002 frame 89,Direct display observation; limited to this trial.
+164,trade,fuel_volume,10.8,cubic meter,Observed fuel holding,J164-R002 frame 95,Direct display observation; limited to this trial.
+164,trade,fuel_volume,10.8,cubic meter,Observed fuel holding,J164-R002 frame 129,Direct display observation; limited to this trial.
+164,trade,fuel_buy_quote,1000,MU per cubic meter,Zero-net completed purchase and sale,J164-R002 frame 62,Direct quote or calculated from verified balances and quantities.
+164,trade,fuel_buy_max,12.0,cubic meter,Zero-net completed purchase and sale,J164-R002 frame 66,Direct quote or calculated from verified balances and quantities.
+164,trade,fuel_sell_quote,1000,MU per cubic meter,Zero-net completed purchase and sale,J164-R002 frame 80,Direct quote or calculated from verified balances and quantities.
+164,trade,fuel_sell_max,11.3,cubic meter,Zero-net completed purchase and sale,J164-R002 frame 84,Direct quote or calculated from verified balances and quantities.
+164,trade,fuel_purchase,0.5,cubic meter,Zero-net completed purchase and sale,J164-R002 frame 71,Direct quote or calculated from verified balances and quantities.
+164,trade,purchase_debit,500,MU,Zero-net completed purchase and sale,J164-R002 frame 71,Direct quote or calculated from verified balances and quantities.
+164,trade,fuel_sale,0.5,cubic meter,Zero-net completed purchase and sale,J164-R002 frame 89,Direct quote or calculated from verified balances and quantities.
+164,trade,sale_credit,500,MU,Zero-net completed purchase and sale,J164-R002 frame 89,Direct quote or calculated from verified balances and quantities.
+164,trade,net_cash_delta,0,MU,Zero-net completed purchase and sale,J164-R002 frame 95,Direct quote or calculated from verified balances and quantities.
+164,trade,gross_absolute_cash_flow,1000,MU,Zero-net completed purchase and sale,J164-R002 frame 95,Direct quote or calculated from verified balances and quantities.
+164,trade,net_fuel_delta,0,cubic meter,Zero-net completed purchase and sale,J164-R002 frame 95,Direct quote or calculated from verified balances and quantities.
+164,trade,gross_transferred_volume,1.0,cubic meter,Zero-net completed purchase and sale,J164-R002 frame 95,Direct quote or calculated from verified balances and quantities.
+164,trade,titanium_held,1.1,cubic meter,Complete sell inventory,J164-R002 frame 95,Direct display observation; limited to this trial.
+164,trade,artifact_held,0.2,cubic meter,Complete sell inventory,J164-R002 frame 95,Direct display observation; limited to this trial.
+164,trade,artifact_resale_quote,3000,MU,Complete sell inventory,J164-R002 frame 95,Direct display observation; limited to this trial.
+164,trade,titanium_held,1.1,cubic meter,Complete sell inventory,J164-R002 frame 129,Direct display observation; limited to this trial.
+164,trade,artifact_held,0.2,cubic meter,Complete sell inventory,J164-R002 frame 129,Direct display observation; limited to this trial.
+164,trade,artifact_resale_quote,3000,MU,Complete sell inventory,J164-R002 frame 129,Direct display observation; limited to this trial.
+164,bank,last_depot_entry_amount,12000,MU,Bank ledger before/after zero-net and inspection-only visit,J164-R002 frame 41,Visible rows only; period of interest unspecified.
+164,bank,visible_zero_depot_rows,0,count,Bank ledger before/after zero-net and inspection-only visit,J164-R002 frame 41,Visible rows only; period of interest unspecified.
+164,bank,visible_ledger_rows,9,count,Bank ledger before/after zero-net and inspection-only visit,J164-R002 frame 41,Visible rows only; period of interest unspecified.
+164,bank,displayed_interest_rate,12,percent,Bank ledger before/after zero-net and inspection-only visit,J164-R002 frame 41,Visible rows only; period of interest unspecified.
+164,bank,last_depot_entry_amount,0,MU,Bank ledger before/after zero-net and inspection-only visit,J164-R002 frame 113,Visible rows only; period of interest unspecified.
+164,bank,visible_zero_depot_rows,1,count,Bank ledger before/after zero-net and inspection-only visit,J164-R002 frame 113,Visible rows only; period of interest unspecified.
+164,bank,visible_ledger_rows,9,count,Bank ledger before/after zero-net and inspection-only visit,J164-R002 frame 113,Visible rows only; period of interest unspecified.
+164,bank,displayed_interest_rate,12,percent,Bank ledger before/after zero-net and inspection-only visit,J164-R002 frame 113,Visible rows only; period of interest unspecified.
+164,bank,last_depot_entry_amount,0,MU,Bank ledger before/after zero-net and inspection-only visit,J164-R002 frame 147,Visible rows only; period of interest unspecified.
+164,bank,visible_zero_depot_rows,1,count,Bank ledger before/after zero-net and inspection-only visit,J164-R002 frame 147,Visible rows only; period of interest unspecified.
+164,bank,visible_ledger_rows,9,count,Bank ledger before/after zero-net and inspection-only visit,J164-R002 frame 147,Visible rows only; period of interest unspecified.
+164,bank,displayed_interest_rate,12,percent,Bank ledger before/after zero-net and inspection-only visit,J164-R002 frame 147,Visible rows only; period of interest unspecified.
+164,bank,prior_artifact_visit_net,12000,MU,Bank matches J163 R002 f28/72 cash difference,J164-R002 frame 41,Cross-journal comparison to verified earlier transactions.
+164,bank,zero_net_visit_appended_row,1,boolean,Before f41 versus after f113,J164-R002 frame 113,Direct display observation; limited to this trial.
+164,bank,inspection_only_new_visible_row,0,boolean,"Control f113 before, f129 inspection, f147 after",J164-R002 frame 147,Exact recorded PNG digest also identical; not proof of hidden state.
+164,bank,bank_capture_identical,1,boolean,f113 and f147 after control,J164-R002 frame 147,SHA-256 equality of recorded images.
+164,checkpoint,account_balance,12045,MU,Reopened bank ledger after controls,J164-R004 frame 6,Direct display observation; limited to this trial.
+164,checkpoint,last_depot_entry_amount,0,MU,Reopened bank ledger after controls,J164-R004 frame 6,Direct display observation; limited to this trial.
+164,checkpoint,visible_zero_depot_rows,1,count,Reopened bank ledger after controls,J164-R004 frame 6,Direct display observation; limited to this trial.
+164,checkpoint,displayed_interest_rate,12,percent,Reopened bank ledger after controls,J164-R004 frame 6,Direct display observation; limited to this trial.
+164,checkpoint,visible_ledger_rows,9,count,Reopened bank ledger after controls,J164-R004 frame 6,Direct display observation; limited to this trial.

@@ -1,5 +1,10 @@
 # Changelog
 
+## Journal 164 — 2026-12-22
+
+- Added one archive, 4 runs, 339 matching captures, 714 attempted inputs and 128 curated measurements; no new digest exceptions.
+- A geographically separate northern landing produced a fresh terrain report despite an apparently blue view, but no material pickup. Offsetting fuel trades generated a zero-amount bank row; inspection-only depot visit left the ledger unchanged, and restart reproduced it. See findings for limitations.
+
 ## Journal 163 — 2026-12-22
 
 - Added one archive, 4 runs, 253 matching captures, 240 attempted inputs and 82 curated measurements; no new digest exceptions.
