@@ -1,0 +1,50 @@
+journal,category,metric,value,unit,context,source_reference,qualification
+161,economy,aluminum_volume,1.0,m3,Initial cargo,J161-R001 frame 6,Direct display observation; limited to this trial.
+161,economy,titanium_volume,31.6,m3,Initial cargo,J161-R001 frame 6,Direct display observation; limited to this trial.
+161,economy,fuel_volume,17.4,m3,Initial cargo,J161-R001 frame 6,Direct display observation; limited to this trial.
+161,economy,aluminum_sell_quote,220,MU/m3,Initial depot,J161-R001 frame 6,Direct display observation; limited to this trial.
+161,economy,titanium_sell_quote,240,MU/m3,Initial depot,J161-R001 frame 6,Direct display observation; limited to this trial.
+161,economy,fuel_sell_quote,1000,MU/m3,Initial depot,J161-R001 frame 6,Direct display observation; limited to this trial.
+161,economy,balance,10100,MU,Before titanium sale,J161-R001 frame 6,Direct display observation; limited to this trial.
+161,economy,titanium_sale_display_maximum,31.6,m3,Inventory-bound prompt,J161-R001 frame 11,Direct display observation; limited to this trial.
+161,economy,balance,17684,MU,After quantity submission,J161-R001 frame 12,Direct display observation; limited to this trial.
+161,economy,balance,17684,MU,Buy list after sale,J161-R001 frame 22,Direct display observation; limited to this trial.
+161,economy,titanium_volume,0.0,m3,After sale,J161-R001 frame 22,Direct display observation; limited to this trial.
+161,economy,titanium_buy_quote,480,MU/m3,Quote only,J161-R001 frame 22,Direct display observation; limited to this trial.
+161,economy,fuel_buy_quote,1000,MU/m3,Before fuel purchase,J161-R001 frame 22,Direct display observation; limited to this trial.
+161,economy,fuel_buy_display_maximum,17.6,m3,Affordability-bound prompt,J161-R001 frame 32,Direct display observation; limited to this trial.
+161,economy,fuel_volume,35.0,m3,After purchase,J161-R001 frame 37,Direct display observation; limited to this trial.
+161,economy,balance,84,MU,After purchase,J161-R001 frame 37,Direct display observation; limited to this trial.
+161,economy,aluminum_volume,1.0,m3,Final sell inventory,J161-R001 frame 43,Direct display observation; limited to this trial.
+161,economy,fuel_volume,35.0,m3,Final sell inventory,J161-R001 frame 43,Direct display observation; limited to this trial.
+161,economy,balance,84,MU,Final sell inventory,J161-R001 frame 43,Direct display observation; limited to this trial.
+161,economy,bank_balance,84,MU,Healthy station bank after trade,J161-R001 frame 66,Direct display observation; limited to this trial.
+161,economy,interest_rate_display,12,percent,Period not established,J161-R001 frame 66,Direct display observation; limited to this trial.
+161,economy,cargo_total,50.0,m3,Initial cargo,J161-R001 frame 6,Calculated from three displayed volumes.
+161,economy,titanium_sale_requested,32.0,m3,Over-limit sale,J161-R001 frame 12,Attempted input from private log; actual accepted keystrokes not directly confirmed.
+161,economy,titanium_actual_sale,31.6,m3,Over-limit sale,J161-R001 frame 22,Calculated from f6 and f22; balance delta corroborates.
+161,economy,titanium_sale_credit,7584,MU,Over-limit sale,J161-R001 frame 12,Calculated from f6 and f12 displayed balances; equals 31.6 times 240.
+161,economy,cargo_volume_freed,31.6,m3,After sale,J161-R001 frame 22,Derived from inventory differences.
+161,economy,fuel_affordability_unrounded,17.684,m3,Before purchase,J161-R001 frame 32,"Calculated from f22 balance and price, before volume precision."
+161,economy,fuel_purchase_requested,20.0,m3,Over-limit purchase,J161-R001 frame 33,Attempted input from private log; actual accepted keystrokes not directly confirmed.
+161,economy,fuel_purchase_actual,17.6,m3,Over-limit purchase,J161-R001 frame 37,Calculated from f22 and f37 inventory; debit corroborates.
+161,economy,fuel_purchase_debit,17600,MU,Over-limit purchase,J161-R001 frame 37,Calculated from displayed balances.
+161,economy,cargo_total,36.0,m3,Final cargo,J161-R001 frame 43,Calculated from complete displayed sell list.
+161,economy,space_remaining_estimate,14.0,m3,Final cargo,J161-R001 frame 43,Conditional on unchanged 50 cubic meter capacity.
+161,economy,net_cash_change,-10016,MU,Both completed trades,J161-R001 frame 43,Calculated from f6 and f43 balances.
+161,economy,bank_entry_success,1,boolean,Healthy station,J161-R001 frame 66,Interior and balance visible; contrast J160 without causal claim.
+161,economy,new_matching_bank_rows_confirmed,0,count,Bounded ledger review,J161-R001 frame 72,No newly matching transaction rows confirmed; not proof absent from ledger.
+161,economy,bank_balance,84,MU,Independent fresh boot,J161-R003 frame 6,Reopened matched pair; balance independently visible; cargo not rechecked.
+161,exploration,system_x,157,coordinate,Source orbit,J161-R002 frame 6,Direct display observation; limited to this trial.
+161,exploration,system_y,98,coordinate,Source orbit,J161-R002 frame 6,Direct display observation; limited to this trial.
+161,exploration,orbit_number,6,index,Source orbit,J161-R002 frame 6,Direct display observation; limited to this trial.
+161,exploration,surface_gravity,3.7,G,Source orbit,J161-R002 frame 6,Direct display observation; limited to this trial.
+161,exploration,energy,12.6,display units,Source orbit,J161-R002 frame 6,Direct display observation; limited to this trial.
+161,exploration,cargo_load,12,percent,Source orbit,J161-R002 frame 6,Direct display observation; limited to this trial.
+161,exploration,ecosphere_lower,1,orbit index,Local stellar report,J161-R002 frame 22,Direct display observation; limited to this trial.
+161,exploration,ecosphere_upper,3,orbit index,Local stellar report,J161-R002 frame 22,Direct display observation; limited to this trial.
+161,exploration,system_x,157,coordinate,End local view,J161-R002 frame 120,Direct display observation; limited to this trial.
+161,exploration,system_y,98,coordinate,End local view,J161-R002 frame 120,Direct display observation; limited to this trial.
+161,exploration,orbit_departure_success,1,boolean,Orbit 6 exit,J161-R002 frame 22,Direct display observation; limited to this trial.
+161,exploration,new_orbits_confirmed,0,count,Bounded local approach,J161-R002 frame 120,Negative trial; message persisted and no new orbit established; not proof of impossibility.
+161,exploration,local_checkpoint_reopened,1,boolean,Independent matched pair boot,J161-R004 frame 6,Local view and coordinates match R002 f120; no new orbit or remaining fuel asserted.

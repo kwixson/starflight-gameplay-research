@@ -1,5 +1,10 @@
 # Changelog
 
+## Journal 161 — 2026-12-22
+
+- Added one archive, 4 runs, 245 matching captures, 1,067 attempted inputs and 49 curated measurements; no new digest exceptions.
+- Over-limit attempted sale and fuel purchase produced quantity changes matching the displayed bounds, with exact cash reconciliation; bank entry and balance verified. Local orbit approach did not establish a new orbit. See findings for limitations.
+
 ## Journal 160 — 2026-12-22
 
 - Added one archive, 4 runs, 447 matching captures, 1,190 attempted inputs and 90 curated measurements; no new digest exceptions.
