@@ -1,0 +1,85 @@
+journal,category,metric,value,unit,context,source_reference,qualification
+156,exploration,sector_x,143,sector coordinate,"J155 gSystem143 source, before new approach",J156-R001 frame 6,Direct display observation; limited to this trial.
+156,exploration,sector_y,115,sector coordinate,"J155 gSystem143 source, before new approach",J156-R001 frame 6,Direct display observation; limited to this trial.
+156,exploration,energy,19.5,display units,"J155 gSystem143 source, before new approach",J156-R001 frame 6,Direct display observation; limited to this trial.
+156,exploration,cargo_used,19,percent,"J155 gSystem143 source, before new approach",J156-R001 frame 6,Direct display observation; limited to this trial.
+156,exploration,shield_state,0,boolean raised,"J155 gSystem143 source, before new approach",J156-R001 frame 6,Direct display observation; limited to this trial.
+156,exploration,weapon_state,0,boolean armed,"J155 gSystem143 source, before new approach",J156-R001 frame 6,Direct display observation; limited to this trial.
+156,exploration,damage_reported,0,boolean,"J155 gSystem143 source, before new approach",J156-R001 frame 6,Direct display observation; limited to this trial.
+156,exploration,outer_marker_orbit_confirmed,0,boolean,approach to fixed outer marker; no explicit orbit cue,J156-R001 frame 54,Negative result for sampled approach only; marker identity uncertain.
+156,exploration,inner_disk_visible,1,boolean,approach to cyan inner marker,J156-R001 frame 68,Direct display observation; limited to this trial.
+156,exploration,orbit_standby,1,boolean,inner target,J156-R001 frame 74,Direct display observation; limited to this trial.
+156,communication,object_interrupt,1,boolean,after attempted orbit,J156-R001 frame 75,Direct display observation; limited to this trial.
+156,communication,response_menu,1,boolean,incoming contact,J156-R001 frame 109,Direct display observation; limited to this trial.
+156,communication,friendly_stance_selected,1,boolean,incoming contact,J156-R001 frame 112,Direct display observation; limited to this trial.
+156,communication,sent_greeting,1,boolean,friendly initial response,J156-R001 frame 116,Direct display observation; limited to this trial.
+156,communication,binary_response_options,2,count,affirmative/negative plus termination option,J156-R001 frame 121,Direct display observation; limited to this trial.
+156,communication,affirmative_transmitted,1,boolean,response to untranslated/unclear message,J156-R001 frame 122,Direct display observation; limited to this trial.
+156,communication,orbit_permission_granted,0,boolean,explicit denial,J156-R001 frame 123,Direct display observation; limited to this trial.
+156,communication,session_terminated,1,boolean,after reply to unclear question,J156-R001 frame 123,Direct display observation; limited to this trial.
+156,combat,contact_shields_raised,1,boolean,adverse escalation following termination,J156-R001 frame 128,Direct display observation; limited to this trial.
+156,combat,contact_weapons_armed,1,boolean,adverse escalation following termination,J156-R001 frame 128,Direct display observation; limited to this trial.
+156,crew,treatment_needed,0,boolean,incidental check of one selected crew member during contact,J156-R001 frame 136,Direct display observation; limited to this trial.
+156,exploration,orbit_established,0,boolean,bounded approach; save after denial rather than completing planet survey,J156-R001 frame 123,No completed planetary scan or orbital insertion established in this branch.
+156,checkpoint,save_completed,1,boolean,post-denial normal save,J156-R001 frame 150,Direct display observation; limited to this trial.
+156,trade,fuel,13.4,volume,docked initial state,J156-R002 frame 6,Direct display observation; limited to this trial.
+156,trade,cargo_used,14,percent,docked initial state,J156-R002 frame 6,Direct display observation; limited to this trial.
+156,trade,damage_reported,0,boolean,docked initial state,J156-R002 frame 6,Direct display observation; limited to this trial.
+156,trade,cash,33445,MU,initial sell list,J156-R002 frame 66,Direct display observation; limited to this trial.
+156,trade,titanium_volume,1.1,volume,initial sell list,J156-R002 frame 66,Direct display observation; limited to this trial.
+156,trade,titanium_unit_quote,240,MU/volume,initial sell list,J156-R002 frame 66,Direct display observation; limited to this trial.
+156,trade,fuel_volume,13.4,volume,initial sell list,J156-R002 frame 66,Direct display observation; limited to this trial.
+156,trade,fuel_unit_quote,1000,MU/volume,initial sell list,J156-R002 frame 66,Direct display observation; limited to this trial.
+156,trade,artifact_count,0,items,initial sell list,J156-R002 frame 66,Direct display observation; limited to this trial.
+156,trade,large_item_volume,0.3,volume,initial two artifact buy offers,J156-R002 frame 81,Direct display observation; limited to this trial.
+156,trade,large_item_buy_quote,30000,MU,initial two artifact buy offers,J156-R002 frame 81,Direct display observation; limited to this trial.
+156,trade,small_item_volume,0.2,volume,initial two artifact buy offers,J156-R002 frame 81,Direct display observation; limited to this trial.
+156,trade,small_item_buy_quote,6000,MU,initial two artifact buy offers,J156-R002 frame 81,Direct display observation; limited to this trial.
+156,trade,cash,3445,MU,after purchase of larger artifact,J156-R002 frame 95,Direct display observation; limited to this trial.
+156,trade,large_item_purchase_cost,30000,MU,cash debit compared with frame 66,J156-R002 frame 95,Derived from displayed balances; matches displayed quote.
+156,trade,large_item_offer_remaining,0,boolean,after purchase,J156-R002 frame 95,Direct display observation; limited to this trial.
+156,trade,small_item_purchase_success,0,boolean,attempt with balance below quote,J156-R002 frame 99,Explicit insufficient funds; negative trial.
+156,trade,cash,3445,MU,after failed attempt,J156-R002 frame 99,Direct display observation; limited to this trial.
+156,trade,cash_shortfall,2555,MU,small item quote minus balance,J156-R002 frame 99,Derived from frames 81 and 99.
+156,trade,large_item_resale_quote,15000,MU,sell list after first purchase,J156-R002 frame 107,Direct display observation; limited to this trial.
+156,trade,large_item_volume,0.3,volume,sell list after first purchase,J156-R002 frame 107,Direct display observation; limited to this trial.
+156,trade,artifact_count,1,items,sell list after first purchase,J156-R002 frame 107,Direct display observation; limited to this trial.
+156,trade,fuel_max_sale_volume,13.4,volume,fractional fuel sale prompt,J156-R002 frame 114,Direct display observation; limited to this trial.
+156,trade,fuel_unit_quote,1000,MU/volume,fractional fuel sale prompt,J156-R002 frame 114,Direct display observation; limited to this trial.
+156,trade,fuel_sold,2.6,volume,computed from fuel change,J156-R002 frame 119,Derived from frames 66 and 119.
+156,trade,fuel_volume,10.8,volume,after sale,J156-R002 frame 119,Direct display observation; limited to this trial.
+156,trade,cash,6045,MU,after sale,J156-R002 frame 119,Direct display observation; limited to this trial.
+156,trade,fuel_sale_proceeds,2600,MU,cash increase from frame 99,J156-R002 frame 119,Derived from displayed balances.
+156,trade,small_item_buy_quote,6000,MU,revisit buy list,J156-R002 frame 127,Direct display observation; limited to this trial.
+156,trade,large_item_offer_remaining,0,boolean,revisit buy list,J156-R002 frame 127,Direct display observation; limited to this trial.
+156,trade,cash,45,MU,dual possession in final sell list,J156-R002 frame 149,Direct display observation; limited to this trial.
+156,trade,artifact_count,2,items,dual possession in final sell list,J156-R002 frame 149,Direct display observation; limited to this trial.
+156,trade,large_item_volume,0.3,volume,dual possession in final sell list,J156-R002 frame 149,Direct display observation; limited to this trial.
+156,trade,small_item_volume,0.2,volume,dual possession in final sell list,J156-R002 frame 149,Direct display observation; limited to this trial.
+156,trade,large_item_resale_quote,15000,MU,dual possession in final sell list,J156-R002 frame 149,Direct display observation; limited to this trial.
+156,trade,small_item_resale_quote,3000,MU,dual possession in final sell list,J156-R002 frame 149,Direct display observation; limited to this trial.
+156,trade,titanium_volume,1.1,volume,dual possession in final sell list,J156-R002 frame 149,Direct display observation; limited to this trial.
+156,trade,fuel_volume,10.8,volume,dual possession in final sell list,J156-R002 frame 149,Direct display observation; limited to this trial.
+156,trade,titanium_unit_quote,240,MU/volume,dual possession in final sell list,J156-R002 frame 149,Direct display observation; limited to this trial.
+156,trade,fuel_unit_quote,1000,MU/volume,dual possession in final sell list,J156-R002 frame 149,Direct display observation; limited to this trial.
+156,trade,small_item_purchase_cost,6000,MU,dual possession accounting,J156-R002 frame 149,Derived: cash debit from frame 119.
+156,trade,net_cash_change,-33400,MU,dual possession accounting,J156-R002 frame 149,Derived: balance change from frame 66.
+156,trade,artifact_combined_volume,0.5,volume,dual possession accounting,J156-R002 frame 149,Derived: sum of displayed item volumes.
+156,trade,artifact_combined_resale_quote,18000,MU,dual possession accounting,J156-R002 frame 149,Derived: sum of displayed item quotes; no sale executed.
+156,trade,total_displayed_cargo_volume,12.4,volume,dual possession accounting,J156-R002 frame 149,Derived: sum of all four displayed cargo rows.
+156,trade,net_displayed_cargo_volume_change,-2.1,volume,dual possession accounting,J156-R002 frame 149,Derived: difference from frame 66 total 14.5.
+156,trade,large_item_resale_fraction,0.5,ratio,dual possession accounting,J156-R002 frame 149,Derived: quote/initial purchase price.
+156,trade,small_item_resale_fraction,0.5,ratio,dual possession accounting,J156-R002 frame 149,Derived: quote/initial purchase price.
+156,checkpoint,save_completed,1,boolean,dual possession normal save,J156-R002 frame 167,Direct display observation; limited to this trial.
+156,trade,cash,45,MU,independently reopened sell list,J156-R004 frame 11,Direct display observation; limited to this trial.
+156,trade,artifact_count,2,items,independently reopened sell list,J156-R004 frame 11,Direct display observation; limited to this trial.
+156,trade,large_item_volume,0.3,volume,independently reopened sell list,J156-R004 frame 11,Direct display observation; limited to this trial.
+156,trade,small_item_volume,0.2,volume,independently reopened sell list,J156-R004 frame 11,Direct display observation; limited to this trial.
+156,trade,large_item_resale_quote,15000,MU,independently reopened sell list,J156-R004 frame 11,Direct display observation; limited to this trial.
+156,trade,small_item_resale_quote,3000,MU,independently reopened sell list,J156-R004 frame 11,Direct display observation; limited to this trial.
+156,trade,titanium_volume,1.1,volume,independently reopened sell list,J156-R004 frame 11,Direct display observation; limited to this trial.
+156,trade,fuel_volume,10.8,volume,independently reopened sell list,J156-R004 frame 11,Direct display observation; limited to this trial.
+156,checkpoint,sector_x,143,sector coordinate,reopened post-denial local state,J156-R003 frame 6,Direct display observation; limited to this trial.
+156,checkpoint,sector_y,115,sector coordinate,reopened post-denial local state,J156-R003 frame 6,Direct display observation; limited to this trial.
+156,checkpoint,treatment_needed,0,boolean,same medical response visible after restart,J156-R003 frame 6,Cached display; not a fresh medical exam.
+156,checkpoint,contact_markers_present,1,boolean,reopened local encounter view,J156-R003 frame 6,Colored markers visible; no fresh damage/hostility status check.

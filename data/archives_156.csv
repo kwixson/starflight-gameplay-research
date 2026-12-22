@@ -1,0 +1,2 @@
+journal,archive_filename,research_title,archive_bytes,archive_sha256,zip_crc,run_logs,capture_records,hash_match,hash_mismatch,file_missing,key_attempts,first_utc,last_utc,archive_crc32
+156,Starflight_Journal_156.zip,Orbital permission refusal and dual artifact acquisition,1875717,c2888b06c2b22826ffa06829c61a1f84e87f986515c3162b51c1997f54f6ca45,pass,4,340,340,0,0,1207,2026-12-22T03:28:46.362411+00:00,2026-12-22T03:39:46.758592+00:00,71bd9aec

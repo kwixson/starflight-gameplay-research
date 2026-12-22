@@ -1,5 +1,10 @@
 # Changelog
 
+## Journal 156 — 2026-12-21
+
+- Added one archive, 4 runs, 340 matching captures, 1,207 attempted inputs and 84 curated measurements; no new digest exceptions.
+- An orbit-ready approach was interrupted by an adverse contact; a failed artifact purchase was reversed by fractional fuel sale, yielding persistent dual possession. See findings for limitations.
+
 ## Journal 155 — 2026-12-21
 
 - Added one archive, 4 runs, 326 matching captures, 372 attempted inputs and 129 curated measurements; no new digest exceptions.
