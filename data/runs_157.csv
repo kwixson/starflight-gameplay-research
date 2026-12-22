@@ -1,0 +1,5 @@
+journal,run_id,source_folder,first_utc,last_utc,capture_records,passive_captures,key_attempts,hash_match,hash_mismatch,file_missing,utc_nondecreasing
+157,J157-R001,artifacts,2026-12-22T04:25:07.075020+00:00,2026-12-22T04:33:16.062430+00:00,186,119,127,186,0,0,true
+157,J157-R002,contact,2026-12-22T04:25:07.073423+00:00,2026-12-22T04:28:23.246458+00:00,50,30,53,50,0,0,true
+157,J157-R003,verifyArtifacts,2026-12-22T04:33:25.334966+00:00,2026-12-22T04:33:52.527300+00:00,11,4,11,11,0,0,true
+157,J157-R004,verifyContact,2026-12-22T04:28:34.993166+00:00,2026-12-22T04:28:53.079182+00:00,6,2,8,6,0,0,true

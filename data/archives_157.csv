@@ -1,0 +1,2 @@
+journal,archive_filename,research_title,archive_bytes,archive_sha256,zip_crc,run_logs,capture_records,hash_match,hash_mismatch,file_missing,key_attempts,first_utc,last_utc,archive_crc32
+157,Starflight_Journal_157.zip,Artifact analysis and post-denial contact recovery,1720036,71abd538ff9dc83932463040d9fe380a3053a112b37c09a5b71777870ad73e0f,pass,4,253,253,0,0,199,2026-12-22T04:25:07.073423+00:00,2026-12-22T04:33:52.527300+00:00,98f4f7cd

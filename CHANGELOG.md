@@ -1,5 +1,10 @@
 # Changelog
 
+## Journal 157 — 2026-12-21
+
+- Added one archive, 4 runs, 253 matching captures, 199 attempted inputs and 92 curated measurements; no new digest exceptions.
+- Both owned artifacts had apparently free depot analysis and matching shipboard descriptions; post-denial defensive selection and withdrawal failed under fire. See findings for limitations.
+
 ## Journal 156 — 2026-12-21
 
 - Added one archive, 4 runs, 340 matching captures, 1,207 attempted inputs and 84 curated measurements; no new digest exceptions.

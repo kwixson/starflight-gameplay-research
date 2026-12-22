@@ -1,0 +1,93 @@
+journal,category,metric,value,unit,context,source_reference,qualification
+157,artifact,listed_artifacts,2,items,depot analysis list,J157-R001 frame 11,Direct display observation; limited to this trial.
+157,artifact,listed_elements,0,items,depot analysis list,J157-R001 frame 11,Direct display observation; limited to this trial.
+157,artifact,balance,45,MU,depot analysis list,J157-R001 frame 11,Direct display observation; limited to this trial.
+157,artifact,smaller_volume,0.2,volume,depot analysis list,J157-R001 frame 11,Direct display observation; limited to this trial.
+157,artifact,smaller_quote,3000,MU,depot analysis list,J157-R001 frame 11,Direct display observation; limited to this trial.
+157,artifact,larger_volume,0.3,volume,depot analysis list,J157-R001 frame 11,Direct display observation; limited to this trial.
+157,artifact,larger_quote,15000,MU,depot analysis list,J157-R001 frame 11,Direct display observation; limited to this trial.
+157,artifact,description_available,1,boolean,smaller item analysis,J157-R001 frame 26,Direct display observation; no sale or effect tested.
+157,artifact,volume,0.2,volume,smaller item analysis,J157-R001 frame 26,Direct display observation; no sale or effect tested.
+157,artifact,resale_quote,3000,MU,smaller item analysis,J157-R001 frame 26,Direct display observation; no sale or effect tested.
+157,artifact,balance,45,MU,smaller item analysis,J157-R001 frame 26,Direct display observation; no sale or effect tested.
+157,artifact,displayed_analysis_charge,0,MU,smaller item analysis,J157-R001 frame 26,Display reading; charge inferred from identical balance at frame 11.
+157,artifact,description_available,1,boolean,larger item analysis,J157-R001 frame 34,Direct display observation; no sale or effect tested.
+157,artifact,volume,0.3,volume,larger item analysis,J157-R001 frame 34,Direct display observation; no sale or effect tested.
+157,artifact,resale_quote,15000,MU,larger item analysis,J157-R001 frame 34,Direct display observation; no sale or effect tested.
+157,artifact,balance,45,MU,larger item analysis,J157-R001 frame 34,Direct display observation; no sale or effect tested.
+157,artifact,displayed_analysis_charge,0,MU,larger item analysis,J157-R001 frame 34,Display reading; charge inferred from identical balance at frame 11.
+157,artifact,provenance_claim_available,1,boolean,smaller item depot report,J157-R001 frame 26,"In-game report, not independently verified by travel; communication relevance conjectural."
+157,artifact,vehicle_protection_claim_available,1,boolean,larger item depot report,J157-R001 frame 34,Report claims vehicle protection; gameplay effect untested.
+157,ship,energy,10.8,display units,reboarded after depot analysis,J157-R001 frame 63,Direct display observation; limited to this trial.
+157,ship,cargo_used,12,percent,reboarded after depot analysis,J157-R001 frame 63,Direct display observation; limited to this trial.
+157,ship,damage_reported,0,boolean,reboarded after depot analysis,J157-R001 frame 63,Direct display observation; limited to this trial.
+157,ship,shield_state,0,boolean raised,reboarded after depot analysis,J157-R001 frame 63,Direct display observation; limited to this trial.
+157,ship,weapon_state,0,boolean armed,reboarded after depot analysis,J157-R001 frame 63,Direct display observation; limited to this trial.
+157,trade,titanium_volume,1.1,volume,shipboard cargo,J157-R001 frame 71,Direct display observation; limited to this trial.
+157,trade,titanium_quote,240,MU/volume,shipboard cargo,J157-R001 frame 71,Direct display observation; limited to this trial.
+157,trade,fuel_volume,10.8,volume,shipboard cargo,J157-R001 frame 71,Direct display observation; limited to this trial.
+157,trade,fuel_quote,1000,MU/volume,shipboard cargo,J157-R001 frame 71,Direct display observation; limited to this trial.
+157,trade,accidental_fuel_jettison_menu,1,boolean,canceled without transfer,J157-R001 frame 82,Selection only; no transfer confirmed by later fuel 10.8.
+157,artifact,available_options,2,count,smaller item onboard selection,J157-R001 frame 98,"Only observed cargo item submenu, no claim about passive effects or other menus."
+157,artifact,description_option,1,boolean,smaller item onboard selection,J157-R001 frame 98,"Only observed cargo item submenu, no claim about passive effects or other menus."
+157,artifact,jettison_option,1,boolean,smaller item onboard selection,J157-R001 frame 98,"Only observed cargo item submenu, no claim about passive effects or other menus."
+157,artifact,activation_option,0,boolean,smaller item onboard selection,J157-R001 frame 98,"Only observed cargo item submenu, no claim about passive effects or other menus."
+157,artifact,available_options,2,count,larger item onboard selection,J157-R001 frame 130,"Only observed cargo item submenu, no claim about passive effects or other menus."
+157,artifact,description_option,1,boolean,larger item onboard selection,J157-R001 frame 130,"Only observed cargo item submenu, no claim about passive effects or other menus."
+157,artifact,jettison_option,1,boolean,larger item onboard selection,J157-R001 frame 130,"Only observed cargo item submenu, no claim about passive effects or other menus."
+157,artifact,activation_option,0,boolean,larger item onboard selection,J157-R001 frame 130,"Only observed cargo item submenu, no claim about passive effects or other menus."
+157,artifact,description_available,1,boolean,smaller item onboard description,J157-R001 frame 117,Direct display observation; limited to this trial.
+157,artifact,depot_description_agreement,1,boolean,smaller item onboard description,J157-R001 frame 117,Meaning and visible description consistent with corresponding depot report; not a gameplay effect test.
+157,artifact,description_available,1,boolean,larger item onboard description,J157-R001 frame 145,Direct display observation; limited to this trial.
+157,artifact,depot_description_agreement,1,boolean,larger item onboard description,J157-R001 frame 145,Meaning and visible description consistent with corresponding depot report; not a gameplay effect test.
+157,artifact,artifact_count,2,items,final shipboard list,J157-R001 frame 153,Direct display observation; limited to this trial.
+157,artifact,larger_volume,0.3,volume,final shipboard list,J157-R001 frame 153,Direct display observation; limited to this trial.
+157,artifact,smaller_volume,0.2,volume,final shipboard list,J157-R001 frame 153,Direct display observation; limited to this trial.
+157,artifact,larger_quote,15000,MU,final shipboard list,J157-R001 frame 153,Direct display observation; limited to this trial.
+157,artifact,smaller_quote,3000,MU,final shipboard list,J157-R001 frame 153,Direct display observation; limited to this trial.
+157,artifact,energy,10.8,display units,final shipboard list,J157-R001 frame 153,Direct display observation; limited to this trial.
+157,artifact,cargo_used,12,percent,final shipboard list,J157-R001 frame 153,Direct display observation; limited to this trial.
+157,artifact,damage_reported,0,boolean,final shipboard list,J157-R001 frame 153,Direct display observation; limited to this trial.
+157,artifact,artifact_count,2,items,independent reloaded cargo list,J157-R003 frame 11,Direct display observation; limited to this trial.
+157,artifact,larger_volume,0.3,volume,independent reloaded cargo list,J157-R003 frame 11,Direct display observation; limited to this trial.
+157,artifact,smaller_volume,0.2,volume,independent reloaded cargo list,J157-R003 frame 11,Direct display observation; limited to this trial.
+157,artifact,larger_quote,15000,MU,independent reloaded cargo list,J157-R003 frame 11,Direct display observation; limited to this trial.
+157,artifact,smaller_quote,3000,MU,independent reloaded cargo list,J157-R003 frame 11,Direct display observation; limited to this trial.
+157,artifact,energy,10.8,display units,independent reloaded cargo list,J157-R003 frame 11,Direct display observation; limited to this trial.
+157,artifact,cargo_used,12,percent,independent reloaded cargo list,J157-R003 frame 11,Direct display observation; limited to this trial.
+157,artifact,damage_reported,0,boolean,independent reloaded cargo list,J157-R003 frame 11,Direct display observation; limited to this trial.
+157,trade,fuel_volume,10.8,volume,independent reloaded elements list,J157-R003 frame 6,Direct display observation; limited to this trial.
+157,trade,titanium_volume,1.1,volume,independent reloaded elements list,J157-R003 frame 6,Direct display observation; limited to this trial.
+157,checkpoint,normal_save_completed,1,boolean,docked dual analyzed,J157-R001 frame 182,Direct display observation; limited to this trial.
+157,combat,defense_control_selected,1,boolean,attempted defensive action after denied orbit,J157-R002 frame 20,Direct display observation; limited to this trial.
+157,combat,successful_shield_confirmation,0,boolean,before incoming damage,J157-R002 frame 24,No successful raise confirmation observed; cause uncertain.
+157,combat,incoming_missile_class_displayed,3,class label,incoming attack display,J157-R002 frame 24,Direct display observation; limited to this trial.
+157,crew,slight_injury_report,1,boolean,selected crew member during attack,J157-R002 frame 24,Direct display observation; limited to this trial.
+157,crew,moderate_injury_report,1,boolean,same crew member during attack,J157-R002 frame 24,Direct display observation; limited to this trial.
+157,combat,withdrawal_confirmed,0,boolean,bounded attempt; same sector and encounter persists,J157-R002 frame 34,"Negative trial, not proof maneuver impossible."
+157,combat,hull_green_bar_fraction,72.5,percent of displayed bar,attack display,J157-R002 frame 24,"Image-derived green fraction of 160 colored pixels, not exact numeric game efficiency; boot may advance encounter."
+157,combat,engine_green_bar_fraction,85.0,percent of displayed bar,attack display,J157-R002 frame 24,"Image-derived green fraction of 160 colored pixels, not exact numeric game efficiency; boot may advance encounter."
+157,combat,sensors_green_bar_fraction,97.5,percent of displayed bar,attack display,J157-R002 frame 24,"Image-derived green fraction of 160 colored pixels, not exact numeric game efficiency; boot may advance encounter."
+157,combat,communication_green_bar_fraction,97.5,percent of displayed bar,attack display,J157-R002 frame 24,"Image-derived green fraction of 160 colored pixels, not exact numeric game efficiency; boot may advance encounter."
+157,exploration,sector_x,143,sector coordinate,attack display,J157-R002 frame 24,Direct display observation; limited to this trial.
+157,exploration,sector_y,115,sector coordinate,attack display,J157-R002 frame 24,Direct display observation; limited to this trial.
+157,combat,hull_green_bar_fraction,72.5,percent of displayed bar,attack display,J157-R002 frame 31,"Image-derived green fraction of 160 colored pixels, not exact numeric game efficiency; boot may advance encounter."
+157,combat,engine_green_bar_fraction,20.0,percent of displayed bar,attack display,J157-R002 frame 31,"Image-derived green fraction of 160 colored pixels, not exact numeric game efficiency; boot may advance encounter."
+157,combat,sensors_green_bar_fraction,42.5,percent of displayed bar,attack display,J157-R002 frame 31,"Image-derived green fraction of 160 colored pixels, not exact numeric game efficiency; boot may advance encounter."
+157,combat,communication_green_bar_fraction,55.0,percent of displayed bar,attack display,J157-R002 frame 31,"Image-derived green fraction of 160 colored pixels, not exact numeric game efficiency; boot may advance encounter."
+157,exploration,sector_x,143,sector coordinate,attack display,J157-R002 frame 31,Direct display observation; limited to this trial.
+157,exploration,sector_y,115,sector coordinate,attack display,J157-R002 frame 31,Direct display observation; limited to this trial.
+157,combat,hull_green_bar_fraction,72.5,percent of displayed bar,attack display,J157-R002 frame 34,"Image-derived green fraction of 160 colored pixels, not exact numeric game efficiency; boot may advance encounter."
+157,combat,engine_green_bar_fraction,17.5,percent of displayed bar,attack display,J157-R002 frame 34,"Image-derived green fraction of 160 colored pixels, not exact numeric game efficiency; boot may advance encounter."
+157,combat,sensors_green_bar_fraction,32.5,percent of displayed bar,attack display,J157-R002 frame 34,"Image-derived green fraction of 160 colored pixels, not exact numeric game efficiency; boot may advance encounter."
+157,combat,communication_green_bar_fraction,55.0,percent of displayed bar,attack display,J157-R002 frame 34,"Image-derived green fraction of 160 colored pixels, not exact numeric game efficiency; boot may advance encounter."
+157,exploration,sector_x,143,sector coordinate,attack display,J157-R002 frame 34,Direct display observation; limited to this trial.
+157,exploration,sector_y,115,sector coordinate,attack display,J157-R002 frame 34,Direct display observation; limited to this trial.
+157,combat,hull_green_bar_fraction,27.5,percent of displayed bar,reopened ongoing encounter,J157-R004 frame 6,"Image-derived green fraction of 160 colored pixels, not exact numeric game efficiency; boot may advance encounter."
+157,combat,engine_green_bar_fraction,15.0,percent of displayed bar,reopened ongoing encounter,J157-R004 frame 6,"Image-derived green fraction of 160 colored pixels, not exact numeric game efficiency; boot may advance encounter."
+157,combat,sensors_green_bar_fraction,32.5,percent of displayed bar,reopened ongoing encounter,J157-R004 frame 6,"Image-derived green fraction of 160 colored pixels, not exact numeric game efficiency; boot may advance encounter."
+157,combat,communication_green_bar_fraction,55.0,percent of displayed bar,reopened ongoing encounter,J157-R004 frame 6,"Image-derived green fraction of 160 colored pixels, not exact numeric game efficiency; boot may advance encounter."
+157,exploration,sector_x,143,sector coordinate,reopened ongoing encounter,J157-R004 frame 6,Direct display observation; limited to this trial.
+157,exploration,sector_y,115,sector coordinate,reopened ongoing encounter,J157-R004 frame 6,Direct display observation; limited to this trial.
+157,checkpoint,normal_save_completed,1,boolean,adverse encounter,J157-R002 frame 46,Direct display observation; limited to this trial.
+157,checkpoint,reopened_contact_with_damage,1,boolean,matched pair boot with live time,J157-R004 frame 6,"Visible mode and sector confirmed; damage bars differ, not exact hidden-state equality."
