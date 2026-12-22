@@ -1,0 +1,5 @@
+journal,run_id,source_folder,first_utc,last_utc,capture_records,passive_captures,key_attempts,hash_match,hash_mismatch,file_missing,utc_nondecreasing
+163,J163-R001,orbit,2026-12-22T10:25:26.466482+00:00,2026-12-22T10:30:52.587537+00:00,131,55,97,131,0,0,true
+163,J163-R002,artifacts,2026-12-22T10:25:29.654023+00:00,2026-12-22T10:29:59.053503+00:00,98,50,122,98,0,0,true
+163,J163-R003,verifyOrbit,2026-12-22T10:31:10.629441+00:00,2026-12-22T10:31:28.777453+00:00,6,2,8,6,0,0,true
+163,J163-R004,verifyArtifacts,2026-12-22T10:30:16.175653+00:00,2026-12-22T10:30:58.413666+00:00,18,9,13,18,0,0,true

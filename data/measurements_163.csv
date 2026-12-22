@@ -1,0 +1,83 @@
+journal,category,metric,value,unit,context,source_reference,qualification
+163,exploration,energy_display,11.9,display units,Local approach or boundary crossing,J163-R001 frame 6,Fresh status display.
+163,exploration,sector_x,145,map coordinate,Local approach or boundary crossing,J163-R001 frame 6,Fresh status display.
+163,exploration,sector_y,107,map coordinate,Local approach or boundary crossing,J163-R001 frame 6,Fresh status display.
+163,exploration,energy_display,11.9,display units,Local approach or boundary crossing,J163-R001 frame 35,Direct screen; energy may be cached at movement frames.
+163,exploration,sector_x,146,map coordinate,Local approach or boundary crossing,J163-R001 frame 35,Direct screen; energy may be cached at movement frames.
+163,exploration,sector_y,106,map coordinate,Local approach or boundary crossing,J163-R001 frame 35,Direct screen; energy may be cached at movement frames.
+163,exploration,energy_display,11.75,display units,Local approach or boundary crossing,J163-R001 frame 56,Direct screen; energy may be cached at movement frames.
+163,exploration,sector_x,144,map coordinate,Local approach or boundary crossing,J163-R001 frame 56,Direct screen; energy may be cached at movement frames.
+163,exploration,sector_y,106,map coordinate,Local approach or boundary crossing,J163-R001 frame 56,Direct screen; energy may be cached at movement frames.
+163,exploration,energy_display,11.7,display units,Local approach or boundary crossing,J163-R001 frame 113,Fresh status display.
+163,exploration,sector_x,145,map coordinate,Local approach or boundary crossing,J163-R001 frame 113,Fresh status display.
+163,exploration,sector_y,107,map coordinate,Local approach or boundary crossing,J163-R001 frame 113,Fresh status display.
+163,exploration,system_reentry_confirmed,1,boolean,Return to same system,J163-R001 frame 44,Actual local view; no orbit.
+163,exploration,system_reentry_confirmed,1,boolean,Return to same system,J163-R001 frame 62,Actual local view; no orbit.
+163,exploration,ecosphere_low,4,orbit index,Reentry stellar report,J163-R001 frame 44,Direct display observation; limited to this trial.
+163,exploration,ecosphere_high,6,orbit index,Reentry stellar report,J163-R001 frame 44,Direct display observation; limited to this trial.
+163,exploration,stellar_class,F,class,Reentry stellar report,J163-R001 frame 44,Direct display observation; limited to this trial.
+163,exploration,candidate_x,230,pixel,Upper-left viewport candidate,J163-R001 frame 44,Approximate position; identity unknown.
+163,exploration,candidate_y,199,pixel,Upper-left viewport candidate,J163-R001 frame 44,Approximate position; identity unknown.
+163,exploration,candidate_x,198,pixel,Upper-left viewport candidate,J163-R001 frame 48,Approximate position; identity unknown.
+163,exploration,candidate_y,175,pixel,Upper-left viewport candidate,J163-R001 frame 48,Approximate position; identity unknown.
+163,exploration,candidate_x,122,pixel,Upper-left viewport candidate,J163-R001 frame 103,Approximate position; identity unknown.
+163,exploration,candidate_y,187,pixel,Upper-left viewport candidate,J163-R001 frame 103,Approximate position; identity unknown.
+163,exploration,sensor_cursor_x,124,pixel,Candidate aiming,J163-R001 frame 103,Approximate cursor center.
+163,exploration,sensor_cursor_y,190,pixel,Candidate aiming,J163-R001 frame 103,Approximate cursor center.
+163,exploration,positive_sensor_result,0,boolean,Center and candidate scan trials,J163-R001 frame 85,"Bounded negative, no object identification."
+163,exploration,positive_sensor_result,0,boolean,Center and candidate scan trials,J163-R001 frame 106,"Bounded negative, no object identification."
+163,exploration,new_orbit_confirmed,0,boolean,Two attempted approaches followed by reentry,J163-R001 frame 113,"Failed trial, no conclusion of inaccessibility."
+163,exploration,energy_decline,0.2,display units,"Mixed maneuvers, time and sensor use",J163-R001 frame 113,Calculated f6 minus f113; not isolated cost.
+163,checkpoint,energy_display,11.7,display units,Independent reopened local system,J163-R003 frame 6,Direct display observation; limited to this trial.
+163,checkpoint,cargo_display,11,percent,Independent reopened local system,J163-R003 frame 6,Direct display observation; limited to this trial.
+163,checkpoint,sector_x,145,map coordinate,Independent reopened local system,J163-R003 frame 6,Direct display observation; limited to this trial.
+163,checkpoint,sector_y,107,map coordinate,Independent reopened local system,J163-R003 frame 6,Direct display observation; limited to this trial.
+163,checkpoint,damage_indicated,0,boolean,Independent reopened local system,J163-R003 frame 6,Direct display observation; limited to this trial.
+163,trade,account_balance,45,MU,Artifact resale and repurchase,J163-R002 frame 28,Direct display observation; limited to this trial.
+163,trade,account_balance,3045,MU,Artifact resale and repurchase,J163-R002 frame 36,Direct display observation; limited to this trial.
+163,trade,account_balance,18045,MU,Artifact resale and repurchase,J163-R002 frame 42,Direct display observation; limited to this trial.
+163,trade,account_balance,18045,MU,Artifact resale and repurchase,J163-R002 frame 48,Direct display observation; limited to this trial.
+163,trade,account_balance,12045,MU,Artifact resale and repurchase,J163-R002 frame 66,Direct display observation; limited to this trial.
+163,trade,account_balance,12045,MU,Artifact resale and repurchase,J163-R002 frame 72,Direct display observation; limited to this trial.
+163,trade,small_artifact_held,0.2,cubic meter,Complete sell inventory,J163-R002 frame 28,Direct displayed volume.
+163,trade,large_artifact_held,0.3,cubic meter,Complete sell inventory,J163-R002 frame 28,Direct displayed volume.
+163,trade,titanium_held,1.1,cubic meter,Complete sell inventory,J163-R002 frame 28,Direct displayed volume.
+163,trade,fuel_held,10.8,cubic meter,Complete sell inventory,J163-R002 frame 28,Direct displayed volume.
+163,trade,small_artifact_held,0,cubic meter,Complete sell inventory,J163-R002 frame 42,Zero indicates absence from visible complete list.
+163,trade,large_artifact_held,0,cubic meter,Complete sell inventory,J163-R002 frame 42,Zero indicates absence from visible complete list.
+163,trade,titanium_held,1.1,cubic meter,Complete sell inventory,J163-R002 frame 42,Direct displayed volume.
+163,trade,fuel_held,10.8,cubic meter,Complete sell inventory,J163-R002 frame 42,Direct displayed volume.
+163,trade,small_artifact_held,0.2,cubic meter,Complete sell inventory,J163-R002 frame 72,Direct displayed volume.
+163,trade,large_artifact_held,0,cubic meter,Complete sell inventory,J163-R002 frame 72,Zero indicates absence from visible complete list.
+163,trade,titanium_held,1.1,cubic meter,Complete sell inventory,J163-R002 frame 72,Direct displayed volume.
+163,trade,fuel_held,10.8,cubic meter,Complete sell inventory,J163-R002 frame 72,Direct displayed volume.
+163,trade,small_resale_quote,3000,MU,Whole-item pricing,J163-R002 frame 28,Displayed quote; actual whole-item pricing corroborated where transacted.
+163,trade,large_resale_quote,15000,MU,Whole-item pricing,J163-R002 frame 28,Displayed quote; actual whole-item pricing corroborated where transacted.
+163,trade,large_resale_quote,15000,MU,Whole-item pricing,J163-R002 frame 36,Displayed quote; actual whole-item pricing corroborated where transacted.
+163,trade,small_buy_quote,6000,MU,Whole-item pricing,J163-R002 frame 48,Displayed quote; actual whole-item pricing corroborated where transacted.
+163,trade,large_buy_quote,30000,MU,Whole-item pricing,J163-R002 frame 48,Displayed quote; actual whole-item pricing corroborated where transacted.
+163,trade,large_buy_quote,30000,MU,Whole-item pricing,J163-R002 frame 66,Displayed quote; actual whole-item pricing corroborated where transacted.
+163,trade,small_resale_quote,3000,MU,Whole-item pricing,J163-R002 frame 72,Displayed quote; actual whole-item pricing corroborated where transacted.
+163,trade,small_sale_credit,3000,MU,Artifact cash reconciliation,J163-R002 frame 36,Calculated from observed account balances.
+163,trade,large_sale_credit,15000,MU,Artifact cash reconciliation,J163-R002 frame 42,Calculated from observed account balances.
+163,trade,combined_sale_credit,18000,MU,Artifact cash reconciliation,J163-R002 frame 42,Calculated from observed account balances.
+163,trade,small_repurchase_debit,6000,MU,Artifact cash reconciliation,J163-R002 frame 66,Calculated from observed account balances.
+163,trade,net_balance_increase,12000,MU,Artifact cash reconciliation,J163-R002 frame 72,Calculated from observed account balances.
+163,trade,small_round_trip_cost,3000,MU,Artifact cash reconciliation,J163-R002 frame 72,Calculated from observed account balances.
+163,trade,small_offered,1,boolean,Complete buy list after sales or repurchase,J163-R002 frame 48,Displayed stock presence; unique-instance identity unknown.
+163,trade,large_offered,1,boolean,Complete buy list after sales or repurchase,J163-R002 frame 48,Displayed stock presence; unique-instance identity unknown.
+163,trade,small_offered,0,boolean,Complete buy list after sales or repurchase,J163-R002 frame 66,Displayed stock presence; unique-instance identity unknown.
+163,trade,large_offered,1,boolean,Complete buy list after sales or repurchase,J163-R002 frame 66,Displayed stock presence; unique-instance identity unknown.
+163,trade,small_buy_to_sell_ratio,2,ratio,"Calculated from f28, f48, f72",J163-R002 frame 72,Derived from listed quotes or volume; no generalized pricing claim.
+163,trade,large_buy_to_sell_ratio,2,ratio,"Calculated from f28, f48, f72",J163-R002 frame 72,Derived from listed quotes or volume; no generalized pricing claim.
+163,trade,net_item_volume_change,-0.3,cubic meter,"Calculated from f28, f48, f72",J163-R002 frame 72,Derived from listed quotes or volume; no generalized pricing claim.
+163,checkpoint,account_balance,12045,MU,Independent reopened sell list,J163-R004 frame 11,Direct display observation; limited to this trial.
+163,checkpoint,small_artifact_held,0.2,cubic meter,Independent reopened sell list,J163-R004 frame 11,Direct display observation; limited to this trial.
+163,checkpoint,large_artifact_held,0,cubic meter,Independent reopened sell list,J163-R004 frame 11,Direct display observation; limited to this trial.
+163,checkpoint,titanium_held,1.1,cubic meter,Independent reopened sell list,J163-R004 frame 11,Direct display observation; limited to this trial.
+163,checkpoint,fuel_held,10.8,cubic meter,Independent reopened sell list,J163-R004 frame 11,Direct display observation; limited to this trial.
+163,checkpoint,small_resale_quote,3000,MU,Independent reopened sell list,J163-R004 frame 11,Direct display observation; limited to this trial.
+163,checkpoint,small_offered,0,boolean,Independent reopened buy list,J163-R004 frame 18,Direct display observation; limited to this trial.
+163,checkpoint,large_offered,1,boolean,Independent reopened buy list,J163-R004 frame 18,Direct display observation; limited to this trial.
+163,checkpoint,large_buy_quote,30000,MU,Independent reopened buy list,J163-R004 frame 18,Direct display observation; limited to this trial.
+163,checkpoint,account_balance,12045,MU,Independent reopened buy list,J163-R004 frame 18,Direct display observation; limited to this trial.

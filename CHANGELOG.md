@@ -1,5 +1,10 @@
 # Changelog
 
+## Journal 163 — 2026-12-22
+
+- Added one archive, 4 runs, 253 matching captures, 240 attempted inputs and 82 curated measurements; no new digest exceptions.
+- Two artifact sales and selective reacquisition of the smaller item confirmed stock availability and cash reconciliation. Two local approaches instead exited and reentered the system; no confirmed orbit or successful candidate sensor identification. See findings for limitations.
+
 ## Journal 162 — 2026-12-22
 
 - Added one archive, 4 runs, 467 matching captures, 788 attempted inputs and 84 curated measurements; no new digest exceptions.
