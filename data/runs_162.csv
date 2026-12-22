@@ -1,0 +1,5 @@
+journal,run_id,source_folder,first_utc,last_utc,capture_records,passive_captures,key_attempts,hash_match,hash_mismatch,file_missing,utc_nondecreasing
+162,J162-R001,crew,2026-12-22T09:26:32.969924+00:00,2026-12-22T09:36:25.398150+00:00,291,182,592,291,0,0,true
+162,J162-R002,contact,2026-12-22T09:26:36.296084+00:00,2026-12-22T09:31:54.592468+00:00,117,70,153,117,0,0,true
+162,J162-R003,verifyCrew,2026-12-22T09:36:34.425002+00:00,2026-12-22T09:38:00.266668+00:00,53,28,35,53,0,0,true
+162,J162-R004,verifyContact,2026-12-22T09:32:12.734241+00:00,2026-12-22T09:32:30.994694+00:00,6,2,8,6,0,0,true

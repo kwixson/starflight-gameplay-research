@@ -1,5 +1,10 @@
 # Changelog
 
+## Journal 162 — 2026-12-22
+
+- Added one archive, 4 runs, 467 matching captures, 788 attempted inputs and 84 curated measurements; no new digest exceptions.
+- Equal paid communications courses produced differing skill gains matching displayed learning rates; mixed crew completed docked preflight, persisted after restart. Deferential hail ended without a substantive reply; alternate F-class stellar entry verified. See findings for limitations.
+
 ## Journal 161 — 2026-12-22
 
 - Added one archive, 4 runs, 245 matching captures, 1,067 attempted inputs and 49 curated measurements; no new digest exceptions.

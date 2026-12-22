@@ -1,0 +1,85 @@
+journal,category,metric,value,unit,context,source_reference,qualification
+162,crew,starting_balance,10100,MU,Healthy depot source,J162-R001 frame 6,Direct display observation; limited to this trial.
+162,crew,initial_assigned_roles_same_file,6,count,Human file1 initial roster,J162-R001 frame 52,Direct display observation; limited to this trial.
+162,crew,occupied_file_create_refusal,1,boolean,Create attempted on occupied file1,J162-R001 frame 138,Direct display observation; limited to this trial.
+162,crew,empty_file_observed,1,boolean,File2 before recruitment,J162-R001 frame 141,Direct display observation; limited to this trial.
+162,crew,communications_skill,0,points,Velox file2 before paid training,J162-R001 frame 155,Direct display observation; limited to this trial.
+162,crew,learning_rate,6,display units,Velox file2 before training,J162-R001 frame 155,Direct display observation; limited to this trial.
+162,crew,engineering_skill,50,points,Velox file2 before training,J162-R001 frame 155,Direct display observation; limited to this trial.
+162,crew,balance,10100,MU,Velox communications quote before purchase,J162-R001 frame 170,Direct display observation; limited to this trial.
+162,crew,session_cost,300,MU/session,Velox communications quote,J162-R001 frame 170,Direct display observation; limited to this trial.
+162,crew,displayed_max_sessions,15,sessions,Velox communications before purchase,J162-R001 frame 170,Direct display observation; limited to this trial.
+162,crew,communications_skill,12,points,Velox file2 after two sessions,J162-R001 frame 174,Direct display observation; limited to this trial.
+162,crew,communications_skill,30,points,Human file1 before two sessions,J162-R001 frame 188,Direct display observation; limited to this trial.
+162,crew,learning_rate,9,display units,Human file1 before training,J162-R001 frame 188,Direct display observation; limited to this trial.
+162,crew,balance,9500,MU,"After Velox course, before human course",J162-R001 frame 188,Direct display observation; limited to this trial.
+162,crew,session_cost,300,MU/session,Human communications quote,J162-R001 frame 188,Direct display observation; limited to this trial.
+162,crew,displayed_max_sessions,19,sessions,Human communications before purchase,J162-R001 frame 188,Direct display observation; limited to this trial.
+162,crew,communications_skill,48,points,Human file1 after two sessions,J162-R001 frame 192,Direct display observation; limited to this trial.
+162,crew,balance,8900,MU,After both courses,J162-R001 frame 203,Direct display observation; limited to this trial.
+162,crew,displayed_max_sessions,17,sessions,Human renewed communications quote,J162-R001 frame 203,Direct display observation; limited to this trial.
+162,crew,engineering_skill,30,points,Previous engineer during assignment,J162-R001 frame 240,Direct display observation; limited to this trial.
+162,crew,engineering_skill,50,points,New engineering candidate file2,J162-R001 frame 243,Direct display observation; limited to this trial.
+162,crew,communications_skill,12,points,New engineering candidate file2 after training,J162-R001 frame 243,Direct display observation; limited to this trial.
+162,crew,assigned_engineer_changed,1,boolean,File2 assigned as engineer,J162-R001 frame 246,Direct display observation; limited to this trial.
+162,crew,distinct_assigned_personnel,2,count,Final confirmed crew roster,J162-R001 frame 251,Direct display observation; limited to this trial.
+162,crew,preflight_completed,1,boolean,Mixed crew boarded successfully,J162-R001 frame 265,Direct display observation; limited to this trial.
+162,crew,cargo_load,100,percent,Mixed crew boarding,J162-R001 frame 265,Direct display observation; limited to this trial.
+162,crew,energy,17.4,display units,Mixed crew boarding,J162-R001 frame 265,Direct display observation; limited to this trial.
+162,crew,engineer_role_confirmed,1,boolean,Engineer menu identifies newly assigned member,J162-R001 frame 272,Direct display observation; limited to this trial.
+162,crew,sessions_requested,2,sessions,Velox communications,J162-R001 frame 171,Attempted input and skill change; accepted count supported by debit and gain.
+162,crew,skill_gain,12,points,Velox communications,J162-R001 frame 174,Calculated from f155 and f174; other displayed skills unchanged.
+162,crew,gain_per_session,6,points/session,Velox communications,J162-R001 frame 174,Calculated for the two requested sessions; matches displayed learning rate.
+162,crew,training_debit,600,MU,Velox communications,J162-R001 frame 188,Calculated from f170 and f188 balances.
+162,crew,cost_per_skill_point,50,MU/point,Velox communications,J162-R001 frame 188,Calculated 600/12 from displayed balance and gain.
+162,crew,sessions_requested,2,sessions,Human communications,J162-R001 frame 189,Attempted input and skill change; accepted count supported by debit and gain.
+162,crew,skill_gain,18,points,Human communications,J162-R001 frame 192,Calculated from f188 and f192.
+162,crew,gain_per_session,9,points/session,Human communications,J162-R001 frame 192,Calculated for the two requested sessions; matches displayed learning rate.
+162,crew,training_debit,600,MU,Human communications,J162-R001 frame 203,Calculated from f188 and f203 balances.
+162,crew,cost_per_skill_point,33.33,MU/point,Human communications,J162-R001 frame 203,Calculated 600/18; rounded to hundredths.
+162,crew,total_training_debit,1200,MU,Two equal-session courses,J162-R001 frame 203,Calculated from f170 and f203.
+162,crew,creation_net_balance_change,0,MU,From depot to first training quote,J162-R001 frame 170,Calculated from f6 and f170: no visible net debit; not an isolated recruitment fee measure.
+162,crew,engineer_skill_difference,20,points,New engineer versus prior engineer,J162-R001 frame 243,Calculated from f240 and f243; no operational repair efficacy measured.
+162,crew,engineer_role_confirmed,1,boolean,Independent reboot in engineer view,J162-R003 frame 6,Direct display observation; limited to this trial.
+162,crew,communications_skill,48,points,Human file1 independently reopened,J162-R003 frame 35,Direct display observation; limited to this trial.
+162,crew,communications_skill,12,points,Velox file2 independently reopened,J162-R003 frame 50,Direct display observation; limited to this trial.
+162,crew,engineering_skill,50,points,Velox file2 independently reopened,J162-R003 frame 50,Direct display observation; limited to this trial.
+162,crew,balance,8900,MU,Independent renewed quote,J162-R003 frame 50,Direct display observation; limited to this trial.
+162,crew,displayed_max_sessions,15,sessions,Velox renewed quote after reopening,J162-R003 frame 50,Direct display observation; limited to this trial.
+162,crew,session_cost,300,MU/session,Independent renewed quote,J162-R003 frame 50,Direct display observation; limited to this trial.
+162,exploration,system_x,150,coordinate,Post-story contact source,J162-R002 frame 6,Direct display observation; limited to this trial.
+162,exploration,system_y,98,coordinate,Post-story contact source,J162-R002 frame 6,Direct display observation; limited to this trial.
+162,exploration,energy,15.4,display units,Source status,J162-R002 frame 6,Direct display observation; limited to this trial.
+162,exploration,cargo_load,15,percent,Source status,J162-R002 frame 6,Direct display observation; limited to this trial.
+162,communication,outgoing_hail_observed,1,boolean,Deferential posture,J162-R002 frame 14,Direct display observation; limited to this trial.
+162,communication,encounter_termination_observed,1,boolean,After deferential hail,J162-R002 frame 19,Direct display observation; limited to this trial.
+162,exploration,energy,15.4,display units,After termination,J162-R002 frame 19,Direct display observation; limited to this trial.
+162,exploration,target_x,145,coordinate,Selected route,J162-R002 frame 54,Direct display observation; limited to this trial.
+162,exploration,target_y,107,coordinate,Selected route,J162-R002 frame 54,Direct display observation; limited to this trial.
+162,exploration,map_distance_quote,10,display units,Selected route,J162-R002 frame 54,Direct display observation; limited to this trial.
+162,exploration,map_fuel_quote,4,display units,Selected route,J162-R002 frame 54,Direct display observation; limited to this trial.
+162,exploration,energy,15.4,display units,Map closed,J162-R002 frame 57,Direct display observation; limited to this trial.
+162,exploration,system_x,149,coordinate,NW route,J162-R002 frame 65,Direct display observation; limited to this trial.
+162,exploration,system_y,99,coordinate,NW route,J162-R002 frame 65,Direct display observation; limited to this trial.
+162,exploration,energy,15.35,display units,NW route,J162-R002 frame 65,Direct display observation; limited to this trial.
+162,exploration,system_x,145,coordinate,Intermediate route,J162-R002 frame 70,Direct display observation; limited to this trial.
+162,exploration,system_y,103,coordinate,Intermediate route,J162-R002 frame 70,Direct display observation; limited to this trial.
+162,exploration,energy,13.3,display units,Intermediate route,J162-R002 frame 70,Direct display observation; limited to this trial.
+162,exploration,system_x,145,coordinate,Near entry,J162-R002 frame 73,Direct display observation; limited to this trial.
+162,exploration,system_y,105,coordinate,Near entry,J162-R002 frame 73,Direct display observation; limited to this trial.
+162,exploration,system_x,145,coordinate,Actual stellar entry,J162-R002 frame 76,Direct display observation; limited to this trial.
+162,exploration,system_y,107,coordinate,Actual stellar entry,J162-R002 frame 76,Direct display observation; limited to this trial.
+162,exploration,ecosphere_lower,4,orbit index,Stellar display,J162-R002 frame 76,Direct display observation; limited to this trial.
+162,exploration,ecosphere_upper,6,orbit index,Stellar display,J162-R002 frame 76,Direct display observation; limited to this trial.
+162,exploration,energy,11.9,display units,Fresh status after entry,J162-R002 frame 98,Direct display observation; limited to this trial.
+162,exploration,cargo_load,11,percent,Fresh status after entry,J162-R002 frame 98,Direct display observation; limited to this trial.
+162,exploration,actual_system_entry,1,boolean,Confirmed F-class stellar panel,J162-R002 frame 76,Direct display observation; limited to this trial.
+162,communication,substantive_incoming_replies_confirmed,0,count,Bounded deferential hail before encounter terminated,J162-R002 frame 19,Negative dialogue trial; does not establish the cause of departure or contact identity.
+162,exploration,displayed_energy_decline,3.5,display units,Map exit to fresh arrival status,J162-R002 frame 98,Calculated f57 minus f98; cumulative timing/route and entry; not isolated fuel cost.
+162,exploration,forecast_minus_displayed_decline,0.5,display units,Single route quote versus displayed change,J162-R002 frame 98,Calculated f54 quote minus f57-to-f98 difference; no general predictive law.
+162,exploration,system_x,145,coordinate,Independent stellar entry reboot,J162-R004 frame 6,Direct display observation; limited to this trial.
+162,exploration,system_y,107,coordinate,Independent stellar entry reboot,J162-R004 frame 6,Direct display observation; limited to this trial.
+162,exploration,energy,11.9,display units,Independent stellar entry reboot,J162-R004 frame 6,Direct display observation; limited to this trial.
+162,exploration,cargo_load,11,percent,Independent stellar entry reboot,J162-R004 frame 6,Direct display observation; limited to this trial.
+162,exploration,ecosphere_lower,4,orbit index,Independent stellar entry reboot,J162-R004 frame 6,Direct display observation; limited to this trial.
+162,exploration,ecosphere_upper,6,orbit index,Independent stellar entry reboot,J162-R004 frame 6,Direct display observation; limited to this trial.

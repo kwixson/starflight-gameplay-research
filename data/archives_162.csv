@@ -1,0 +1,2 @@
+journal,archive_filename,research_title,archive_bytes,archive_sha256,zip_crc,run_logs,capture_records,hash_match,hash_mismatch,file_missing,key_attempts,first_utc,last_utc,archive_crc32
+162,Starflight_Journal_162.zip,Comparative crew training and alternative contact route,2705867,3b094239c3444b5506c45dc83ee0cf5786594f47e30a4a2aececa54b28e8114a,pass,4,467,467,0,0,788,2026-12-22T09:26:32.969924+00:00,2026-12-22T09:38:00.266668+00:00,6c62f4ec
