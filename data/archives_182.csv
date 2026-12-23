@@ -1,0 +1,2 @@
+journal,archive_filename,research_title,archive_bytes,archive_sha256,zip_crc,run_logs,capture_records,hash_match,hash_mismatch,file_missing,key_attempts,first_utc,last_utc,archive_crc32
+182,Starflight_Journal_182.zip,"Engine upgrade accounting, sensor repair progress and high-latitude landing",2078969,13fc6393200feb285182bfe439e0fe28f32bee3d69bae76423f334d52fd269bf,pass,6,350,350,0,0,805,2026-12-23T05:22:38.846617+00:00,2026-12-23T05:32:45.344200+00:00,7a03f2c6

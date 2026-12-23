@@ -1,5 +1,11 @@
 # Changelog
 
+## Journal 182 — 2026-12-23
+
+- Added one archive, 6 runs, 350 matching captures, 805 attempted inputs, 92 curated observations, and no digest exceptions.
+- Actual class-two engine sale credited 7,600 MU; class-three purchase debited 20,000 MU, with displayed acceleration 9G→13G at unchanged final mass.
+- Sensor efficiency 39→42% during bounded movement; contact interrupted follow-up. Safe 70N26E landing and rover return; no ore or second orbital arrival.
+
 ## Journal 181 — 2026-12-22
 
 - Added one archive, 8 runs, 894 matching captures, 1450 attempted inputs, 128 curated observations, and no digest exceptions.

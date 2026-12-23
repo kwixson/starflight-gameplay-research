@@ -1,0 +1,10 @@
+# Journal 182 — equipment accounting, sensor progress, high-latitude landing
+
+- **Equipment transaction (R004 f38,42,84,99):** same one-pod configuration. Class-two engine: 110 displayed tons, 9G, 20,322 MU. Removal: 60 tons, 0G, 27,922 MU. Class-three purchase: 110 tons, 13G, 7,922 MU. Calculated credit 7,600 MU (95% of class-two quote), debit 20,000 MU, net expense 12,400 MU; +4G rated, unchanged final displayed mass/fuel. Does not measure realized acceleration or propulsion economy. Earlier selection attempts did not purchase an engine, but UI-state ambiguity precludes a universal replacement rule.
+- **Sensor maintenance (R003 f12,15,29,35,52):** older damaged expedition source, not the newly trained engineer. Displayed sensor efficiency rose from 39% to 42%, both operative, repair still active; estimate three days at both observations. Actual bounded movement and renewed hostile contact intervene. No full repair, material tally, isolated repair rate or cost. Ended unsaved, no claim of disengagement.
+- **Exploration (R001 f6,32,38,47,73,77,85,95; R005 f6):** orbit 4, 0.24G airless rock body, safe landing at 70N 26E. Initial rover energy 100%, efficiency 75%, ship 1 km; after one effective return step energy 99%, efficiency 64%, distance 0, vitality 100% throughout. No identified resource scan, collection or change to displayed fuel 18.1; terrain patches not established as ore. Independently reopened normal save.
+- **Negative navigation (R002 f24,31,33,55):** local F-class system with two tracks visible; movement did not establish a second orbit. No new fuel reading, so no route-cost inference. Stopped without committing uncertain position.
+
+All values are bounded observations or labeled arithmetic from recorded displays, not a reconstructed game specification. Capture data includes attempted inputs as counts only; frame images and exact inputs remain private. 
+
+Independent R006 f6 reopened class-three engine, mass 110, 13G, fuel 2.0 and 7,922 MU; the buy-context footer required removal of existing equipment first, supporting the tested procedure, not a general rule governing every item.

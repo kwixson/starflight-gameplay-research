@@ -1,0 +1,93 @@
+journal,category,metric,value,unit,context,source_reference,qualification
+182,exploration,sector_x,131,sector,Reopened orbit4,J182-R001 frame 6,Direct display observation; limited to this trial.
+182,exploration,sector_y,116,sector,Reopened orbit4,J182-R001 frame 6,Direct display observation; limited to this trial.
+182,exploration,orbit_number,4,orbit,Reopened orbit4,J182-R001 frame 6,Direct display observation; limited to this trial.
+182,exploration,gravity,0.24,G,Reopened orbit4,J182-R001 frame 6,Direct display observation; limited to this trial.
+182,exploration,atmosphere_present,0,boolean,Reopened orbit4,J182-R001 frame 6,Direct display observation; limited to this trial.
+182,exploration,global_weather_present,0,boolean,Reopened orbit4,J182-R001 frame 6,Direct display observation; limited to this trial.
+182,exploration,ship_energy,18.1,display units,Reopened orbit4,J182-R001 frame 6,Direct display observation; limited to this trial.
+182,exploration,ship_cargo,18,percent,Reopened orbit4,J182-R001 frame 6,Direct display observation; limited to this trial.
+182,exploration,damage_present,0,boolean,Reopened orbit4,J182-R001 frame 6,Direct display observation; limited to this trial.
+182,exploration,latitude,70,degrees north,Selected polar site,J182-R001 frame 32,Direct display observation; limited to this trial.
+182,exploration,longitude,26,degrees east,Selected polar site,J182-R001 frame 32,Direct display observation; limited to this trial.
+182,exploration,safe_landing,1,boolean,Selected site,J182-R001 frame 38,Direct display observation; limited to this trial.
+182,exploration,rover_energy,100,percent,Initial rover at selected site,J182-R001 frame 47,Direct display observation; limited to this trial.
+182,exploration,rover_efficiency,75,percent,Initial rover at selected site,J182-R001 frame 47,Direct display observation; limited to this trial.
+182,exploration,rover_cargo,0,percent,Initial rover at selected site,J182-R001 frame 47,Direct display observation; limited to this trial.
+182,exploration,crew_vitality,100,percent,Initial rover at selected site,J182-R001 frame 47,Direct display observation; limited to this trial.
+182,exploration,ship_distance,1,km,Initial rover at selected site,J182-R001 frame 47,Direct display observation; limited to this trial.
+182,mining,identified_scan_target,0,boolean,Brown patch cursor scan,J182-R001 frame 77,Failed to identify resource; not proof of ore absence.
+182,exploration,rover_energy,99,percent,One effective step north to ship,J182-R001 frame 85,Direct display observation; limited to this trial.
+182,exploration,rover_efficiency,64,percent,One effective step north to ship,J182-R001 frame 85,Direct display observation; limited to this trial.
+182,exploration,rover_cargo,0,percent,One effective step north to ship,J182-R001 frame 85,Direct display observation; limited to this trial.
+182,exploration,crew_vitality,100,percent,One effective step north to ship,J182-R001 frame 85,Direct display observation; limited to this trial.
+182,exploration,ship_distance,0,km,One effective step north to ship,J182-R001 frame 85,Direct display observation; limited to this trial.
+182,exploration,rover_energy_change,-1,percentage points,Start to adjacent sample,J182-R001 frame 85,Calculated f47 to f85; terrain causation not isolated.
+182,exploration,rover_efficiency_change,-11,percentage points,Start to adjacent sample,J182-R001 frame 85,Calculated f47 to f85; terrain causation not isolated.
+182,exploration,ship_fuel_manifest,18.1,m3,After reboarding,J182-R001 frame 95,Direct display observation; limited to this trial.
+182,mining,ore_gain,0,m3,Only fuel in manifest,J182-R001 frame 95,Negative bounded test; no extraction attempt on identified ore.
+182,exploration,latitude,70,degrees north,Independent landed reopen,J182-R005 frame 6,Direct display observation; limited to this trial.
+182,exploration,longitude,26,degrees east,Independent landed reopen,J182-R005 frame 6,Direct display observation; limited to this trial.
+182,exploration,ship_fuel_manifest,18.1,m3,Independent landed reopen,J182-R005 frame 6,Direct display observation; limited to this trial.
+182,navigation,sector_x,131,sector,Local system after orbit exit,J182-R002 frame 24,Direct display observation; limited to this trial.
+182,navigation,sector_y,116,sector,Local system after orbit exit,J182-R002 frame 24,Direct display observation; limited to this trial.
+182,navigation,planetary_tracks_visible,2,count,Local system after orbit exit,J182-R002 frame 24,Direct display observation; limited to this trial.
+182,navigation,ecosphere_lower,4,orbit,Local system after orbit exit,J182-R002 frame 24,Direct display observation; limited to this trial.
+182,navigation,ecosphere_upper,6,orbit,Local system after orbit exit,J182-R002 frame 24,Direct display observation; limited to this trial.
+182,navigation,second_orbit_verified,0,boolean,Second-target approach ended in local space,J182-R002 frame 55,Failed bounded trial; no new fuel reading.
+182,maintenance,sensor_efficiency,39,percent,Sensor before repair,J182-R003 frame 12,Direct display observation; limited to this trial.
+182,maintenance,sensor_operational,1,boolean,Sensor before repair,J182-R003 frame 12,Direct display observation; limited to this trial.
+182,maintenance,estimated_repair_time,3,days,Sensor before repair,J182-R003 frame 12,Direct display observation; limited to this trial.
+182,maintenance,sensor_repair_started,1,boolean,Accepted work,J182-R003 frame 15,Direct display observation; limited to this trial.
+182,navigation,sector_x,139,sector,Short movement,J182-R003 frame 29,Direct display observation; limited to this trial.
+182,navigation,sector_y,103,sector,Short movement,J182-R003 frame 29,Direct display observation; limited to this trial.
+182,navigation,sector_x,138,sector,Return and received contact,J182-R003 frame 35,Direct display observation; limited to this trial.
+182,navigation,sector_y,103,sector,Return and received contact,J182-R003 frame 35,Direct display observation; limited to this trial.
+182,navigation,contact_received,1,boolean,Return and received contact,J182-R003 frame 35,Direct display observation; limited to this trial.
+182,maintenance,sensor_efficiency,42,percent,Following short travel and contact,J182-R003 frame 52,Direct display observation; limited to this trial.
+182,maintenance,sensor_operational,1,boolean,Following short travel and contact,J182-R003 frame 52,Direct display observation; limited to this trial.
+182,maintenance,estimated_repair_time,3,days,Following short travel and contact,J182-R003 frame 52,Direct display observation; limited to this trial.
+182,maintenance,sensor_repair_active,1,boolean,Following short travel and contact,J182-R003 frame 52,Direct display observation; limited to this trial.
+182,maintenance,sensor_efficiency_change,3,percentage points,Compared f12 with f52,J182-R003 frame 52,"Calculated; movement and time not isolated, hostile contact present."
+182,crew,engineering,200,skill points,Source human file,J182-R004 frame 6,Direct display observation; limited to this trial.
+182,crew,science,250,skill points,Source human file,J182-R004 frame 6,Direct display observation; limited to this trial.
+182,crew,navigation,200,skill points,Source human file,J182-R004 frame 6,Direct display observation; limited to this trial.
+182,crew,communications,200,skill points,Source human file,J182-R004 frame 6,Direct display observation; limited to this trial.
+182,crew,medicine,30,skill points,Source human file,J182-R004 frame 6,Direct display observation; limited to this trial.
+182,crew,learning,9,display units,Source human file,J182-R004 frame 6,Direct display observation; limited to this trial.
+182,crew,vitality,79,percent,Source human file,J182-R004 frame 6,Direct display observation; limited to this trial.
+182,equipment,engine_class,2,class,Initial class2 configuration,J182-R004 frame 38,Direct display observation; limited to this trial.
+182,equipment,mass,110,display tons,Initial class2 configuration,J182-R004 frame 38,Direct display observation; limited to this trial.
+182,equipment,acceleration,9,display G,Initial class2 configuration,J182-R004 frame 38,Direct display observation; limited to this trial.
+182,equipment,fuel,2,m3,Initial class2 configuration,J182-R004 frame 38,Direct display observation; limited to this trial.
+182,equipment,cargo_pods,1,count,Initial class2 configuration,J182-R004 frame 38,Direct display observation; limited to this trial.
+182,equipment,balance,20322,MU,Initial class2 configuration,J182-R004 frame 38,Direct display observation; limited to this trial.
+182,equipment,engine_quote,1000,MU,Class 1 list price,J182-R004 frame 42,Quote only.
+182,equipment,engine_quote,8000,MU,Class 2 list price,J182-R004 frame 42,Quote only.
+182,equipment,engine_quote,20000,MU,Class 3 list price,J182-R004 frame 42,Quote only.
+182,equipment,engine_quote,40000,MU,Class 4 list price,J182-R004 frame 42,Quote only.
+182,equipment,engine_quote,100000,MU,Class 5 list price,J182-R004 frame 42,Quote only.
+182,equipment,engine_class,0,class (none),After selling class2,J182-R004 frame 84,Direct display observation; limited to this trial.
+182,equipment,mass,60,display tons,After selling class2,J182-R004 frame 84,Direct display observation; limited to this trial.
+182,equipment,acceleration,0,display G,After selling class2,J182-R004 frame 84,Direct display observation; limited to this trial.
+182,equipment,fuel,2,m3,After selling class2,J182-R004 frame 84,Direct display observation; limited to this trial.
+182,equipment,balance,27922,MU,After selling class2,J182-R004 frame 84,Direct display observation; limited to this trial.
+182,trade,engine_sale_credit,7600,MU,Calculated f38 to f84,J182-R004 frame 84,Calculated difference in displayed balance.
+182,trade,sale_quote_fraction,95,percent,7600 / 8000 class2 quote,J182-R004 frame 84,Calculated; one transaction only.
+182,equipment,engine_class,3,class,Class3 installed,J182-R004 frame 99,Direct display observation; limited to this trial.
+182,equipment,mass,110,display tons,Class3 installed,J182-R004 frame 99,Direct display observation; limited to this trial.
+182,equipment,acceleration,13,display G,Class3 installed,J182-R004 frame 99,Direct display observation; limited to this trial.
+182,equipment,fuel,2,m3,Class3 installed,J182-R004 frame 99,Direct display observation; limited to this trial.
+182,equipment,cargo_pods,1,count,Class3 installed,J182-R004 frame 99,Direct display observation; limited to this trial.
+182,equipment,balance,7922,MU,Class3 installed,J182-R004 frame 99,Direct display observation; limited to this trial.
+182,equipment,net_expense,12400,MU,Initial compared with upgraded configuration,J182-R004 frame 99,"Calculated from f38, f84 and f99; not measured propulsion performance."
+182,equipment,purchase_debit,20000,MU,Initial compared with upgraded configuration,J182-R004 frame 99,"Calculated from f38, f84 and f99; not measured propulsion performance."
+182,equipment,rated_acceleration_change,4,display G,Initial compared with upgraded configuration,J182-R004 frame 99,"Calculated from f38, f84 and f99; not measured propulsion performance."
+182,equipment,display_mass_change,0,display tons,Initial compared with upgraded configuration,J182-R004 frame 99,"Calculated from f38, f84 and f99; not measured propulsion performance."
+182,equipment,engine_class,3,class,Independent configuration reopen,J182-R006 frame 6,Direct display observation; limited to this trial.
+182,equipment,mass,110,display tons,Independent configuration reopen,J182-R006 frame 6,Direct display observation; limited to this trial.
+182,equipment,acceleration,13,display G,Independent configuration reopen,J182-R006 frame 6,Direct display observation; limited to this trial.
+182,equipment,fuel,2,m3,Independent configuration reopen,J182-R006 frame 6,Direct display observation; limited to this trial.
+182,equipment,cargo_pods,1,count,Independent configuration reopen,J182-R006 frame 6,Direct display observation; limited to this trial.
+182,equipment,balance,7922,MU,Independent configuration reopen,J182-R006 frame 6,Direct display observation; limited to this trial.
+182,equipment,removal_required_prompt,1,boolean,Independent configuration reopen,J182-R006 frame 6,Direct display observation; limited to this trial.
