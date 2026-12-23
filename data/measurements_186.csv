@@ -1,0 +1,84 @@
+journal,category,metric,value,unit,context,source_reference,qualification
+186,navigation,energy,13.4,units,Home sector source,J186-R001 frame 6,Direct display observation; limited to this trial.
+186,navigation,cargo_used,36,percent,Home sector source,J186-R001 frame 6,Direct display observation; limited to this trial.
+186,navigation,dock_invitation,1,observed,Normal return to station,J186-R001 frame 94,Direct display observation; limited to this trial.
+186,navigation,bay_closure,1,observed,Normal return to station,J186-R001 frame 102,Direct display observation; limited to this trial.
+186,navigation,docked,1,observed,Normal return to station,J186-R001 frame 129,Direct display observation; limited to this trial.
+186,navigation,disembarked,1,observed,Normal return to station,J186-R001 frame 176,Direct display observation; limited to this trial.
+186,cargo,tungsten,7.7,m3,After verified dock,J186-R001 frame 159,Direct display observation; limited to this trial.
+186,cargo,tungsten_displayed_value,340,MU/m3,"Manifest only, not trade execution",J186-R001 frame 159,Direct display observation; limited to this trial.
+186,cargo,chromium,11.4,m3,After verified dock,J186-R001 frame 159,Direct display observation; limited to this trial.
+186,cargo,chromium_displayed_value,260,MU/m3,"Manifest only, not trade execution",J186-R001 frame 159,Direct display observation; limited to this trial.
+186,cargo,promethium,4.3,m3,After verified dock,J186-R001 frame 159,Direct display observation; limited to this trial.
+186,cargo,promethium_displayed_value,300,MU/m3,"Manifest only, not trade execution",J186-R001 frame 159,Direct display observation; limited to this trial.
+186,cargo,fuel,13.4,m3,After verified dock,J186-R001 frame 159,Direct display observation; limited to this trial.
+186,cargo,fuel_displayed_value,1000,MU/m3,"Manifest only, not trade execution",J186-R001 frame 159,Direct display observation; limited to this trial.
+186,economy,completed_chromium_sale,0,observed,Bounded concourse trial,J186-R001 frame 227,Failed trial; no sale or balance change verified.
+186,economy,bank_balance,25570,MU,Station source bank records,J186-R002 frame 14,Direct display observation; limited to this trial.
+186,economy,historical_bonus,50000,MU,Station source bank records,J186-R002 frame 14,Direct display observation; limited to this trial.
+186,economy,historical_fine,32000,MU,Station source bank records,J186-R002 frame 14,Direct display observation; limited to this trial.
+186,economy,historical_trade_credit,192,MU,Station source bank records,J186-R002 frame 14,Direct display observation; limited to this trial.
+186,operations,historical_evaluation_number,2,index,Previous recommendation record,J186-R002 frame 252,Direct display observation; limited to this trial.
+186,operations,historical_evaluation_bonus,50000,MU,Previous recommendation record,J186-R002 frame 252,"Historical claim, not new payment."
+186,crew,science,50,points,human candidate display,J186-R003 frame 47,Direct display observation; limited to this trial.
+186,crew,navigation,30,points,human candidate display,J186-R003 frame 47,Direct display observation; limited to this trial.
+186,crew,engineering,30,points,human candidate display,J186-R003 frame 47,Direct display observation; limited to this trial.
+186,crew,communications,30,points,human candidate display,J186-R003 frame 47,Direct display observation; limited to this trial.
+186,crew,medicine,30,points,human candidate display,J186-R003 frame 47,Direct display observation; limited to this trial.
+186,crew,durability,6,points,human candidate display,J186-R003 frame 47,Direct display observation; limited to this trial.
+186,crew,learning,9,points,human candidate display,J186-R003 frame 47,Direct display observation; limited to this trial.
+186,crew,science,30,points,insect candidate display,J186-R003 frame 52,Direct display observation; limited to this trial.
+186,crew,navigation,50,points,insect candidate display,J186-R003 frame 52,Direct display observation; limited to this trial.
+186,crew,engineering,50,points,insect candidate display,J186-R003 frame 52,Direct display observation; limited to this trial.
+186,crew,communications,0,points,insect candidate display,J186-R003 frame 52,Direct display observation; limited to this trial.
+186,crew,medicine,0,points,insect candidate display,J186-R003 frame 52,Direct display observation; limited to this trial.
+186,crew,durability,8,points,insect candidate display,J186-R003 frame 52,Direct display observation; limited to this trial.
+186,crew,learning,6,points,insect candidate display,J186-R003 frame 52,Direct display observation; limited to this trial.
+186,crew,science,30,points,reptile candidate display,J186-R003 frame 57,Direct display observation; limited to this trial.
+186,crew,navigation,30,points,reptile candidate display,J186-R003 frame 57,Direct display observation; limited to this trial.
+186,crew,engineering,30,points,reptile candidate display,J186-R003 frame 57,Direct display observation; limited to this trial.
+186,crew,communications,50,points,reptile candidate display,J186-R003 frame 57,Direct display observation; limited to this trial.
+186,crew,medicine,0,points,reptile candidate display,J186-R003 frame 57,Direct display observation; limited to this trial.
+186,crew,durability,6,points,reptile candidate display,J186-R003 frame 57,Direct display observation; limited to this trial.
+186,crew,learning,7,points,reptile candidate display,J186-R003 frame 57,Direct display observation; limited to this trial.
+186,crew,science,10,points,plant candidate display,J186-R003 frame 62,Direct display observation; limited to this trial.
+186,crew,navigation,30,points,plant candidate display,J186-R003 frame 62,Direct display observation; limited to this trial.
+186,crew,engineering,10,points,plant candidate display,J186-R003 frame 62,Direct display observation; limited to this trial.
+186,crew,communications,50,points,plant candidate display,J186-R003 frame 62,Direct display observation; limited to this trial.
+186,crew,medicine,50,points,plant candidate display,J186-R003 frame 62,Direct display observation; limited to this trial.
+186,crew,durability,2,points,plant candidate display,J186-R003 frame 62,Direct display observation; limited to this trial.
+186,crew,learning,10,points,plant candidate display,J186-R003 frame 62,Direct display observation; limited to this trial.
+186,crew,balance,26022,MU,New plant candidate training,J186-R003 frame 92,Direct display observation; limited to this trial.
+186,crew,session_price,300,MU,New plant candidate training,J186-R003 frame 92,Direct display observation; limited to this trial.
+186,crew,max_sessions,20,sessions,New plant candidate training,J186-R003 frame 92,Direct display observation; limited to this trial.
+186,crew,medicine,80,points,New plant candidate training,J186-R003 frame 99,Direct display observation; limited to this trial.
+186,crew,balance,25122,MU,New plant candidate training,J186-R003 frame 117,Direct display observation; limited to this trial.
+186,crew,max_sessions,17,sessions,New plant candidate training,J186-R003 frame 117,Direct display observation; limited to this trial.
+186,crew,medicine_gain,30,points,3 sessions; 80 minus 50,J186-R003 frame 99,Derived from frames 62 and 99.
+186,economy,training_debit,900,MU,Three sessions,J186-R003 frame 117,Derived from frames 92 and 117.
+186,crew,medicine,80,points,Independent reopen,J186-R007 frame 6,Direct display observation; limited to this trial.
+186,economy,bank_balance,25122,MU,Independent reopen training prompt,J186-R007 frame 19,Direct display observation; limited to this trial.
+186,exploration,mass,1e+22,tons,Polar site trial,J186-R004 frame 15,Direct display observation; limited to this trial.
+186,exploration,bio,34,rating,Polar site trial,J186-R004 frame 15,Direct display observation; limited to this trial.
+186,exploration,mineral,20,rating,Polar site trial,J186-R004 frame 15,Direct display observation; limited to this trial.
+186,exploration,gravity,2.5,G,Polar site trial,J186-R004 frame 22,Direct display observation; limited to this trial.
+186,exploration,latitude,78,deg N,Polar site trial,J186-R004 frame 63,Direct display observation; limited to this trial.
+186,exploration,longitude,20,deg E,Polar site trial,J186-R004 frame 63,Direct display observation; limited to this trial.
+186,exploration,safe_landing,1,observed,Polar site trial,J186-R004 frame 83,Direct display observation; limited to this trial.
+186,exploration,energy,100,percent,Polar site trial,J186-R004 frame 93,Direct display observation; limited to this trial.
+186,exploration,vitality,100,points,Polar site trial,J186-R004 frame 93,Direct display observation; limited to this trial.
+186,exploration,efficiency,13,rating,Polar site trial,J186-R004 frame 93,Direct display observation; limited to this trial.
+186,exploration,cargo,0,percent,Polar site trial,J186-R004 frame 93,Direct display observation; limited to this trial.
+186,exploration,energy,99,percent,Polar site trial,J186-R004 frame 118,Direct display observation; limited to this trial.
+186,exploration,vitality,100,points,Polar site trial,J186-R004 frame 118,Direct display observation; limited to this trial.
+186,exploration,efficiency,13,rating,Polar site trial,J186-R004 frame 118,Direct display observation; limited to this trial.
+186,exploration,cargo,0,percent,Polar site trial,J186-R004 frame 118,Direct display observation; limited to this trial.
+186,exploration,fuel,12.3,m3,Polar site trial,J186-R004 frame 134,Direct display observation; limited to this trial.
+186,exploration,mass,2e+20,tons,Inner-orbit survey and log test,J186-R005 frame 15,Direct display observation; limited to this trial.
+186,exploration,bio,0,rating,Inner-orbit survey and log test,J186-R005 frame 15,Direct display observation; limited to this trial.
+186,exploration,mineral,23,rating,Inner-orbit survey and log test,J186-R005 frame 15,Direct display observation; limited to this trial.
+186,exploration,gravity,0.04,G,Inner-orbit survey and log test,J186-R005 frame 22,Direct display observation; limited to this trial.
+186,log,player_note_length,13,characters,Inner-orbit survey and log test,J186-R005 frame 62,Direct display observation; limited to this trial.
+186,log,note_retained,1,observed,Inner-orbit survey and log test,J186-R005 frame 74,Direct display observation; limited to this trial.
+186,log,note_retained_after_save,1,observed,Independent reopen,J186-R006 frame 6,Direct display observation; limited to this trial.
+186,exploration,landing_retained,1,observed,Independent reopen,J186-R008 frame 6,Direct display observation; limited to this trial.

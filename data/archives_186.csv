@@ -1,0 +1,2 @@
+journal,archive_filename,research_title,archive_bytes,archive_sha256,zip_crc,run_logs,capture_records,hash_match,hash_mismatch,file_missing,key_attempts,first_utc,last_utc,archive_crc32
+186,Starflight_Journal_186.zip,"Verified normal docking, specialist training, operations notices, polar landing and log persistence",5397059,598f1cfdbef3253bf0fe8eb0632eb64832419ad1f363641cf9092be5b66be678,pass,8,924,924,0,0,1021,2026-12-23T09:28:06.172736+00:00,2026-12-23T09:37:15.075541+00:00,e9afe12c

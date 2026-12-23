@@ -1,0 +1,8 @@
+# Journal 186 — normal return to station and persistence
+Separate gameplay branches; source references are journal/run/frame IDs. See archive, run and capture-checksum partitions for this journal.
+
+- **Normal docking confirmed.** Run J186-R001 f94–129: an actual docking invitation, bay closure and docked ship state followed targeted navigation in the home sector. No distress invoked. F159 cargo 7.7 m³ tungsten, 11.4 chromium, 4.3 promethium and 13.4 fuel; f176 disembarkation confirmed. Depot not reached, no sale or new save; exact checkpoint replay remains private. Proposed 2.5 m³ sale at displayed 260 MU/m³ would yield 650 MU, not a measured transaction.
+- **Operations records.** J186-R002 f14 balance 25,570 MU, prior 50,000 bonus and 32,000 fine; f252 prior evaluation 2 rated successful, stated 50,000 bonus. This is a historical record, not a new payment or verified external event. Notices provide in-world mission and exploration context, not independently verified facts.
+- **Crew training.** J186-R003 f92–117: candidate medical skill 50 to 80 over three paid sessions, 300 MU each; balance 26,022 to 25,122. Independent normal-save reopen J186-R007 f6 and f19 confirmed skill and balance. Candidate not assigned.
+- **Polar exploration.** J186-R004 f22, f63–118: 2.50 G, 78° N and 20° E landing, rover energy 100 to 99 after one effective step; efficiency 13 and vitality 100 unchanged. No extracted resources; no causal gravity effect demonstrated. R008 f6 confirmed saved landing.
+- **Player-generated ship log.** J186-R005 f57–95: blank log accepted an original 13-character two-word note and retained it through options/resume; independently reopened J186-R006 f6. This is not a plot log. No live alien exchange in this journal.

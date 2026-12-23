@@ -1,5 +1,11 @@
 # Changelog
 
+## Journal 186 — 2026-12-23
+
+- Added one archive, 8 runs, 924 matching captures, 1021 attempted inputs, 83 curated observations, and no digest exceptions.
+- Confirmed normal docking and specialist training persistence.
+- Observed polar landing and persistent player log. No chromium sale verified.
+
 ## Journal 185 — 2026-12-23
 
 - Added one archive, 7 runs, 603 matching captures, 349 attempted inputs, 97 curated observations, and no digest exceptions.
