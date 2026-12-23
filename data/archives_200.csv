@@ -1,0 +1,2 @@
+journal,archive_filename,research_title,archive_bytes,archive_sha256,zip_crc,run_logs,capture_records,hash_match,hash_mismatch,file_missing,key_attempts,first_utc,last_utc,archive_crc32
+200,Starflight_Journal_200.zip,"Contrasting surface samples, provisioned materials and artifact appraisals",2835164,f4ed34394b99e8d08b04611b4b3509cc413fcb1e84776ad91b290e6e62e60559,pass,7,457,457,0,0,657,2026-12-23T23:27:50.463445+00:00,2026-12-23T23:41:03.350666+00:00,a221c8be

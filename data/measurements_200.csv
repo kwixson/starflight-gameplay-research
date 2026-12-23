@@ -1,0 +1,94 @@
+journal,category,metric,value,unit,context,source_reference,qualification
+200,exploration,sector_x,175,coordinate,Frozen world initial orbit,J200-R001 frame 6,Direct display observation; limited to this trial.
+200,exploration,sector_y,94,coordinate,Frozen world initial orbit,J200-R001 frame 6,Direct display observation; limited to this trial.
+200,exploration,orbit_number,6,orbit,Frozen world initial orbit,J200-R001 frame 6,Direct display observation; limited to this trial.
+200,exploration,gravity,0.7,G,Frozen world initial orbit,J200-R001 frame 6,Direct display observation; limited to this trial.
+200,exploration,energy,15.0,display units,Frozen world initial orbit,J200-R001 frame 6,Direct display observation; limited to this trial.
+200,exploration,surface,frozen,category,Frozen world initial orbit,J200-R001 frame 6,Direct display observation; limited to this trial.
+200,exploration,latitude,-6,degree,First rover deployment,J200-R001 frame 44,Direct display observation; limited to this trial.
+200,exploration,longitude,38,degree,First rover deployment,J200-R001 frame 44,Direct display observation; limited to this trial.
+200,exploration,rover_energy,100,percent,First rover deployment,J200-R001 frame 44,Direct display observation; limited to this trial.
+200,exploration,efficiency,32,percent,First rover deployment,J200-R001 frame 44,Direct display observation; limited to this trial.
+200,exploration,vitality,100,percent,First rover deployment,J200-R001 frame 44,Direct display observation; limited to this trial.
+200,exploration,cargo_fill,0,percent,First rover deployment,J200-R001 frame 44,Direct display observation; limited to this trial.
+200,exploration,latitude,-6,degree,Short eastward surface sample; no listed surface item,J200-R001 frame 60,Direct display observation; limited to this trial.
+200,exploration,longitude,39,degree,Short eastward surface sample; no listed surface item,J200-R001 frame 60,Direct display observation; limited to this trial.
+200,exploration,rover_energy,98,percent,Short eastward surface sample; no listed surface item,J200-R001 frame 60,Direct display observation; limited to this trial.
+200,exploration,efficiency,35,percent,Short eastward surface sample; no listed surface item,J200-R001 frame 60,Direct display observation; limited to this trial.
+200,exploration,ship_distance,4,km,Short eastward surface sample; no listed surface item,J200-R001 frame 60,Direct display observation; limited to this trial.
+200,exploration,new_surface_items,0,count,Short eastward surface sample; no listed surface item,J200-R001 frame 60,Direct display observation; limited to this trial.
+200,exploration,rover_energy,97,percent,Return to ship,J200-R001 frame 72,Direct display observation; limited to this trial.
+200,exploration,efficiency,39,percent,Return to ship,J200-R001 frame 72,Direct display observation; limited to this trial.
+200,exploration,vitality,100,percent,Return to ship,J200-R001 frame 72,Direct display observation; limited to this trial.
+200,exploration,ship_distance,0,km,Return to ship,J200-R001 frame 72,Direct display observation; limited to this trial.
+200,exploration,fuel,14.9,m3,Onboard after reboarding,J200-R001 frame 80,Direct display observation; limited to this trial.
+200,exploration,latitude,-6,degree,Reopened frozen site,J200-R005 frame 9,Direct display observation; limited to this trial.
+200,exploration,longitude,38,degree,Reopened frozen site,J200-R005 frame 9,Direct display observation; limited to this trial.
+200,exploration,fuel,14.9,m3,Reopened frozen site,J200-R005 frame 9,Direct display observation; limited to this trial.
+200,exploration,sector_x,123,coordinate,Liquid world cached science,J200-R002 frame 6,Direct display observation; limited to this trial.
+200,exploration,sector_y,101,coordinate,Liquid world cached science,J200-R002 frame 6,Direct display observation; limited to this trial.
+200,exploration,orbit_number,2,orbit,Liquid world cached science,J200-R002 frame 6,Direct display observation; limited to this trial.
+200,exploration,gravity,2.5,G,Liquid world cached science,J200-R002 frame 6,Direct display observation; limited to this trial.
+200,exploration,bio,34,display units,Liquid world cached science,J200-R002 frame 6,Direct display observation; limited to this trial.
+200,exploration,mineral,20,display units,Liquid world cached science,J200-R002 frame 6,Direct display observation; limited to this trial.
+200,equipment,shield_available,0,boolean,Raise shield explicitly denied because equipment absent,J200-R002 frame 18,Direct display observation; limited to this trial.
+200,exploration,latitude,72,degree,High-north first rover deployment,J200-R002 frame 47,Direct display observation; limited to this trial.
+200,exploration,longitude,0,degree,High-north first rover deployment,J200-R002 frame 47,Direct display observation; limited to this trial.
+200,exploration,rover_energy,100,percent,High-north first rover deployment,J200-R002 frame 47,Direct display observation; limited to this trial.
+200,exploration,efficiency,15,percent,High-north first rover deployment,J200-R002 frame 47,Direct display observation; limited to this trial.
+200,exploration,vitality,100,percent,High-north first rover deployment,J200-R002 frame 47,Direct display observation; limited to this trial.
+200,exploration,cargo_fill,1,percent,High-north first rover deployment,J200-R002 frame 47,Direct display observation; limited to this trial.
+200,exploration,rover_energy,97,percent,Short eastward terrain sample,J200-R002 frame 60,Direct display observation; limited to this trial.
+200,exploration,efficiency,15,percent,Short eastward terrain sample,J200-R002 frame 60,Direct display observation; limited to this trial.
+200,exploration,ship_distance,4,km,Short eastward terrain sample,J200-R002 frame 60,Direct display observation; limited to this trial.
+200,exploration,preexisting_artifact_volume,0.3,m3,Already held in rover; not newly collected,J200-R002 frame 64,Direct display observation; limited to this trial.
+200,exploration,rover_energy,94,percent,Return in rain,J200-R002 frame 79,Direct display observation; limited to this trial.
+200,exploration,efficiency,11,percent,Return in rain,J200-R002 frame 79,Direct display observation; limited to this trial.
+200,exploration,vitality,100,percent,Return in rain,J200-R002 frame 79,Direct display observation; limited to this trial.
+200,exploration,ship_distance,0,km,Return in rain,J200-R002 frame 79,Direct display observation; limited to this trial.
+200,exploration,latitude,72,degree,Reopened high-north landing,J200-R006 frame 9,Direct display observation; limited to this trial.
+200,exploration,longitude,0,degree,Reopened high-north landing,J200-R006 frame 9,Direct display observation; limited to this trial.
+200,exploration,fuel,12.3,m3,Reopened high-north landing,J200-R006 frame 9,Direct display observation; limited to this trial.
+200,exploration,artifact_volume,0.3,m3,Reopened high-north landing,J200-R006 frame 9,Direct display observation; limited to this trial.
+200,navigation,sector_x,150,coordinate,Fresh departed encounter source,J200-R003 frame 6,Direct display observation; limited to this trial.
+200,navigation,sector_y,98,coordinate,Fresh departed encounter source,J200-R003 frame 6,Direct display observation; limited to this trial.
+200,navigation,energy,15.4,display units,Fresh departed encounter source,J200-R003 frame 6,Direct display observation; limited to this trial.
+200,navigation,sector_x,162,coordinate,Low reserve after bounded travel,J200-R003 frame 54,Direct display observation; limited to this trial.
+200,navigation,sector_y,115,coordinate,Low reserve after bounded travel,J200-R003 frame 54,Direct display observation; limited to this trial.
+200,navigation,energy,7,display units,Low reserve after bounded travel,J200-R003 frame 54,Direct display observation; limited to this trial.
+200,navigation,damage,none,state,Low reserve after bounded travel,J200-R003 frame 54,Direct display observation; limited to this trial.
+200,navigation,aggregate_energy_delta,-8.4,display units,Difference from initial reading across all actions; not propulsion rate,J200-R003 frame 54,Computed from f6 and f54; timing and operations not isolated.
+200,exploration,sensor_target_found,0,boolean,Negative targeted scan; alignment not verified,J200-R003 frame 65,Direct display observation; limited to this trial.
+200,trade,tungsten,7.7,m3,Initial element inventory and balance,J200-R004 frame 72,Direct display observation; limited to this trial.
+200,trade,chromium,11.4,m3,Initial element inventory and balance,J200-R004 frame 72,Direct display observation; limited to this trial.
+200,trade,promethium,4.3,m3,Initial element inventory and balance,J200-R004 frame 72,Direct display observation; limited to this trial.
+200,trade,fuel,13.4,m3,Initial element inventory and balance,J200-R004 frame 72,Direct display observation; limited to this trial.
+200,trade,balance,30766,MU,Initial element inventory and balance,J200-R004 frame 72,Direct display observation; limited to this trial.
+200,trade,molybdenum_held,0,m3,Molybdenum purchase prompt,J200-R004 frame 99,Direct display observation; limited to this trial.
+200,trade,unit_buy_price,320,MU/m3,Molybdenum purchase prompt,J200-R004 frame 99,Direct display observation; limited to this trial.
+200,trade,volume_limit,63.2,m3,Molybdenum purchase prompt,J200-R004 frame 99,Direct display observation; limited to this trial.
+200,trade,molybdenum_held,5,m3,Actual purchase,J200-R004 frame 102,Direct display observation; limited to this trial.
+200,trade,balance,29166,MU,Actual purchase,J200-R004 frame 102,Direct display observation; limited to this trial.
+200,trade,debit,1600,MU,Actual purchase,J200-R004 frame 102,Direct display observation; limited to this trial.
+200,trade,fuel,13.4,m3,Fuel purchase prompt,J200-R004 frame 108,Direct display observation; limited to this trial.
+200,trade,unit_buy_price,1000,MU/m3,Fuel purchase prompt,J200-R004 frame 108,Direct display observation; limited to this trial.
+200,trade,volume_limit,29.1,m3,Fuel purchase prompt,J200-R004 frame 108,Direct display observation; limited to this trial.
+200,trade,fuel,20,m3,Actual fuel purchase,J200-R004 frame 111,Direct display observation; limited to this trial.
+200,trade,balance,22566,MU,Actual fuel purchase,J200-R004 frame 111,Direct display observation; limited to this trial.
+200,trade,debit,6600,MU,Actual fuel purchase,J200-R004 frame 111,Direct display observation; limited to this trial.
+200,trade,molybdenum_held,5,m3,Renewed molybdenum quote after purchases,J200-R004 frame 117,Direct display observation; limited to this trial.
+200,trade,volume_limit,51.6,m3,Renewed molybdenum quote after purchases,J200-R004 frame 117,Direct display observation; limited to this trial.
+200,trade,balance,22566,MU,Renewed molybdenum quote after purchases,J200-R004 frame 117,Direct display observation; limited to this trial.
+200,trade,volume_limit_delta,-11.6,m3,Difference from original molybdenum prompt; shared capacity consistent with acquired volumes,J200-R004 frame 117,Derived arithmetic; no universal capacity law.
+200,trade,balance,22566,MU,After zero amount control,J200-R004 frame 119,Direct display observation; limited to this trial.
+200,trade,item_volume,0.2,m3,Smaller artifact appraisal opened,J200-R004 frame 131,Direct display observation; limited to this trial.
+200,trade,displayed_value,3000,MU,Smaller artifact appraisal opened,J200-R004 frame 131,Direct display observation; limited to this trial.
+200,trade,balance,22566,MU,Smaller artifact appraisal opened,J200-R004 frame 131,Direct display observation; limited to this trial.
+200,trade,item_volume,0.3,m3,Larger artifact appraisal opened,J200-R004 frame 137,Direct display observation; limited to this trial.
+200,trade,displayed_value,15000,MU,Larger artifact appraisal opened,J200-R004 frame 137,Direct display observation; limited to this trial.
+200,trade,balance,22566,MU,Larger artifact appraisal opened,J200-R004 frame 137,Direct display observation; limited to this trial.
+200,trade,balance,22566,MU,Bank posted combined debit,J200-R004 frame 154,Direct display observation; limited to this trial.
+200,trade,trade_debit,8200,MU,Bank posted combined debit,J200-R004 frame 154,Direct display observation; limited to this trial.
+200,trade,new_trade_entries,1,count,Bank posted combined debit,J200-R004 frame 154,Direct display observation; limited to this trial.
+200,trade,balance,22566,MU,Independent bank reopen,J200-R007 frame 6,Direct display observation; limited to this trial.
+200,trade,trade_debit,8200,MU,Independent bank reopen,J200-R007 frame 6,Direct display observation; limited to this trial.

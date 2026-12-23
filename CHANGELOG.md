@@ -1,5 +1,11 @@
 # Changelog
 
+## Journal 200 — 2026-12-23
+
+- Added one archive, 7 runs, 457 matching captures, 657 attempted inputs, 93 curated observations, no digest exceptions.
+- Compared two safely landed planetary sites, measured actual material and fuel purchases and two appraisals; bounded travel stopped at low reserve.
+- Three normal-save checkpoints independently reopened; different worlds and weather confound efficiency comparison.
+
 ## Journal 199 — 2026-12-23
 
 - Added one archive, 7 runs, 409 matching captures, 537 attempted inputs, 94 curated observations, no digest exceptions.
