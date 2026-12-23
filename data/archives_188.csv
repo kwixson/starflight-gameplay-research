@@ -1,0 +1,2 @@
+journal,archive_filename,research_title,archive_bytes,archive_sha256,zip_crc,run_logs,capture_records,hash_match,hash_mismatch,file_missing,key_attempts,first_utc,last_utc,archive_crc32
+188,Starflight_Journal_188.zip,"Combined defensive readiness, paired docked medical wait, and frozen outer planet survey",3693211,13d9abdd08543574c668041f49f1952bf1258a9ff919ffb27aa947ce4c7ec46b,pass,7,695,695,0,0,1097,2026-12-23T11:27:42.358559+00:00,2026-12-23T11:40:22.850568+00:00,16c5566f

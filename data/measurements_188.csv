@@ -1,0 +1,78 @@
+journal,category,metric,value,unit,context,source_reference,qualification
+188,navigation,energy,11.9,units,"Bounded local approach to visible inner track, no orbit established",J188-R001 frame 6,Direct display observation; limited to this trial.
+188,navigation,energy,11.9,units,"Bounded local approach to visible inner track, no orbit established",J188-R001 frame 157,Direct display observation; limited to this trial.
+188,navigation,orbit_established,0,observed,No confirmed orbit on bounded local approach,J188-R001 frame 157,"Failed trial, not proof of absence of planets."
+188,crew,vitality,79,points,"Human patient, same-source docked care boundary",J188-R002 frame 10,Direct display observation; limited to this trial.
+188,crew,durability,6,points,Human patient,J188-R002 frame 10,Direct display observation; limited to this trial.
+188,crew,vitality,79,points,"Human patient, same-source docked care boundary",J188-R002 frame 20,Direct display observation; limited to this trial.
+188,crew,durability,6,points,Human patient,J188-R002 frame 20,Direct display observation; limited to this trial.
+188,crew,vitality,79,points,"Human patient, same-source docked care boundary",J188-R004 frame 10,Direct display observation; limited to this trial.
+188,crew,durability,6,points,Human patient,J188-R004 frame 10,Direct display observation; limited to this trial.
+188,crew,vitality,79,points,"Human patient, same-source docked care boundary",J188-R004 frame 112,Direct display observation; limited to this trial.
+188,crew,durability,6,points,Human patient,J188-R004 frame 112,Direct display observation; limited to this trial.
+188,crew,vitality,79,points,"Human patient, same-source docked care boundary",J188-R006 frame 10,Direct display observation; limited to this trial.
+188,crew,durability,6,points,Human patient,J188-R006 frame 10,Direct display observation; limited to this trial.
+188,crew,treatment_indicated,1,boolean,Human patient,J188-R002 frame 10,Direct display observation; limited to this trial.
+188,crew,treatment_indicated,1,boolean,Human patient,J188-R002 frame 20,Direct display observation; limited to this trial.
+188,crew,treatment_indicated,1,boolean,Human patient,J188-R004 frame 10,Direct display observation; limited to this trial.
+188,crew,treatment_indicated,0,boolean,Human patient,J188-R004 frame 112,Direct display observation; limited to this trial.
+188,crew,treatment_indicated,0,boolean,Human patient,J188-R006 frame 10,Direct display observation; limited to this trial.
+188,crew,vitality,100,points,Healthy plant doctor,J188-R004 frame 93,Direct display observation; limited to this trial.
+188,crew,durability,2,points,Healthy plant doctor,J188-R004 frame 93,Direct display observation; limited to this trial.
+188,crew,passive_wait,36,seconds,Three 12-second waits; no displayed date advancement,J188-R002 frame 20,Scheduled emulator-active wait; not game time or rate.
+188,crew,passive_wait,36,seconds,Three 12-second waits; no displayed date advancement,J188-R004 frame 112,Scheduled emulator-active wait; not game time or rate.
+188,economy,configuration_balance,28356,MU,Combined equipment purchase,J188-R003 frame 39,Direct display observation; limited to this trial.
+188,equipment,displayed_mass,110,tons,Combined equipment purchase,J188-R003 frame 39,Direct display observation; limited to this trial.
+188,equipment,rated_acceleration,4,G,"Displayed rating, not measured flight",J188-R003 frame 39,Direct display observation; limited to this trial.
+188,equipment,fuel,13.4,m3,Combined equipment purchase,J188-R003 frame 39,Direct display observation; limited to this trial.
+188,economy,configuration_balance,16356,MU,Combined equipment purchase,J188-R003 frame 54,Direct display observation; limited to this trial.
+188,equipment,displayed_mass,115,tons,Combined equipment purchase,J188-R003 frame 54,Direct display observation; limited to this trial.
+188,equipment,rated_acceleration,4,G,"Displayed rating, not measured flight",J188-R003 frame 54,Direct display observation; limited to this trial.
+188,equipment,fuel,13.4,m3,Combined equipment purchase,J188-R003 frame 54,Direct display observation; limited to this trial.
+188,economy,configuration_balance,8356,MU,Combined equipment purchase,J188-R003 frame 66,Direct display observation; limited to this trial.
+188,equipment,displayed_mass,120,tons,Combined equipment purchase,J188-R003 frame 66,Direct display observation; limited to this trial.
+188,equipment,rated_acceleration,4,G,"Displayed rating, not measured flight",J188-R003 frame 66,Direct display observation; limited to this trial.
+188,equipment,fuel,13.4,m3,Combined equipment purchase,J188-R003 frame 66,Direct display observation; limited to this trial.
+188,economy,shield_purchase,12000,MU,"Class two, observed balance debit",J188-R003 frame 54,Direct display observation; limited to this trial.
+188,economy,laser_purchase,8000,MU,"Class one, observed balance debit",J188-R003 frame 66,Direct display observation; limited to this trial.
+188,economy,configuration_net_debit,20000,MU,Derived from initial and final balance,J188-R003 frame 66,Direct display observation; limited to this trial.
+188,defense,shield_raised,0,boolean,Docked combined readiness; R007 f6 after bootstrap key,J188-R003 frame 145,Direct display observation; limited to this trial.
+188,defense,weapon_armed,0,boolean,Docked combined readiness; R007 f6 after bootstrap key,J188-R003 frame 145,Direct display observation; limited to this trial.
+188,defense,energy,13.4,units,Displayed readiness status,J188-R003 frame 145,Direct display observation; limited to this trial.
+188,defense,shield_raised,1,boolean,Docked combined readiness; R007 f6 after bootstrap key,J188-R003 frame 162,Direct display observation; limited to this trial.
+188,defense,weapon_armed,0,boolean,Docked combined readiness; R007 f6 after bootstrap key,J188-R003 frame 162,Direct display observation; limited to this trial.
+188,defense,energy,13.4,units,Displayed readiness status,J188-R003 frame 162,Direct display observation; limited to this trial.
+188,defense,shield_raised,1,boolean,Docked combined readiness; R007 f6 after bootstrap key,J188-R003 frame 169,Direct display observation; limited to this trial.
+188,defense,weapon_armed,1,boolean,Docked combined readiness; R007 f6 after bootstrap key,J188-R003 frame 169,Direct display observation; limited to this trial.
+188,defense,energy,13.4,units,Displayed readiness status,J188-R003 frame 169,Direct display observation; limited to this trial.
+188,defense,shield_raised,0,boolean,Docked combined readiness; R007 f6 after bootstrap key,J188-R003 frame 174,Direct display observation; limited to this trial.
+188,defense,weapon_armed,1,boolean,Docked combined readiness; R007 f6 after bootstrap key,J188-R003 frame 174,Direct display observation; limited to this trial.
+188,defense,energy,13.4,units,Displayed readiness status,J188-R003 frame 174,Direct display observation; limited to this trial.
+188,defense,shield_raised,1,boolean,Docked combined readiness; R007 f6 after bootstrap key,J188-R003 frame 179,Direct display observation; limited to this trial.
+188,defense,weapon_armed,1,boolean,Docked combined readiness; R007 f6 after bootstrap key,J188-R003 frame 179,Direct display observation; limited to this trial.
+188,defense,energy,13.4,units,Displayed readiness status,J188-R003 frame 179,Direct display observation; limited to this trial.
+188,defense,shield_raised,1,boolean,Docked combined readiness; R007 f6 after bootstrap key,J188-R007 frame 4,Direct display observation; limited to this trial.
+188,defense,weapon_armed,1,boolean,Docked combined readiness; R007 f6 after bootstrap key,J188-R007 frame 4,Direct display observation; limited to this trial.
+188,defense,energy,13.4,units,Displayed readiness status,J188-R007 frame 4,Direct display observation; limited to this trial.
+188,defense,shield_raised,0,boolean,Docked combined readiness; R007 f6 after bootstrap key,J188-R007 frame 6,Direct display observation; limited to this trial.
+188,defense,weapon_armed,1,boolean,Docked combined readiness; R007 f6 after bootstrap key,J188-R007 frame 6,Direct display observation; limited to this trial.
+188,defense,energy,13.4,units,Displayed readiness status,J188-R007 frame 6,Direct display observation; limited to this trial.
+188,exploration,orbit_number,8,number,Independent established outer orbit at reported sector,J188-R005 frame 22,Direct display observation; limited to this trial.
+188,exploration,gravity,0.4,G,"Frozen orbit8, fresh analysis",J188-R005 frame 22,Direct display observation; limited to this trial.
+188,exploration,mineral_index,47,displayed index,"Frozen orbit8, fresh scan",J188-R005 frame 14,Direct display observation; limited to this trial.
+188,exploration,biosphere_index,0,displayed index,"Frozen orbit8, fresh scan",J188-R005 frame 14,Direct display observation; limited to this trial.
+188,exploration,mass,2e+21,tons,"Frozen orbit8, fresh scan",J188-R005 frame 14,Direct display observation; limited to this trial.
+188,exploration,landing_latitude,-25,degrees,Safe landing on frozen orbit8,J188-R005 frame 105,Direct display observation; limited to this trial.
+188,exploration,landing_longitude,101,degrees,Safe landing on frozen orbit8,J188-R005 frame 105,Direct display observation; limited to this trial.
+188,surface,vehicle_energy,100,percent,Frozen world local sample,J188-R005 frame 125,Direct display observation; limited to this trial.
+188,surface,vehicle_efficiency,37,percent,Frozen world local sample,J188-R005 frame 125,Direct display observation; limited to this trial.
+188,surface,crew_vitality,100,percent,Frozen world local sample,J188-R005 frame 125,Direct display observation; limited to this trial.
+188,surface,ship_distance,1,km,Frozen world local sample,J188-R005 frame 125,Direct display observation; limited to this trial.
+188,surface,vehicle_cargo,0,percent,Frozen world local sample,J188-R005 frame 125,Direct display observation; limited to this trial.
+188,surface,vehicle_energy,99,percent,Frozen world local sample,J188-R005 frame 144,Direct display observation; limited to this trial.
+188,surface,vehicle_efficiency,48,percent,Frozen world local sample,J188-R005 frame 144,Direct display observation; limited to this trial.
+188,surface,crew_vitality,100,percent,Frozen world local sample,J188-R005 frame 144,Direct display observation; limited to this trial.
+188,surface,ship_distance,0,km,Frozen world local sample,J188-R005 frame 144,Direct display observation; limited to this trial.
+188,surface,vehicle_cargo,0,percent,Frozen world local sample,J188-R005 frame 144,Direct display observation; limited to this trial.
+188,navigation,fuel,15.2,units,Historical orbit fresh boot,J188-R005 frame 6,Direct display observation; limited to this trial.
+188,navigation,fuel,15.1,m3,Reboarded after targeted landing; not isolated cost,J188-R005 frame 157,Direct display observation; limited to this trial.
