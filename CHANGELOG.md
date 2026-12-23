@@ -1,5 +1,11 @@
 # Changelog
 
+## Journal 191 — 2026-12-23
+
+- Added one archive, 6 runs, 439 matching captures, 576 attempted inputs, 83 curated observations, and no digest exceptions.
+- Two distinct planetary descents and contrasting local rover conditions.
+- Tested a trained doctor record deletion in a disposable branch; navigation outcome qualified.
+
 ## Journal 190 — 2026-12-23
 
 - Added one archive, 7 runs, 521 matching captures, 608 attempted inputs, 67 curated observations, and no digest exceptions.

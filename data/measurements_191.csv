@@ -1,0 +1,84 @@
+journal,category,metric,value,unit,context,source_reference,qualification
+191,navigation,x,145,sector,departure,J191-R001 frame 6,"Direct display observation, limited to this trial."
+191,navigation,y,107,sector,departure,J191-R001 frame 6,"Direct display observation, limited to this trial."
+191,navigation,energy,26.2,displayed units,departure,J191-R001 frame 6,"Direct display observation, limited to this trial."
+191,navigation,cargo,26,%,departure,J191-R001 frame 6,"Direct display observation, limited to this trial."
+191,navigation,destination x,144,sector,map estimate,J191-R001 frame 52,"Cursor measurement, not actual destination or expenditure."
+191,navigation,destination y,82,sector,map estimate,J191-R001 frame 52,"Cursor measurement, not actual destination or expenditure."
+191,navigation,distance,24,displayed units,map estimate,J191-R001 frame 52,"Cursor measurement, not actual destination or expenditure."
+191,navigation,estimated fuel,11,displayed units,map estimate,J191-R001 frame 52,"Cursor measurement, not actual destination or expenditure."
+191,navigation,x,145,sector,route progression,J191-R001 frame 59,"Direct display observation, limited to this trial."
+191,navigation,y,107,sector,route progression,J191-R001 frame 59,"Direct display observation, limited to this trial."
+191,navigation,energy,26.14,displayed units,route progression,J191-R001 frame 59,"Direct display observation, limited to this trial."
+191,navigation,x,145,sector,route progression,J191-R001 frame 72,"Direct display observation, limited to this trial."
+191,navigation,y,105,sector,route progression,J191-R001 frame 72,"Direct display observation, limited to this trial."
+191,navigation,energy,25.42,displayed units,route progression,J191-R001 frame 72,"Direct display observation, limited to this trial."
+191,navigation,x,144,sector,route progression,J191-R001 frame 87,"Direct display observation, limited to this trial."
+191,navigation,y,91,sector,route progression,J191-R001 frame 87,"Direct display observation, limited to this trial."
+191,navigation,energy,18.82,displayed units,route progression,J191-R001 frame 87,"Direct display observation, limited to this trial."
+191,navigation,x,144,sector,route progression,J191-R001 frame 94,"Direct display observation, limited to this trial."
+191,navigation,y,86,sector,route progression,J191-R001 frame 94,"Direct display observation, limited to this trial."
+191,navigation,energy,16.78,displayed units,route progression,J191-R001 frame 94,"Direct display observation, limited to this trial."
+191,navigation,x,144,sector,route progression,J191-R001 frame 99,"Direct display observation, limited to this trial."
+191,navigation,y,83,sector,route progression,J191-R001 frame 99,"Direct display observation, limited to this trial."
+191,navigation,energy,14.74,displayed units,route progression,J191-R001 frame 99,"Direct display observation, limited to this trial."
+191,exploration,x,143,sector,actual F-system arrival,J191-R001 frame 101,"Direct display observation, limited to this trial."
+191,exploration,y,82,sector,actual F-system arrival,J191-R001 frame 101,"Direct display observation, limited to this trial."
+191,exploration,spectral class,F,class,actual F-system arrival,J191-R001 frame 101,"Direct display observation, limited to this trial."
+191,exploration,ecosphere lower,4,orbit number,actual F-system arrival,J191-R001 frame 101,"Direct display observation, limited to this trial."
+191,exploration,ecosphere upper,6,orbit number,actual F-system arrival,J191-R001 frame 101,"Direct display observation, limited to this trial."
+191,exploration,x,143,sector,independent reopen,J191-R005 frame 6,"Direct display observation, limited to this trial."
+191,exploration,y,82,sector,independent reopen,J191-R005 frame 6,"Direct display observation, limited to this trial."
+191,exploration,spectral class,F,class,independent reopen,J191-R005 frame 6,"Direct display observation, limited to this trial."
+191,science,mass,6e21,tons,rocky body orbital sensor,J191-R002 frame 16,"Direct display observation, limited to this trial."
+191,science,bio index,25,display index,rocky body orbital sensor,J191-R002 frame 16,"Direct display observation, limited to this trial."
+191,science,mineral index,20,display index,rocky body orbital sensor,J191-R002 frame 16,"Direct display observation, limited to this trial."
+191,science,orbit,5,orbit,rocky body orbital analysis,J191-R002 frame 34,"Direct display observation, limited to this trial."
+191,science,gravity,1.05,G,rocky body orbital analysis,J191-R002 frame 34,"Direct display observation, limited to this trial."
+191,surface,latitude,20,deg N,selected site,J191-R002 frame 54,"Direct display observation, limited to this trial."
+191,surface,longitude,0,deg,selected site,J191-R002 frame 54,"Direct display observation, limited to this trial."
+191,surface,vehicle energy,100,%,electrical storm,J191-R002 frame 70,Observed during storm; cause and timing not isolated.
+191,surface,efficiency,52,%,electrical storm,J191-R002 frame 70,Observed during storm; cause and timing not isolated.
+191,surface,crew vitality,100,%,electrical storm,J191-R002 frame 70,Observed during storm; cause and timing not isolated.
+191,surface,cargo,0,%,electrical storm,J191-R002 frame 70,Observed during storm; cause and timing not isolated.
+191,surface,vehicle energy,100,%,electrical storm,J191-R002 frame 74,Observed during storm; cause and timing not isolated.
+191,surface,efficiency,26,%,electrical storm,J191-R002 frame 74,Observed during storm; cause and timing not isolated.
+191,surface,crew vitality,92,%,electrical storm,J191-R002 frame 74,Observed during storm; cause and timing not isolated.
+191,surface,cargo,0,%,electrical storm,J191-R002 frame 74,Observed during storm; cause and timing not isolated.
+191,surface,vehicle energy,100,%,electrical storm,J191-R002 frame 90,Observed during storm; cause and timing not isolated.
+191,surface,efficiency,26,%,electrical storm,J191-R002 frame 90,Observed during storm; cause and timing not isolated.
+191,surface,crew vitality,93,%,electrical storm,J191-R002 frame 90,Observed during storm; cause and timing not isolated.
+191,surface,cargo,0,%,electrical storm,J191-R002 frame 90,Observed during storm; cause and timing not isolated.
+191,surface,vehicle energy,100,%,electrical storm,J191-R002 frame 95,Observed during storm; cause and timing not isolated.
+191,surface,efficiency,26,%,electrical storm,J191-R002 frame 95,Observed during storm; cause and timing not isolated.
+191,surface,crew vitality,92,%,electrical storm,J191-R002 frame 95,Observed during storm; cause and timing not isolated.
+191,surface,cargo,0,%,electrical storm,J191-R002 frame 95,Observed during storm; cause and timing not isolated.
+191,surface,ship direction available,0,boolean,storm direction unavailable,J191-R002 frame 74,Status lost; permanent loss not established.
+191,crew,patient vitality,79,%,assigned active plant doctor,J191-R003 frame 6,"Direct display observation, limited to this trial."
+191,crew,patient durability,6,displayed units,assigned active plant doctor,J191-R003 frame 6,"Direct display observation, limited to this trial."
+191,crew,active care,1,boolean,assigned active plant doctor,J191-R003 frame 6,"Direct display observation, limited to this trial."
+191,crew,medicine,80,skill points,trained plant record,J191-R003 frame 48,"Direct display observation, limited to this trial."
+191,crew,vitality,100,%,trained plant record,J191-R003 frame 48,"Direct display observation, limited to this trial."
+191,crew,durability,2,displayed units,trained plant record,J191-R003 frame 48,"Direct display observation, limited to this trial."
+191,crew,occupied file2,0,boolean,after explicit record deletion,J191-R003 frame 59,"Direct display observation, limited to this trial."
+191,crew,doctor assigned,0,boolean,assignment after deletion,J191-R003 frame 76,Disposable branch; no save or launch.
+191,crew,other roles still assigned,5,roles,assignment after deletion,J191-R003 frame 76,Disposable branch; no save or launch.
+191,science,mass,1e22,tons,inner frozen body sensor,J191-R004 frame 16,"Direct display observation, limited to this trial."
+191,science,bio index,14,display index,inner frozen body sensor,J191-R004 frame 16,"Direct display observation, limited to this trial."
+191,science,mineral index,14,display index,inner frozen body sensor,J191-R004 frame 16,"Direct display observation, limited to this trial."
+191,science,orbit,3,orbit,inner frozen body analysis,J191-R004 frame 34,"Direct display observation, limited to this trial."
+191,science,gravity,1.0,G,inner frozen body analysis,J191-R004 frame 34,"Direct display observation, limited to this trial."
+191,surface,latitude,0,deg,safe landed site,J191-R004 frame 52,"Direct display observation, limited to this trial."
+191,surface,longitude,0,deg,safe landed site,J191-R004 frame 52,"Direct display observation, limited to this trial."
+191,surface,vehicle energy,100,%,inner frozen rover deployment,J191-R004 frame 57,"Direct display observation, limited to this trial."
+191,surface,efficiency,15,%,inner frozen rover deployment,J191-R004 frame 57,"Direct display observation, limited to this trial."
+191,surface,crew vitality,100,%,inner frozen rover deployment,J191-R004 frame 57,"Direct display observation, limited to this trial."
+191,surface,cargo,0,%,inner frozen rover deployment,J191-R004 frame 57,"Direct display observation, limited to this trial."
+191,surface,ship distance,1,km,inner frozen rover deployment,J191-R004 frame 57,"Direct display observation, limited to this trial."
+191,surface,vehicle energy,99,%,inner frozen rover return,J191-R004 frame 81,"Direct display observation, limited to this trial."
+191,surface,efficiency,15,%,inner frozen rover return,J191-R004 frame 81,"Direct display observation, limited to this trial."
+191,surface,crew vitality,100,%,inner frozen rover return,J191-R004 frame 81,"Direct display observation, limited to this trial."
+191,surface,cargo,0,%,inner frozen rover return,J191-R004 frame 81,"Direct display observation, limited to this trial."
+191,surface,ship distance,0,km,inner frozen rover return,J191-R004 frame 81,"Direct display observation, limited to this trial."
+191,surface,latitude,0,deg,reopened landed site,J191-R006 frame 6,"Direct display observation, limited to this trial."
+191,surface,longitude,0,deg,reopened landed site,J191-R006 frame 6,"Direct display observation, limited to this trial."
