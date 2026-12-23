@@ -1,5 +1,11 @@
 # Changelog
 
+## Journal 183 — 2026-12-23
+
+- Added one archive, 8 runs, 387 matching captures, 492 attempted inputs, 101 curated observations, and no digest exceptions.
+- Reached a distinct slightly unstable M-class system at 157×98.
+- Two surface branches returned and started medical treatment; 1.7 m³ promethium purchased and 0.3 m³ sold, net debit 930 MU. Adverse trial limitations retained.
+
 ## Journal 182 — 2026-12-23
 
 - Added one archive, 6 runs, 350 matching captures, 805 attempted inputs, 92 curated observations, and no digest exceptions.

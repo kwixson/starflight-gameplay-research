@@ -1,0 +1,102 @@
+journal,category,metric,value,unit,context,source_reference,qualification
+183,equipment,engine_class,3,class,Independent class3 configuration,J183-R001 frame 6,Direct display observation; limited to this trial.
+183,equipment,mass,110,display tons,Independent class3 configuration,J183-R001 frame 6,Direct display observation; limited to this trial.
+183,equipment,acceleration,13,display G,Independent class3 configuration,J183-R001 frame 6,Direct display observation; limited to this trial.
+183,equipment,fuel,2,m3,Independent class3 configuration,J183-R001 frame 6,Direct display observation; limited to this trial.
+183,equipment,cargo_pods,1,count,Independent class3 configuration,J183-R001 frame 6,Direct display observation; limited to this trial.
+183,equipment,balance,7922,MU,Independent class3 configuration,J183-R001 frame 6,Direct display observation; limited to this trial.
+183,trade,promethium_volume,0,m3,Promethium purchase prompt,J183-R001 frame 57,Direct display observation; limited to this trial.
+183,trade,purchase_quote,600,MU/m3,Promethium purchase prompt,J183-R001 frame 57,Direct display observation; limited to this trial.
+183,trade,maximum_displayed_quantity,13.2,m3,Promethium purchase prompt,J183-R001 frame 57,Direct display observation; limited to this trial.
+183,trade,balance,7922,MU,Promethium purchase prompt,J183-R001 frame 57,Direct display observation; limited to this trial.
+183,trade,promethium_volume,1.7,m3,After actual purchase,J183-R001 frame 61,Direct display observation; limited to this trial.
+183,trade,balance,6902,MU,After actual purchase,J183-R001 frame 61,Direct display observation; limited to this trial.
+183,trade,molybdenum_volume,2.8,m3,After actual purchase,J183-R001 frame 61,Direct display observation; limited to this trial.
+183,trade,fuel_volume,2,m3,After actual purchase,J183-R001 frame 61,Direct display observation; limited to this trial.
+183,trade,actual_purchase_debit,1020,MU,Promethium f57→61,J183-R001 frame 61,Calculated difference in displayed balances.
+183,trade,promethium_volume,1.7,m3,Sell inventory after purchase,J183-R001 frame 68,Direct display observation; limited to this trial.
+183,trade,resale_quote,300,MU/m3,Sell inventory after purchase,J183-R001 frame 68,Direct display observation; limited to this trial.
+183,trade,molybdenum_volume,2.8,m3,Sell inventory after purchase,J183-R001 frame 68,Direct display observation; limited to this trial.
+183,trade,fuel_volume,2,m3,Sell inventory after purchase,J183-R001 frame 68,Direct display observation; limited to this trial.
+183,trade,balance,6902,MU,Sell inventory after purchase,J183-R001 frame 68,Direct display observation; limited to this trial.
+183,trade,promethium_volume,1.4,m3,After partial sale,J183-R001 frame 77,Direct display observation; limited to this trial.
+183,trade,balance,6992,MU,After partial sale,J183-R001 frame 77,Direct display observation; limited to this trial.
+183,trade,molybdenum_volume,2.8,m3,After partial sale,J183-R001 frame 77,Direct display observation; limited to this trial.
+183,trade,fuel_volume,2,m3,After partial sale,J183-R001 frame 77,Direct display observation; limited to this trial.
+183,trade,actual_sale_credit,90,MU,Comparison with f57/61,J183-R001 frame 77,Computed from the observed quantities and prices. No universal price rule.
+183,trade,net_depot_debit,930,MU,Comparison with f57/61,J183-R001 frame 77,Computed from the observed quantities and prices. No universal price rule.
+183,trade,actual_sale_volume,0.3,m3,Comparison with f57/61,J183-R001 frame 77,Computed from the observed quantities and prices. No universal price rule.
+183,trade,resale_fraction_of_purchase_quote,50,percent,Comparison with f57/61,J183-R001 frame 77,Computed from the observed quantities and prices. No universal price rule.
+183,mining,latitude,1,degrees north,Original landed mineral checkpoint,J183-R002 frame 6,Direct display observation; limited to this trial.
+183,mining,longitude,148,degrees east,Original landed mineral checkpoint,J183-R002 frame 6,Direct display observation; limited to this trial.
+183,mining,cobalt_volume,6.7,m3,Original landed mineral checkpoint,J183-R002 frame 6,Direct display observation; limited to this trial.
+183,mining,zinc_volume,8.9,m3,Original landed mineral checkpoint,J183-R002 frame 6,Direct display observation; limited to this trial.
+183,mining,magnesium_volume,3.5,m3,Original landed mineral checkpoint,J183-R002 frame 6,Direct display observation; limited to this trial.
+183,mining,fuel_volume,11.9,m3,Original landed mineral checkpoint,J183-R002 frame 6,Direct display observation; limited to this trial.
+183,exploration,rover_energy,100,percent,Adverse rover state,J183-R002 frame 12,Direct display observation; limited to this trial.
+183,exploration,rover_efficiency,9,percent,Adverse rover state,J183-R002 frame 12,Direct display observation; limited to this trial.
+183,exploration,rover_cargo,0,percent,Adverse rover state,J183-R002 frame 12,Direct display observation; limited to this trial.
+183,exploration,crew_vitality,87,percent,Adverse rover state,J183-R002 frame 12,Direct display observation; limited to this trial.
+183,exploration,ship_lost_indicator,1,boolean,Adverse rover state,J183-R002 frame 12,Direct display observation; limited to this trial.
+183,mining,identified_resource,0,boolean,Aborted adverse trial,J183-R002 frame 12,No identified resource or extraction attempted; no absence inference.
+183,crew,vitality,88,percent,Onboard exam,J183-R002 frame 37,Direct display observation; limited to this trial.
+183,crew,durability,6,display units,Onboard exam,J183-R002 frame 37,Direct display observation; limited to this trial.
+183,crew,vitality,88,percent,Post-initiation exam,J183-R002 frame 49,Direct display observation; limited to this trial.
+183,crew,durability,6,display units,Post-initiation exam,J183-R002 frame 49,Direct display observation; limited to this trial.
+183,crew,treatment_active,1,boolean,Post-initiation exam,J183-R002 frame 49,Direct display observation; limited to this trial.
+183,crew,vitality,88,percent,Independent treated checkpoint exam,J183-R005 frame 9,Direct display observation; limited to this trial.
+183,crew,durability,6,display units,Independent treated checkpoint exam,J183-R005 frame 9,Direct display observation; limited to this trial.
+183,crew,treatment_active,1,boolean,Independent treated checkpoint exam,J183-R005 frame 9,Direct display observation; limited to this trial.
+183,navigation,sector_x,150,sector,Beginning contact sector,J183-R003 frame 6,Direct display observation; limited to this trial.
+183,navigation,sector_y,98,sector,Beginning contact sector,J183-R003 frame 6,Direct display observation; limited to this trial.
+183,navigation,ship_energy,15.4,display units,Beginning contact sector,J183-R003 frame 6,Direct display observation; limited to this trial.
+183,navigation,ship_cargo,15,percent,Beginning contact sector,J183-R003 frame 6,Direct display observation; limited to this trial.
+183,navigation,damage_present,0,boolean,Beginning contact sector,J183-R003 frame 6,Direct display observation; limited to this trial.
+183,navigation,shields_raised,0,boolean,Beginning contact sector,J183-R003 frame 6,Direct display observation; limited to this trial.
+183,navigation,weapons_armed,0,boolean,Beginning contact sector,J183-R003 frame 6,Direct display observation; limited to this trial.
+183,navigation,sector_x,156,sector,East transit,J183-R003 frame 45,Direct display observation; limited to this trial.
+183,navigation,sector_y,98,sector,East transit,J183-R003 frame 45,Direct display observation; limited to this trial.
+183,navigation,ship_energy,12.85,display units,East transit,J183-R003 frame 45,Direct display observation; limited to this trial.
+183,navigation,ship_cargo,12,percent,East transit,J183-R003 frame 45,Direct display observation; limited to this trial.
+183,navigation,damage_present,0,boolean,East transit,J183-R003 frame 45,Direct display observation; limited to this trial.
+183,navigation,ship_energy,12.8,display units,Last prearrival energy,J183-R003 frame 49,Direct display observation; limited to this trial.
+183,navigation,ship_cargo,12,percent,Last prearrival energy,J183-R003 frame 49,Direct display observation; limited to this trial.
+183,navigation,energy_change,-2.6,display units,f6 to f49,J183-R003 frame 49,Calculated; includes intervening actions and contact; not per-sector estimate.
+183,exploration,sector_x,157,sector,Distinct local system,J183-R003 frame 56,Direct display observation; limited to this trial.
+183,exploration,sector_y,98,sector,Distinct local system,J183-R003 frame 56,Direct display observation; limited to this trial.
+183,exploration,ecosphere_lower,1,orbit,Distinct local system,J183-R003 frame 56,Direct display observation; limited to this trial.
+183,exploration,ecosphere_upper,3,orbit,Distinct local system,J183-R003 frame 56,Direct display observation; limited to this trial.
+183,exploration,slight_instability_report,1,boolean,Distinct local system,J183-R003 frame 56,Direct display observation; limited to this trial.
+183,exploration,sector_x,157,sector,Independent system reopen,J183-R006 frame 6,Direct display observation; limited to this trial.
+183,exploration,sector_y,98,sector,Independent system reopen,J183-R006 frame 6,Direct display observation; limited to this trial.
+183,exploration,ecosphere_lower,1,orbit,Independent system reopen,J183-R006 frame 6,Direct display observation; limited to this trial.
+183,exploration,ecosphere_upper,3,orbit,Independent system reopen,J183-R006 frame 6,Direct display observation; limited to this trial.
+183,exploration,slight_instability_report,1,boolean,Independent system reopen,J183-R006 frame 6,Direct display observation; limited to this trial.
+183,exploration,sector_x,123,sector,Original site,J183-R004 frame 6,Direct display observation; limited to this trial.
+183,exploration,sector_y,101,sector,Original site,J183-R004 frame 6,Direct display observation; limited to this trial.
+183,exploration,latitude,17,degrees north,Original site,J183-R004 frame 6,Direct display observation; limited to this trial.
+183,exploration,longitude,162,degrees east,Original site,J183-R004 frame 6,Direct display observation; limited to this trial.
+183,exploration,fuel_volume,12.3,m3,Original site,J183-R004 frame 6,Direct display observation; limited to this trial.
+183,exploration,latitude,58,degrees north,Selected site,J183-R004 frame 33,Direct display observation; limited to this trial.
+183,exploration,longitude,14,degrees west,Selected site,J183-R004 frame 33,Direct display observation; limited to this trial.
+183,exploration,safe_landing,1,boolean,Selected site,J183-R004 frame 33,Direct display observation; limited to this trial.
+183,biology,attack_reported,1,boolean,Observed lifeform encounter,J183-R004 frame 38,Observed report and readings; no attribution of harm to missed attack.
+183,biology,miss_reported,1,boolean,Observed lifeform encounter,J183-R004 frame 38,Observed report and readings; no attribution of harm to missed attack.
+183,biology,rover_energy,100,percent,Observed lifeform encounter,J183-R004 frame 38,Observed report and readings; no attribution of harm to missed attack.
+183,biology,rover_efficiency,20,percent,Observed lifeform encounter,J183-R004 frame 38,Observed report and readings; no attribution of harm to missed attack.
+183,biology,rover_cargo,0,percent,Observed lifeform encounter,J183-R004 frame 38,Observed report and readings; no attribution of harm to missed attack.
+183,biology,crew_vitality,62,percent,Observed lifeform encounter,J183-R004 frame 38,Observed report and readings; no attribution of harm to missed attack.
+183,biology,ship_lost_indicator,1,boolean,Observed lifeform encounter,J183-R004 frame 38,Observed report and readings; no attribution of harm to missed attack.
+183,crew,vitality,42,percent,Onboard exam after reboarding,J183-R004 frame 63,Direct display observation; limited to this trial.
+183,crew,durability,6,display units,Onboard exam after reboarding,J183-R004 frame 63,Direct display observation; limited to this trial.
+183,crew,heavy_wound_report,1,boolean,Onboard exam after reboarding,J183-R004 frame 63,Direct display observation; limited to this trial.
+183,crew,treatment_started,1,boolean,Onboard,J183-R004 frame 71,Direct display observation; limited to this trial.
+183,crew,treatment_active,1,boolean,Independent reopen with active-treatment stop prompt,J183-R007 frame 6,Direct display observation; limited to this trial.
+183,crew,vitality,42,percent,Independent treated checkpoint exam,J183-R007 frame 17,Direct display observation; limited to this trial.
+183,crew,durability,6,display units,Independent treated checkpoint exam,J183-R007 frame 17,Direct display observation; limited to this trial.
+183,crew,treatment_active,1,boolean,Independent treated checkpoint exam,J183-R007 frame 17,Direct display observation; limited to this trial.
+183,trade,promethium_volume,1.4,m3,Independent depot reopen,J183-R008 frame 11,Direct display observation; limited to this trial.
+183,trade,balance,6992,MU,Independent depot reopen,J183-R008 frame 11,Direct display observation; limited to this trial.
+183,trade,molybdenum_volume,2.8,m3,Independent depot reopen,J183-R008 frame 11,Direct display observation; limited to this trial.
+183,trade,fuel_volume,2,m3,Independent depot reopen,J183-R008 frame 11,Direct display observation; limited to this trial.
+183,trade,resale_quote,300,MU/m3,Independent depot reopen,J183-R008 frame 11,Direct display observation; limited to this trial.
