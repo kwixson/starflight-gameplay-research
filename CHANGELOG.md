@@ -1,5 +1,11 @@
 # Changelog
 
+## Journal 196 — 2026-12-23
+
+- Added one archive, 7 runs, 481 matching captures, 715 attempted inputs, 98 curated observations, and no digest exceptions.
+- Recorded a targeted mineral survey and bounded navigation test.
+- Tested same-direction transactions across visits and deletion of a multi-role record.
+
 ## Journal 195 — 2026-12-23
 
 - Added one archive, 8 runs, 414 matching captures, 427 attempted inputs, 90 curated observations, and no digest exceptions.

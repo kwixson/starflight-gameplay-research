@@ -1,0 +1,2 @@
+journal,archive_filename,research_title,archive_bytes,archive_sha256,zip_crc,run_logs,capture_records,hash_match,hash_mismatch,file_missing,key_attempts,first_utc,last_utc,archive_crc32
+196,Starflight_Journal_196.zip,"Two mineral deposits, same-direction sales, equipment denial, and dual-role deletion",2948878,4863b52bbbf3d315056f458fc1d8add0f6d351990fd16b65012f2ba4ae366f91,pass,7,481,481,0,0,715,2026-12-23T19:28:20.163154+00:00,2026-12-23T19:37:14.521525+00:00,4d0c9926

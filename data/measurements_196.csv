@@ -1,0 +1,99 @@
+journal,category,metric,value,unit,context,source_reference,qualification
+196,surface,rover_energy,100,%,deploy,J196-R001 frame 11,Direct display observation; limited to this trial.
+196,surface,efficiency,23,%,deploy,J196-R001 frame 11,Direct display observation; limited to this trial.
+196,surface,crew_vitality,100,%,deploy,J196-R001 frame 11,Direct display observation; limited to this trial.
+196,surface,cargo_fill,0,%,deploy,J196-R001 frame 11,Direct display observation; limited to this trial.
+196,surface,ship_distance,1,km,deploy,J196-R001 frame 11,Direct display observation; limited to this trial.
+196,surface,rover_energy,95,%,empty candidate 53N177E,J196-R001 frame 46,Direct display observation; limited to this trial.
+196,surface,efficiency,21,%,empty candidate 53N177E,J196-R001 frame 46,Direct display observation; limited to this trial.
+196,surface,cargo_fill,0,%,empty candidate 53N177E,J196-R001 frame 46,Direct display observation; limited to this trial.
+196,surface,ship_distance,15,km,empty candidate 53N177E,J196-R001 frame 46,Direct display observation; limited to this trial.
+196,surface,listed_mineral_count,0,count,empty candidate 53N177E,J196-R001 frame 46,Direct display observation; limited to this trial.
+196,surface,rover_energy,93,%,empty candidate 54N178E,J196-R001 frame 60,Direct display observation; limited to this trial.
+196,surface,efficiency,21,%,empty candidate 54N178E,J196-R001 frame 60,Direct display observation; limited to this trial.
+196,surface,ship_distance,14,km,empty candidate 54N178E,J196-R001 frame 60,Direct display observation; limited to this trial.
+196,surface,listed_mineral_count,0,count,empty candidate 54N178E,J196-R001 frame 60,Direct display observation; limited to this trial.
+196,mining,promethium_surface,4.7,m3,first positive marker 54N179E,J196-R001 frame 92,Direct display observation; limited to this trial.
+196,mining,displayed_unit_value,300,MU/m3,first positive marker 54N179E,J196-R001 frame 92,Direct display observation; limited to this trial.
+196,mining,rover_energy,91,%,first positive marker 54N179E,J196-R001 frame 92,Direct display observation; limited to this trial.
+196,mining,efficiency,17,%,first positive marker 54N179E,J196-R001 frame 92,Direct display observation; limited to this trial.
+196,mining,ship_distance,13,km,first positive marker 54N179E,J196-R001 frame 92,Direct display observation; limited to this trial.
+196,mining,promethium_rover,4.7,m3,first pickup,J196-R001 frame 100,Direct display observation; limited to this trial.
+196,mining,cargo_fill,9,%,first pickup,J196-R001 frame 100,Direct display observation; limited to this trial.
+196,mining,crew_vitality,100,%,first pickup,J196-R001 frame 100,Direct display observation; limited to this trial.
+196,mining,promethium_surface,5.5,m3,second marker 55N179E,J196-R001 frame 132,Direct display observation; limited to this trial.
+196,mining,promethium_rover,4.7,m3,second marker 55N179E,J196-R001 frame 132,Direct display observation; limited to this trial.
+196,mining,unit_value,300,MU/m3,second marker 55N179E,J196-R001 frame 132,Direct display observation; limited to this trial.
+196,mining,rover_energy,89,%,second marker 55N179E,J196-R001 frame 132,Direct display observation; limited to this trial.
+196,mining,ship_distance,16,km,second marker 55N179E,J196-R001 frame 132,Direct display observation; limited to this trial.
+196,mining,promethium_rover,10.2,m3,combined pickup,J196-R001 frame 138,Direct display observation; limited to this trial.
+196,mining,cargo_fill,20,%,combined pickup,J196-R001 frame 138,Direct display observation; limited to this trial.
+196,mining,crew_vitality,100,%,combined pickup,J196-R001 frame 138,Direct display observation; limited to this trial.
+196,surface,rover_energy,82,%,returned alongside ship,J196-R001 frame 150,Direct display observation; limited to this trial.
+196,surface,efficiency,22,%,returned alongside ship,J196-R001 frame 150,Direct display observation; limited to this trial.
+196,surface,cargo_fill,20,%,returned alongside ship,J196-R001 frame 150,Direct display observation; limited to this trial.
+196,surface,crew_vitality,100,%,returned alongside ship,J196-R001 frame 150,Direct display observation; limited to this trial.
+196,surface,ship_distance,0,km,returned alongside ship,J196-R001 frame 150,Direct display observation; limited to this trial.
+196,mining,promethium,14.5,m3,onboard transfer,J196-R001 frame 161,Direct display observation; limited to this trial.
+196,mining,tungsten,7.7,m3,onboard transfer,J196-R001 frame 161,Direct display observation; limited to this trial.
+196,mining,chromium,11.4,m3,onboard transfer,J196-R001 frame 161,Direct display observation; limited to this trial.
+196,mining,fuel,13.4,m3,onboard transfer,J196-R001 frame 161,Direct display observation; limited to this trial.
+196,mining,promethium_gain,10.2,m3,difference from J184 R006,J196-R001 frame 161,Derived from 14.5 minus prior 4.3; both pickups observed.
+196,trade,balance,13566,MU,prior ledger,J196-R002 frame 6,Direct display observation; limited to this trial.
+196,trade,interest_rate,12,%,prior ledger,J196-R002 frame 6,Direct display observation; limited to this trial.
+196,trade,cobalt,15.5,m3,first sale prompt,J196-R002 frame 60,Direct display observation; limited to this trial.
+196,trade,unit_sale_price,80,MU/m3,first sale prompt,J196-R002 frame 60,Direct display observation; limited to this trial.
+196,trade,cobalt,15.0,m3,first sale result,J196-R002 frame 63,Direct display observation; limited to this trial.
+196,trade,balance,13606,MU,first sale result,J196-R002 frame 63,Direct display observation; limited to this trial.
+196,trade,cobalt,15.0,m3,second visit prompt,J196-R002 frame 81,Direct display observation; limited to this trial.
+196,trade,unit_sale_price,80,MU/m3,second visit prompt,J196-R002 frame 81,Direct display observation; limited to this trial.
+196,trade,cobalt,14.5,m3,second sale result,J196-R002 frame 84,Direct display observation; limited to this trial.
+196,trade,balance,13646,MU,second sale result,J196-R002 frame 84,Direct display observation; limited to this trial.
+196,trade,tungsten,7.2,m3,second sale result,J196-R002 frame 84,Direct display observation; limited to this trial.
+196,trade,chromium,8.9,m3,second sale result,J196-R002 frame 84,Direct display observation; limited to this trial.
+196,trade,promethium,4.3,m3,second sale result,J196-R002 frame 84,Direct display observation; limited to this trial.
+196,trade,fuel,13.4,m3,second sale result,J196-R002 frame 84,Direct display observation; limited to this trial.
+196,trade,balance,13646,MU,bank after both sales,J196-R002 frame 120,Direct display observation; limited to this trial.
+196,trade,newest_credit,40,MU,bank after both sales,J196-R002 frame 120,Direct display observation; limited to this trial.
+196,trade,penultimate_credit,40,MU,bank after both sales,J196-R002 frame 120,Direct display observation; limited to this trial.
+196,trade,new_credit_rows,2,count,bank after both sales,J196-R002 frame 120,Direct display observation; limited to this trial.
+196,trade,net_cobalt_sold,1,m3,two visit total,J196-R002 frame 120,Derived from two transactions; separation observed after exit/reentry.
+196,trade,net_credit,80,MU,two visit total,J196-R002 frame 120,Derived from two transactions; separation observed after exit/reentry.
+196,navigation,sector_x,156,coordinate,orbit start,J196-R003 frame 6,Direct display observation; limited to this trial.
+196,navigation,sector_y,94,coordinate,orbit start,J196-R003 frame 6,Direct display observation; limited to this trial.
+196,navigation,energy,11.2,display_units,orbit start,J196-R003 frame 6,Direct display observation; limited to this trial.
+196,navigation,orbit,7,number,orbit start,J196-R003 frame 6,Direct display observation; limited to this trial.
+196,navigation,cargo_fill,11,%,orbit start,J196-R003 frame 6,Direct display observation; limited to this trial.
+196,navigation,gravity,1.07,g,orbit start,J196-R003 frame 6,Direct display observation; limited to this trial.
+196,navigation,ecosphere_min,6,orbit,stellar environment,J196-R003 frame 42,Direct display observation; limited to this trial.
+196,navigation,ecosphere_max,8,orbit,stellar environment,J196-R003 frame 42,Direct display observation; limited to this trial.
+196,navigation,sector_x,156,coordinate,bounded in-system maneuver,J196-R003 frame 57,Direct display observation; limited to this trial.
+196,navigation,sector_y,94,coordinate,bounded in-system maneuver,J196-R003 frame 57,Direct display observation; limited to this trial.
+196,navigation,chart_available,0,boolean,chart request in system,J196-R003 frame 62,Explicit not-in-hyperspace refusal; not a bearings-loss event.
+196,combat,shield_raise_accepted,0,boolean,unequipped requests,J196-R003 frame 71,Equipment absent; no shots or combat.
+196,combat,weapon_arm_accepted,0,boolean,unequipped requests,J196-R003 frame 71,Equipment absent; no shots or combat.
+196,crew,plant_roles,2,count,assigned before deleting,J196-R004 frame 6,Direct display observation; limited to this trial.
+196,crew,human_roles,4,count,assigned before deleting,J196-R004 frame 6,Direct display observation; limited to this trial.
+196,crew,vacant_roles,0,count,assigned before deleting,J196-R004 frame 6,Direct display observation; limited to this trial.
+196,crew,science,150,skill,plant selected for deletion,J196-R004 frame 36,Direct display observation; limited to this trial.
+196,crew,navigation,40,skill,plant selected for deletion,J196-R004 frame 36,Direct display observation; limited to this trial.
+196,crew,engineering,10,skill,plant selected for deletion,J196-R004 frame 36,Direct display observation; limited to this trial.
+196,crew,communications,50,skill,plant selected for deletion,J196-R004 frame 36,Direct display observation; limited to this trial.
+196,crew,medicine,80,skill,plant selected for deletion,J196-R004 frame 36,Direct display observation; limited to this trial.
+196,crew,vitality,100,%,plant selected for deletion,J196-R004 frame 36,Direct display observation; limited to this trial.
+196,crew,file2_occupied,0,boolean,record empty,J196-R004 frame 38,Direct display observation; limited to this trial.
+196,crew,plant_roles,0,count,assignment after deletion,J196-R004 frame 52,Direct display observation; limited to this trial.
+196,crew,human_roles,4,count,assignment after deletion,J196-R004 frame 52,Direct display observation; limited to this trial.
+196,crew,vacant_roles,2,count,assignment after deletion,J196-R004 frame 52,Direct display observation; limited to this trial.
+196,crew,human_roles,6,count,refilled,J196-R004 frame 68,Direct display observation; limited to this trial.
+196,crew,vacant_roles,0,count,refilled,J196-R004 frame 68,Direct display observation; limited to this trial.
+196,crew,human_vitality,79,%,refilled,J196-R004 frame 68,Direct display observation; limited to this trial.
+196,crew,human_roles,6,count,independent reopen,J196-R007 frame 6,Direct display observation; limited to this trial.
+196,crew,vacant_roles,0,count,independent reopen,J196-R007 frame 6,Direct display observation; limited to this trial.
+196,mining,promethium,14.5,m3,independent reopened manifest,J196-R005 frame 9,Direct display observation; limited to this trial.
+196,mining,tungsten,7.7,m3,independent reopened manifest,J196-R005 frame 9,Direct display observation; limited to this trial.
+196,mining,chromium,11.4,m3,independent reopened manifest,J196-R005 frame 9,Direct display observation; limited to this trial.
+196,mining,fuel,13.4,m3,independent reopened manifest,J196-R005 frame 9,Direct display observation; limited to this trial.
+196,trade,balance,13646,MU,independent reopened ledger,J196-R006 frame 6,Direct display observation; limited to this trial.
+196,trade,newest_credit,40,MU,independent reopened ledger,J196-R006 frame 6,Direct display observation; limited to this trial.
+196,trade,penultimate_credit,40,MU,independent reopened ledger,J196-R006 frame 6,Direct display observation; limited to this trial.
