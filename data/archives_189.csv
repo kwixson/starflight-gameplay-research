@@ -1,0 +1,2 @@
+journal,archive_filename,research_title,archive_bytes,archive_sha256,zip_crc,run_logs,capture_records,hash_match,hash_mismatch,file_missing,key_attempts,first_utc,last_utc,archive_crc32
+189,Starflight_Journal_189.zip,"Orbital care timing, targeted silver recovery, laser resale, and G-system arrival",4518015,1602cfc525458114320738dd815878a3c71521177775d27aa1d87dfed25bccea,pass,10,712,712,0,0,486,2026-12-23T12:22:15.121803+00:00,2026-12-23T12:35:56.009839+00:00,a2c6bd14

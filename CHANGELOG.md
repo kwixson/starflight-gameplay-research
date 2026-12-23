@@ -1,5 +1,11 @@
 # Changelog
 
+## Journal 189 — 2026-12-23
+
+- Added one archive, 10 runs, 712 matching captures, 486 attempted inputs, 122 curated observations, and no digest exceptions.
+- Observed active orbital care progression and a modal clock boundary; no valid untreated comparator.
+- Recovered silver from frozen orbit6, verified selective laser sale, and reached a distinct G-class system.
+
 ## Journal 188 — 2026-12-23
 
 - Added one archive, 7 runs, 695 matching captures, 1097 attempted inputs, 77 curated observations, and no digest exceptions.

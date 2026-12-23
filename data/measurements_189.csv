@@ -1,0 +1,123 @@
+journal,category,metric,value,unit,context,source_reference,qualification
+189,crew,vitality,44,percent,Orbital active care fresh exam; no additional travel,J189-R001 frame 31,Direct display observation; limited to this trial.
+189,crew,durability,6,score,Orbital active care fresh exam; no additional travel,J189-R001 frame 31,Direct display observation; limited to this trial.
+189,crew,energy,10.5,units,Orbital active care fresh exam; no additional travel,J189-R001 frame 31,Direct display observation; limited to this trial.
+189,crew,vitality,46,percent,Orbital active care fresh exam; no additional travel,J189-R001 frame 40,Direct display observation; limited to this trial.
+189,crew,durability,6,score,Orbital active care fresh exam; no additional travel,J189-R001 frame 40,Direct display observation; limited to this trial.
+189,crew,energy,10.5,units,Orbital active care fresh exam; no additional travel,J189-R001 frame 40,Direct display observation; limited to this trial.
+189,crew,vitality,46,percent,Orbital active care fresh exam; no additional travel,J189-R001 frame 49,Direct display observation; limited to this trial.
+189,crew,durability,6,score,Orbital active care fresh exam; no additional travel,J189-R001 frame 49,Direct display observation; limited to this trial.
+189,crew,energy,10.5,units,Orbital active care fresh exam; no additional travel,J189-R001 frame 49,Direct display observation; limited to this trial.
+189,crew,vitality,46,percent,Orbital active care fresh exam; no additional travel,J189-R001 frame 70,Direct display observation; limited to this trial.
+189,crew,durability,6,score,Orbital active care fresh exam; no additional travel,J189-R001 frame 70,Direct display observation; limited to this trial.
+189,crew,energy,10.5,units,Orbital active care fresh exam; no additional travel,J189-R001 frame 70,Direct display observation; limited to this trial.
+189,crew,vitality,48,percent,Orbital active care fresh exam; no additional travel,J189-R001 frame 78,Direct display observation; limited to this trial.
+189,crew,durability,6,score,Orbital active care fresh exam; no additional travel,J189-R001 frame 78,Direct display observation; limited to this trial.
+189,crew,energy,10.5,units,Orbital active care fresh exam; no additional travel,J189-R001 frame 78,Direct display observation; limited to this trial.
+189,crew,vitality,48,percent,Independent active-care reopen fresh exam,J189-R006 frame 11,Direct display observation; limited to this trial.
+189,crew,durability,6,score,Independent active-care reopen fresh exam,J189-R006 frame 11,Direct display observation; limited to this trial.
+189,crew,energy,10.5,units,Independent active-care reopen fresh exam,J189-R006 frame 11,Direct display observation; limited to this trial.
+189,crew,vitality,46,percent,Fresh exam following resumed treatment; not inactive control,J189-R005 frame 20,Direct display observation; limited to this trial.
+189,crew,durability,6,score,Fresh exam following resumed treatment; not inactive control,J189-R005 frame 20,Direct display observation; limited to this trial.
+189,crew,energy,10.5,units,Fresh exam following resumed treatment; not inactive control,J189-R005 frame 20,Direct display observation; limited to this trial.
+189,crew,vitality_change,4,percentage points,Fresh exam f31 to f78,J189-R001 frame 78,Observed difference under care with displayed date progression; no valid untreated control.
+189,crew,passive_wait,36,seconds,Three 12-second waits during active nonmodal orbital screen,J189-R001 frame 73,Requested wait duration; displayed date advanced.
+189,crew,passive_wait,36,seconds,Three 12-second waits in saved/reopened pending treatment chooser,J189-R005 frame 9,Requested wait duration; displayed date and globe state did not change; invalid efficacy comparator.
+189,exploration,mass,4e+21,tons,Fresh sensor report in 175x94 system,J189-R003 frame 14,Direct display observation; limited to this trial.
+189,exploration,biosphere_index,0,index,Fresh sensor report in 175x94 system,J189-R003 frame 14,Direct display observation; limited to this trial.
+189,exploration,mineral_index,7,index,Fresh sensor report in 175x94 system,J189-R003 frame 14,Direct display observation; limited to this trial.
+189,exploration,orbit_number,6,index,Fresh frozen-world analysis,J189-R003 frame 20,Direct display observation; limited to this trial.
+189,exploration,gravity,0.7,G,Fresh frozen-world analysis,J189-R003 frame 20,Direct display observation; limited to this trial.
+189,exploration,landing_latitude,-15,degrees,Verified safe landing,J189-R003 frame 65,Direct display observation; limited to this trial.
+189,exploration,landing_longitude,54,degrees,Verified safe landing,J189-R003 frame 65,Direct display observation; limited to this trial.
+189,surface,vehicle_energy,100,percent,Targeted silver recovery and safe return,J189-R003 frame 93,Direct display observation; limited to this trial.
+189,surface,vehicle_efficiency,29,percent,Targeted silver recovery and safe return,J189-R003 frame 93,Direct display observation; limited to this trial.
+189,surface,vehicle_cargo,0,percent,Targeted silver recovery and safe return,J189-R003 frame 93,Direct display observation; limited to this trial.
+189,surface,crew_vitality,100,percent,Targeted silver recovery and safe return,J189-R003 frame 93,Direct display observation; limited to this trial.
+189,surface,ship_distance,1,km,Targeted silver recovery and safe return,J189-R003 frame 93,Direct display observation; limited to this trial.
+189,surface,vehicle_energy,99,percent,Targeted silver recovery and safe return,J189-R003 frame 122,Direct display observation; limited to this trial.
+189,surface,vehicle_efficiency,25,percent,Targeted silver recovery and safe return,J189-R003 frame 122,Direct display observation; limited to this trial.
+189,surface,vehicle_cargo,0,percent,Targeted silver recovery and safe return,J189-R003 frame 122,Direct display observation; limited to this trial.
+189,surface,crew_vitality,100,percent,Targeted silver recovery and safe return,J189-R003 frame 122,Direct display observation; limited to this trial.
+189,surface,ship_distance,2,km,Targeted silver recovery and safe return,J189-R003 frame 122,Direct display observation; limited to this trial.
+189,surface,vehicle_energy,98,percent,Targeted silver recovery and safe return,J189-R003 frame 129,Direct display observation; limited to this trial.
+189,surface,vehicle_efficiency,21,percent,Targeted silver recovery and safe return,J189-R003 frame 129,Direct display observation; limited to this trial.
+189,surface,vehicle_cargo,0,percent,Targeted silver recovery and safe return,J189-R003 frame 129,Direct display observation; limited to this trial.
+189,surface,crew_vitality,100,percent,Targeted silver recovery and safe return,J189-R003 frame 129,Direct display observation; limited to this trial.
+189,surface,ship_distance,4,km,Targeted silver recovery and safe return,J189-R003 frame 129,Direct display observation; limited to this trial.
+189,surface,vehicle_energy,98,percent,Targeted silver recovery and safe return,J189-R003 frame 151,Direct display observation; limited to this trial.
+189,surface,vehicle_efficiency,21,percent,Targeted silver recovery and safe return,J189-R003 frame 151,Direct display observation; limited to this trial.
+189,surface,vehicle_cargo,2,percent,Targeted silver recovery and safe return,J189-R003 frame 151,Direct display observation; limited to this trial.
+189,surface,crew_vitality,100,percent,Targeted silver recovery and safe return,J189-R003 frame 151,Direct display observation; limited to this trial.
+189,surface,ship_distance,4,km,Targeted silver recovery and safe return,J189-R003 frame 151,Direct display observation; limited to this trial.
+189,surface,vehicle_energy,97,percent,Targeted silver recovery and safe return,J189-R003 frame 167,Direct display observation; limited to this trial.
+189,surface,vehicle_efficiency,29,percent,Targeted silver recovery and safe return,J189-R003 frame 167,Direct display observation; limited to this trial.
+189,surface,vehicle_cargo,2,percent,Targeted silver recovery and safe return,J189-R003 frame 167,Direct display observation; limited to this trial.
+189,surface,crew_vitality,100,percent,Targeted silver recovery and safe return,J189-R003 frame 167,Direct display observation; limited to this trial.
+189,surface,ship_distance,0,km,Targeted silver recovery and safe return,J189-R003 frame 167,Direct display observation; limited to this trial.
+189,mining,silver_volume,1.3,m3,ground silver,J189-R003 frame 138,Direct display observation; limited to this trial.
+189,mining,silver_quote,360,MU/m3,ground silver,J189-R003 frame 138,Direct display observation; limited to this trial.
+189,mining,silver_volume,1.3,m3,rover silver,J189-R003 frame 151,Direct display observation; limited to this trial.
+189,mining,silver_quote,360,MU/m3,rover silver,J189-R003 frame 151,Direct display observation; limited to this trial.
+189,mining,silver_volume,1.3,m3,ship silver,J189-R003 frame 183,Direct display observation; limited to this trial.
+189,mining,silver_quote,360,MU/m3,ship silver,J189-R003 frame 183,Direct display observation; limited to this trial.
+189,mining,silver_volume,1.3,m3,Reopened landed cargo manifest,J189-R008 frame 11,Direct display observation; limited to this trial.
+189,mining,silver_quote,360,MU/m3,Reopened landed cargo manifest,J189-R008 frame 11,Direct display observation; limited to this trial.
+189,mining,fuel_volume,14.9,m3,Reopened landed cargo manifest,J189-R008 frame 11,Direct display observation; limited to this trial.
+189,navigation,energy,15,units,Historical orbit boot,J189-R003 frame 6,Direct display observation; limited to this trial.
+189,navigation,fuel_volume,14.9,m3,Fresh onboard manifest after landing and mining,J189-R003 frame 183,Direct display observation; limited to this trial.
+189,trade,account_balance,8356,MU,Bank confirmation of J188 equipment purchases,J189-R004 frame 62,Direct display observation; limited to this trial.
+189,trade,configuration_debit,20000,MU,Bank confirmation of J188 equipment purchases,J189-R004 frame 62,Direct display observation; limited to this trial.
+189,trade,ship_mass,120,tons,Before selective sale,J189-R004 frame 78,Direct display observation; limited to this trial.
+189,trade,rated_acceleration,4,G,Before selective sale,J189-R004 frame 78,Direct display observation; limited to this trial.
+189,trade,fuel_volume,13.4,m3,Before selective sale,J189-R004 frame 78,Direct display observation; limited to this trial.
+189,trade,shield_class,2,class,Before selective sale,J189-R004 frame 78,Direct display observation; limited to this trial.
+189,trade,laser_class,1,class,Before selective sale,J189-R004 frame 78,Direct display observation; limited to this trial.
+189,trade,laser_sale_quote,7600,MU,Class1 laser sale quote,J189-R004 frame 94,Direct display observation; limited to this trial.
+189,trade,account_balance,15956,MU,Realized laser sale; shield retained,J189-R004 frame 99,Direct display observation; limited to this trial.
+189,trade,ship_mass,115,tons,Realized laser sale; shield retained,J189-R004 frame 99,Direct display observation; limited to this trial.
+189,trade,rated_acceleration,4,G,Realized laser sale; shield retained,J189-R004 frame 99,Direct display observation; limited to this trial.
+189,trade,fuel_volume,13.4,m3,Realized laser sale; shield retained,J189-R004 frame 99,Direct display observation; limited to this trial.
+189,trade,shield_class,2,class,Realized laser sale; shield retained,J189-R004 frame 99,Direct display observation; limited to this trial.
+189,trade,laser_count,0,count,Realized laser sale; shield retained,J189-R004 frame 99,Direct display observation; limited to this trial.
+189,trade,account_balance,15956,MU,Fresh bank ledger after sale,J189-R004 frame 122,Direct display observation; limited to this trial.
+189,trade,configuration_credit,7600,MU,Fresh bank ledger after sale,J189-R004 frame 122,Direct display observation; limited to this trial.
+189,trade,account_balance,15956,MU,Independent reopened bank ledger,J189-R007 frame 11,Direct display observation; limited to this trial.
+189,trade,configuration_credit,7600,MU,Independent reopened bank ledger,J189-R007 frame 11,Direct display observation; limited to this trial.
+189,trade,ship_mass,115,tons,Independent reopened configuration,J189-R007 frame 26,Direct display observation; limited to this trial.
+189,trade,rated_acceleration,4,G,Independent reopened configuration,J189-R007 frame 26,Direct display observation; limited to this trial.
+189,trade,fuel_volume,13.4,m3,Independent reopened configuration,J189-R007 frame 26,Direct display observation; limited to this trial.
+189,trade,shield_class,2,class,Independent reopened configuration,J189-R007 frame 26,Direct display observation; limited to this trial.
+189,trade,laser_count,0,count,Independent reopened configuration,J189-R007 frame 26,Direct display observation; limited to this trial.
+189,trade,laser_resale_ratio,95,percent,7600 sale / 8000 prior paid; J188-R003 f66,J189-R004 frame 99,Calculated single-item result; no universal resale formula.
+189,trade,laser_roundtrip_loss,400,MU,8000 prior purchase less 7600 sale,J189-R004 frame 122,Calculated realized loss.
+189,navigation,sector_x,145,coordinate,Actual route status; display refresh timing variable,J189-R009 frame 20,Direct display observation; limited to this trial.
+189,navigation,sector_y,107,coordinate,Actual route status; display refresh timing variable,J189-R009 frame 20,Direct display observation; limited to this trial.
+189,navigation,energy,26.14,units,Actual route status; display refresh timing variable,J189-R009 frame 20,Direct display observation; limited to this trial.
+189,navigation,sector_x,147,coordinate,Actual route status; display refresh timing variable,J189-R009 frame 25,Direct display observation; limited to this trial.
+189,navigation,sector_y,109,coordinate,Actual route status; display refresh timing variable,J189-R009 frame 25,Direct display observation; limited to this trial.
+189,navigation,energy,26.14,units,Actual route status; display refresh timing variable,J189-R009 frame 25,Direct display observation; limited to this trial.
+189,navigation,sector_x,151,coordinate,Actual route status; display refresh timing variable,J189-R009 frame 31,Direct display observation; limited to this trial.
+189,navigation,sector_y,113,coordinate,Actual route status; display refresh timing variable,J189-R009 frame 31,Direct display observation; limited to this trial.
+189,navigation,energy,24.5,units,Actual route status; display refresh timing variable,J189-R009 frame 31,Direct display observation; limited to this trial.
+189,navigation,sector_x,156,coordinate,Actual route status; display refresh timing variable,J189-R009 frame 38,Direct display observation; limited to this trial.
+189,navigation,sector_y,118,coordinate,Actual route status; display refresh timing variable,J189-R009 frame 38,Direct display observation; limited to this trial.
+189,navigation,energy,22.54,units,Actual route status; display refresh timing variable,J189-R009 frame 38,Direct display observation; limited to this trial.
+189,navigation,sector_x,160,coordinate,Actual route status; display refresh timing variable,J189-R009 frame 42,Direct display observation; limited to this trial.
+189,navigation,sector_y,119,coordinate,Actual route status; display refresh timing variable,J189-R009 frame 42,Direct display observation; limited to this trial.
+189,navigation,energy,20.62,units,Actual route status; display refresh timing variable,J189-R009 frame 42,Direct display observation; limited to this trial.
+189,navigation,sector_x,161,coordinate,Actual route status; display refresh timing variable,J189-R009 frame 45,Direct display observation; limited to this trial.
+189,navigation,sector_y,119,coordinate,Actual route status; display refresh timing variable,J189-R009 frame 45,Direct display observation; limited to this trial.
+189,navigation,energy,18.46,units,Actual route status; display refresh timing variable,J189-R009 frame 45,Direct display observation; limited to this trial.
+189,navigation,sector_x,163,coordinate,Actual route status; display refresh timing variable,J189-R009 frame 74,Direct display observation; limited to this trial.
+189,navigation,sector_y,119,coordinate,Actual route status; display refresh timing variable,J189-R009 frame 74,Direct display observation; limited to this trial.
+189,navigation,energy,17.7,units,Actual route status; display refresh timing variable,J189-R009 frame 74,Direct display observation; limited to this trial.
+189,exploration,sector_x,163,coordinate,Observed G-class stellar-system arrival,J189-R009 frame 50,Direct display observation; limited to this trial.
+189,exploration,sector_y,119,coordinate,Observed G-class stellar-system arrival,J189-R009 frame 50,Direct display observation; limited to this trial.
+189,exploration,ecosphere_lower,3,orbit index,Observed G-class stellar-system arrival,J189-R009 frame 50,Direct display observation; limited to this trial.
+189,exploration,ecosphere_upper,5,orbit index,Observed G-class stellar-system arrival,J189-R009 frame 50,Direct display observation; limited to this trial.
+189,navigation,energy_change,-8.44,units,Refreshed starting energy f20 to arrived status f74,J189-R009 frame 74,Calculated aggregate change; not isolated propulsion rate.
+189,navigation,sector_x,163,coordinate,Independent verified new system checkpoint,J189-R010 frame 6,Direct display observation; limited to this trial.
+189,navigation,sector_y,119,coordinate,Independent verified new system checkpoint,J189-R010 frame 6,Direct display observation; limited to this trial.
+189,navigation,energy,17.7,units,Independent verified new system checkpoint,J189-R010 frame 6,Direct display observation; limited to this trial.
+189,navigation,ship_cargo,17,percent,Independent verified new system checkpoint,J189-R010 frame 6,Direct display observation; limited to this trial.
