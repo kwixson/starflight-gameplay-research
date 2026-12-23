@@ -1,0 +1,2 @@
+journal,archive_filename,research_title,archive_bytes,archive_sha256,zip_crc,run_logs,capture_records,hash_match,hash_mismatch,file_missing,key_attempts,first_utc,last_utc,archive_crc32
+194,Starflight_Journal_194.zip,"Hail recovery, mixed cargo sales, interrupted navigation, and personnel training",2800225,d1b7620ec27239e2dab280f763296f740f91c99922d23bc49c6c4a870bc84e22,pass,7,467,467,0,0,365,2026-12-23T17:27:22.830275+00:00,2026-12-23T17:34:57.696200+00:00,897df59f

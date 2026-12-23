@@ -1,0 +1,86 @@
+journal,category,metric,value,unit,context,source_reference,qualification
+194,mining,silver held,1.3,m³,Before new deployment,J194-R001 frame 10,Direct display observation; limited to this trial.
+194,mining,fuel held,14.9,m³,Before new deployment,J194-R001 frame 10,Direct display observation; limited to this trial.
+194,exploration,rover energy,100,%,Hail deployment,J194-R001 frame 17,Direct display observation; limited to this trial.
+194,exploration,rover vitality,100,%,Hail deployment,J194-R001 frame 17,Direct display observation; limited to this trial.
+194,exploration,rover efficiency,14,%,Hail deployment,J194-R001 frame 17,Direct display observation; limited to this trial.
+194,exploration,rover cargo,0,%,Hail deployment,J194-R001 frame 17,Direct display observation; limited to this trial.
+194,exploration,rover energy,99,%,Return movement,J194-R001 frame 26,Direct display observation; limited to this trial.
+194,exploration,rover vitality,96,%,Return movement,J194-R001 frame 26,Direct display observation; limited to this trial.
+194,exploration,rover efficiency,14,%,Return movement,J194-R001 frame 26,Direct display observation; limited to this trial.
+194,mining,silver held,1.3,m³,After reboarding,J194-R001 frame 37,Direct display observation; limited to this trial.
+194,mining,fuel held,14.9,m³,After reboarding,J194-R001 frame 37,Direct display observation; limited to this trial.
+194,crew,individual vitality,97,%,After return and active treatment,J194-R005 frame 6,Direct display observation; limited to this trial.
+194,crew,durability,6,display units,After return and active treatment,J194-R005 frame 6,Direct display observation; limited to this trial.
+194,trade,cobalt held,16,m³,Opening mixed cargo,J194-R002 frame 12,Direct display observation; limited to this trial.
+194,trade,cobalt sale quote,80,MU/m³,Opening mixed cargo,J194-R002 frame 12,Direct display observation; limited to this trial.
+194,trade,tungsten held,7.7,m³,Opening mixed cargo,J194-R002 frame 12,Direct display observation; limited to this trial.
+194,trade,tungsten sale quote,340,MU/m³,Opening mixed cargo,J194-R002 frame 12,Direct display observation; limited to this trial.
+194,trade,chromium held,8.9,m³,Opening mixed cargo,J194-R002 frame 12,Direct display observation; limited to this trial.
+194,trade,promethium held,4.3,m³,Opening mixed cargo,J194-R002 frame 12,Direct display observation; limited to this trial.
+194,trade,fuel held,13.4,m³,Opening mixed cargo,J194-R002 frame 12,Direct display observation; limited to this trial.
+194,trade,balance,13396,MU,Opening mixed cargo,J194-R002 frame 12,Direct display observation; limited to this trial.
+194,trade,held volume sum,50.3,m³,Opening cargo calculation,J194-R002 frame 12,Calculated from visible volume rows.
+194,trade,quantity sold,0.5,m³,Cobalt sale,J194-R002 frame 19,Direct display observation; limited to this trial.
+194,trade,cobalt held,15.5,m³,After cobalt sale,J194-R002 frame 22,Direct display observation; limited to this trial.
+194,trade,balance,13436,MU,After cobalt sale,J194-R002 frame 22,Direct display observation; limited to this trial.
+194,trade,credit increment,40,MU,After cobalt sale,J194-R002 frame 22,Calculated from displayed balances.
+194,trade,quantity sold,0.5,m³,Tungsten sale,J194-R002 frame 27,Direct display observation; limited to this trial.
+194,trade,tungsten held,7.2,m³,After tungsten sale,J194-R002 frame 30,Direct display observation; limited to this trial.
+194,trade,balance,13606,MU,After tungsten sale,J194-R002 frame 30,Direct display observation; limited to this trial.
+194,trade,credit increment,170,MU,After tungsten sale,J194-R002 frame 30,Calculated from displayed balances/held volumes.
+194,trade,held volume sum,49.3,m³,After tungsten sale,J194-R002 frame 30,Calculated from displayed balances/held volumes.
+194,trade,cobalt buy quote,160,MU/m³,"Buy quote, canceled",J194-R002 frame 53,Direct display observation; limited to this trial.
+194,trade,maximum buy quantity,50.7,m³,"Buy quote, canceled",J194-R002 frame 53,Direct display observation; limited to this trial.
+194,trade,implied capacity,100,m³,Capacity reconciliation,J194-R002 frame 53,Calculated from displayed held volumes and maximum offer; cash sufficient.
+194,trade,aggregated trade credit,210,MU,Bank reopen,J194-R006 frame 6,Direct display observation; limited to this trial.
+194,trade,preceding trade debit,2560,MU,Bank reopen,J194-R006 frame 6,Direct display observation; limited to this trial.
+194,trade,balance,13606,MU,Bank reopen,J194-R006 frame 6,Direct display observation; limited to this trial.
+194,trade,interest display,12,%,Bank reopen,J194-R006 frame 6,Direct display observation; limited to this trial.
+194,navigation,start x,145,map units,Planned but not completed route,J194-R003 frame 45,Direct display observation; limited to this trial.
+194,navigation,start y,107,map units,Planned but not completed route,J194-R003 frame 45,Direct display observation; limited to this trial.
+194,navigation,target x,144,map units,Planned but not completed route,J194-R003 frame 45,Direct display observation; limited to this trial.
+194,navigation,target y,131,map units,Planned but not completed route,J194-R003 frame 45,Direct display observation; limited to this trial.
+194,navigation,map estimated distance,24,display units,Planned but not completed route,J194-R003 frame 45,Direct display observation; limited to this trial.
+194,navigation,map estimated fuel,11,display units,Planned but not completed route,J194-R003 frame 45,Direct display observation; limited to this trial.
+194,communication,energy,26.1,display units,Scan report,J194-R003 frame 107,Direct display observation; limited to this trial.
+194,communication,cargo,26,%,Scan report,J194-R003 frame 107,Direct display observation; limited to this trial.
+194,communication,position x,145,map units,Scan report,J194-R003 frame 107,Direct display observation; limited to this trial.
+194,communication,position y,107,map units,Scan report,J194-R003 frame 107,Direct display observation; limited to this trial.
+194,navigation,energy,26.1,display units,Disengagement before destination,J194-R003 frame 125,"Observed, failed planned route."
+194,navigation,position x,145,map units,Disengagement before destination,J194-R003 frame 125,"Observed, failed planned route."
+194,navigation,position y,106,map units,Disengagement before destination,J194-R003 frame 125,"Observed, failed planned route."
+194,crew,science,10,skill units,Opening profile,J194-R004 frame 6,Direct display observation; limited to this trial.
+194,crew,navigation,30,skill units,Opening profile,J194-R004 frame 6,Direct display observation; limited to this trial.
+194,crew,engineering,10,skill units,Opening profile,J194-R004 frame 6,Direct display observation; limited to this trial.
+194,crew,communication,50,skill units,Opening profile,J194-R004 frame 6,Direct display observation; limited to this trial.
+194,crew,medicine,80,skill units,Opening profile,J194-R004 frame 6,Direct display observation; limited to this trial.
+194,crew,vitality,100,%,Opening profile,J194-R004 frame 6,Direct display observation; limited to this trial.
+194,crew,durability,2,display units,Opening profile,J194-R004 frame 6,Direct display observation; limited to this trial.
+194,crew,learning rate,10,skill units,Opening profile,J194-R004 frame 6,Direct display observation; limited to this trial.
+194,crew,training price,300,MU/session,Initial science quote,J194-R004 frame 13,Direct display observation; limited to this trial.
+194,crew,maximum sessions,14,sessions,Initial science quote,J194-R004 frame 13,Direct display observation; limited to this trial.
+194,crew,balance,25122,MU,Initial science quote,J194-R004 frame 13,Direct display observation; limited to this trial.
+194,crew,science,30,skill units,After two science sessions,J194-R004 frame 17,Direct display observation; limited to this trial.
+194,crew,navigation,30,skill units,After two science sessions,J194-R004 frame 17,Direct display observation; limited to this trial.
+194,crew,maximum sessions,12,sessions,Science quote at level 30,J194-R004 frame 22,Direct display observation; limited to this trial.
+194,crew,balance,24522,MU,Science quote at level 30,J194-R004 frame 22,Direct display observation; limited to this trial.
+194,crew,maximum sessions,17,sessions,Navigation quote at level 30,J194-R004 frame 35,Direct display observation; limited to this trial.
+194,crew,training price,300,MU/session,Navigation quote at level 30,J194-R004 frame 35,Direct display observation; limited to this trial.
+194,crew,balance,24522,MU,Navigation quote at level 30,J194-R004 frame 35,Direct display observation; limited to this trial.
+194,crew,navigation,40,skill units,After one navigation session,J194-R004 frame 46,Direct display observation; limited to this trial.
+194,crew,science,30,skill units,After one navigation session,J194-R004 frame 46,Direct display observation; limited to this trial.
+194,crew,balance,24222,MU,After one navigation session,J194-R004 frame 46,Direct display observation; limited to this trial.
+194,crew,maximum sessions,16,sessions,After one navigation session,J194-R004 frame 46,Direct display observation; limited to this trial.
+194,crew,science,150,skill units,Science ceiling reached,J194-R004 frame 62,Direct display observation; limited to this trial.
+194,crew,navigation,40,skill units,Science ceiling reached,J194-R004 frame 62,Direct display observation; limited to this trial.
+194,crew,engineering,10,skill units,Science ceiling reached,J194-R004 frame 62,Direct display observation; limited to this trial.
+194,crew,communication,50,skill units,Science ceiling reached,J194-R004 frame 62,Direct display observation; limited to this trial.
+194,crew,medicine,80,skill units,Science ceiling reached,J194-R004 frame 62,Direct display observation; limited to this trial.
+194,crew,science,150,skill units,Reopened profile and navigation quote,J194-R007 frame 13,Direct display observation; limited to this trial.
+194,crew,navigation,40,skill units,Reopened profile and navigation quote,J194-R007 frame 13,Direct display observation; limited to this trial.
+194,crew,medicine,80,skill units,Reopened profile and navigation quote,J194-R007 frame 13,Direct display observation; limited to this trial.
+194,crew,maximum sessions,16,sessions,Reopened profile and navigation quote,J194-R007 frame 13,Direct display observation; limited to this trial.
+194,crew,balance,20622,MU,Reopened profile and navigation quote,J194-R007 frame 13,Direct display observation; limited to this trial.
+194,crew,total training debit,4500,MU,Total training across both skills,J194-R004 frame 71,Calculated from charges and quoted price; observed skill changes.
+194,crew,paid sessions,15,sessions,Total training across both skills,J194-R004 frame 71,Calculated from charges and quoted price; observed skill changes.

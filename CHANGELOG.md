@@ -1,5 +1,11 @@
 # Changelog
 
+## Journal 194 — 2026-12-23
+
+- Added one archive, 7 runs, 467 matching captures, 365 attempted inputs, 85 curated observations, and no digest exceptions.
+- Recorded a separate selected surface survey and bounded local movement.
+- Measured mixed commodity transactions, navigation and practical personnel operations.
+
 ## Journal 193 — 2026-12-23
 
 - Added one archive, 8 runs, 897 matching captures, 1236 attempted inputs, 103 curated observations, and no digest exceptions.
