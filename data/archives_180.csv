@@ -1,0 +1,2 @@
+journal,archive_filename,research_title,archive_bytes,archive_sha256,zip_crc,run_logs,capture_records,hash_match,hash_mismatch,file_missing,key_attempts,first_utc,last_utc,archive_crc32
+180,Starflight_Journal_180.zip,"Northeast sector traversal, clinician reassignment, fractional molybdenum and southern terrain",4063537,56507f38a53d3b2ceae0021b1ce05527d128b17eca581cb0be2a4e78271da882,pass,8,724,724,0,0,1009,2026-12-23T03:27:28.613603+00:00,2026-12-23T03:37:00.060935+00:00,6b0a29f7

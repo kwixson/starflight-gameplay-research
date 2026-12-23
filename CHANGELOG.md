@@ -1,5 +1,11 @@
 # Changelog
 
+## Journal 180 — 2026-12-22
+
+- Added one archive, 8 runs, 724 matching captures, 1009 attempted inputs, 123 curated observations, and no digest exceptions.
+- Actual sector coordinates changed from 150×98 to 171×118 without confirmed stellar entry; stopped on low fuel. Existing treatment remained indicated after doctor reassignment.
+- Molybdenum purchases and partial sale produced a net 1088 MU debit with 2.8 units retained. Southern surface transit completed safely; no new deposit recovered.
+
 ## Journal 179 — 2026-12-22
 
 - Added one archive, 9 runs, 897 matching captures, 834 attempted inputs, 93 curated observations, and no digest exceptions.

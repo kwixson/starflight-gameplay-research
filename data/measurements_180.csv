@@ -1,0 +1,124 @@
+journal,category,metric,value,unit,context,source_reference,qualification
+180,navigation,sector_x,150,sector,Initial hyperspace status,J180-R001 frame 6,Direct display observation; limited to this trial.
+180,navigation,sector_y,98,sector,Initial hyperspace status,J180-R001 frame 6,Direct display observation; limited to this trial.
+180,navigation,energy,15.4,display units,Initial hyperspace status,J180-R001 frame 6,Direct display observation; limited to this trial.
+180,navigation,cargo,15,percent,Initial hyperspace status,J180-R001 frame 6,Direct display observation; limited to this trial.
+180,contact,substantive_inbound_reply,0,boolean,Deferential route setup,J180-R001 frame 19,"No fresh affirmative response before encounter terminated; same source/posture as prior trial, not an independent comparison."
+180,navigation,target_x,166,sector,"Map pointer trial, not flown",J180-R001 frame 51,Cursor target only; not actual course.
+180,navigation,target_y,109,sector,"Map pointer trial, not flown",J180-R001 frame 51,Cursor target only; not actual course.
+180,navigation,displayed_distance,19,display units,"Map pointer trial, not flown",J180-R001 frame 51,Cursor target only; not actual course.
+180,navigation,forecast_fuel,7,display units,"Map pointer trial, not flown",J180-R001 frame 51,Cursor target only; not actual course.
+180,navigation,target_x,209,sector,"Map overshoot, rejected",J180-R001 frame 64,Cursor target only; not actual course.
+180,navigation,target_y,29,sector,"Map overshoot, rejected",J180-R001 frame 64,Cursor target only; not actual course.
+180,navigation,displayed_distance,90,display units,"Map overshoot, rejected",J180-R001 frame 64,Cursor target only; not actual course.
+180,navigation,forecast_fuel,36,display units,"Map overshoot, rejected",J180-R001 frame 64,Cursor target only; not actual course.
+180,navigation,sector_x,151,sector,First observed sector change,J180-R001 frame 83,Direct display observation; limited to this trial.
+180,navigation,sector_y,98,sector,First observed sector change,J180-R001 frame 83,Direct display observation; limited to this trial.
+180,navigation,energy,15.25,display units,First observed sector change,J180-R001 frame 83,Direct display observation; limited to this trial.
+180,navigation,sector_x,159,sector,Northeast passage,J180-R001 frame 89,"Displayed status may lag position, not isolated step cost."
+180,navigation,sector_y,107,sector,Northeast passage,J180-R001 frame 89,"Displayed status may lag position, not isolated step cost."
+180,navigation,energy,11.75,display units,Northeast passage,J180-R001 frame 89,"Displayed status may lag position, not isolated step cost."
+180,navigation,sector_x,168,sector,Northeast passage,J180-R001 frame 95,"Displayed status may lag position, not isolated step cost."
+180,navigation,sector_y,116,sector,Northeast passage,J180-R001 frame 95,"Displayed status may lag position, not isolated step cost."
+180,navigation,energy,11.75,display units,Northeast passage,J180-R001 frame 95,"Displayed status may lag position, not isolated step cost."
+180,navigation,sector_x,170,sector,Low fuel warning,J180-R001 frame 98,Direct display observation; limited to this trial.
+180,navigation,sector_y,118,sector,Low fuel warning,J180-R001 frame 98,Direct display observation; limited to this trial.
+180,navigation,energy,7.5,display units,Low fuel warning,J180-R001 frame 98,Direct display observation; limited to this trial.
+180,navigation,low_fuel_warning,1,boolean,Low fuel warning,J180-R001 frame 98,Direct display observation; limited to this trial.
+180,navigation,sector_x,171,sector,Near-field approach,J180-R001 frame 104,Direct display observation; limited to this trial.
+180,navigation,sector_y,119,sector,Near-field approach,J180-R001 frame 104,Direct display observation; limited to this trial.
+180,navigation,energy,6.45,display units,Near-field approach,J180-R001 frame 104,Direct display observation; limited to this trial.
+180,navigation,sector_x,171,sector,Final displayed status,J180-R001 frame 118,"Actual displacement; no stellar arrival verified, stopped on low fuel."
+180,navigation,sector_y,118,sector,Final displayed status,J180-R001 frame 118,"Actual displacement; no stellar arrival verified, stopped on low fuel."
+180,navigation,energy,5.9,display units,Final displayed status,J180-R001 frame 118,"Actual displacement; no stellar arrival verified, stopped on low fuel."
+180,navigation,cargo,5,percent,Final displayed status,J180-R001 frame 118,"Actual displacement; no stellar arrival verified, stopped on low fuel."
+180,navigation,stellar_entry_verified,0,boolean,Final displayed status,J180-R001 frame 118,"Actual displacement; no stellar arrival verified, stopped on low fuel."
+180,navigation,delta_x,21,sector,End-to-end changes,J180-R001 frame 118,Calculated from f6 and f118; not traveled distance or controlled energy rate.
+180,navigation,delta_y,20,sector,End-to-end changes,J180-R001 frame 118,Calculated from f6 and f118; not traveled distance or controlled energy rate.
+180,navigation,energy_change,-9.5,display units,End-to-end changes,J180-R001 frame 118,Calculated from f6 and f118; not traveled distance or controlled energy rate.
+180,navigation,sector_x,171,sector,Independent reopen,J180-R005 frame 6,Energy 0.05 lower than last pre-save view; time/update effects not isolated.
+180,navigation,sector_y,118,sector,Independent reopen,J180-R005 frame 6,Energy 0.05 lower than last pre-save view; time/update effects not isolated.
+180,navigation,energy,5.85,display units,Independent reopen,J180-R005 frame 6,Energy 0.05 lower than last pre-save view; time/update effects not isolated.
+180,navigation,cargo,5,percent,Independent reopen,J180-R005 frame 6,Energy 0.05 lower than last pre-save view; time/update effects not isolated.
+180,exploration,latitude,-32,degrees,Initial rover at southern site,J180-R002 frame 103,Direct display observation; limited to this trial.
+180,exploration,longitude,163,degrees,Initial rover at southern site,J180-R002 frame 103,Direct display observation; limited to this trial.
+180,exploration,vehicle_energy,100,percent,Initial rover at southern site,J180-R002 frame 103,Direct display observation; limited to this trial.
+180,exploration,efficiency,23,percent,Initial rover at southern site,J180-R002 frame 103,Direct display observation; limited to this trial.
+180,exploration,cargo,0,percent,Initial rover at southern site,J180-R002 frame 103,Direct display observation; limited to this trial.
+180,exploration,vitality,100,percent,Initial rover at southern site,J180-R002 frame 103,Direct display observation; limited to this trial.
+180,exploration,ship_distance,1,km,Initial rover at southern site,J180-R002 frame 103,Direct display observation; limited to this trial.
+180,exploration,gravity,0.44,G,Map at relocated site,J180-R002 frame 117,Direct display observation; limited to this trial.
+180,exploration,ship_distance,6,km,Southbound traversal,J180-R002 frame 123,Direct display observation; limited to this trial.
+180,exploration,vehicle_energy,98,percent,Southbound traversal,J180-R002 frame 123,Direct display observation; limited to this trial.
+180,exploration,efficiency,23,percent,Southbound traversal,J180-R002 frame 123,Direct display observation; limited to this trial.
+180,exploration,vitality,100,percent,Southbound traversal,J180-R002 frame 123,Direct display observation; limited to this trial.
+180,exploration,ship_distance,11,km,Farthest sampled distance,J180-R002 frame 130,"Distance is ship-relative radius, not path length."
+180,exploration,vehicle_energy,96,percent,Farthest sampled distance,J180-R002 frame 130,"Distance is ship-relative radius, not path length."
+180,exploration,efficiency,23,percent,Farthest sampled distance,J180-R002 frame 130,"Distance is ship-relative radius, not path length."
+180,exploration,cargo,0,percent,Farthest sampled distance,J180-R002 frame 130,"Distance is ship-relative radius, not path length."
+180,exploration,ship_distance,7,km,Reverse approach,J180-R002 frame 142,Direct display observation; limited to this trial.
+180,exploration,vehicle_energy,94,percent,Reverse approach,J180-R002 frame 142,Direct display observation; limited to this trial.
+180,exploration,efficiency,26,percent,Reverse approach,J180-R002 frame 142,Direct display observation; limited to this trial.
+180,exploration,ship_distance,2,km,Near ship,J180-R002 frame 145,Direct display observation; limited to this trial.
+180,exploration,vehicle_energy,93,percent,Near ship,J180-R002 frame 145,Direct display observation; limited to this trial.
+180,exploration,efficiency,24,percent,Near ship,J180-R002 frame 145,Direct display observation; limited to this trial.
+180,exploration,ship_distance,0,km,Final rover near ship,J180-R002 frame 153,Direct display observation; limited to this trial.
+180,exploration,vehicle_energy,92,percent,Final rover near ship,J180-R002 frame 153,Direct display observation; limited to this trial.
+180,exploration,efficiency,22,percent,Final rover near ship,J180-R002 frame 153,Direct display observation; limited to this trial.
+180,exploration,vitality,100,percent,Final rover near ship,J180-R002 frame 153,Direct display observation; limited to this trial.
+180,exploration,cargo,0,percent,Final rover near ship,J180-R002 frame 153,Direct display observation; limited to this trial.
+180,mining,iron,5.6,volume units,No pickup during bounded transit,J180-R002 frame 167,"Retained ship cargo; no successful new recovery, not absence of deposits."
+180,mining,cobalt,6.7,volume units,No pickup during bounded transit,J180-R002 frame 167,"Retained ship cargo; no successful new recovery, not absence of deposits."
+180,mining,zinc,8.9,volume units,No pickup during bounded transit,J180-R002 frame 167,"Retained ship cargo; no successful new recovery, not absence of deposits."
+180,mining,magnesium,3.5,volume units,No pickup during bounded transit,J180-R002 frame 167,"Retained ship cargo; no successful new recovery, not absence of deposits."
+180,exploration,fuel,11.5,volume units,Reboarded fuel manifest,J180-R002 frame 178,Direct display observation; limited to this trial.
+180,exploration,ship_fuel_change,-0.2,volume units,Initial vs final fuel,J180-R002 frame 178,Calculated against f6; includes relocation and surface activity.
+180,trade,balance,27110,MU,First molybdenum buy prompt,J180-R003 frame 64,Direct display observation; limited to this trial.
+180,trade,molybdenum,0,volume units,First molybdenum buy prompt,J180-R003 frame 64,Direct display observation; limited to this trial.
+180,trade,unit_buy_quote,320,MU per volume unit,First molybdenum buy prompt,J180-R003 frame 64,Direct display observation; limited to this trial.
+180,trade,max_purchase,84.7,volume units,First molybdenum buy prompt,J180-R003 frame 64,Direct display observation; limited to this trial.
+180,trade,molybdenum,3.7,volume units,After buying 3.7,J180-R003 frame 69,Cost calculated from previous balance.
+180,trade,balance,25926,MU,After buying 3.7,J180-R003 frame 69,Cost calculated from previous balance.
+180,trade,purchase_cost,1184,MU,After buying 3.7,J180-R003 frame 69,Cost calculated from previous balance.
+180,trade,max_purchase,81.0,volume units,Second buy prompt,J180-R003 frame 72,Consistent with cash at quote; storage not independently manipulated.
+180,trade,molybdenum,4.0,volume units,After second purchase 0.3,J180-R003 frame 77,Cost calculated from balance difference.
+180,trade,balance,25830,MU,After second purchase 0.3,J180-R003 frame 77,Cost calculated from balance difference.
+180,trade,purchase_cost,96,MU,After second purchase 0.3,J180-R003 frame 77,Cost calculated from balance difference.
+180,trade,molybdenum,4.0,volume units,Sell list,J180-R003 frame 90,Direct display observation; limited to this trial.
+180,trade,unit_sell_quote,160,MU per volume unit,Sell list,J180-R003 frame 90,Direct display observation; limited to this trial.
+180,trade,fuel,2,volume units,Sell list,J180-R003 frame 90,Direct display observation; limited to this trial.
+180,trade,max_sale,4.0,volume units,Sale prompt,J180-R003 frame 103,Direct display observation; limited to this trial.
+180,trade,molybdenum,2.8,volume units,After partial sale 1.2,J180-R003 frame 108,Proceeds calculated from balance difference; stock not restored.
+180,trade,fuel,2,volume units,After partial sale 1.2,J180-R003 frame 108,Proceeds calculated from balance difference; stock not restored.
+180,trade,balance,26022,MU,After partial sale 1.2,J180-R003 frame 108,Proceeds calculated from balance difference; stock not restored.
+180,trade,sale_proceeds,192,MU,After partial sale 1.2,J180-R003 frame 108,Proceeds calculated from balance difference; stock not restored.
+180,trade,balance,26022,MU,Bank after visit,J180-R003 frame 142,One net depot entry; rate period not established.
+180,trade,net_entry,-1088,MU,Bank after visit,J180-R003 frame 142,One net depot entry; rate period not established.
+180,trade,displayed_interest,12,percent,Bank after visit,J180-R003 frame 142,One net depot entry; rate period not established.
+180,trade,molybdenum,2.8,volume units,Reopened sell inventory,J180-R007 frame 37,Direct display observation; limited to this trial.
+180,trade,fuel,2,volume units,Reopened sell inventory,J180-R007 frame 37,Direct display observation; limited to this trial.
+180,trade,balance,26022,MU,Reopened sell inventory,J180-R007 frame 37,Direct display observation; limited to this trial.
+180,crew,vitality,79,percent,Original android doctor exam,J180-R004 frame 10,Direct display observation; limited to this trial.
+180,crew,durability,6,display units,Original android doctor exam,J180-R004 frame 10,Direct display observation; limited to this trial.
+180,crew,treatment_active,1,boolean,Original android doctor exam,J180-R004 frame 10,Direct display observation; limited to this trial.
+180,crew,medicine,20,skill points,Android file,J180-R004 frame 69,Direct display observation; limited to this trial.
+180,crew,engineering,100,skill points,Android file,J180-R004 frame 69,Direct display observation; limited to this trial.
+180,crew,vitality,100,percent,Android file,J180-R004 frame 69,Direct display observation; limited to this trial.
+180,crew,durability,10,display units,Android file,J180-R004 frame 69,Direct display observation; limited to this trial.
+180,crew,medicine,57,skill points,Human file,J180-R004 frame 71,Direct display observation; limited to this trial.
+180,crew,vitality,79,percent,Human file,J180-R004 frame 71,Direct display observation; limited to this trial.
+180,crew,durability,6,display units,Human file,J180-R004 frame 71,Direct display observation; limited to this trial.
+180,crew,human_assigned_doctor,1,boolean,Role reassignment complete,J180-R004 frame 100,Engineer remains android; no new treatment initiated.
+180,crew,vitality,79,percent,Fresh human doctor exam,J180-R004 frame 136,Active indication persisted after switch; not a healing rate or causal effect.
+180,crew,durability,6,display units,Fresh human doctor exam,J180-R004 frame 136,Active indication persisted after switch; not a healing rate or causal effect.
+180,crew,treatment_active,1,boolean,Fresh human doctor exam,J180-R004 frame 136,Active indication persisted after switch; not a healing rate or causal effect.
+180,crew,energy,10,display units,Fresh human doctor exam,J180-R004 frame 136,Active indication persisted after switch; not a healing rate or causal effect.
+180,crew,cargo,88,percent,Fresh human doctor exam,J180-R004 frame 136,Active indication persisted after switch; not a healing rate or causal effect.
+180,crew,vitality,79,percent,Reopened human doctor exam,J180-R006 frame 10,Direct display observation; limited to this trial.
+180,crew,durability,6,display units,Reopened human doctor exam,J180-R006 frame 10,Direct display observation; limited to this trial.
+180,crew,treatment_active,1,boolean,Reopened human doctor exam,J180-R006 frame 10,Direct display observation; limited to this trial.
+180,mining,iron,5.6,volume units,Reopened southern manifest,J180-R008 frame 6,Direct display observation; limited to this trial.
+180,mining,cobalt,6.7,volume units,Reopened southern manifest,J180-R008 frame 6,Direct display observation; limited to this trial.
+180,mining,zinc,8.9,volume units,Reopened southern manifest,J180-R008 frame 6,Direct display observation; limited to this trial.
+180,mining,magnesium,3.5,volume units,Reopened southern manifest,J180-R008 frame 6,Direct display observation; limited to this trial.
+180,exploration,fuel,11.5,volume units,Reopened southern checkpoint,J180-R008 frame 16,Direct display observation; limited to this trial.
