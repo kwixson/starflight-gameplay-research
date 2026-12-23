@@ -1,0 +1,95 @@
+journal,category,metric,value,unit,context,source_reference,qualification
+199,exploration,sector_x,151,coordinate,Prior orbit reopened,J199-R001 frame 6,Direct display observation; limited to this trial.
+199,exploration,sector_y,119,coordinate,Prior orbit reopened,J199-R001 frame 6,Direct display observation; limited to this trial.
+199,exploration,orbit_number,5,orbit,Prior orbit reopened,J199-R001 frame 6,Direct display observation; limited to this trial.
+199,exploration,gravity,13.6,G,Prior orbit reopened,J199-R001 frame 6,Direct display observation; limited to this trial.
+199,exploration,surface,gas,category,Prior orbit reopened,J199-R001 frame 6,Direct display observation; limited to this trial.
+199,navigation,orbit_departed,1,boolean,Returned to local maneuver from prior gas orbit,J199-R001 frame 18,Direct display observation; limited to this trial.
+199,navigation,outside_orbital_range,1,boolean,New visible object approached but transient invitation expired,J199-R001 frame 73,Direct display observation; limited to this trial.
+199,navigation,orbit_established,1,boolean,Corrected approach and accepted active invitation,J199-R001 frame 104,Direct display observation; limited to this trial.
+199,equipment,energy,13.4,display units,Armored ship docked status,J199-R002 frame 49,Direct display observation; limited to this trial.
+199,equipment,cargo_fill,45,percent,Armored ship docked status,J199-R002 frame 49,Direct display observation; limited to this trial.
+199,equipment,damage,none,state,Armored ship docked status,J199-R002 frame 49,Direct display observation; limited to this trial.
+199,equipment,shield_state,down,state,Armored ship docked status,J199-R002 frame 49,Direct display observation; limited to this trial.
+199,equipment,weapon_state,unarmed,state,Armored ship docked status,J199-R002 frame 49,Direct display observation; limited to this trial.
+199,navigation,launch_completed,0,boolean,Launch confirmation led to security challenge; no response entered,J199-R002 frame 59,Incomplete trial; stopped safely without attempting unknown code or asserting flight.
+199,maintenance,sector_x,138,coordinate,Matched initial sensor repair,J199-R003 frame 6,Direct display observation; limited to this trial.
+199,maintenance,sector_y,103,coordinate,Matched initial sensor repair,J199-R003 frame 6,Direct display observation; limited to this trial.
+199,maintenance,sensor_efficiency,40,percent,Matched initial sensor repair,J199-R003 frame 6,Direct display observation; limited to this trial.
+199,maintenance,sensor_active,1,boolean,Matched initial sensor repair,J199-R003 frame 6,Direct display observation; limited to this trial.
+199,maintenance,sensor_repair_estimate,3,days,Matched initial sensor repair,J199-R003 frame 6,Direct display observation; limited to this trial.
+199,maintenance,sector_x,138,coordinate,Matched initial sensor repair,J199-R004 frame 6,Direct display observation; limited to this trial.
+199,maintenance,sector_y,103,coordinate,Matched initial sensor repair,J199-R004 frame 6,Direct display observation; limited to this trial.
+199,maintenance,sensor_efficiency,40,percent,Matched initial sensor repair,J199-R004 frame 6,Direct display observation; limited to this trial.
+199,maintenance,sensor_active,1,boolean,Matched initial sensor repair,J199-R004 frame 6,Direct display observation; limited to this trial.
+199,maintenance,sensor_repair_estimate,3,days,Matched initial sensor repair,J199-R004 frame 6,Direct display observation; limited to this trial.
+199,maintenance,hull_efficiency,54,percent,Switch to hull confirmed,J199-R003 frame 21,Direct display observation; limited to this trial.
+199,maintenance,hull_active,1,boolean,Switch to hull confirmed,J199-R003 frame 21,Direct display observation; limited to this trial.
+199,maintenance,hull_repair_estimate,2,days,Switch to hull confirmed,J199-R003 frame 21,Direct display observation; limited to this trial.
+199,maintenance,hull_efficiency,54,percent,Retained sensor repair; hull passive,J199-R004 frame 20,Direct display observation; limited to this trial.
+199,maintenance,hull_active,0,boolean,Retained sensor repair; hull passive,J199-R004 frame 20,Direct display observation; limited to this trial.
+199,maintenance,hull_repair_estimate,2,days,Retained sensor repair; hull passive,J199-R004 frame 20,Direct display observation; limited to this trial.
+199,maintenance,sensor_efficiency,40,percent,After three nominal eight-second passive captures,J199-R003 frame 27,Fresh display after waits; elapsed game-time not established.
+199,maintenance,sensor_active,0,boolean,After three nominal eight-second passive captures,J199-R003 frame 27,Fresh display after waits; elapsed game-time not established.
+199,maintenance,sensor_repair_estimate,3,days,After three nominal eight-second passive captures,J199-R003 frame 27,Fresh display after waits; elapsed game-time not established.
+199,maintenance,sensor_efficiency,40,percent,After three nominal eight-second passive captures,J199-R004 frame 26,Fresh display after waits; elapsed game-time not established.
+199,maintenance,sensor_active,1,boolean,After three nominal eight-second passive captures,J199-R004 frame 26,Fresh display after waits; elapsed game-time not established.
+199,maintenance,sensor_repair_estimate,3,days,After three nominal eight-second passive captures,J199-R004 frame 26,Fresh display after waits; elapsed game-time not established.
+199,combat,engine_malfunction,1,boolean,Incoming attack during attempted further observation,J199-R003 frame 49,Direct display observation; limited to this trial.
+199,combat,incoming_attack_observed,1,boolean,Incoming fire and wound reports during paired trial,J199-R004 frame 46,Direct display observation; limited to this trial.
+199,combat,unexpected_dos_return,1,boolean,Unexpected return to DOS after visible attack; cause not conclusively identified,J199-R004 frame 47,"No normal save, explicit destruction screen not captured."
+199,combat,severe_damage_observed,1,boolean,Multiple damage bars greatly depleted during attack,J199-R003 frame 53,No exact component percentage or causal repair effect inferred; stopped unsaved.
+199,equipment,armor_class,3,class,Pre-sale armored configuration,J199-R005 frame 23,Direct display observation; limited to this trial.
+199,equipment,shield_class,2,class,Pre-sale armored configuration,J199-R005 frame 23,Direct display observation; limited to this trial.
+199,equipment,laser_class,1,class,Pre-sale armored configuration,J199-R005 frame 23,Direct display observation; limited to this trial.
+199,equipment,mass,201,tons,Pre-sale armored configuration,J199-R005 frame 23,Direct display observation; limited to this trial.
+199,equipment,acceleration_rating,2,G,Pre-sale armored configuration,J199-R005 frame 23,Direct display observation; limited to this trial.
+199,equipment,balance,136,MU,Pre-sale armored configuration,J199-R005 frame 23,Direct display observation; limited to this trial.
+199,equipment,fuel,13.4,m3,Pre-sale armored configuration,J199-R005 frame 23,Direct display observation; limited to this trial.
+199,equipment,armor_resale_quote,5900,MU,Class 3 armor sale quote,J199-R005 frame 30,Direct display observation; limited to this trial.
+199,equipment,armor_class,0,class,After actual armor sale,J199-R005 frame 34,Direct display observation; limited to this trial.
+199,equipment,shield_class,2,class,After actual armor sale,J199-R005 frame 34,Direct display observation; limited to this trial.
+199,equipment,laser_class,1,class,After actual armor sale,J199-R005 frame 34,Direct display observation; limited to this trial.
+199,equipment,mass,120,tons,After actual armor sale,J199-R005 frame 34,Direct display observation; limited to this trial.
+199,equipment,acceleration_rating,4,G,After actual armor sale,J199-R005 frame 34,Direct display observation; limited to this trial.
+199,equipment,balance,6036,MU,After actual armor sale,J199-R005 frame 34,Direct display observation; limited to this trial.
+199,equipment,fuel,13.4,m3,After actual armor sale,J199-R005 frame 34,Direct display observation; limited to this trial.
+199,equipment,realized_sale_credit,5900,MU,Derived sale and mass arithmetic,J199-R005 frame 34,Computed from J198 original purchase and current displayed values; one item and visit.
+199,equipment,mass_delta,-81,tons,Derived sale and mass arithmetic,J199-R005 frame 34,Computed from J198 original purchase and current displayed values; one item and visit.
+199,equipment,purchase_resale_loss,300,MU,Derived sale and mass arithmetic,J199-R005 frame 34,Computed from J198 original purchase and current displayed values; one item and visit.
+199,equipment,sale_purchase_ratio,0.9516129032258065,ratio,Derived sale and mass arithmetic,J199-R005 frame 34,Computed from J198 original purchase and current displayed values; one item and visit.
+199,maintenance,station_repair_needed,0,boolean,Repair option after armor removal explicitly reported no repairs needed,J199-R005 frame 41,Direct display observation; limited to this trial.
+199,trade,balance,6036,MU,Bank after equipment sale,J199-R005 frame 64,Direct display observation; limited to this trial.
+199,trade,configuration_credit,5900,MU,Bank after equipment sale,J199-R005 frame 64,Direct display observation; limited to this trial.
+199,trade,new_configuration_entries,1,count,Bank after equipment sale,J199-R005 frame 64,Direct display observation; limited to this trial.
+199,exploration,mass,2e+23,tons,New planetary sensor reading,J199-R001 frame 113,Direct display observation; limited to this trial.
+199,exploration,bio,0,display units,New planetary sensor reading,J199-R001 frame 113,Direct display observation; limited to this trial.
+199,exploration,mineral,6,display units,New planetary sensor reading,J199-R001 frame 113,Direct display observation; limited to this trial.
+199,exploration,atmosphere,oxygen; carbon dioxide,category,New planetary sensor reading,J199-R001 frame 113,Direct display observation; limited to this trial.
+199,exploration,hydrosphere,nitrogen compounds,category,New planetary sensor reading,J199-R001 frame 113,Direct display observation; limited to this trial.
+199,exploration,lithosphere,sodium; mercury; gold,category,New planetary sensor reading,J199-R001 frame 113,Direct display observation; limited to this trial.
+199,exploration,orbit_number,7,orbit,New orbital analysis,J199-R001 frame 117,Direct display observation; limited to this trial.
+199,exploration,surface,gas,category,New orbital analysis,J199-R001 frame 117,Direct display observation; limited to this trial.
+199,exploration,gravity,13.2,G,New orbital analysis,J199-R001 frame 117,Direct display observation; limited to this trial.
+199,exploration,atmosphere_density,very thick,category,New orbital analysis,J199-R001 frame 117,Direct display observation; limited to this trial.
+199,exploration,temperature,subarctic to temperate,category,New orbital analysis,J199-R001 frame 117,Direct display observation; limited to this trial.
+199,exploration,weather,violent,category,New orbital analysis,J199-R001 frame 117,Direct display observation; limited to this trial.
+199,navigation,energy,20.5,display units,Final orbital status,J199-R001 frame 121,Direct display observation; limited to this trial.
+199,navigation,cargo_fill,20,percent,Final orbital status,J199-R001 frame 121,Direct display observation; limited to this trial.
+199,navigation,damage,none,state,Final orbital status,J199-R001 frame 121,Direct display observation; limited to this trial.
+199,navigation,shield_state,down,state,Final orbital status,J199-R001 frame 121,Direct display observation; limited to this trial.
+199,navigation,weapon_state,unarmed,state,Final orbital status,J199-R001 frame 121,Direct display observation; limited to this trial.
+199,trade,balance,6036,MU,Independently reopened equipment-sale ledger,J199-R006 frame 6,Direct display observation; limited to this trial.
+199,trade,configuration_credit,5900,MU,Independently reopened equipment-sale ledger,J199-R006 frame 6,Direct display observation; limited to this trial.
+199,equipment,armor_class,0,class,Independent reopened configuration,J199-R006 frame 26,Direct display observation; limited to this trial.
+199,equipment,shield_class,2,class,Independent reopened configuration,J199-R006 frame 26,Direct display observation; limited to this trial.
+199,equipment,laser_class,1,class,Independent reopened configuration,J199-R006 frame 26,Direct display observation; limited to this trial.
+199,equipment,mass,120,tons,Independent reopened configuration,J199-R006 frame 26,Direct display observation; limited to this trial.
+199,equipment,acceleration_rating,4,G,Independent reopened configuration,J199-R006 frame 26,Direct display observation; limited to this trial.
+199,equipment,fuel,13.4,m3,Independent reopened configuration,J199-R006 frame 26,Direct display observation; limited to this trial.
+199,equipment,balance,6036,MU,Independent reopened configuration,J199-R006 frame 26,Direct display observation; limited to this trial.
+199,exploration,orbit_number,7,orbit,Independent reopened orbital status,J199-R007 frame 6,Direct display observation; limited to this trial.
+199,exploration,gravity,13.2,G,Independent reopened orbital status,J199-R007 frame 6,Direct display observation; limited to this trial.
+199,exploration,energy,20.5,display units,Independent reopened orbital status,J199-R007 frame 6,Direct display observation; limited to this trial.
+199,exploration,cargo_fill,20,percent,Independent reopened orbital status,J199-R007 frame 6,Direct display observation; limited to this trial.
+199,exploration,damage,none,state,Independent reopened orbital status,J199-R007 frame 6,Direct display observation; limited to this trial.

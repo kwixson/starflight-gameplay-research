@@ -1,5 +1,11 @@
 # Changelog
 
+## Journal 199 — 2026-12-23
+
+- Added one archive, 7 runs, 409 matching captures, 537 attempted inputs, 94 curated observations, no digest exceptions.
+- Explored another orbit, compared repair allocation in a matched source before hostile interruption, and measured actual armor resale and rated acceleration change.
+- Two normal-save checkpoints independently reopened; hostile interruption confounded the repair comparison.
+
 ## Journal 198 — 2026-12-23
 
 - Added one archive, 8 runs, 557 matching captures, 1478 attempted inputs, 128 curated observations, no digest exceptions.
