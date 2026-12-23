@@ -1,0 +1,129 @@
+journal,category,metric,value,unit,context,source_reference,qualification
+198,exploration,sector_x,151,coordinate,New system source checkpoint,J198-R001 frame 6,Direct display observation; limited to this trial.
+198,exploration,sector_y,119,coordinate,New system source checkpoint,J198-R001 frame 6,Direct display observation; limited to this trial.
+198,exploration,spectral_class,A,category,New system source checkpoint,J198-R001 frame 6,Direct display observation; limited to this trial.
+198,exploration,ecosphere_low,5,orbit,New system source checkpoint,J198-R001 frame 6,Direct display observation; limited to this trial.
+198,exploration,ecosphere_high,7,orbit,New system source checkpoint,J198-R001 frame 6,Direct display observation; limited to this trial.
+198,navigation,sector_x,151,coordinate,Unintended local departure during approach,J198-R001 frame 11,Direct display observation; limited to this trial.
+198,navigation,sector_y,118,coordinate,Unintended local departure during approach,J198-R001 frame 11,Direct display observation; limited to this trial.
+198,navigation,energy,20.5,display units,Unintended local departure during approach,J198-R001 frame 11,Direct display observation; limited to this trial.
+198,navigation,cargo_fill,20,percent,Unintended local departure during approach,J198-R001 frame 11,Direct display observation; limited to this trial.
+198,navigation,damage,none,state,Unintended local departure during approach,J198-R001 frame 11,Direct display observation; limited to this trial.
+198,navigation,system_reentry,1,boolean,Reentry after local departure,J198-R001 frame 15,Direct display observation; limited to this trial.
+198,exploration,orbit_established,1,boolean,Controlled approach to newly observed body,J198-R001 frame 86,Direct display observation; limited to this trial.
+198,exploration,mass,2e+23,tons,Sensor readout of visited body,J198-R001 frame 101,Direct display observation; limited to this trial.
+198,exploration,bio,0,display units,Sensor readout of visited body,J198-R001 frame 101,Direct display observation; limited to this trial.
+198,exploration,mineral,43,display units,Sensor readout of visited body,J198-R001 frame 101,Direct display observation; limited to this trial.
+198,exploration,atmospheric_components,oxygen; carbon dioxide,category,Sensor readout of visited body,J198-R001 frame 101,Direct display observation; limited to this trial.
+198,exploration,hydrosphere,water,category,Sensor readout of visited body,J198-R001 frame 101,Direct display observation; limited to this trial.
+198,exploration,lithosphere,gold; nickel; titanium,category,Sensor readout of visited body,J198-R001 frame 101,Direct display observation; limited to this trial.
+198,exploration,orbit_number,5,orbit,Orbital assessment,J198-R001 frame 105,Direct display observation; limited to this trial.
+198,exploration,surface,gas,category,Orbital assessment,J198-R001 frame 105,Direct display observation; limited to this trial.
+198,exploration,gravity,13.6,G,Orbital assessment,J198-R001 frame 105,Direct display observation; limited to this trial.
+198,exploration,atmosphere_density,very thick,category,Orbital assessment,J198-R001 frame 105,Direct display observation; limited to this trial.
+198,exploration,temperature,temperate to searing,category,Orbital assessment,J198-R001 frame 105,Direct display observation; limited to this trial.
+198,exploration,weather,very violent,category,Orbital assessment,J198-R001 frame 105,Direct display observation; limited to this trial.
+198,exploration,landing_attempted,0,boolean,No landing attempted on this high-gravity gas body,J198-R001 frame 105,Deliberate safety decision; not a test of whether landing is allowed.
+198,exploration,orbit_number,5,orbit,Independent reopen of orbit,J198-R007 frame 6,Direct display observation; limited to this trial.
+198,exploration,gravity,13.6,G,Independent reopen of orbit,J198-R007 frame 6,Direct display observation; limited to this trial.
+198,exploration,surface,gas,category,Independent reopen of orbit,J198-R007 frame 6,Direct display observation; limited to this trial.
+198,exploration,mineral,43,display units,Independent reopen of orbit,J198-R007 frame 6,Direct display observation; limited to this trial.
+198,exploration,bio,0,display units,Independent reopen of orbit,J198-R007 frame 6,Direct display observation; limited to this trial.
+198,mining,sector_x,125,coordinate,Resource-return source checkpoint,J198-R002 frame 6,Direct display observation; limited to this trial.
+198,mining,sector_y,100,coordinate,Resource-return source checkpoint,J198-R002 frame 6,Direct display observation; limited to this trial.
+198,mining,energy,13.4,display units,Resource-return source checkpoint,J198-R002 frame 6,Direct display observation; limited to this trial.
+198,mining,cargo_fill,47,percent,Resource-return source checkpoint,J198-R002 frame 6,Direct display observation; limited to this trial.
+198,navigation,ordinary_orbit_offer,1,boolean,"First approach offered ordinary orbit, not docking",J198-R002 frame 34,Direct display observation; limited to this trial.
+198,navigation,docking_offer,1,boolean,Distinct approach offered docking,J198-R002 frame 63,Direct display observation; limited to this trial.
+198,navigation,docking_completed,1,boolean,Docked status after confirmation of door closure,J198-R002 frame 104,Direct display observation; limited to this trial.
+198,crew,engineering,50,skill,Candidate before engineering training,J198-R003 frame 31,Direct display observation; limited to this trial.
+198,crew,science,30,skill,Candidate before engineering training,J198-R003 frame 31,Direct display observation; limited to this trial.
+198,crew,navigation,50,skill,Candidate before engineering training,J198-R003 frame 31,Direct display observation; limited to this trial.
+198,crew,communications,0,skill,Candidate before engineering training,J198-R003 frame 31,Direct display observation; limited to this trial.
+198,crew,medicine,0,skill,Candidate before engineering training,J198-R003 frame 31,Direct display observation; limited to this trial.
+198,crew,vitality,100,percent,Candidate before engineering training,J198-R003 frame 31,Direct display observation; limited to this trial.
+198,crew,durability,8,rating,Candidate before engineering training,J198-R003 frame 31,Direct display observation; limited to this trial.
+198,crew,learning_rate,6,rating,Candidate before engineering training,J198-R003 frame 31,Direct display observation; limited to this trial.
+198,crew,balance,20622,MU,Training prompt,J198-R003 frame 36,Direct display observation; limited to this trial.
+198,crew,unit_price,300,MU/session,Training prompt,J198-R003 frame 36,Direct display observation; limited to this trial.
+198,crew,sessions_max,34,sessions,Training prompt,J198-R003 frame 36,Direct display observation; limited to this trial.
+198,crew,engineering,68,skill,After three paid training sessions,J198-R003 frame 40,Direct display observation; limited to this trial.
+198,crew,science,30,skill,After three paid training sessions,J198-R003 frame 40,Direct display observation; limited to this trial.
+198,crew,navigation,50,skill,After three paid training sessions,J198-R003 frame 40,Direct display observation; limited to this trial.
+198,crew,communications,0,skill,After three paid training sessions,J198-R003 frame 40,Direct display observation; limited to this trial.
+198,crew,medicine,0,skill,After three paid training sessions,J198-R003 frame 40,Direct display observation; limited to this trial.
+198,crew,vitality,100,percent,After three paid training sessions,J198-R003 frame 40,Direct display observation; limited to this trial.
+198,crew,engineering_delta,18,skill,Three sessions: 68 minus 50,J198-R003 frame 40,Derived from displayed ratings; not tested operational performance.
+198,crew,engineering_gain_per_session,6,skill/session,18 / 3,J198-R003 frame 40,Derived mean for these three sessions only.
+198,crew,balance,19722,MU,After purchase reopening prompt,J198-R003 frame 47,Direct display observation; limited to this trial.
+198,crew,sessions_max,31,sessions,After purchase reopening prompt,J198-R003 frame 47,Direct display observation; limited to this trial.
+198,crew,training_cost,900,MU,Balance difference 20622 minus 19722,J198-R003 frame 47,"Derived, matches 3 × 300."
+198,crew,engineering,68,skill,Zero further sessions,J198-R003 frame 50,Direct display observation; limited to this trial.
+198,crew,engineering,68,skill,Independent fresh reopen,J198-R005 frame 6,Direct display observation; limited to this trial.
+198,crew,human_roles,5,count,Role assignment persists after training,J198-R005 frame 20,Direct display observation; limited to this trial.
+198,crew,insectoid_roles,1,count,Role assignment persists after training,J198-R005 frame 20,Direct display observation; limited to this trial.
+198,crew,occupied_roles,6,count,Role assignment persists after training,J198-R005 frame 20,Direct display observation; limited to this trial.
+198,equipment,balance,14336,MU,Pre-purchase configuration,J198-R004 frame 15,Direct display observation; limited to this trial.
+198,equipment,engine_class,1,class,Pre-purchase configuration,J198-R004 frame 15,Direct display observation; limited to this trial.
+198,equipment,shield_class,2,class,Pre-purchase configuration,J198-R004 frame 15,Direct display observation; limited to this trial.
+198,equipment,armor_class,0,class,Pre-purchase configuration,J198-R004 frame 15,Direct display observation; limited to this trial.
+198,equipment,laser_class,0,class,Pre-purchase configuration,J198-R004 frame 15,Direct display observation; limited to this trial.
+198,equipment,cargo_pods,1,count,Pre-purchase configuration,J198-R004 frame 15,Direct display observation; limited to this trial.
+198,equipment,missile_class,0,class,Pre-purchase configuration,J198-R004 frame 15,Direct display observation; limited to this trial.
+198,equipment,mass,115,tons,Pre-purchase configuration,J198-R004 frame 15,Direct display observation; limited to this trial.
+198,equipment,acceleration_rating,4,G,Pre-purchase configuration,J198-R004 frame 15,Direct display observation; limited to this trial.
+198,equipment,fuel,13.4,m3,Pre-purchase configuration,J198-R004 frame 15,Direct display observation; limited to this trial.
+198,equipment,armor_class_1_quote,1500,MU,Armor quotations at this visit,J198-R004 frame 21,Direct display observation; limited to this trial.
+198,equipment,armor_class_2_quote,3100,MU,Armor quotations at this visit,J198-R004 frame 21,Direct display observation; limited to this trial.
+198,equipment,armor_class_3_quote,6200,MU,Armor quotations at this visit,J198-R004 frame 21,Direct display observation; limited to this trial.
+198,equipment,armor_class_4_quote,12500,MU,Armor quotations at this visit,J198-R004 frame 21,Direct display observation; limited to this trial.
+198,equipment,armor_class_5_quote,25000,MU,Armor quotations at this visit,J198-R004 frame 21,Direct display observation; limited to this trial.
+198,equipment,armor_class,3,class,Installed class 3 armor,J198-R004 frame 29,Direct display observation; limited to this trial.
+198,equipment,balance,8136,MU,Installed class 3 armor,J198-R004 frame 29,Direct display observation; limited to this trial.
+198,equipment,mass,196,tons,Installed class 3 armor,J198-R004 frame 29,Direct display observation; limited to this trial.
+198,equipment,acceleration_rating,2,G,Installed class 3 armor,J198-R004 frame 29,Direct display observation; limited to this trial.
+198,equipment,shield_class,2,class,Installed class 3 armor,J198-R004 frame 29,Direct display observation; limited to this trial.
+198,equipment,fuel,13.4,m3,Installed class 3 armor,J198-R004 frame 29,Direct display observation; limited to this trial.
+198,equipment,armor_mass_delta,81,tons,196 minus 115,J198-R004 frame 29,Derived displayed mass difference.
+198,equipment,laser_class_1_quote,8000,MU,Separate selection after armor purchase,J198-R004 frame 34,Direct display observation; limited to this trial.
+198,equipment,laser_class,1,class,After laser purchase,J198-R004 frame 37,Direct display observation; limited to this trial.
+198,equipment,armor_class,3,class,After laser purchase,J198-R004 frame 37,Direct display observation; limited to this trial.
+198,equipment,balance,136,MU,After laser purchase,J198-R004 frame 37,Direct display observation; limited to this trial.
+198,equipment,mass,201,tons,After laser purchase,J198-R004 frame 37,Direct display observation; limited to this trial.
+198,equipment,acceleration_rating,2,G,After laser purchase,J198-R004 frame 37,Direct display observation; limited to this trial.
+198,equipment,shield_class,2,class,After laser purchase,J198-R004 frame 37,Direct display observation; limited to this trial.
+198,equipment,laser_mass_delta,5,tons,201 minus 196,J198-R004 frame 37,Derived displayed mass difference.
+198,trade,balance,136,MU,Bank after two equipment purchases,J198-R004 frame 60,Direct display observation; limited to this trial.
+198,trade,new_configuration_entry_count,1,count,Bank after two equipment purchases,J198-R004 frame 60,Direct display observation; limited to this trial.
+198,trade,new_entry_value,-14200,MU,Bank after two equipment purchases,J198-R004 frame 60,Direct display observation; limited to this trial.
+198,trade,balance,136,MU,Independently reopened ledger,J198-R006 frame 6,Direct display observation; limited to this trial.
+198,trade,new_entry_value,-14200,MU,Independently reopened ledger,J198-R006 frame 6,Direct display observation; limited to this trial.
+198,equipment,armor_class,3,class,Independent reopened configuration,J198-R006 frame 23,Direct display observation; limited to this trial.
+198,equipment,laser_class,1,class,Independent reopened configuration,J198-R006 frame 23,Direct display observation; limited to this trial.
+198,equipment,shield_class,2,class,Independent reopened configuration,J198-R006 frame 23,Direct display observation; limited to this trial.
+198,equipment,mass,201,tons,Independent reopened configuration,J198-R006 frame 23,Direct display observation; limited to this trial.
+198,equipment,acceleration_rating,2,G,Independent reopened configuration,J198-R006 frame 23,Direct display observation; limited to this trial.
+198,equipment,balance,136,MU,Independent reopened configuration,J198-R006 frame 23,Direct display observation; limited to this trial.
+198,trade,balance,27706,MU,Bank before resource delivery,J198-R002 frame 135,Direct display observation; limited to this trial.
+198,mining,promethium_held,14.5,m3,Docked trade manifest,J198-R002 frame 157,Direct display observation; limited to this trial.
+198,mining,tungsten_held,7.7,m3,Docked trade manifest,J198-R002 frame 157,Direct display observation; limited to this trial.
+198,mining,chromium_held,11.4,m3,Docked trade manifest,J198-R002 frame 157,Direct display observation; limited to this trial.
+198,mining,fuel_held,13.4,m3,Docked trade manifest,J198-R002 frame 157,Direct display observation; limited to this trial.
+198,mining,balance,27706,MU,Docked trade manifest,J198-R002 frame 157,Direct display observation; limited to this trial.
+198,mining,promethium_sale_quote,300,MU/m3,Docked trade manifest,J198-R002 frame 157,Direct display observation; limited to this trial.
+198,trade,sale_prompt_max,14.5,m3,Promethium amount prompt,J198-R002 frame 166,Direct display observation; limited to this trial.
+198,trade,promethium_held,4.3,m3,After equivalent-volume mineral sale,J198-R002 frame 172,Direct display observation; limited to this trial.
+198,trade,fuel_held,13.4,m3,After equivalent-volume mineral sale,J198-R002 frame 172,Direct display observation; limited to this trial.
+198,trade,balance,30766,MU,After equivalent-volume mineral sale,J198-R002 frame 172,Direct display observation; limited to this trial.
+198,trade,promethium_sold,10.2,m3,Arithmetic from displayed before/after sale,J198-R002 frame 172,"Derived from manifest/balance differences; cargo quantity matches earlier mined volume, not lot tracking."
+198,trade,sale_credit,3060,MU,Arithmetic from displayed before/after sale,J198-R002 frame 172,"Derived from manifest/balance differences; cargo quantity matches earlier mined volume, not lot tracking."
+198,trade,balance,30766,MU,Bank after delivery,J198-R002 frame 205,Direct display observation; limited to this trial.
+198,trade,new_depot_entry_count,1,count,Bank after delivery,J198-R002 frame 205,Direct display observation; limited to this trial.
+198,trade,new_entry_value,3060,MU,Bank after delivery,J198-R002 frame 205,Direct display observation; limited to this trial.
+198,trade,balance,30766,MU,Fresh reopen bank,J198-R008 frame 6,Direct display observation; limited to this trial.
+198,trade,new_entry_value,3060,MU,Fresh reopen bank,J198-R008 frame 6,Direct display observation; limited to this trial.
+198,trade,promethium_held,4.3,m3,Fresh reopen complete depot manifest,J198-R008 frame 28,Direct display observation; limited to this trial.
+198,trade,tungsten_held,7.7,m3,Fresh reopen complete depot manifest,J198-R008 frame 28,Direct display observation; limited to this trial.
+198,trade,chromium_held,11.4,m3,Fresh reopen complete depot manifest,J198-R008 frame 28,Direct display observation; limited to this trial.
+198,trade,fuel_held,13.4,m3,Fresh reopen complete depot manifest,J198-R008 frame 28,Direct display observation; limited to this trial.
+198,trade,balance,30766,MU,Fresh reopen complete depot manifest,J198-R008 frame 28,Direct display observation; limited to this trial.

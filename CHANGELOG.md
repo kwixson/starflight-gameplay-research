@@ -1,5 +1,11 @@
 # Changelog
 
+## Journal 198 — 2026-12-23
+
+- Added one archive, 8 runs, 557 matching captures, 1478 attempted inputs, 128 curated observations, no digest exceptions.
+- Observed a new gas planet in orbit, delivered previously acquired mineral volume, trained an assigned engineer, and installed equipment with measurable mass and rated acceleration changes.
+- Four normal-save checkpoints independently reopened; no new contact or combat trial.
+
 ## Journal 197 — 2026-12-23
 
 - Added one archive, 8 runs, 370 matching captures, 584 attempted inputs, 98 curated observations, no digest exceptions.

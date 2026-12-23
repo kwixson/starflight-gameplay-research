@@ -1,0 +1,2 @@
+journal,archive_filename,research_title,archive_bytes,archive_sha256,zip_crc,run_logs,capture_records,hash_match,hash_mismatch,file_missing,key_attempts,first_utc,last_utc,archive_crc32
+198,Starflight_Journal_198.zip,"New gas-world survey, returned mineral cargo, engineering training and equipment investment",3697972,f625efd25d7939973cde77cf84ca7e87f2a1be83cfbdca7f5af64505f7318639,pass,8,557,557,0,0,1478,2026-12-23T21:22:24.438978+00:00,2026-12-23T21:34:54.883796+00:00,a253ff5f
