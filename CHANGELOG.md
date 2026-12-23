@@ -1,5 +1,11 @@
 # Changelog
 
+## Journal 181 — 2026-12-22
+
+- Added one archive, 8 runs, 894 matching captures, 1450 attempted inputs, 128 curated observations, and no digest exceptions.
+- Confirmed arrival at previously visited system 131×116 and successful orbit 4 after an earlier overshoot. Engineering 30→200 with 19 paid sessions; 5,700 MU debit.
+- Care continued after ascent with vitality 93; no safe station return verified. Rover energy restored on same-site redeployment, no new ore recovered.
+
 ## Journal 180 — 2026-12-22
 
 - Added one archive, 8 runs, 724 matching captures, 1009 attempted inputs, 123 curated observations, and no digest exceptions.

@@ -1,0 +1,129 @@
+journal,category,metric,value,unit,context,source_reference,qualification
+181,navigation,sector_x,145,sector,J83 expedition distinct course,J181-R001 frame 6,Direct display observation; limited to this trial.
+181,navigation,sector_y,107,sector,J83 expedition distinct course,J181-R001 frame 6,Direct display observation; limited to this trial.
+181,navigation,energy,26.14,display units,J83 expedition distinct course,J181-R001 frame 6,Direct display observation; limited to this trial.
+181,navigation,sector_x,145,sector,J83 expedition distinct course,J181-R001 frame 17,Direct display observation; limited to this trial.
+181,navigation,sector_y,106,sector,J83 expedition distinct course,J181-R001 frame 17,Direct display observation; limited to this trial.
+181,navigation,energy,25.7,display units,J83 expedition distinct course,J181-R001 frame 17,Direct display observation; limited to this trial.
+181,navigation,sector_x,142,sector,J83 expedition distinct course,J181-R001 frame 30,Direct display observation; limited to this trial.
+181,navigation,sector_y,109,sector,J83 expedition distinct course,J181-R001 frame 30,Direct display observation; limited to this trial.
+181,navigation,energy,25.04,display units,J83 expedition distinct course,J181-R001 frame 30,Direct display observation; limited to this trial.
+181,navigation,sector_x,136,sector,J83 expedition distinct course,J181-R001 frame 51,Direct display observation; limited to this trial.
+181,navigation,sector_y,115,sector,J83 expedition distinct course,J181-R001 frame 51,Direct display observation; limited to this trial.
+181,navigation,energy,22.2,display units,J83 expedition distinct course,J181-R001 frame 51,Direct display observation; limited to this trial.
+181,navigation,sector_x,131,sector,J83 expedition distinct course,J181-R001 frame 75,Direct display observation; limited to this trial.
+181,navigation,sector_y,115,sector,J83 expedition distinct course,J181-R001 frame 75,Direct display observation; limited to this trial.
+181,navigation,energy,18.9,display units,J83 expedition distinct course,J181-R001 frame 75,Direct display observation; limited to this trial.
+181,navigation,sector_x,131,sector,J83 expedition distinct course,J181-R001 frame 84,Direct display observation; limited to this trial.
+181,navigation,sector_y,115,sector,J83 expedition distinct course,J181-R001 frame 84,Direct display observation; limited to this trial.
+181,navigation,energy,18.5,display units,J83 expedition distinct course,J181-R001 frame 84,Direct display observation; limited to this trial.
+181,navigation,sector_x,131,sector,J83 expedition distinct course,J181-R001 frame 256,Direct display observation; limited to this trial.
+181,navigation,sector_y,116,sector,J83 expedition distinct course,J181-R001 frame 256,Direct display observation; limited to this trial.
+181,navigation,energy,18.1,display units,J83 expedition distinct course,J181-R001 frame 256,Direct display observation; limited to this trial.
+181,navigation,planetary_tracks_visible,2,count,Confirmed F-class system entry,J181-R001 frame 90,Direct display observation; limited to this trial.
+181,navigation,ecosphere_lower,4,orbit,Confirmed F-class system entry,J181-R001 frame 90,Direct display observation; limited to this trial.
+181,navigation,ecosphere_upper,6,orbit,Confirmed F-class system entry,J181-R001 frame 90,Direct display observation; limited to this trial.
+181,navigation,sector_x,131,sector,Confirmed F-class system entry,J181-R001 frame 90,Direct display observation; limited to this trial.
+181,navigation,sector_y,116,sector,Confirmed F-class system entry,J181-R001 frame 90,Direct display observation; limited to this trial.
+181,navigation,stellar_entry,1,boolean,Actual local system view,J181-R001 frame 90,Direct display observation; limited to this trial.
+181,navigation,orbital_establishment,1,boolean,After earlier range overshoot,J181-R001 frame 206,Direct display observation; limited to this trial.
+181,navigation,orbital_range_failure,1,boolean,Earlier approach overshot,J181-R001 frame 156,"Failed trial, subsequently corrected."
+181,exploration,mass,1e+21,tons,Orbit4 fresh sensors,J181-R001 frame 242,Direct display observation; limited to this trial.
+181,exploration,biosphere_index,0,index,Orbit4 fresh sensors,J181-R001 frame 242,Direct display observation; limited to this trial.
+181,exploration,mineral_index,9,index,Orbit4 fresh sensors,J181-R001 frame 242,Direct display observation; limited to this trial.
+181,exploration,orbit_number,4,orbit,Orbit4 analysis,J181-R001 frame 250,Direct display observation; limited to this trial.
+181,exploration,gravity,0.24,G,Orbit4 analysis,J181-R001 frame 250,Direct display observation; limited to this trial.
+181,exploration,atmosphere_present,0,boolean,Orbit4 analysis,J181-R001 frame 250,Direct display observation; limited to this trial.
+181,exploration,global_weather_present,0,boolean,Orbit4 analysis,J181-R001 frame 250,Direct display observation; limited to this trial.
+181,navigation,net_display_energy_change,-8.04,display units,Departure to orbital arrival,J181-R001 frame 256,Calculated from f6 and f256; includes all intervening actions.
+181,navigation,sector_x,131,sector,Independent orbit reopen,J181-R008 frame 6,Direct display observation; limited to this trial.
+181,navigation,sector_y,116,sector,Independent orbit reopen,J181-R008 frame 6,Direct display observation; limited to this trial.
+181,navigation,energy,18.1,display units,Independent orbit reopen,J181-R008 frame 6,Direct display observation; limited to this trial.
+181,navigation,orbit_number,4,orbit,Independent orbit reopen,J181-R008 frame 6,Direct display observation; limited to this trial.
+181,crew,vitality,93,percent,Fresh exam after ascent,J181-R002 frame 128,Direct display observation; limited to this trial.
+181,crew,durability,6,display units,Fresh exam after ascent,J181-R002 frame 128,Direct display observation; limited to this trial.
+181,crew,treatment_active,1,boolean,Fresh exam after ascent,J181-R002 frame 128,Direct display observation; limited to this trial.
+181,crew,change_from_prior_verified_exam,2,percentage points,Prior J179-R006 f38 vitality91,J181-R002 frame 128,Calculated between sessions; no matched untreated control.
+181,navigation,sector_x,123,sector,Bounded local travel only,J181-R002 frame 157,Direct display observation; limited to this trial.
+181,navigation,sector_y,101,sector,Bounded local travel only,J181-R002 frame 157,Direct display observation; limited to this trial.
+181,navigation,energy,11.7,display units,Bounded local travel only,J181-R002 frame 157,Direct display observation; limited to this trial.
+181,navigation,damage_present,0,boolean,Bounded local travel only,J181-R002 frame 157,Direct display observation; limited to this trial.
+181,navigation,sector_departure_verified,0,boolean,Bounded attempt did not establish departure,J181-R002 frame 157,"Negative trial, not a universal restriction."
+181,navigation,net_display_energy_change,-0.6,display units,From landed f6,J181-R002 frame 157,Calculated; not isolated ascent cost.
+181,crew,vitality,93,percent,Independent reopen,J181-R006 frame 6,Direct display observation; limited to this trial.
+181,crew,treatment_active,1,boolean,Independent reopen,J181-R006 frame 6,Direct display observation; limited to this trial.
+181,crew,energy,11.7,display units,Independent reopen,J181-R006 frame 6,Direct display observation; limited to this trial.
+181,biology,data_volume,0,m3,"Data retained, no sale",J181-R006 frame 27,Direct display observation; limited to this trial.
+181,biology,data_quote,14,MU,"Data retained, no sale",J181-R006 frame 27,Direct display observation; limited to this trial.
+181,crew,engineering,30,skill points,Human prior to training,J181-R003 frame 27,Direct display observation; limited to this trial.
+181,crew,medicine,30,skill points,Human prior to training,J181-R003 frame 27,Direct display observation; limited to this trial.
+181,crew,science,250,skill points,Human prior to training,J181-R003 frame 27,Direct display observation; limited to this trial.
+181,crew,learning,9,display units,Human prior to training,J181-R003 frame 27,Direct display observation; limited to this trial.
+181,crew,vitality,79,percent,Human prior to training,J181-R003 frame 27,Direct display observation; limited to this trial.
+181,crew,balance,26022,MU,Engineering first prompt,J181-R003 frame 37,Direct display observation; limited to this trial.
+181,crew,training_cost,300,MU/session,Engineering first prompt,J181-R003 frame 37,Direct display observation; limited to this trial.
+181,crew,session_limit,19,sessions,Engineering first prompt,J181-R003 frame 37,Direct display observation; limited to this trial.
+181,crew,engineering,57,skill points,After first batch,J181-R003 frame 43,Direct display observation; limited to this trial.
+181,crew,sessions_purchased,3,sessions,After first batch,J181-R003 frame 43,Direct display observation; limited to this trial.
+181,crew,balance,25122,MU,Second prompt,J181-R003 frame 49,Direct display observation; limited to this trial.
+181,crew,session_limit,16,sessions,Second prompt,J181-R003 frame 49,Direct display observation; limited to this trial.
+181,crew,engineering,200,skill points,After second batch,J181-R003 frame 50,Direct display observation; limited to this trial.
+181,crew,sessions_purchased,16,sessions,After second batch,J181-R003 frame 50,Direct display observation; limited to this trial.
+181,crew,cap_refusal,1,boolean,Engineering at 200,J181-R003 frame 62,Direct display observation; limited to this trial.
+181,crew,cap_refusal,1,boolean,Science at 250,J181-R003 frame 69,Direct display observation; limited to this trial.
+181,crew,balance,20322,MU,Medicine prompt after engineering max and science refusals,J181-R003 frame 94,Direct display observation; limited to this trial.
+181,crew,medicine,30,skill points,Medicine prompt after engineering max and science refusals,J181-R003 frame 94,Direct display observation; limited to this trial.
+181,crew,balance,20322,MU,Reentered personnel after zero control,J181-R003 frame 204,Direct display observation; limited to this trial.
+181,crew,medicine,30,skill points,Reentered personnel after zero control,J181-R003 frame 204,Direct display observation; limited to this trial.
+181,crew,engineering,200,skill points,Reentered personnel after zero control,J181-R003 frame 204,Direct display observation; limited to this trial.
+181,crew,total_training_debit,5700,MU,Nineteen paid engineering sessions,J181-R003 frame 204,Calculated balance difference from f37.
+181,crew,total_engineering_gain,170,skill points,Nineteen paid sessions,J181-R003 frame 204,Calculated difference from f27.
+181,crew,engineering,200,skill points,"Independent reopen, medicine prompt only",J181-R007 frame 14,Direct display observation; limited to this trial.
+181,crew,medicine,30,skill points,"Independent reopen, medicine prompt only",J181-R007 frame 14,Direct display observation; limited to this trial.
+181,crew,balance,20322,MU,"Independent reopen, medicine prompt only",J181-R007 frame 14,Direct display observation; limited to this trial.
+181,crew,vitality,79,percent,"Independent reopen, medicine prompt only",J181-R007 frame 14,Direct display observation; limited to this trial.
+181,surface,latitude_north,27,degrees,Short route and same-site redeployment,J181-R004 frame 17,Direct display observation; limited to this trial.
+181,surface,energy,100,percent,Short route and same-site redeployment,J181-R004 frame 17,Direct display observation; limited to this trial.
+181,surface,efficiency,18,percent,Short route and same-site redeployment,J181-R004 frame 17,Direct display observation; limited to this trial.
+181,surface,ship_distance,1,km,Short route and same-site redeployment,J181-R004 frame 17,Direct display observation; limited to this trial.
+181,surface,vitality,100,percent,Short route and same-site redeployment,J181-R004 frame 17,Direct display observation; limited to this trial.
+181,surface,rover_cargo,0,percent,Short route and same-site redeployment,J181-R004 frame 17,Direct display observation; limited to this trial.
+181,surface,latitude_north,26,degrees,Short route and same-site redeployment,J181-R004 frame 24,Direct display observation; limited to this trial.
+181,surface,energy,98,percent,Short route and same-site redeployment,J181-R004 frame 24,Direct display observation; limited to this trial.
+181,surface,efficiency,22,percent,Short route and same-site redeployment,J181-R004 frame 24,Direct display observation; limited to this trial.
+181,surface,ship_distance,4,km,Short route and same-site redeployment,J181-R004 frame 24,Direct display observation; limited to this trial.
+181,surface,vitality,100,percent,Short route and same-site redeployment,J181-R004 frame 24,Direct display observation; limited to this trial.
+181,surface,rover_cargo,0,percent,Short route and same-site redeployment,J181-R004 frame 24,Direct display observation; limited to this trial.
+181,surface,latitude_north,24,degrees,Short route and same-site redeployment,J181-R004 frame 29,Direct display observation; limited to this trial.
+181,surface,energy,94,percent,Short route and same-site redeployment,J181-R004 frame 29,Direct display observation; limited to this trial.
+181,surface,efficiency,20,percent,Short route and same-site redeployment,J181-R004 frame 29,Direct display observation; limited to this trial.
+181,surface,ship_distance,16,km,Short route and same-site redeployment,J181-R004 frame 29,Direct display observation; limited to this trial.
+181,surface,vitality,100,percent,Short route and same-site redeployment,J181-R004 frame 29,Direct display observation; limited to this trial.
+181,surface,rover_cargo,0,percent,Short route and same-site redeployment,J181-R004 frame 29,Direct display observation; limited to this trial.
+181,surface,latitude_north,27,degrees,Short route and same-site redeployment,J181-R004 frame 35,Direct display observation; limited to this trial.
+181,surface,energy,88,percent,Short route and same-site redeployment,J181-R004 frame 35,Direct display observation; limited to this trial.
+181,surface,efficiency,18,percent,Short route and same-site redeployment,J181-R004 frame 35,Direct display observation; limited to this trial.
+181,surface,ship_distance,0,km,Short route and same-site redeployment,J181-R004 frame 35,Direct display observation; limited to this trial.
+181,surface,vitality,100,percent,Short route and same-site redeployment,J181-R004 frame 35,Direct display observation; limited to this trial.
+181,surface,rover_cargo,0,percent,Short route and same-site redeployment,J181-R004 frame 35,Direct display observation; limited to this trial.
+181,surface,latitude_north,27,degrees,Short route and same-site redeployment,J181-R004 frame 102,Direct display observation; limited to this trial.
+181,surface,energy,100,percent,Short route and same-site redeployment,J181-R004 frame 102,Direct display observation; limited to this trial.
+181,surface,efficiency,18,percent,Short route and same-site redeployment,J181-R004 frame 102,Direct display observation; limited to this trial.
+181,surface,ship_distance,1,km,Short route and same-site redeployment,J181-R004 frame 102,Direct display observation; limited to this trial.
+181,surface,vitality,100,percent,Short route and same-site redeployment,J181-R004 frame 102,Direct display observation; limited to this trial.
+181,surface,rover_cargo,0,percent,Short route and same-site redeployment,J181-R004 frame 102,Direct display observation; limited to this trial.
+181,surface,energy_change,-12,percentage points,South-and-return,J181-R004 frame 35,Calculated from f17; accepted movement count not isolated.
+181,surface,energy_change,12,percentage points,Reboard/ascent/descent/redeploy,J181-R004 frame 102,Calculated from f35; individual steps not isolated.
+181,mining,tungsten,7.7,m3,Retained ship cargo,J181-R004 frame 6,Direct display observation; limited to this trial.
+181,mining,chromium,8.9,m3,Retained ship cargo,J181-R004 frame 6,Direct display observation; limited to this trial.
+181,mining,promethium,4.3,m3,Retained ship cargo,J181-R004 frame 6,Direct display observation; limited to this trial.
+181,mining,fuel,13.4,m3,Retained ship cargo,J181-R004 frame 6,Direct display observation; limited to this trial.
+181,mining,tungsten,7.7,m3,Retained ship cargo,J181-R004 frame 141,Direct display observation; limited to this trial.
+181,mining,chromium,8.9,m3,Retained ship cargo,J181-R004 frame 141,Direct display observation; limited to this trial.
+181,mining,promethium,4.3,m3,Retained ship cargo,J181-R004 frame 141,Direct display observation; limited to this trial.
+181,mining,fuel,13.4,m3,Retained ship cargo,J181-R004 frame 141,Direct display observation; limited to this trial.
+181,mining,tungsten,7.7,m3,Retained ship cargo,J181-R005 frame 6,Direct display observation; limited to this trial.
+181,mining,chromium,8.9,m3,Retained ship cargo,J181-R005 frame 6,Direct display observation; limited to this trial.
+181,mining,promethium,4.3,m3,Retained ship cargo,J181-R005 frame 6,Direct display observation; limited to this trial.
+181,mining,fuel,13.4,m3,Retained ship cargo,J181-R005 frame 6,Direct display observation; limited to this trial.
+181,mining,new_ore_recovered,0,m3,No confirmed ore marker on bounded route,J181-R004 frame 141,Negative result limited to local path.

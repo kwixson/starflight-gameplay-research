@@ -1,0 +1,2 @@
+journal,archive_filename,research_title,archive_bytes,archive_sha256,zip_crc,run_logs,capture_records,hash_match,hash_mismatch,file_missing,key_attempts,first_utc,last_utc,archive_crc32
+181,Starflight_Journal_181.zip,"F-system orbital arrival, engineering training cap, care persistence and rover return",5033908,b33ce3d904ff09d7df514d60cf8a50e7301757e4b2f7ea45f409494fcc11bc3a,pass,8,894,894,0,0,1450,2026-12-23T04:25:09.696898+00:00,2026-12-23T04:35:30.767259+00:00,f24e9e1b
