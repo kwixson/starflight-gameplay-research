@@ -1,0 +1,2 @@
+journal,archive_filename,research_title,archive_bytes,archive_sha256,zip_crc,run_logs,capture_records,hash_match,hash_mismatch,file_missing,key_attempts,first_utc,last_utc,archive_crc32
+192,Starflight_Journal_192.zip,"F-system orbit acquisition, repair switching, statement posture, and planetary ascent",3941859,0a9e0ffb4e0430598761b597016d7f5ed5a4dac70a0bb329d6dd67d186777ee7,pass,9,609,609,0,0,697,2026-12-23T15:24:07.171773+00:00,2026-12-23T15:37:08.342136+00:00,f2dec958

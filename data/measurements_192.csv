@@ -1,0 +1,106 @@
+journal,category,metric,value,unit,context,source_reference,qualification
+192,exploration,system_x,143,coordinate,System entry,J192-R001 frame 6,Direct display observation; limited to this trial.
+192,exploration,system_y,82,coordinate,System entry,J192-R001 frame 6,Direct display observation; limited to this trial.
+192,exploration,stellar_class,F,category,System entry,J192-R001 frame 6,Direct display observation; limited to this trial.
+192,exploration,ecosphere_lower,4,orbit,System entry,J192-R001 frame 6,Direct display observation; limited to this trial.
+192,exploration,ecosphere_upper,6,orbit,System entry,J192-R001 frame 6,Direct display observation; limited to this trial.
+192,exploration,stellar_stability,slightly unstable,category,System entry,J192-R001 frame 6,Direct display observation; limited to this trial.
+192,exploration,initial_movement,not demonstrated,outcome,Initial navigation controls,J192-R001 frame 12,Menu highlight changed; no verified displacement.
+192,exploration,marker_x,620,pixel,Top-left pixel of tracked isolated bright marker,J192-R001 frame 6,Observed screen measurement; not world coordinates or geometry.
+192,exploration,marker_y,6,pixel,Top-left pixel of tracked isolated bright marker,J192-R001 frame 6,Observed screen measurement; not world coordinates or geometry.
+192,exploration,marker_x,608,pixel,Top-left pixel of tracked isolated bright marker,J192-R001 frame 31,Observed screen measurement; not world coordinates or geometry.
+192,exploration,marker_y,6,pixel,Top-left pixel of tracked isolated bright marker,J192-R001 frame 31,Observed screen measurement; not world coordinates or geometry.
+192,exploration,marker_x,576,pixel,Top-left pixel of tracked isolated bright marker,J192-R001 frame 40,Observed screen measurement; not world coordinates or geometry.
+192,exploration,marker_y,24,pixel,Top-left pixel of tracked isolated bright marker,J192-R001 frame 40,Observed screen measurement; not world coordinates or geometry.
+192,exploration,marker_x,544,pixel,Top-left pixel of tracked isolated bright marker,J192-R001 frame 48,Observed screen measurement; not world coordinates or geometry.
+192,exploration,marker_y,40,pixel,Top-left pixel of tracked isolated bright marker,J192-R001 frame 48,Observed screen measurement; not world coordinates or geometry.
+192,exploration,marker_x,496,pixel,Top-left pixel of tracked isolated bright marker,J192-R001 frame 60,Observed screen measurement; not world coordinates or geometry.
+192,exploration,marker_y,44,pixel,Top-left pixel of tracked isolated bright marker,J192-R001 frame 60,Observed screen measurement; not world coordinates or geometry.
+192,exploration,marker_x,476,pixel,Top-left pixel of tracked isolated bright marker,J192-R001 frame 67,Observed screen measurement; not world coordinates or geometry.
+192,exploration,marker_y,44,pixel,Top-left pixel of tracked isolated bright marker,J192-R001 frame 67,Observed screen measurement; not world coordinates or geometry.
+192,exploration,marker_x,464,pixel,Top-left pixel of tracked isolated bright marker,J192-R001 frame 72,Observed screen measurement; not world coordinates or geometry.
+192,exploration,marker_y,44,pixel,Top-left pixel of tracked isolated bright marker,J192-R001 frame 72,Observed screen measurement; not world coordinates or geometry.
+192,exploration,orbit_attempt,range lost,outcome,First invitation on approach,J192-R001 frame 85,Failed first approach after overshoot; not a rejected planet.
+192,exploration,orbit_attempt,range reacquired,outcome,Corrective approach,J192-R001 frame 90,Direct display observation; limited to this trial.
+192,exploration,orbit_entry,confirmed,outcome,Rotating planet after invitation,J192-R001 frame 96,Direct display observation; limited to this trial.
+192,exploration,mass,2e+21,tons,Fresh sensor survey,J192-R001 frame 117,Direct display observation; limited to this trial.
+192,exploration,biological_index,0,index,Fresh sensor survey,J192-R001 frame 117,Direct display observation; limited to this trial.
+192,exploration,mineral_index,47,index,Fresh sensor survey,J192-R001 frame 117,Direct display observation; limited to this trial.
+192,exploration,atmosphere,none,category,Fresh sensor survey,J192-R001 frame 117,Direct display observation; limited to this trial.
+192,exploration,hydrosphere,methanol and ethanol,category,Fresh sensor survey,J192-R001 frame 117,Direct display observation; limited to this trial.
+192,exploration,mineral_sample,"platinum, iron, gold",category,Fresh sensor survey,J192-R001 frame 117,Direct display observation; limited to this trial.
+192,exploration,orbit,4,number,Fresh analysis,J192-R001 frame 123,Direct display observation; limited to this trial.
+192,exploration,predominant_surface,liquid,category,Fresh analysis,J192-R001 frame 123,Direct display observation; limited to this trial.
+192,exploration,gravity,0.41,G,Fresh analysis,J192-R001 frame 123,Direct display observation; limited to this trial.
+192,exploration,atmospheric_density,none,category,Fresh analysis,J192-R001 frame 123,Direct display observation; limited to this trial.
+192,exploration,temperature_range,temperate to inferno,category,Fresh analysis,J192-R001 frame 123,Direct display observation; limited to this trial.
+192,exploration,global_weather,none,category,Fresh analysis,J192-R001 frame 123,Direct display observation; limited to this trial.
+192,navigation,energy,14.5,display units,Orbit 4 status,J192-R001 frame 128,Direct display observation; limited to this trial.
+192,navigation,cargo,14,percent,Orbit 4 status,J192-R001 frame 128,Direct display observation; limited to this trial.
+192,navigation,damage,none,category,Orbit 4 status,J192-R001 frame 128,Direct display observation; limited to this trial.
+192,cargo,fuel_volume,11.6,m3,Landed pre-ascent manifest,J192-R002 frame 13,Direct display observation; limited to this trial.
+192,cargo,fuel_display_value,1000,display units,Landed pre-ascent manifest,J192-R002 frame 13,Direct display observation; limited to this trial.
+192,cargo,nonfuel_entries,0,count,Landed pre-ascent manifest,J192-R002 frame 13,Direct display observation; limited to this trial.
+192,exploration,ascent,confirmed,outcome,Actual orbit from equatorial site,J192-R002 frame 36,Direct display observation; limited to this trial.
+192,cargo,fuel_volume,11.2,m3,Post-ascent manifest,J192-R002 frame 43,Direct display observation; limited to this trial.
+192,cargo,nonfuel_entries,0,count,Post-ascent manifest,J192-R002 frame 43,Direct display observation; limited to this trial.
+192,cargo,fuel_delta,-0.4,m3,Post-ascent minus pre-ascent fuel,J192-R002 frame 43,Derived from frames 13 and 43; aggregate transition/menu change only.
+192,navigation,energy,11.2,display units,After ascent status,J192-R002 frame 66,Direct display observation; limited to this trial.
+192,navigation,cargo,11,percent,After ascent status,J192-R002 frame 66,Direct display observation; limited to this trial.
+192,navigation,damage,none,category,After ascent status,J192-R002 frame 66,Direct display observation; limited to this trial.
+192,maintenance,hull_condition,53,percent,Initial active hull job,J192-R003 frame 6,Direct display observation; limited to this trial.
+192,maintenance,estimate,2,days,Initial active hull job,J192-R003 frame 6,Direct display observation; limited to this trial.
+192,maintenance,active_job,hull,category,Initial active hull job,J192-R003 frame 6,Direct display observation; limited to this trial.
+192,maintenance,hull_condition,54,percent,Before switching,J192-R003 frame 35,Direct display observation; limited to this trial.
+192,maintenance,sensor_condition,39,percent,Sensor before switching,J192-R003 frame 39,Direct display observation; limited to this trial.
+192,maintenance,sensor_operative,yes,category,Sensor before switching,J192-R003 frame 39,Direct display observation; limited to this trial.
+192,maintenance,estimate,3,days,Sensor before switching,J192-R003 frame 39,Direct display observation; limited to this trial.
+192,maintenance,job_switch,explicitly confirmed,outcome,"Hull stopped, sensor started",J192-R003 frame 44,Direct display observation; limited to this trial.
+192,combat,opponent_weapons,armed,category,Incoming contact during maintenance,J192-R003 frame 48,"No deliberate outgoing shot, no attribution of damage."
+192,maintenance,hull_condition,54,percent,Hull after switching,J192-R003 frame 51,Direct display observation; limited to this trial.
+192,maintenance,hull_active,not indicated,category,Hull after switching,J192-R003 frame 51,Direct display observation; limited to this trial.
+192,maintenance,sensor_condition,40,percent,Sensor after switching,J192-R003 frame 56,Direct display observation; limited to this trial.
+192,maintenance,sensor_operative,yes,category,Sensor after switching,J192-R003 frame 56,Direct display observation; limited to this trial.
+192,maintenance,active_job,sensor,category,Sensor after switching,J192-R003 frame 56,Direct display observation; limited to this trial.
+192,maintenance,estimate,3,days,Sensor after switching,J192-R003 frame 56,Direct display observation; limited to this trial.
+192,maintenance,sensor_delta,1,percentage point,Sensor before/after switch,J192-R003 frame 56,Derived from frames 39 and 56; not a repair rate.
+192,communication,energy,15.4,display units,Source contact state,J192-R004 frame 6,Direct display observation; limited to this trial.
+192,communication,damage,none,category,Source contact state,J192-R004 frame 6,Direct display observation; limited to this trial.
+192,communication,statement_reply,acknowledgement of affiliation,category,First generic statement,J192-R004 frame 20,Original paraphrase; sequential encounter.
+192,communication,posture,friendly,category,Changed posture,J192-R004 frame 23,Direct display observation; limited to this trial.
+192,communication,statement_reply,offer of record access,category,Second generic statement,J192-R004 frame 31,Original paraphrase; different sequence and posture; causal effect unproven.
+192,communication,encounter_ended,yes,outcome,Encounter ended,J192-R004 frame 46,Direct display observation; limited to this trial.
+192,communication,energy,15.4,display units,Encounter ended,J192-R004 frame 46,Direct display observation; limited to this trial.
+192,communication,damage,none,category,Encounter ended,J192-R004 frame 46,Direct display observation; limited to this trial.
+192,exploration,orbit,4,number,Independent reopen before landing,J192-R005 frame 6,Direct display observation; limited to this trial.
+192,exploration,energy,14.5,display units,Independent reopen before landing,J192-R005 frame 6,Direct display observation; limited to this trial.
+192,exploration,latitude,56,degrees north,Selected site on liquid-classified body,J192-R005 frame 48,Direct display observation; limited to this trial.
+192,exploration,longitude,0,degrees,Selected site on liquid-classified body,J192-R005 frame 48,Direct display observation; limited to this trial.
+192,exploration,descent,safe,outcome,Selected high latitude site,J192-R005 frame 60,Direct display observation; limited to this trial.
+192,surface,rover_energy,100,percent,Initial rover display,J192-R005 frame 84,Direct display observation; limited to this trial.
+192,surface,rover_efficiency,16,percent,Initial rover display,J192-R005 frame 84,Direct display observation; limited to this trial.
+192,surface,rover_cargo,0,percent,Initial rover display,J192-R005 frame 84,Direct display observation; limited to this trial.
+192,surface,crew_vitality,100,percent,Initial rover display,J192-R005 frame 84,Direct display observation; limited to this trial.
+192,surface,ship_distance,1,km,Initial rover display,J192-R005 frame 84,Direct display observation; limited to this trial.
+192,surface,local_temperature,tropical,category,Local environmental report,J192-R005 frame 88,Direct display observation; limited to this trial.
+192,surface,gravity,0.41,G,Local environmental report,J192-R005 frame 88,Direct display observation; limited to this trial.
+192,surface,atmosphere,none,category,Local environmental report,J192-R005 frame 88,Direct display observation; limited to this trial.
+192,surface,hydrosphere,methanol and ethanol,category,Local environmental report,J192-R005 frame 88,Direct display observation; limited to this trial.
+192,mining,identified_ore,none positively identified,outcome,Limited near-ship scan; high global mineral index,J192-R005 frame 88,Failed to identify a nearby ore target; not evidence of mineral absence.
+192,surface,reboard,confirmed,outcome,Short return to ship,J192-R005 frame 114,Direct display observation; limited to this trial.
+192,surface,launch_attempt,awaiting confirmation,outcome,Initial launch confirmation attempt,J192-R005 frame 140,No ascent yet; corrected subsequently.
+192,exploration,ascent,confirmed,outcome,Orbit after brief survey,J192-R005 frame 154,Direct display observation; limited to this trial.
+192,cargo,fuel_volume,14.3,m3,Post-survey manifest,J192-R005 frame 161,Direct display observation; limited to this trial.
+192,cargo,nonfuel_entries,0,count,Post-survey manifest,J192-R005 frame 161,Direct display observation; limited to this trial.
+192,navigation,energy,14.3,display units,Post-survey status,J192-R005 frame 184,Direct display observation; limited to this trial.
+192,navigation,cargo,14,percent,Post-survey status,J192-R005 frame 184,Direct display observation; limited to this trial.
+192,navigation,damage,none,category,Post-survey status,J192-R005 frame 184,Direct display observation; limited to this trial.
+192,navigation,energy_delta,-0.2,display units,Post-survey minus prelanding energy,J192-R005 frame 184,"Derived from frames 6 and 184; aggregate descent, rover, ascent and menus, not a rate."
+192,verification,energy,11.2,display units,Ascent pair reopened,J192-R006 frame 6,Direct display observation; limited to this trial.
+192,verification,damage,none,category,Ascent pair reopened,J192-R006 frame 6,Direct display observation; limited to this trial.
+192,verification,sensor_condition,40,percent,Maintenance pair reopened,J192-R007 frame 6,Direct display observation; limited to this trial.
+192,verification,active_job,sensor,category,Maintenance pair reopened,J192-R007 frame 6,Direct display observation; limited to this trial.
+192,verification,energy,15.4,display units,Terminated-contact pair reopened,J192-R008 frame 6,Direct display observation; limited to this trial.
+192,verification,damage,none,category,Terminated-contact pair reopened,J192-R008 frame 6,Direct display observation; limited to this trial.
+192,verification,energy,14.3,display units,High-latitude survey return reopened,J192-R009 frame 6,Direct display observation; limited to this trial.
+192,verification,damage,none,category,High-latitude survey return reopened,J192-R009 frame 6,Direct display observation; limited to this trial.
