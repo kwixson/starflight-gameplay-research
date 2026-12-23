@@ -1,0 +1,2 @@
+journal,archive_filename,research_title,archive_bytes,archive_sha256,zip_crc,run_logs,capture_records,hash_match,hash_mismatch,file_missing,key_attempts,first_utc,last_utc,archive_crc32
+177,Starflight_Journal_177.zip,"Missile-only configuration, class-2 laser purchase, and hostile specimen capture",2773322,c454bb8ff6229820773f65f194bd7e3ec106f528dc6f330c83531e0f75a574ea,pass,7,443,443,0,0,334,2026-12-23T00:28:25.829542+00:00,2026-12-23T00:35:14.093702+00:00,846eefe7

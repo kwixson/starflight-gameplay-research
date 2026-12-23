@@ -1,5 +1,11 @@
 # Changelog
 
+## Journal 177 — 2026-12-22
+
+- Added one archive, 7 runs, 443 matching captures, 334 attempted inputs, 60 curated observations, and no digest exceptions.
+- Missile-only configuration confirmed; class-1 laser sale yielded 7600 MU and reduced mass by 5 tons.
+- Class-2 laser cost 20000 MU; acceleration decreased from 9 to 8 G. Hostile specimen captured after uncertain stunner attempt; safely reboarded.
+
 ## Journal 176 — 2026-12-22
 
 - Added one archive, 7 runs, 611 matching captures, 526 attempted inputs, 62 curated observations, and no digest exceptions.

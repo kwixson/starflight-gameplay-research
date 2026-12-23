@@ -1,0 +1,61 @@
+journal,category,metric,value,unit,context,source_reference,qualification
+177,equipment,balance,45,MU,Class 1 combined starting configuration,J177-R001 frame 35,Direct display observation; limited to this trial.
+177,equipment,mass,134,tons,Class 1 combined starting configuration,J177-R001 frame 35,Direct display observation; limited to this trial.
+177,equipment,acceleration,3,G,Class 1 combined starting configuration,J177-R001 frame 35,Direct display observation; limited to this trial.
+177,equipment,fuel_volume,21.3,m3,Class 1 combined starting configuration,J177-R001 frame 35,Direct display observation; limited to this trial.
+177,equipment,laser_class,1,class,Class 1 combined starting configuration,J177-R001 frame 35,Direct display observation; limited to this trial.
+177,equipment,missile_class,1,class,Class 1 combined starting configuration,J177-R001 frame 35,Direct display observation; limited to this trial.
+177,trade,laser_sale_quote,7600,MU,Class 1 used laser,J177-R001 frame 49,Direct display observation; limited to this trial.
+177,equipment,balance,7645,MU,After selling class 1 laser only,J177-R001 frame 53,Direct display observation; limited to this trial.
+177,equipment,mass,129,tons,After selling class 1 laser only,J177-R001 frame 53,Direct display observation; limited to this trial.
+177,equipment,acceleration,3,G,After selling class 1 laser only,J177-R001 frame 53,Direct display observation; limited to this trial.
+177,equipment,fuel_volume,21.3,m3,After selling class 1 laser only,J177-R001 frame 53,Direct display observation; limited to this trial.
+177,equipment,laser_class,0,class,After selling class 1 laser only,J177-R001 frame 53,Direct display observation; limited to this trial.
+177,equipment,missile_class,1,class,After selling class 1 laser only,J177-R001 frame 53,Direct display observation; limited to this trial.
+177,trade,realized_laser_sale,7600,MU,Balance difference 7645 − 45,J177-R001 frame 53,Calculated from displayed balances; agrees with quote.
+177,equipment,missile_bar_present,1,boolean,Missile-only engineering damage display docked,J177-R001 frame 95,Direct display observation; limited to this trial.
+177,equipment,laser_bar_present,0,boolean,Missile-only engineering damage display docked,J177-R001 frame 95,Direct display observation; limited to this trial.
+177,equipment,shield_bar_present,1,boolean,Missile-only engineering damage display docked,J177-R001 frame 95,Direct display observation; limited to this trial.
+177,biology,crew_vitality,91,percent,Hostile radial on disembarkation,J177-R002 frame 16,Direct display observation; limited to this trial.
+177,biology,rover_energy,100,percent,Hostile radial on disembarkation,J177-R002 frame 16,Direct display observation; limited to this trial.
+177,biology,rover_efficiency,38,percent,Hostile radial on disembarkation,J177-R002 frame 16,Direct display observation; limited to this trial.
+177,biology,ship_distance,1,km,Hostile radial on disembarkation,J177-R002 frame 16,Direct display observation; limited to this trial.
+177,biology,crew_vitality,62,percent,Further hostile attacks while choosing weapon,J177-R002 frame 26,Direct display observation; limited to this trial.
+177,biology,crew_vitality,52,percent,Selected stunner during adjacent hostile encounter,J177-R002 frame 29,Direct display observation; limited to this trial.
+177,biology,rover_energy,100,percent,Selected stunner during adjacent hostile encounter,J177-R002 frame 29,Direct display observation; limited to this trial.
+177,biology,rover_cargo_fill,0,percent,Selected stunner during adjacent hostile encounter,J177-R002 frame 29,Direct display observation; limited to this trial.
+177,biology,stun_confirmed,0,boolean,Aimed toward adjacent creature but no explicit hit confirmation,J177-R002 frame 32,Unconfirmed weapon outcome; not evidence that stun failed or succeeded.
+177,biology,crew_vitality,52,percent,Successful capture after attempted stunner; causal link unverified,J177-R002 frame 61,Direct display observation; limited to this trial.
+177,biology,rover_energy,100,percent,Successful capture after attempted stunner; causal link unverified,J177-R002 frame 61,Direct display observation; limited to this trial.
+177,biology,rover_cargo_fill,10,percent,Successful capture after attempted stunner; causal link unverified,J177-R002 frame 61,Direct display observation; limited to this trial.
+177,biology,specimen_volume,5.4,m3,Successful capture after attempted stunner; causal link unverified,J177-R002 frame 61,Direct display observation; limited to this trial.
+177,biology,displayed_specimen_value,144,MU,Successful capture after attempted stunner; causal link unverified,J177-R002 frame 61,Direct display observation; limited to this trial.
+177,biology,capture_success,1,boolean,Specimen moved to rover inventory and vanished from adjacent ground,J177-R002 frame 61,Direct display observation; limited to this trial.
+177,exploration,latitude,37,deg north,Aborted alternate landing attempt; displayed current sensor reading requirement,J177-R003 frame 70,Direct display observation; limited to this trial.
+177,exploration,longitude,157,deg west,Aborted alternate landing attempt; displayed current sensor reading requirement,J177-R003 frame 70,Direct display observation; limited to this trial.
+177,exploration,landing_completed,0,boolean,Aborted alternate landing attempt; displayed current sensor reading requirement,J177-R003 frame 70,Direct display observation; limited to this trial.
+177,equipment,balance,27110,MU,Class 2 engine unarmed before purchase,J177-R004 frame 21,Direct display observation; limited to this trial.
+177,equipment,mass,110,tons,Class 2 engine unarmed before purchase,J177-R004 frame 21,Direct display observation; limited to this trial.
+177,equipment,acceleration,9,G,Class 2 engine unarmed before purchase,J177-R004 frame 21,Direct display observation; limited to this trial.
+177,equipment,fuel_volume,2,m3,Class 2 engine unarmed before purchase,J177-R004 frame 21,Direct display observation; limited to this trial.
+177,equipment,laser_class,0,class,Class 2 engine unarmed before purchase,J177-R004 frame 21,Direct display observation; limited to this trial.
+177,equipment,balance,7110,MU,Class 2 laser purchase,J177-R004 frame 42,Direct display observation; limited to this trial.
+177,equipment,mass,115,tons,Class 2 laser purchase,J177-R004 frame 42,Direct display observation; limited to this trial.
+177,equipment,acceleration,8,G,Class 2 laser purchase,J177-R004 frame 42,Direct display observation; limited to this trial.
+177,equipment,fuel_volume,2,m3,Class 2 laser purchase,J177-R004 frame 42,Direct display observation; limited to this trial.
+177,equipment,laser_class,2,class,Class 2 laser purchase,J177-R004 frame 42,Direct display observation; limited to this trial.
+177,equipment,missile_class,0,class,Class 2 laser purchase,J177-R004 frame 42,Direct display observation; limited to this trial.
+177,equipment,laser_price,20000,MU,Class 2 laser purchase,J177-R004 frame 42,Direct display observation; limited to this trial.
+177,trade,laser_purchase_debit,20000,MU,Class 2 price; balance difference 27110 − 7110,J177-R004 frame 42,Calculated from displayed balances.
+177,equipment,laser_bar_present,1,boolean,Class 2 laser-only engineering check docked,J177-R004 frame 86,Direct display observation; limited to this trial.
+177,equipment,missile_bar_present,0,boolean,Class 2 laser-only engineering check docked,J177-R004 frame 86,Direct display observation; limited to this trial.
+177,equipment,shield_bar_present,0,boolean,Class 2 laser-only engineering check docked,J177-R004 frame 86,Direct display observation; limited to this trial.
+177,equipment,missile_bar_present,1,boolean,Independent missile-only save reopen,J177-R005 frame 6,Direct display observation; limited to this trial.
+177,equipment,laser_bar_present,0,boolean,Independent missile-only save reopen,J177-R005 frame 6,Direct display observation; limited to this trial.
+177,biology,specimen_volume,5.4,m3,Independent landed save reopen and cargo confirmation,J177-R006 frame 19,Direct display observation; limited to this trial.
+177,biology,displayed_specimen_value,144,MU,Independent landed save reopen and cargo confirmation,J177-R006 frame 19,Direct display observation; limited to this trial.
+177,biology,fuel_volume,12.3,m3,Independent landed save reopen and cargo confirmation,J177-R006 frame 19,Direct display observation; limited to this trial.
+177,biology,latitude,17,deg north,Independent landed save reopen and cargo confirmation,J177-R006 frame 19,Direct display observation; limited to this trial.
+177,biology,longitude,162,deg east,Independent landed save reopen and cargo confirmation,J177-R006 frame 19,Direct display observation; limited to this trial.
+177,equipment,laser_bar_present,1,boolean,Independent class 2 laser save reopen,J177-R007 frame 6,Direct display observation; limited to this trial.
+177,equipment,missile_bar_present,0,boolean,Independent class 2 laser save reopen,J177-R007 frame 6,Direct display observation; limited to this trial.
