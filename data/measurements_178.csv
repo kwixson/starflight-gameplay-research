@@ -1,0 +1,65 @@
+journal,category,metric,value,unit,context,source_reference,qualification
+178,equipment,missile_bar_present,1,boolean,Missile-only docked configuration,J178-R001 frame 6,Direct display observation; limited to this trial.
+178,equipment,laser_bar_present,0,boolean,Missile-only docked configuration,J178-R001 frame 6,Direct display observation; limited to this trial.
+178,equipment,shield_bar_present,1,boolean,Missile-only docked configuration,J178-R001 frame 6,Direct display observation; limited to this trial.
+178,combat,weapons_armed,1,boolean,Missiles armed while docked; firing not demonstrated,J178-R001 frame 46,Direct display observation; limited to this trial.
+178,combat,fuel_volume,21.3,m3,Missiles armed while docked; firing not demonstrated,J178-R001 frame 46,Direct display observation; limited to this trial.
+178,combat,cargo_fill,22,percent,Missiles armed while docked; firing not demonstrated,J178-R001 frame 46,Direct display observation; limited to this trial.
+178,combat,shields_raised,0,boolean,Missiles armed while docked; firing not demonstrated,J178-R001 frame 46,Direct display observation; limited to this trial.
+178,combat,shot_confirmed,0,boolean,Activation attempts with no verified target or shot,J178-R001 frame 36,Failed to establish shot; not evidence of weapon malfunction.
+178,trade,fuel_volume,2,m3,Before refueling class-2 laser branch,J178-R002 frame 47,Direct display observation; limited to this trial.
+178,trade,fuel_quote,1000,MU/m3,Before refueling class-2 laser branch,J178-R002 frame 47,Direct display observation; limited to this trial.
+178,trade,balance,7110,MU,Before refueling class-2 laser branch,J178-R002 frame 47,Direct display observation; limited to this trial.
+178,trade,maximum_purchase_display,7.1,m3,Fuel purchase dialog,J178-R002 frame 90,Cash is plausible limiting factor; not isolated.
+178,trade,fuel_purchase,7,m3,Purchased fuel,J178-R002 frame 96,Direct display observation; limited to this trial.
+178,trade,fuel_volume,9,m3,Purchased fuel,J178-R002 frame 96,Direct display observation; limited to this trial.
+178,trade,balance,110,MU,Purchased fuel,J178-R002 frame 96,Direct display observation; limited to this trial.
+178,trade,fuel_debit,7000,MU,Balance difference 7110 minus 110,J178-R002 frame 96,Calculated from displayed balances.
+178,combat,weapons_armed,1,boolean,Class-2 laser armed while docked,J178-R002 frame 128,Direct display observation; limited to this trial.
+178,combat,fuel_volume,9,m3,Class-2 laser armed while docked,J178-R002 frame 128,Direct display observation; limited to this trial.
+178,combat,cargo_fill,9,percent,Class-2 laser armed while docked,J178-R002 frame 128,Direct display observation; limited to this trial.
+178,crew,crew_vitality,53,percent,Landed before physician intervention,J178-R003 frame 28,Direct display observation; limited to this trial.
+178,crew,durability,6,display units,Landed before physician intervention,J178-R003 frame 28,Direct display observation; limited to this trial.
+178,crew,treatment_active,0,boolean,Landed before physician intervention,J178-R003 frame 28,Direct display observation; limited to this trial.
+178,crew,treatment_active,1,boolean,Physician initiated treatment,J178-R003 frame 34,Direct display observation; limited to this trial.
+178,crew,crew_vitality,53,percent,After ascent,J178-R003 frame 93,Direct display observation; limited to this trial.
+178,crew,treatment_active,1,boolean,After ascent,J178-R003 frame 93,Direct display observation; limited to this trial.
+178,exploration,fuel_volume,11.7,m3,Post-ascent status,J178-R003 frame 107,Direct display observation; limited to this trial.
+178,exploration,cargo_fill,17,percent,Post-ascent status,J178-R003 frame 107,Direct display observation; limited to this trial.
+178,exploration,sector_x,123,coordinate,Local system positional context,J178-R003 frame 118,Direct display observation; limited to this trial.
+178,exploration,sector_y,101,coordinate,Local system positional context,J178-R003 frame 118,Direct display observation; limited to this trial.
+178,exploration,ecosphere_inner,2,orbit,Local system positional context,J178-R003 frame 118,Direct display observation; limited to this trial.
+178,exploration,ecosphere_outer,4,orbit,Local system positional context,J178-R003 frame 118,Direct display observation; limited to this trial.
+178,exploration,sector_x,123,coordinate,"After local maneuver, still same displayed sector",J178-R003 frame 180,Direct display observation; limited to this trial.
+178,exploration,sector_y,101,coordinate,"After local maneuver, still same displayed sector",J178-R003 frame 180,Direct display observation; limited to this trial.
+178,crew,crew_vitality,57,percent,Later physician examination following local flight,J178-R003 frame 199,Direct display observation; limited to this trial.
+178,crew,treatment_active,1,boolean,Later physician examination following local flight,J178-R003 frame 199,Direct display observation; limited to this trial.
+178,crew,vitality_change,4,percentage points,Later examination minus after-ascent examination,J178-R003 frame 199,Observed association with elapsed time and treatment; rate and causation unresolved.
+178,exploration,fuel_volume,11.7,m3,Later bridge status after local flight,J178-R003 frame 213,Direct display observation; limited to this trial.
+178,exploration,cargo_fill,17,percent,Later bridge status after local flight,J178-R003 frame 213,Direct display observation; limited to this trial.
+178,exploration,orbit,2,index,Fresh analysis of second orbit,J178-R004 frame 15,Direct display observation; limited to this trial.
+178,exploration,gravity,2.5,G,Fresh analysis of second orbit,J178-R004 frame 15,Direct display observation; limited to this trial.
+178,exploration,latitude,58,deg south,Completed landing on second orbit,J178-R004 frame 46,Direct display observation; limited to this trial.
+178,exploration,longitude,15,deg east,Completed landing on second orbit,J178-R004 frame 46,Direct display observation; limited to this trial.
+178,biology,crew_vitality,88,percent,Rover after initial injury,J178-R004 frame 57,Direct display observation; limited to this trial.
+178,biology,rover_energy,100,percent,Rover after initial injury,J178-R004 frame 57,Direct display observation; limited to this trial.
+178,biology,rover_efficiency,19,percent,Rover after initial injury,J178-R004 frame 57,Direct display observation; limited to this trial.
+178,biology,rover_cargo_fill,1,percent,Rover after initial injury,J178-R004 frame 57,Direct display observation; limited to this trial.
+178,biology,biodata_volume,0,m3,Amorphous organism data in rover inventory,J178-R004 frame 85,Displayed precision; quote not realized.
+178,biology,displayed_biodata_value,14,MU,Amorphous organism data in rover inventory,J178-R004 frame 85,Displayed precision; quote not realized.
+178,biology,biodata_volume,0,m3,Ship cargo after successful reboard,J178-R004 frame 114,Direct display observation; limited to this trial.
+178,biology,displayed_biodata_value,14,MU,Ship cargo after successful reboard,J178-R004 frame 114,Direct display observation; limited to this trial.
+178,biology,fuel_volume,12.3,m3,Ship cargo after successful reboard,J178-R004 frame 114,Direct display observation; limited to this trial.
+178,trade,fuel_volume,9,m3,Independent reopened fueled laser checkpoint,J178-R006 frame 6,Direct display observation; limited to this trial.
+178,trade,cargo_fill,9,percent,Independent reopened fueled laser checkpoint,J178-R006 frame 6,Direct display observation; limited to this trial.
+178,trade,weapons_armed,1,boolean,Independent reopened fueled laser checkpoint,J178-R006 frame 6,Direct display observation; limited to this trial.
+178,biology,biodata_volume,0,m3,Independent reopened data checkpoint,J178-R007 frame 16,Direct display observation; limited to this trial.
+178,biology,displayed_biodata_value,14,MU,Independent reopened data checkpoint,J178-R007 frame 16,Direct display observation; limited to this trial.
+178,crew,crew_vitality,53,percent,Independent untreated comparator at initial exam,J178-R005 frame 28,Direct display observation; limited to this trial.
+178,crew,durability,6,display units,Independent untreated comparator at initial exam,J178-R005 frame 28,Direct display observation; limited to this trial.
+178,crew,treatment_active,0,boolean,Independent untreated comparator at initial exam,J178-R005 frame 28,Direct display observation; limited to this trial.
+178,crew,matched_route_completed,0,boolean,Untreated comparator diverged into alternate captain menu and ship log,J178-R005 frame 93,Failed controlled comparison; no causal treatment inference.
+178,crew,crew_vitality,57,percent,Independent reopened recovery checkpoint,J178-R008 frame 6,Direct display observation; limited to this trial.
+178,crew,treatment_active,1,boolean,Independent reopened recovery checkpoint,J178-R008 frame 6,Direct display observation; limited to this trial.
+178,crew,fuel_volume,11.7,m3,Independent reopened recovery checkpoint,J178-R008 frame 6,Direct display observation; limited to this trial.
+178,crew,cargo_fill,17,percent,Independent reopened recovery checkpoint,J178-R008 frame 6,Direct display observation; limited to this trial.

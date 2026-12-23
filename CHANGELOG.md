@@ -1,5 +1,11 @@
 # Changelog
 
+## Journal 178 — 2026-12-22
+
+- Added one archive, 8 runs, 841 matching captures, 814 attempted inputs, 64 curated observations, and no digest exceptions.
+- Separate configurations armed independently while docked; fuel purchase of 7.0 units debited 7000 MU.
+- Vitality increased from 53 to 57 during treated flight; untreated replay diverged. Fresh 2.5 G survey recorded amorphous biodata quoted at 14 MU; no sale performed.
+
 ## Journal 177 — 2026-12-22
 
 - Added one archive, 7 runs, 443 matching captures, 334 attempted inputs, 60 curated observations, and no digest exceptions.

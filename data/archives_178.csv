@@ -1,0 +1,2 @@
+journal,archive_filename,research_title,archive_bytes,archive_sha256,zip_crc,run_logs,capture_records,hash_match,hash_mismatch,file_missing,key_attempts,first_utc,last_utc,archive_crc32
+178,Starflight_Journal_178.zip,"Weapon readiness, refueling, flight recovery and biological survey",4487438,c6079c987c18edf3c6dd1c079746e131df6e584319a974dbba0597534d0c0d05,pass,8,841,841,0,0,814,2026-12-23T01:23:23.421467+00:00,2026-12-23T01:36:40.679915+00:00,ce87fe22
