@@ -1,0 +1,98 @@
+journal,category,metric,value,unit,context,source_reference,qualification
+185,economy,bank_balance,1292,MU,Independent J184 state,J185-R001 frame 6,Direct display observation; limited to this trial.
+185,economy,personnel_debit,5700,MU,Independent J184 state,J185-R001 frame 6,Direct display observation; limited to this trial.
+185,crew,medicine_skill,200,points,Personnel independently inspected after J184 save,J185-R001 frame 33,Direct display observation; limited to this trial.
+185,crew,engineering_skill,200,points,Personnel independently inspected after J184 save,J185-R001 frame 33,Direct display observation; limited to this trial.
+185,crew,science_skill,250,points,Personnel independently inspected after J184 save,J185-R001 frame 33,Direct display observation; limited to this trial.
+185,crew,navigation_skill,200,points,Personnel independently inspected after J184 save,J185-R001 frame 33,Direct display observation; limited to this trial.
+185,crew,communications_skill,200,points,Personnel independently inspected after J184 save,J185-R001 frame 33,Direct display observation; limited to this trial.
+185,crew,vitality,79,percent,Personnel independently inspected after J184 save,J185-R001 frame 33,Direct display observation; limited to this trial.
+185,crew,durability,6,display units,Personnel independently inspected after J184 save,J185-R001 frame 33,Direct display observation; limited to this trial.
+185,crew,learning_rate,9,display units,Personnel independently inspected after J184 save,J185-R001 frame 33,Direct display observation; limited to this trial.
+185,mining,chromium_volume,11.4,m3,Initial manifest after J184 mining,J185-R002 frame 6,Direct display observation; limited to this trial.
+185,mining,tungsten_volume,7.7,m3,Initial manifest after J184 mining,J185-R002 frame 6,Direct display observation; limited to this trial.
+185,mining,promethium_volume,4.3,m3,Initial manifest after J184 mining,J185-R002 frame 6,Direct display observation; limited to this trial.
+185,mining,fuel_volume,13.4,m3,Initial manifest after J184 mining,J185-R002 frame 6,Direct display observation; limited to this trial.
+185,navigation,ship_energy,13.4,display units,Post-ascent orbital status,J185-R002 frame 51,Direct display observation; limited to this trial.
+185,navigation,ship_cargo,36,percent,Post-ascent orbital status,J185-R002 frame 51,Direct display observation; limited to this trial.
+185,navigation,damage_present,0,boolean,Post-ascent orbital status,J185-R002 frame 51,Direct display observation; limited to this trial.
+185,exploration,sector_x,125,sector,Reentered original local system,J185-R002 frame 69,Direct display observation; limited to this trial.
+185,exploration,sector_y,100,sector,Reentered original local system,J185-R002 frame 69,Direct display observation; limited to this trial.
+185,exploration,ecosphere_lower,3,orbit,Reentered original local system,J185-R002 frame 69,Direct display observation; limited to this trial.
+185,exploration,ecosphere_upper,5,orbit,Reentered original local system,J185-R002 frame 69,Direct display observation; limited to this trial.
+185,exploration,slight_instability_report,1,boolean,Reentered original local system,J185-R002 frame 69,Direct display observation; limited to this trial.
+185,crew,vitality,42,percent,"Severe prior injury, treatment persisted",J185-R003 frame 21,Direct display observation; limited to this trial.
+185,crew,durability,6,display units,"Severe prior injury, treatment persisted",J185-R003 frame 21,Direct display observation; limited to this trial.
+185,crew,heavy_wound_report,1,boolean,"Severe prior injury, treatment persisted",J185-R003 frame 21,Direct display observation; limited to this trial.
+185,crew,treatment_active,1,boolean,"Severe prior injury, treatment persisted",J185-R003 frame 21,Direct display observation; limited to this trial.
+185,economy,bank_balance,6992,MU,Depot offered list,J185-R004 frame 11,Observed complete offered list only; not evidence of all possible markets.
+185,economy,chromium_offered,0,boolean,Depot offered list,J185-R004 frame 11,Observed complete offered list only; not evidence of all possible markets.
+185,economy,aluminum_purchase_quote,440,MU/m3,Depot offered list,J185-R004 frame 11,Observed complete offered list only; not evidence of all possible markets.
+185,economy,aluminum_volume,0,m3,Depot offered list,J185-R004 frame 11,Observed complete offered list only; not evidence of all possible markets.
+185,trade,maximum_purchase_volume,15.8,m3,Aluminum purchase prompt,J185-R004 frame 41,Direct display observation; limited to this trial.
+185,trade,purchase_quote,440,MU/m3,Aluminum purchase prompt,J185-R004 frame 41,Direct display observation; limited to this trial.
+185,trade,balance,6992,MU,Aluminum purchase prompt,J185-R004 frame 41,Direct display observation; limited to this trial.
+185,trade,aluminum_volume,15.8,m3,Purchase maximum volume,J185-R004 frame 47,Direct display observation; limited to this trial.
+185,trade,balance,40,MU,Purchase maximum volume,J185-R004 frame 47,Direct display observation; limited to this trial.
+185,trade,purchase_debit,6952,MU,f41 to f47,J185-R004 frame 47,"Calculated difference, agrees with displayed price × volume."
+185,trade,insufficient_funds_report,1,boolean,Repeat attempted purchase,J185-R004 frame 52,Direct display observation; limited to this trial.
+185,trade,balance,40,MU,Repeat attempted purchase,J185-R004 frame 52,Direct display observation; limited to this trial.
+185,trade,aluminum_volume,15.8,m3,Repeat attempted purchase,J185-R004 frame 52,Direct display observation; limited to this trial.
+185,exploration,sector_x,118,sector,Fresh scan orbit5 at 118×146,J185-R005 frame 15,Direct display observation; limited to this trial.
+185,exploration,sector_y,146,sector,Fresh scan orbit5 at 118×146,J185-R005 frame 15,Direct display observation; limited to this trial.
+185,exploration,mass_coefficient,6,10^21 tons,Fresh scan orbit5 at 118×146,J185-R005 frame 15,Direct display observation; limited to this trial.
+185,exploration,bio_indicator,25,display units,Fresh scan orbit5 at 118×146,J185-R005 frame 15,Direct display observation; limited to this trial.
+185,exploration,min_indicator,20,display units,Fresh scan orbit5 at 118×146,J185-R005 frame 15,Direct display observation; limited to this trial.
+185,exploration,orbit_number,5,orbit,Orbital analysis,J185-R005 frame 23,Direct display observation; limited to this trial.
+185,exploration,gravity,1.05,G,Orbital analysis,J185-R005 frame 23,Direct display observation; limited to this trial.
+185,exploration,atmosphere_density_certain,0,boolean,Orbital analysis,J185-R005 frame 23,Direct display observation; limited to this trial.
+185,exploration,temperature_certain,0,boolean,Orbital analysis,J185-R005 frame 23,Direct display observation; limited to this trial.
+185,exploration,global_weather_certain,0,boolean,Orbital analysis,J185-R005 frame 23,Direct display observation; limited to this trial.
+185,exploration,latitude,17,degrees north,Selected site,J185-R005 frame 50,Direct display observation; limited to this trial.
+185,exploration,longitude,15,degrees west,Selected site,J185-R005 frame 50,Direct display observation; limited to this trial.
+185,navigation,sector_x,125,sector,End of bounded home-system maneuver,J185-R002 frame 111,No verified docking or sale; energy unchanged at display precision.
+185,navigation,sector_y,100,sector,End of bounded home-system maneuver,J185-R002 frame 111,No verified docking or sale; energy unchanged at display precision.
+185,navigation,ship_energy,13.4,display units,End of bounded home-system maneuver,J185-R002 frame 111,No verified docking or sale; energy unchanged at display precision.
+185,navigation,ship_cargo,36,percent,End of bounded home-system maneuver,J185-R002 frame 111,No verified docking or sale; energy unchanged at display precision.
+185,navigation,damage_present,0,boolean,End of bounded home-system maneuver,J185-R002 frame 111,No verified docking or sale; energy unchanged at display precision.
+185,navigation,dock_confirmed,0,boolean,End of bounded home-system maneuver,J185-R002 frame 111,No verified docking or sale; energy unchanged at display precision.
+185,crew,vitality,44,percent,Fresh exam after ascent,J185-R003 frame 89,Direct display observation; limited to this trial.
+185,crew,durability,6,display units,Fresh exam after ascent,J185-R003 frame 89,Direct display observation; limited to this trial.
+185,crew,treatment_active,1,boolean,Fresh exam after ascent,J185-R003 frame 89,Direct display observation; limited to this trial.
+185,crew,vitality_change,2,percentage points,f21 to f89,J185-R003 frame 89,Calculated; flight/time/actions and treatment not isolated; no matched untreated control or recovery rate.
+185,navigation,ship_energy,10.5,display units,Orbital status after treatment follow-up,J185-R003 frame 119,Direct display observation; limited to this trial.
+185,navigation,ship_cargo,10,percent,Orbital status after treatment follow-up,J185-R003 frame 119,Direct display observation; limited to this trial.
+185,navigation,damage_present,0,boolean,Orbital status after treatment follow-up,J185-R003 frame 119,Direct display observation; limited to this trial.
+185,trade,aluminum_volume,15.8,m3,Sale offer,J185-R004 frame 67,Direct display observation; limited to this trial.
+185,trade,aluminum_sale_quote,220,MU/m3,Sale offer,J185-R004 frame 67,Direct display observation; limited to this trial.
+185,trade,maximum_sale_volume,15.8,m3,Sale offer,J185-R004 frame 67,Direct display observation; limited to this trial.
+185,trade,aluminum_volume,15.7,m3,Small sale restores purchasing ability,J185-R004 frame 72,Credit calculated from balance f67 to f72.
+185,trade,balance,62,MU,Small sale restores purchasing ability,J185-R004 frame 72,Credit calculated from balance f67 to f72.
+185,trade,sale_credit,22,MU,Small sale restores purchasing ability,J185-R004 frame 72,Credit calculated from balance f67 to f72.
+185,trade,maximum_purchase_volume,0.1,m3,Renewed purchase prompt,J185-R004 frame 94,Direct display observation; limited to this trial.
+185,trade,balance,62,MU,Renewed purchase prompt,J185-R004 frame 94,Direct display observation; limited to this trial.
+185,trade,aluminum_volume,15.7,m3,Renewed purchase prompt,J185-R004 frame 94,Direct display observation; limited to this trial.
+185,trade,aluminum_volume,15.8,m3,After repurchase,J185-R004 frame 100,Debit computed from f94 and f100.
+185,trade,balance,18,MU,After repurchase,J185-R004 frame 100,Debit computed from f94 and f100.
+185,trade,repurchase_debit,44,MU,After repurchase,J185-R004 frame 100,Debit computed from f94 and f100.
+185,trade,aluminum_volume,15.8,m3,End sell list,J185-R004 frame 109,Net debit computed from beginning and ending balance; bank posting not observed.
+185,trade,promethium_volume,1.4,m3,End sell list,J185-R004 frame 109,Net debit computed from beginning and ending balance; bank posting not observed.
+185,trade,molybdenum_volume,2.8,m3,End sell list,J185-R004 frame 109,Net debit computed from beginning and ending balance; bank posting not observed.
+185,trade,fuel_volume,2,m3,End sell list,J185-R004 frame 109,Net debit computed from beginning and ending balance; bank posting not observed.
+185,trade,balance,18,MU,End sell list,J185-R004 frame 109,Net debit computed from beginning and ending balance; bank posting not observed.
+185,trade,net_visit_debit,6974,MU,End sell list,J185-R004 frame 109,Net debit computed from beginning and ending balance; bank posting not observed.
+185,exploration,safe_landing,1,boolean,17N 15W at 118×146 orbit5,J185-R005 frame 67,Direct display observation; limited to this trial.
+185,exploration,rover_energy,100,percent,Rover during electrical storm,J185-R005 frame 75,"Observed state; no isolated cause of injury, no material acquired."
+185,exploration,rover_efficiency,14,percent,Rover during electrical storm,J185-R005 frame 75,"Observed state; no isolated cause of injury, no material acquired."
+185,exploration,rover_cargo,1,percent,Rover during electrical storm,J185-R005 frame 75,"Observed state; no isolated cause of injury, no material acquired."
+185,exploration,crew_vitality,81,percent,Rover during electrical storm,J185-R005 frame 75,"Observed state; no isolated cause of injury, no material acquired."
+185,exploration,ship_lost_indicator,1,boolean,Rover during electrical storm,J185-R005 frame 75,"Observed state; no isolated cause of injury, no material acquired."
+185,exploration,electrical_storm_report,1,boolean,Rover during electrical storm,J185-R005 frame 75,"Observed state; no isolated cause of injury, no material acquired."
+185,exploration,reboarded,1,boolean,Emergency voluntary withdrawal to ship,J185-R005 frame 86,Verified captain landed screen; no subsequent fresh medical exam.
+185,navigation,sector_x,125,sector,Independent normal-save reopen,J185-R006 frame 6,Direct display observation; limited to this trial.
+185,navigation,sector_y,100,sector,Independent normal-save reopen,J185-R006 frame 6,Direct display observation; limited to this trial.
+185,navigation,ship_energy,13.4,display units,Independent normal-save reopen,J185-R006 frame 6,Direct display observation; limited to this trial.
+185,navigation,ship_cargo,36,percent,Independent normal-save reopen,J185-R006 frame 6,Direct display observation; limited to this trial.
+185,navigation,damage_present,0,boolean,Independent normal-save reopen,J185-R006 frame 6,Direct display observation; limited to this trial.
+185,crew,vitality,44,percent,"Independent normal-save reopen, retained medical report",J185-R007 frame 21,"Retained report on engineering screen, not an independent fresh medical exam."
+185,crew,treatment_active,1,boolean,"Independent normal-save reopen, retained medical report",J185-R007 frame 21,"Retained report on engineering screen, not an independent fresh medical exam."

@@ -1,0 +1,75 @@
+journal,category,metric,value,unit,context,source_reference,qualification
+184,economy,bank_balance,6992,MU,Station ledger corroboration of prior journals,J184-R001 frame 25,"Visible historical entries, not new transactions; interest period not established."
+184,economy,interest_display,12,percent,Station ledger corroboration of prior journals,J184-R001 frame 25,"Visible historical entries, not new transactions; interest period not established."
+184,economy,visible_ledger_rows,9,count,Station ledger corroboration of prior journals,J184-R001 frame 25,"Visible historical entries, not new transactions; interest period not established."
+184,economy,configuration_debit,12400,MU,Station ledger corroboration of prior journals,J184-R001 frame 25,"Visible historical entries, not new transactions; interest period not established."
+184,economy,personnel_debit,5700,MU,Station ledger corroboration of prior journals,J184-R001 frame 25,"Visible historical entries, not new transactions; interest period not established."
+184,economy,depot_net_debit,930,MU,Station ledger corroboration of prior journals,J184-R001 frame 25,"Visible historical entries, not new transactions; interest period not established."
+184,crew,vitality,79,percent,Medicine training precondition,J184-R001 frame 54,Direct display observation; limited to this trial.
+184,crew,medicine_skill,30,points,Medicine training precondition,J184-R001 frame 54,Direct display observation; limited to this trial.
+184,crew,engineering_skill,200,points,Medicine training precondition,J184-R001 frame 54,Direct display observation; limited to this trial.
+184,crew,science_skill,250,points,Medicine training precondition,J184-R001 frame 54,Direct display observation; limited to this trial.
+184,crew,navigation_skill,200,points,Medicine training precondition,J184-R001 frame 54,Direct display observation; limited to this trial.
+184,crew,communications_skill,200,points,Medicine training precondition,J184-R001 frame 54,Direct display observation; limited to this trial.
+184,crew,learning_rate,9,display units,Medicine training precondition,J184-R001 frame 54,Direct display observation; limited to this trial.
+184,crew,durability,6,display units,Medicine training precondition,J184-R001 frame 54,Direct display observation; limited to this trial.
+184,crew,training_fee,300,MU/session,Medicine training prompt,J184-R001 frame 70,Direct display observation; limited to this trial.
+184,crew,maximum_sessions,19,sessions,Medicine training prompt,J184-R001 frame 70,Direct display observation; limited to this trial.
+184,crew,minimum_sessions,0,sessions,Medicine training prompt,J184-R001 frame 70,Direct display observation; limited to this trial.
+184,crew,medicine_skill,200,points,After purchase of 19 sessions,J184-R001 frame 75,Direct display observation; limited to this trial.
+184,crew,vitality,79,percent,After purchase of 19 sessions,J184-R001 frame 75,Direct display observation; limited to this trial.
+184,crew,medicine_skill_gain,170,points,f54 to f75,J184-R001 frame 75,Calculated from displayed skill change; no universal linear training formula inferred.
+184,crew,maximum_training_refusal,1,boolean,Second medicine training attempt at 200 skill,J184-R001 frame 89,Direct display observation; limited to this trial.
+184,exploration,rover_energy,100,percent,Healthy rover at new site,J184-R002 frame 67,Direct display observation; limited to this trial.
+184,exploration,rover_efficiency,23,percent,Healthy rover at new site,J184-R002 frame 67,Direct display observation; limited to this trial.
+184,exploration,rover_cargo,0,percent,Healthy rover at new site,J184-R002 frame 67,Direct display observation; limited to this trial.
+184,exploration,crew_vitality,100,percent,Healthy rover at new site,J184-R002 frame 67,Direct display observation; limited to this trial.
+184,exploration,ship_distance,1,km,Healthy rover at new site,J184-R002 frame 67,Direct display observation; limited to this trial.
+184,exploration,gravity,0.04,display units,New-site environmental observations,J184-R002 frame 71,Direct display observation; limited to this trial.
+184,exploration,clear_sky,1,boolean,New-site environmental observations,J184-R002 frame 71,Direct display observation; limited to this trial.
+184,exploration,searing_temperature,1,boolean,New-site environmental observations,J184-R002 frame 71,Direct display observation; limited to this trial.
+184,mining,latitude,53,degrees north,Targeted surface resource at 53N 178E,J184-R002 frame 102,Direct display observation; limited to this trial.
+184,mining,longitude,178,degrees east,Targeted surface resource at 53N 178E,J184-R002 frame 102,Direct display observation; limited to this trial.
+184,mining,chromium_ground_volume,2.5,m3,Targeted surface resource at 53N 178E,J184-R002 frame 102,Direct display observation; limited to this trial.
+184,mining,chromium_display_value,260,display units,Targeted surface resource at 53N 178E,J184-R002 frame 102,Direct display observation; limited to this trial.
+184,mining,rover_cargo,0,percent,Targeted surface resource at 53N 178E,J184-R002 frame 102,Direct display observation; limited to this trial.
+184,mining,crew_vitality,100,percent,Targeted surface resource at 53N 178E,J184-R002 frame 102,Direct display observation; limited to this trial.
+184,mining,ship_distance,9,km,Targeted surface resource at 53N 178E,J184-R002 frame 102,Direct display observation; limited to this trial.
+184,mining,rover_energy,97,percent,Targeted surface resource at 53N 178E,J184-R002 frame 102,Direct display observation; limited to this trial.
+184,mining,look_volume,2,m3,Same resource inspected with visual report,J184-R002 frame 112,Displayed whole-number report; cargo listing was 2.5 m3. Rounding/truncation mechanism untested.
+184,mining,rover_chromium_volume,2.5,m3,After pickup,J184-R002 frame 126,Direct display observation; limited to this trial.
+184,mining,rover_cargo,5,percent,After pickup,J184-R002 frame 126,Direct display observation; limited to this trial.
+184,mining,crew_vitality,100,percent,After pickup,J184-R002 frame 126,Direct display observation; limited to this trial.
+184,mining,rover_energy,97,percent,After pickup,J184-R002 frame 126,Direct display observation; limited to this trial.
+184,navigation,sector_x,157,sector,Independent reopen of system15798,J184-R003 frame 6,Direct display observation; limited to this trial.
+184,navigation,sector_y,98,sector,Independent reopen of system15798,J184-R003 frame 6,Direct display observation; limited to this trial.
+184,navigation,ecosphere_lower,1,orbit,Independent reopen of system15798,J184-R003 frame 6,Direct display observation; limited to this trial.
+184,navigation,ecosphere_upper,3,orbit,Independent reopen of system15798,J184-R003 frame 6,Direct display observation; limited to this trial.
+184,navigation,slight_instability_report,1,boolean,Independent reopen of system15798,J184-R003 frame 6,Direct display observation; limited to this trial.
+184,navigation,orbit_confirmed,0,boolean,Bounded local maneuver trial,J184-R003 frame 84,"No confirmed orbit, no claim that orbit is impossible."
+184,story,sector_x,175,sector,Distress lead checkpoint,J184-R004 frame 6,Direct display observation; limited to this trial.
+184,story,sector_y,94,sector,Distress lead checkpoint,J184-R004 frame 6,Direct display observation; limited to this trial.
+184,story,ship_energy,12,display units,Distress lead checkpoint,J184-R004 frame 6,Direct display observation; limited to this trial.
+184,story,ship_cargo,12,percent,Distress lead checkpoint,J184-R004 frame 6,Direct display observation; limited to this trial.
+184,story,scan_target_identified,0,boolean,Attempted sensor selection of local visible dot,J184-R004 frame 27,No target reported in this trial; dot identity and distress presence remain unknown.
+184,story,hail_contact_confirmed,0,boolean,Hail at candidate inquiry sector,J184-R004 frame 51,No recipient reported; no distress call dispatched.
+184,economy,bank_balance,1292,MU,Ledger after medicine training,J184-R001 frame 116,Direct display observation; limited to this trial.
+184,economy,personnel_debit,5700,MU,Ledger after medicine training,J184-R001 frame 116,Direct display observation; limited to this trial.
+184,economy,interest_display,12,percent,Ledger after medicine training,J184-R001 frame 116,Direct display observation; limited to this trial.
+184,economy,training_balance_delta,-5700,MU,f25 to f116,J184-R001 frame 116,Calculated; agrees with 19 sessions at 300 MU and newest personnel debit.
+184,exploration,ship_distance,1,km,Return approach after pickup,J184-R002 frame 141,Direct display observation; limited to this trial.
+184,exploration,rover_energy,94,percent,Return approach after pickup,J184-R002 frame 141,Direct display observation; limited to this trial.
+184,exploration,crew_vitality,100,percent,Return approach after pickup,J184-R002 frame 141,Direct display observation; limited to this trial.
+184,exploration,rover_cargo,5,percent,Return approach after pickup,J184-R002 frame 141,Direct display observation; limited to this trial.
+184,mining,chromium_volume,11.4,m3,Onboard cargo after reboarding,J184-R002 frame 158,Direct display observation; limited to this trial.
+184,mining,tungsten_volume,7.7,m3,Onboard cargo after reboarding,J184-R002 frame 158,Direct display observation; limited to this trial.
+184,mining,promethium_volume,4.3,m3,Onboard cargo after reboarding,J184-R002 frame 158,Direct display observation; limited to this trial.
+184,mining,fuel_volume,13.4,m3,Onboard cargo after reboarding,J184-R002 frame 158,Direct display observation; limited to this trial.
+184,mining,onboard_chromium_gain,2.5,m3,Original manifest f6 vs new manifest f158,J184-R002 frame 158,Calculated; agrees with rover pickup; reboarding transferred cargo.
+184,mining,chromium_volume,11.4,m3,Independent onboard manifest reopen,J184-R006 frame 6,Direct display observation; limited to this trial.
+184,mining,tungsten_volume,7.7,m3,Independent onboard manifest reopen,J184-R006 frame 6,Direct display observation; limited to this trial.
+184,mining,promethium_volume,4.3,m3,Independent onboard manifest reopen,J184-R006 frame 6,Direct display observation; limited to this trial.
+184,mining,fuel_volume,13.4,m3,Independent onboard manifest reopen,J184-R006 frame 6,Direct display observation; limited to this trial.
+184,economy,bank_balance,1292,MU,Independent bank ledger reopen,J184-R005 frame 6,Direct display observation; limited to this trial.
+184,economy,personnel_debit,5700,MU,Independent bank ledger reopen,J184-R005 frame 6,Direct display observation; limited to this trial.
+184,validation,verifier_boot_completed,0,boolean,First bank verifier subprocess ended before gameplay,J184-R007 frame 2,Interrupted scratch verifier; no in-game outcome. Fresh retry R005 succeeded.

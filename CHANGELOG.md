@@ -1,5 +1,17 @@
 # Changelog
 
+## Journal 185 — 2026-12-23
+
+- Added one archive, 7 runs, 603 matching captures, 349 attempted inputs, 97 curated observations, and no digest exceptions.
+- Confirmed medical skill persistence and observed treatment follow-up and affordability boundaries.
+- Observed a safe landing followed by an electrical storm; no docking or chromium sale verified.
+
+## Journal 184 — 2026-12-23
+
+- Added one archive, 7 runs, 481 matching captures, 855 attempted inputs, 74 curated observations, and no digest exceptions.
+- Reconciled recent station transactions against bank ledger and tested medicine training.
+- Recovered 2.5 m³ chromium from a targeted surface marker; bounded orbital and distress inquiries retained as negative trials.
+
 ## Journal 183 — 2026-12-23
 
 - Added one archive, 8 runs, 387 matching captures, 492 attempted inputs, 101 curated observations, and no digest exceptions.

@@ -1,0 +1,11 @@
+# Journal 185 — Skill persistence, affordability boundary, care and landing observations
+
+- **Crew (J185-R001 f6, f33):** the previously recorded medicine score of 200 independently persisted on a new boot; vitality was 79%, durability 6, balance 1,292 MU. No new paid training.
+- **Exploration/trade prerequisite (J185-R002 f6, f51, f69, f111):** the acquired 11.4 m³ chromium inventory was carried into the local system at 125×100; ship status 13.40 energy, 36% cargo, no damage. No confirmed docking, chromium sale or new orbit. This is not a verified return route.
+- **Medical treatment (J185-R003 f21, f89, f119):** a severely wounded patient showed 42→44 vitality through ascent and subsequent examination while treatment remained active. No matched untreated comparison, cause or recovery-rate estimate. Fresh orbital status 10.50 energy, 10% cargo, no reported damage.
+- **Cash boundary (J185-R004 f11, f41, f47, f52, f67, f72, f94, f100, f109):** aluminum cost 440 MU/m³ and maximum 15.8 m³ was purchased (balance 6,992→40). Further purchase refused. Selling 0.1 m³ at 220 MU/m³ raised cash to 62, making a new 0.1 m³ purchase possible, reducing balance to 18. Ending aluminum 15.8 m³; other visible holdings unchanged. The offered catalog did not list chromium; no general market claim. Net depot debit 6,974 calculated, not directly verified in bank ledger.
+- **New landing (J185-R005 f15, f23, f50, f67, f75, f86):** orbit 5, gravity 1.05 G, biological/mineral indicators 25/20. Fresh sensor readings did not resolve uncertainty of atmospheric density, temperature or global weather. Selected 17°N 15°W; safe descent but electrical storm on vehicle deployment, vitality 81%, efficiency 14%, energy 100%, no positive collection. Withdrew and reboarded. No fresh medical exam, no causal storm-injury model, no new save from this branch.
+
+All figures are limited to the documented run and visible precision; measurements CSV distinguishes display readings and calculations.
+
+Independent normal-save reopens: J185-R006 f6 corroborates the local-system ship status; J185-R007 f6 and f21 retain the 44-vitality treatment report (the latter is displayed alongside engineering, not a new medical examination). No verified new trade save; the trial can be repeated from its recorded source.

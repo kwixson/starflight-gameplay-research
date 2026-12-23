@@ -1,0 +1,2 @@
+journal,archive_filename,research_title,archive_bytes,archive_sha256,zip_crc,run_logs,capture_records,hash_match,hash_mismatch,file_missing,key_attempts,first_utc,last_utc,archive_crc32
+185,Starflight_Journal_185.zip,"Skill persistence, treatment, affordability and exploration",3094018,f7b4cbd496174a0fc3522a3c283656672214fc6d7135c75b3cd4c0efa7aba3e9,pass,7,603,603,0,0,349,2026-12-23T08:30:26.857242+00:00,2026-12-23T08:39:35.254097+00:00,d13ae396
