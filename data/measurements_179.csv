@@ -1,0 +1,94 @@
+journal,category,metric,value,unit,context,source_reference,qualification
+179,navigation,sector_x,123,sector,"Local start, monitored maneuver",J179-R001 frame 6,Direct display observation; limited to this trial.
+179,navigation,sector_y,101,sector,"Local start, monitored maneuver",J179-R001 frame 6,Direct display observation; limited to this trial.
+179,navigation,fuel,11.7,display units,"Local start, monitored maneuver",J179-R001 frame 6,Direct display observation; limited to this trial.
+179,navigation,cargo,17,percent,"Local start, monitored maneuver",J179-R001 frame 6,Direct display observation; limited to this trial.
+179,navigation,vitality,57,percent,"Local start, monitored maneuver",J179-R001 frame 6,Direct display observation; limited to this trial.
+179,navigation,durability,6,display units,"Local start, monitored maneuver",J179-R001 frame 6,Direct display observation; limited to this trial.
+179,crew,vitality,59,percent,Fresh exam after maneuver,J179-R001 frame 65,Direct display observation; limited to this trial.
+179,crew,durability,6,display units,Fresh exam after maneuver,J179-R001 frame 65,Direct display observation; limited to this trial.
+179,crew,treatment_active,1,boolean,Fresh exam after maneuver,J179-R001 frame 65,Direct display observation; limited to this trial.
+179,crew,vitality_change,2,percentage points,Treated crew during local maneuver,J179-R001 frame 65,"Difference from frame 6; no matched untreated control, causality and rate not isolated."
+179,navigation,sensor_target_present,0,boolean,Sensor activation after local maneuver,J179-R001 frame 89,No target reported; limited to this attempt.
+179,navigation,sector_x,123,sector,Final local status,J179-R001 frame 95,No verified departure after monitored maneuver; not proof of impossibility.
+179,navigation,sector_y,101,sector,Final local status,J179-R001 frame 95,No verified departure after monitored maneuver; not proof of impossibility.
+179,navigation,fuel,11.7,display units,Final local status,J179-R001 frame 95,No verified departure after monitored maneuver; not proof of impossibility.
+179,navigation,cargo,17,percent,Final local status,J179-R001 frame 95,No verified departure after monitored maneuver; not proof of impossibility.
+179,navigation,sector_transition_verified,0,boolean,Final local status,J179-R001 frame 95,No verified departure after monitored maneuver; not proof of impossibility.
+179,exploration,recommendation_logged,1,boolean,Recommendation submitted,J179-R002 frame 27,"Explicit acceptance, not evidence of suitability or a reward."
+179,crew,vitality,90,percent,Before treatment,J179-R002 frame 47,Direct display observation; limited to this trial.
+179,crew,durability,6,display units,Before treatment,J179-R002 frame 47,Direct display observation; limited to this trial.
+179,crew,treatment_active,0,boolean,Before treatment,J179-R002 frame 47,Direct display observation; limited to this trial.
+179,crew,vitality,90,percent,After starting treatment,J179-R002 frame 63,Direct display observation; limited to this trial.
+179,crew,treatment_active,1,boolean,After starting treatment,J179-R002 frame 63,Direct display observation; limited to this trial.
+179,exploration,duplicate_recommendation_accepted,0,boolean,Repeated same planet,J179-R002 frame 89,Explicit duplicate refusal.
+179,exploration,biodata_volume,0.0,displayed volume units,Final cargo,J179-R002 frame 98,Displayed rounded volume and positive quote; no sale.
+179,exploration,biodata_quote,14,MU,Final cargo,J179-R002 frame 98,Displayed rounded volume and positive quote; no sale.
+179,exploration,fuel,12.3,display units,Final cargo,J179-R002 frame 98,Displayed rounded volume and positive quote; no sale.
+179,exploration,duplicate_recommendation_accepted,0,boolean,Independent reopen,J179-R006 frame 20,Duplicate refusal persisted after save/reopen.
+179,crew,vitality,91,percent,Independent reopen exam,J179-R006 frame 38,Direct display observation; limited to this trial.
+179,crew,treatment_active,1,boolean,Independent reopen exam,J179-R006 frame 38,Direct display observation; limited to this trial.
+179,contact,sector_x,118,sector,Initial encounter route status,J179-R003 frame 6,Direct display observation; limited to this trial.
+179,contact,sector_y,146,sector,Initial encounter route status,J179-R003 frame 6,Direct display observation; limited to this trial.
+179,contact,fuel,8.9,display units,Initial encounter route status,J179-R003 frame 6,Direct display observation; limited to this trial.
+179,contact,cargo,25,percent,Initial encounter route status,J179-R003 frame 6,Direct display observation; limited to this trial.
+179,contact,green_markers,3,count,Unidentified encounter,J179-R003 frame 41,"Three markers, not independently identified vessels."
+179,contact,requested_tribute,3,energy units,Deferential encounter,J179-R003 frame 88,"Speaker request, not yet confirmed debit."
+179,story,claimed_sector_x,175,sector,Reported distress-signal location,J179-R003 frame 209,"Same source/speaker as J171, not independent corroboration or a verified visit."
+179,story,claimed_sector_y,94,sector,Reported distress-signal location,J179-R003 frame 209,"Same source/speaker as J171, not independent corroboration or a verified visit."
+179,contact,fuel,5.9,display units,After voluntary termination,J179-R003 frame 244,Direct display observation; limited to this trial.
+179,contact,cargo,22,percent,After voluntary termination,J179-R003 frame 244,Direct display observation; limited to this trial.
+179,contact,sector_x,118,sector,After voluntary termination,J179-R003 frame 244,Direct display observation; limited to this trial.
+179,contact,sector_y,146,sector,After voluntary termination,J179-R003 frame 244,Direct display observation; limited to this trial.
+179,contact,net_fuel_change,-3,display units,Initial versus post-encounter status,J179-R003 frame 244,"Observed difference from frame 6 equals request, debit timing not isolated."
+179,trade,biodata_volume,0,displayed volume units,Existing cargo after encounter,J179-R003 frame 259,Direct display observation; limited to this trial.
+179,trade,biodata_quote,127,MU,Existing cargo after encounter,J179-R003 frame 259,Direct display observation; limited to this trial.
+179,trade,specimen_volume,16.3,display volume units,Existing specimens after encounter,J179-R003 frame 268,Direct display observation; limited to this trial.
+179,trade,specimen_quote,1017,MU,Existing specimens after encounter,J179-R003 frame 268,Direct display observation; limited to this trial.
+179,trade,specimen_volume,16.3,display volume units,Specimens after independent reopen,J179-R008 frame 13,Direct display observation; limited to this trial.
+179,trade,specimen_quote,1017,MU,Specimens after independent reopen,J179-R008 frame 13,Direct display observation; limited to this trial.
+179,mining,iron,8.1,volume units,Initial landed inventory,J179-R004 frame 6,Direct display observation; limited to this trial.
+179,mining,cobalt,6.7,volume units,Initial landed inventory,J179-R004 frame 6,Direct display observation; limited to this trial.
+179,mining,zinc,8.9,volume units,Initial landed inventory,J179-R004 frame 6,Direct display observation; limited to this trial.
+179,mining,magnesium,3.5,volume units,Initial landed inventory,J179-R004 frame 6,Direct display observation; limited to this trial.
+179,mining,jettison_max,8.1,volume units,Iron prompt,J179-R004 frame 19,Direct display observation; limited to this trial.
+179,mining,iron_remaining,5.6,volume units,Partial iron removal,J179-R004 frame 24,Removed amount calculated from frame 6 and frame 24 display.
+179,mining,iron_removed,2.5,volume units,Partial iron removal,J179-R004 frame 24,Removed amount calculated from frame 6 and frame 24 display.
+179,exploration,rover_energy,100,display units,Rover initial near-ship status,J179-R004 frame 39,Direct display observation; limited to this trial.
+179,exploration,rover_efficiency,20,display units,Rover initial near-ship status,J179-R004 frame 39,Direct display observation; limited to this trial.
+179,exploration,rover_cargo,0,display units,Rover initial near-ship status,J179-R004 frame 39,Direct display observation; limited to this trial.
+179,exploration,ship_distance,1,km,Rover initial near-ship status,J179-R004 frame 39,Direct display observation; limited to this trial.
+179,exploration,vitality,100,percent,Rover initial near-ship status,J179-R004 frame 39,Direct display observation; limited to this trial.
+179,mining,nearby_recoverable_item_detected,0,boolean,Bounded adjacent cargo inspection,J179-R004 frame 44,No listed item; does not rule out deposits elsewhere.
+179,exploration,ship_distance,0,km,One step toward ship,J179-R004 frame 51,Direct display observation; limited to this trial.
+179,exploration,rover_energy,99,display units,One step toward ship,J179-R004 frame 51,Direct display observation; limited to this trial.
+179,exploration,rover_efficiency,19,display units,One step toward ship,J179-R004 frame 51,Direct display observation; limited to this trial.
+179,mining,cobalt_remaining,6.7,volume units,Zero amount control,J179-R004 frame 80,Zero removal preserved cobalt; iron unchanged after rover visit.
+179,mining,iron_remaining,5.6,volume units,Zero amount control,J179-R004 frame 80,Zero removal preserved cobalt; iron unchanged after rover visit.
+179,mining,fuel,11.7,display units,Final ship status,J179-R004 frame 97,Direct display observation; limited to this trial.
+179,mining,cargo,36,percent,Final ship status,J179-R004 frame 97,Direct display observation; limited to this trial.
+179,mining,iron,5.6,volume units,Independent reopen manifest,J179-R007 frame 20,Direct display observation; limited to this trial.
+179,mining,cobalt,6.7,volume units,Independent reopen manifest,J179-R007 frame 20,Direct display observation; limited to this trial.
+179,mining,zinc,8.9,volume units,Independent reopen manifest,J179-R007 frame 20,Direct display observation; limited to this trial.
+179,mining,magnesium,3.5,volume units,Independent reopen manifest,J179-R007 frame 20,Direct display observation; limited to this trial.
+179,trade,opening_balance,2310,MU,Bank before depot,J179-R005 frame 12,Direct display observation; limited to this trial.
+179,trade,cobalt,74.5,volume units,Initial depot inventory and quote,J179-R005 frame 37,Direct display observation; limited to this trial.
+179,trade,cobalt_sale_quote,80,MU per volume unit,Initial depot inventory and quote,J179-R005 frame 37,Direct display observation; limited to this trial.
+179,trade,fuel,10,volume units,Initial depot inventory and quote,J179-R005 frame 37,Direct display observation; limited to this trial.
+179,trade,specimen_volume,4.6,volume units,Initial depot inventory and quote,J179-R005 frame 37,Direct display observation; limited to this trial.
+179,trade,specimen_unit_quote,1540,MU per volume unit,Initial depot inventory and quote,J179-R005 frame 37,Direct display observation; limited to this trial.
+179,trade,cobalt,64.5,volume units,After sale of 10 cobalt,J179-R005 frame 49,Proceeds calculated from balance difference.
+179,trade,balance,3110,MU,After sale of 10 cobalt,J179-R005 frame 49,Proceeds calculated from balance difference.
+179,trade,sale_proceeds,800,MU,After sale of 10 cobalt,J179-R005 frame 49,Proceeds calculated from balance difference.
+179,trade,cobalt_buy_quote,160,MU per volume unit,Buy screen,J179-R005 frame 59,Direct display observation; limited to this trial.
+179,trade,cobalt_buy_max,19.4,volume units,Buy quantity prompt,J179-R005 frame 67,Consistent with funds at quoted price; affordability not isolated.
+179,trade,cobalt,74.5,volume units,After repurchase of 10 cobalt,J179-R005 frame 74,"Costs and spread calculated from displayed balances/quotes, stock restored."
+179,trade,balance,1510,MU,After repurchase of 10 cobalt,J179-R005 frame 74,"Costs and spread calculated from displayed balances/quotes, stock restored."
+179,trade,repurchase_cost,1600,MU,After repurchase of 10 cobalt,J179-R005 frame 74,"Costs and spread calculated from displayed balances/quotes, stock restored."
+179,trade,round_trip_loss,800,MU,After repurchase of 10 cobalt,J179-R005 frame 74,"Costs and spread calculated from displayed balances/quotes, stock restored."
+179,trade,spread,80,MU per volume unit,After repurchase of 10 cobalt,J179-R005 frame 74,"Costs and spread calculated from displayed balances/quotes, stock restored."
+179,trade,ledger_net,-800,MU,Bank ledger following depot visit,J179-R005 frame 117,One net entry; interest period not tested.
+179,trade,balance,1510,MU,Bank ledger following depot visit,J179-R005 frame 117,One net entry; interest period not tested.
+179,trade,displayed_interest,12,percent,Bank ledger following depot visit,J179-R005 frame 117,One net entry; interest period not tested.
+179,trade,cobalt,74.5,volume units,Independent reopened depot,J179-R009 frame 37,Direct display observation; limited to this trial.
+179,trade,balance,1510,MU,Independent reopened depot,J179-R009 frame 37,Direct display observation; limited to this trial.

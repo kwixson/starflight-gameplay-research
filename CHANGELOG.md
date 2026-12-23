@@ -1,5 +1,11 @@
 # Changelog
 
+## Journal 179 — 2026-12-22
+
+- Added one archive, 9 runs, 897 matching captures, 834 attempted inputs, 93 curated observations, and no digest exceptions.
+- A recommendation persisted across reopen and duplicate entries were refused. Cobalt sale and repurchase restored stock at a net cost of 800 MU.
+- Alien inquiry repeated a previously reported location without independent confirmation. Partial iron removal persisted, and nearby recovery was not established. Local departure remained unverified.
+
 ## Journal 178 — 2026-12-22
 
 - Added one archive, 8 runs, 841 matching captures, 814 attempted inputs, 64 curated observations, and no digest exceptions.

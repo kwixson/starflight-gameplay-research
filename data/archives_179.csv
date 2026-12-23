@@ -1,0 +1,2 @@
+journal,archive_filename,research_title,archive_bytes,archive_sha256,zip_crc,run_logs,capture_records,hash_match,hash_mismatch,file_missing,key_attempts,first_utc,last_utc,archive_crc32
+179,Starflight_Journal_179.zip,"Alien inquiry, recommendation persistence, mineral jettison and cobalt round trip",5420161,df0c9a9a181873199bc4d0a4341951d6964e3d19ddbb37910379886e4a1a56c4,pass,9,897,897,0,0,834,2026-12-23T02:21:21.258591+00:00,2026-12-23T02:33:33.832880+00:00,2e5373c7
