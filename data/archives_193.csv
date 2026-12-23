@@ -1,0 +1,2 @@
+journal,archive_filename,research_title,archive_bytes,archive_sha256,zip_crc,run_logs,capture_records,hash_match,hash_mismatch,file_missing,key_attempts,first_utc,last_utc,archive_crc32
+193,Starflight_Journal_193.zip,"Alternate surface survey, cargo capacity, contact refusal, and crew reassignment",5279569,c58b93545af351e45bd852a7d450a3cea190add7fff6db1420dc6a2c4021041e,pass,8,897,897,0,0,1236,2026-12-23T16:23:13.059838+00:00,2026-12-23T16:37:10.865619+00:00,c7bc05b0

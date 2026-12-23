@@ -1,5 +1,11 @@
 # Changelog
 
+## Journal 193 — 2026-12-23
+
+- Added one archive, 8 runs, 897 matching captures, 1236 attempted inputs, 103 curated observations, and no digest exceptions.
+- Compared local survey conditions at an alternate site on the same body; returned without collecting ore.
+- Contrasted zero-pod and one-pod trade limits, including a purchase above the earlier limit; exercised contact and treatment-role changes.
+
 ## Journal 192 — 2026-12-23
 
 - Added one archive, 9 runs, 609 matching captures, 697 attempted inputs, 105 curated observations, and no digest exceptions.

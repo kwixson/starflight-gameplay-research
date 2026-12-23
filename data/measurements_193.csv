@@ -1,0 +1,104 @@
+journal,category,metric,value,unit,context,source_reference,qualification
+193,exploration,latitude,-31,degrees,Alternate orbit-4 landing,J193-R001 frame 46,Direct display observation; limited to this trial.
+193,exploration,longitude,-52,degrees,Alternate orbit-4 landing,J193-R001 frame 46,Direct display observation; limited to this trial.
+193,exploration,landed,1,boolean,Successful southern descent,J193-R001 frame 60,Direct display observation; limited to this trial.
+193,mining,latitude,-31,degrees,Southern site initial rover state,J193-R001 frame 84,Direct display observation; limited to this trial.
+193,mining,longitude,-52,degrees,Southern site initial rover state,J193-R001 frame 84,Direct display observation; limited to this trial.
+193,mining,rover_energy,100,%,Southern site initial rover state,J193-R001 frame 84,Direct display observation; limited to this trial.
+193,mining,rover_efficiency,73,%,Southern site initial rover state,J193-R001 frame 84,Direct display observation; limited to this trial.
+193,mining,rover_cargo,0,%,Southern site initial rover state,J193-R001 frame 84,Direct display observation; limited to this trial.
+193,mining,crew_vitality,100,%,Southern site initial rover state,J193-R001 frame 84,Direct display observation; limited to this trial.
+193,mining,ship_distance,1,km,Southern site initial rover state,J193-R001 frame 84,Direct display observation; limited to this trial.
+193,exploration,gravity,0.41,G,Southern local environment,J193-R001 frame 88,Direct display observation; limited to this trial.
+193,exploration,atmosphere_reported,0,boolean,Southern local environment,J193-R001 frame 88,Direct display observation; limited to this trial.
+193,exploration,temperature_category,searing,category,Southern local environment,J193-R001 frame 88,Direct display observation; limited to this trial.
+193,mining,latitude,-32,degrees,Short southward traverse,J193-R001 frame 128,Direct display observation; limited to this trial.
+193,mining,longitude,-52,degrees,Short southward traverse,J193-R001 frame 128,Direct display observation; limited to this trial.
+193,mining,rover_energy,99,%,Short southward traverse,J193-R001 frame 128,Direct display observation; limited to this trial.
+193,mining,rover_efficiency,59,%,Short southward traverse,J193-R001 frame 128,Direct display observation; limited to this trial.
+193,mining,rover_cargo,0,%,Short southward traverse,J193-R001 frame 128,Direct display observation; limited to this trial.
+193,mining,crew_vitality,100,%,Short southward traverse,J193-R001 frame 128,Direct display observation; limited to this trial.
+193,mining,ship_distance,3,km,Short southward traverse,J193-R001 frame 128,Direct display observation; limited to this trial.
+193,mining,latitude,-31,degrees,Return to ship position,J193-R001 frame 138,Direct display observation; limited to this trial.
+193,mining,longitude,-52,degrees,Return to ship position,J193-R001 frame 138,Direct display observation; limited to this trial.
+193,mining,rover_energy,99,%,Return to ship position,J193-R001 frame 138,Direct display observation; limited to this trial.
+193,mining,rover_efficiency,69,%,Return to ship position,J193-R001 frame 138,Direct display observation; limited to this trial.
+193,mining,rover_cargo,0,%,Return to ship position,J193-R001 frame 138,Direct display observation; limited to this trial.
+193,mining,crew_vitality,100,%,Return to ship position,J193-R001 frame 138,Direct display observation; limited to this trial.
+193,mining,ship_distance,0,km,Return to ship position,J193-R001 frame 138,Direct display observation; limited to this trial.
+193,exploration,fuel_held,14.2,m3,After reboard,J193-R001 frame 151,"Fuel-only manifest; no positive ore acquisition in this short excursion, not planet-wide absence."
+193,exploration,ore_acquired,0,m3,After reboard,J193-R001 frame 151,"Fuel-only manifest; no positive ore acquisition in this short excursion, not planet-wide absence."
+193,exploration,latitude,-31,degrees,Independent landed reopen,J193-R005 frame 6,Direct display observation; limited to this trial.
+193,exploration,longitude,-52,degrees,Independent landed reopen,J193-R005 frame 6,Direct display observation; limited to this trial.
+193,exploration,landed,1,boolean,Independent landed reopen,J193-R005 frame 6,Direct display observation; limited to this trial.
+193,trade,pods,0,count,Zero-pod configuration,J193-R002 frame 39,Direct display observation; limited to this trial.
+193,trade,engine_class,1,class,Zero-pod configuration,J193-R002 frame 39,Direct display observation; limited to this trial.
+193,trade,shield_class,2,class,Zero-pod configuration,J193-R002 frame 39,Direct display observation; limited to this trial.
+193,trade,mass,105,tons,Zero-pod configuration,J193-R002 frame 39,Direct display observation; limited to this trial.
+193,trade,acceleration,4,G,Zero-pod configuration,J193-R002 frame 39,Direct display observation; limited to this trial.
+193,trade,fuel,13.4,m3,Zero-pod configuration,J193-R002 frame 39,Direct display observation; limited to this trial.
+193,trade,account,16456,MU,Zero-pod configuration,J193-R002 frame 39,Direct display observation; limited to this trial.
+193,trade,tungsten,7.7,m3,Initial held cargo,J193-R002 frame 88,Direct display observation; limited to this trial.
+193,trade,chromium,8.9,m3,Initial held cargo,J193-R002 frame 88,Direct display observation; limited to this trial.
+193,trade,promethium,4.3,m3,Initial held cargo,J193-R002 frame 88,Direct display observation; limited to this trial.
+193,trade,fuel,13.4,m3,Initial held cargo,J193-R002 frame 88,Direct display observation; limited to this trial.
+193,trade,account,16456,MU,Initial held cargo,J193-R002 frame 88,Direct display observation; limited to this trial.
+193,trade,visible_volume_sum,34.3,m3,Initial held cargo,J193-R002 frame 88,Calculated sum of displayed volumes.
+193,trade,quantity_maximum,15.7,m3,Zero-pod molybdenum quote (canceled),J193-R002 frame 116,Direct display observation; limited to this trial.
+193,trade,unit_quote,320,MU/m3,Zero-pod molybdenum quote (canceled),J193-R002 frame 116,Direct display observation; limited to this trial.
+193,trade,quantity_maximum,15.7,m3,Zero-pod cobalt quote (canceled),J193-R002 frame 125,Direct display observation; limited to this trial.
+193,trade,unit_quote,160,MU/m3,Zero-pod cobalt quote (canceled),J193-R002 frame 125,Direct display observation; limited to this trial.
+193,trade,cobalt_held,0,m3,Zero-pod cobalt quote (canceled),J193-R002 frame 125,Direct display observation; limited to this trial.
+193,trade,account,16456,MU,Zero-pod cobalt quote (canceled),J193-R002 frame 125,Direct display observation; limited to this trial.
+193,trade,pods,1,count,One-pod configuration after purchase,J193-R002 frame 154,Direct display observation; limited to this trial.
+193,trade,pod_quote,500,MU,One-pod configuration after purchase,J193-R002 frame 154,Direct display observation; limited to this trial.
+193,trade,engine_class,1,class,One-pod configuration after purchase,J193-R002 frame 154,Direct display observation; limited to this trial.
+193,trade,shield_class,2,class,One-pod configuration after purchase,J193-R002 frame 154,Direct display observation; limited to this trial.
+193,trade,mass,115,tons,One-pod configuration after purchase,J193-R002 frame 154,Direct display observation; limited to this trial.
+193,trade,acceleration,4,G,One-pod configuration after purchase,J193-R002 frame 154,Direct display observation; limited to this trial.
+193,trade,fuel,13.4,m3,One-pod configuration after purchase,J193-R002 frame 154,Direct display observation; limited to this trial.
+193,trade,account,15956,MU,One-pod configuration after purchase,J193-R002 frame 154,Direct display observation; limited to this trial.
+193,trade,quantity_maximum,65.7,m3,One-pod cobalt quote,J193-R002 frame 223,Direct display observation; limited to this trial.
+193,trade,unit_quote,160,MU/m3,One-pod cobalt quote,J193-R002 frame 223,Direct display observation; limited to this trial.
+193,trade,cobalt_held,0,m3,One-pod cobalt quote,J193-R002 frame 223,Direct display observation; limited to this trial.
+193,trade,account,15956,MU,One-pod cobalt quote,J193-R002 frame 223,Direct display observation; limited to this trial.
+193,trade,quantity_maximum_delta,50,m3,One-pod cobalt quote vs prior f125,J193-R002 frame 223,Calculated from two displayed limits at unchanged cargo and quote.
+193,trade,cobalt_held,16,m3,Completed cobalt purchase,J193-R002 frame 226,Direct display observation; limited to this trial.
+193,trade,unit_quote,160,MU/m3,Completed cobalt purchase,J193-R002 frame 226,Direct display observation; limited to this trial.
+193,trade,account,13396,MU,Completed cobalt purchase,J193-R002 frame 226,Direct display observation; limited to this trial.
+193,trade,account_debit,2560,MU,Completed cobalt purchase,J193-R002 frame 226,Calculated from displayed balances and earlier quote; matches volume times unit quote.
+193,trade,excess_over_prior_limit,0.3,m3,Completed cobalt purchase,J193-R002 frame 226,Calculated from displayed balances and earlier quote; matches volume times unit quote.
+193,trade,cobalt_held,16,m3,Independent purchase reopen,J193-R006 frame 19,Direct display observation; limited to this trial.
+193,trade,account,13396,MU,Independent purchase reopen,J193-R006 frame 19,Direct display observation; limited to this trial.
+193,exploration,system_x,163,coordinate,G-class system entry checkpoint,J193-R003 frame 6,Direct display observation; limited to this trial.
+193,exploration,system_y,119,coordinate,G-class system entry checkpoint,J193-R003 frame 6,Direct display observation; limited to this trial.
+193,exploration,energy,17.7,display units,G-class system entry checkpoint,J193-R003 frame 6,Direct display observation; limited to this trial.
+193,exploration,cargo,17,%,G-class system entry checkpoint,J193-R003 frame 6,Direct display observation; limited to this trial.
+193,exploration,contact_notification,1,boolean,Unidentified contact during approach,J193-R003 frame 122,Not a faction identification or orbit confirmation.
+193,communication,friendly_highlighted,1,boolean,Friendly response stance selection,J193-R003 frame 194,Direct display observation; limited to this trial.
+193,communication,response_options,3,count,Unclear incoming question,J193-R003 frame 202,Two answers and termination; question meaning unresolved.
+193,communication,affirmative_reply,1,boolean,Affirmative response then refusal,J193-R003 frame 205,"Sequential observation, not a causal or matched comparison."
+193,communication,orbit_permission,0,boolean,Affirmative response then refusal,J193-R003 frame 205,"Sequential observation, not a causal or matched comparison."
+193,communication,communication_terminated,1,boolean,Affirmative response then refusal,J193-R003 frame 205,"Sequential observation, not a causal or matched comparison."
+193,combat,contact_shields_raised,1,boolean,Contact after refusal,J193-R003 frame 207,Reported by interface; no intentional own weapons fire.
+193,combat,contact_weapons_armed,1,boolean,Contact after refusal,J193-R003 frame 207,Reported by interface; no intentional own weapons fire.
+193,crew,vitality,79,%,Initial patient examination,J193-R004 frame 6,Direct display observation; limited to this trial.
+193,crew,durability,6,display units,Initial patient examination,J193-R004 frame 6,Direct display observation; limited to this trial.
+193,crew,treatment_active,1,boolean,Initial patient examination,J193-R004 frame 6,Direct display observation; limited to this trial.
+193,crew,medicine,80,skill units,Original plant doctor record,J193-R004 frame 66,Direct display observation; limited to this trial.
+193,crew,vitality,100,%,Original plant doctor record,J193-R004 frame 66,Direct display observation; limited to this trial.
+193,crew,durability,2,display units,Original plant doctor record,J193-R004 frame 66,Direct display observation; limited to this trial.
+193,crew,medicine,30,skill units,Chosen human replacement record,J193-R004 frame 71,Direct display observation; limited to this trial.
+193,crew,vitality,79,%,Chosen human replacement record,J193-R004 frame 71,Direct display observation; limited to this trial.
+193,crew,durability,6,display units,Chosen human replacement record,J193-R004 frame 71,Direct display observation; limited to this trial.
+193,crew,human_assigned_duties,6,count,Completed duty reassignment,J193-R004 frame 74,Direct display observation; limited to this trial.
+193,crew,vitality,79,%,Fresh examination after reassignment,J193-R004 frame 182,Treatment status persisted; no healing-rate inference.
+193,crew,durability,6,display units,Fresh examination after reassignment,J193-R004 frame 182,Treatment status persisted; no healing-rate inference.
+193,crew,treatment_active,1,boolean,Fresh examination after reassignment,J193-R004 frame 182,Treatment status persisted; no healing-rate inference.
+193,crew,vitality,79,%,Independent normal-save examination reopen,J193-R008 frame 6,Direct display observation; limited to this trial.
+193,crew,durability,6,display units,Independent normal-save examination reopen,J193-R008 frame 6,Direct display observation; limited to this trial.
+193,crew,treatment_active,1,boolean,Independent normal-save examination reopen,J193-R008 frame 6,Direct display observation; limited to this trial.
+193,communication,system_x,163,coordinate,Independent refusal-state reopen,J193-R007 frame 6,Reopened menu retained prior reports; not proof of continuing threat or current contact position.
+193,communication,system_y,119,coordinate,Independent refusal-state reopen,J193-R007 frame 6,Reopened menu retained prior reports; not proof of continuing threat or current contact position.
+193,communication,refusal_report_retained,1,boolean,Independent refusal-state reopen,J193-R007 frame 6,Reopened menu retained prior reports; not proof of continuing threat or current contact position.
+193,communication,contact_threat_report_retained,1,boolean,Independent refusal-state reopen,J193-R007 frame 6,Reopened menu retained prior reports; not proof of continuing threat or current contact position.
