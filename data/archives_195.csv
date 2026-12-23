@@ -1,0 +1,2 @@
+journal,archive_filename,research_title,archive_bytes,archive_sha256,zip_crc,run_logs,capture_records,hash_match,hash_mismatch,file_missing,key_attempts,first_utc,last_utc,archive_crc32
+195,Starflight_Journal_195.zip,"Southern landing, separate trade visits, bearing loss, and dual-role assignment",2943886,56f0af6b6667a8a55cbde350dc8ce2ce0e3362316711eca8df25673f436362ca,pass,8,414,414,0,0,427,2026-12-23T18:29:34.555534+00:00,2026-12-23T18:36:55.129839+00:00,fc5da0b8

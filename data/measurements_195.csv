@@ -1,0 +1,91 @@
+journal,category,metric,value,unit,context,source_reference,qualification
+195,exploration,orbit,4,number,Opening orbit,J195-R001 frame 6,Direct display observation; limited to this trial.
+195,exploration,energy,14.5,display units,Opening orbit,J195-R001 frame 6,Direct display observation; limited to this trial.
+195,exploration,cargo,14,%,Opening orbit,J195-R001 frame 6,Direct display observation; limited to this trial.
+195,exploration,latitude,-25,degrees,Selected southern site,J195-R001 frame 41,Direct display observation; limited to this trial.
+195,exploration,longitude,-35,degrees,Selected southern site,J195-R001 frame 41,Direct display observation; limited to this trial.
+195,exploration,rover energy,100,%,Rover deployment,J195-R001 frame 74,Direct display observation; limited to this trial.
+195,exploration,efficiency,51,%,Rover deployment,J195-R001 frame 74,Direct display observation; limited to this trial.
+195,exploration,crew vitality,100,%,Rover deployment,J195-R001 frame 74,Direct display observation; limited to this trial.
+195,exploration,cargo,0,%,Rover deployment,J195-R001 frame 74,Direct display observation; limited to this trial.
+195,exploration,ship distance,1,km,Rover deployment,J195-R001 frame 74,Direct display observation; limited to this trial.
+195,exploration,rover energy,99,%,Short traverse,J195-R001 frame 89,Direct display observation; limited to this trial.
+195,exploration,efficiency,73,%,Short traverse,J195-R001 frame 89,Direct display observation; limited to this trial.
+195,exploration,crew vitality,100,%,Short traverse,J195-R001 frame 89,Direct display observation; limited to this trial.
+195,exploration,cargo,0,%,Short traverse,J195-R001 frame 89,Direct display observation; limited to this trial.
+195,exploration,ship distance,4,km,Short traverse,J195-R001 frame 89,Direct display observation; limited to this trial.
+195,exploration,rover energy,98,%,Returned to ship position,J195-R001 frame 96,Direct display observation; limited to this trial.
+195,exploration,efficiency,40,%,Returned to ship position,J195-R001 frame 96,Direct display observation; limited to this trial.
+195,exploration,crew vitality,100,%,Returned to ship position,J195-R001 frame 96,Direct display observation; limited to this trial.
+195,exploration,ship distance,0,km,Returned to ship position,J195-R001 frame 96,Direct display observation; limited to this trial.
+195,exploration,cargo,0,%,Returned to ship position,J195-R001 frame 96,Direct display observation; limited to this trial.
+195,mining,fuel held,14.4,m³,Fresh cargo after reboard,J195-R001 frame 107,Direct display observation; limited to this trial.
+195,mining,fuel display value,1000,MU/m³,Fresh cargo after reboard,J195-R001 frame 107,Direct display observation; limited to this trial.
+195,trade,balance,13606,MU,Prior bank balance,J195-R002 frame 6,Direct display observation; limited to this trial.
+195,trade,prior depot credit,210,MU,Prior bank balance,J195-R002 frame 6,Direct display observation; limited to this trial.
+195,trade,held cobalt,15.5,m³,First visit buy quote,J195-R002 frame 46,Direct display observation; limited to this trial.
+195,trade,cobalt buy quote,160,MU/m³,First visit buy quote,J195-R002 frame 46,Direct display observation; limited to this trial.
+195,trade,max purchase,50.7,m³,First visit buy quote,J195-R002 frame 46,Direct display observation; limited to this trial.
+195,trade,held cobalt,16,m³,After half-unit buy,J195-R002 frame 49,Direct display observation; limited to this trial.
+195,trade,balance,13526,MU,After half-unit buy,J195-R002 frame 49,Direct display observation; limited to this trial.
+195,trade,debit,80,MU,First visit debit,J195-R002 frame 49,Calculated from observed balances and holdings.
+195,trade,purchase amount,0.5,m³,First visit debit,J195-R002 frame 49,Calculated from observed balances and holdings.
+195,trade,held cobalt,16,m³,Second visit sale quote,J195-R002 frame 69,Direct display observation; limited to this trial.
+195,trade,cobalt sale quote,80,MU/m³,Second visit sale quote,J195-R002 frame 69,Direct display observation; limited to this trial.
+195,trade,max sale,16,m³,Second visit sale quote,J195-R002 frame 69,Direct display observation; limited to this trial.
+195,trade,held cobalt,15.5,m³,After half-unit sale,J195-R002 frame 72,Direct display observation; limited to this trial.
+195,trade,balance,13566,MU,After half-unit sale,J195-R002 frame 72,Direct display observation; limited to this trial.
+195,trade,credit,40,MU,Second visit sale,J195-R002 frame 72,Calculated from observed balances and holdings.
+195,trade,sale amount,0.5,m³,Second visit sale,J195-R002 frame 72,Calculated from observed balances and holdings.
+195,trade,net roundtrip cost,40,MU,Second visit sale,J195-R002 frame 72,Calculated from observed balances and holdings.
+195,trade,prior aggregate credit,210,MU,Separate bank entries,J195-R002 frame 96,Direct display observation; limited to this trial.
+195,trade,buy debit,80,MU,Separate bank entries,J195-R002 frame 96,Direct display observation; limited to this trial.
+195,trade,sale credit,40,MU,Separate bank entries,J195-R002 frame 96,Direct display observation; limited to this trial.
+195,trade,balance,13566,MU,Separate bank entries,J195-R002 frame 96,Direct display observation; limited to this trial.
+195,trade,buy debit,80,MU,Reopened bank,J195-R006 frame 6,Direct display observation; limited to this trial.
+195,trade,sale credit,40,MU,Reopened bank,J195-R006 frame 6,Direct display observation; limited to this trial.
+195,trade,balance,13566,MU,Reopened bank,J195-R006 frame 6,Direct display observation; limited to this trial.
+195,navigation,position x,150,map units,Initial verified position,J195-R003 frame 6,Direct display observation; limited to this trial.
+195,navigation,position y,98,map units,Initial verified position,J195-R003 frame 6,Direct display observation; limited to this trial.
+195,navigation,energy,15.4,display units,Initial verified position,J195-R003 frame 6,Direct display observation; limited to this trial.
+195,navigation,cargo,15,%,Initial verified position,J195-R003 frame 6,Direct display observation; limited to this trial.
+195,navigation,displayed x,150,map units,Apparent coordinates during unexpected displacement,J195-R003 frame 34,"Observed display only; later bearing loss, true positions/path unverified."
+195,navigation,displayed y,98,map units,Apparent coordinates during unexpected displacement,J195-R003 frame 34,"Observed display only; later bearing loss, true positions/path unverified."
+195,navigation,energy,15.35,display units,Apparent coordinates during unexpected displacement,J195-R003 frame 34,"Observed display only; later bearing loss, true positions/path unverified."
+195,navigation,displayed x,150,map units,Apparent coordinates during unexpected displacement,J195-R003 frame 36,"Observed display only; later bearing loss, true positions/path unverified."
+195,navigation,displayed y,97,map units,Apparent coordinates during unexpected displacement,J195-R003 frame 36,"Observed display only; later bearing loss, true positions/path unverified."
+195,navigation,energy,15.35,display units,Apparent coordinates during unexpected displacement,J195-R003 frame 36,"Observed display only; later bearing loss, true positions/path unverified."
+195,navigation,displayed x,38,map units,Apparent coordinates during unexpected displacement,J195-R003 frame 38,"Observed display only; later bearing loss, true positions/path unverified."
+195,navigation,displayed y,10,map units,Apparent coordinates during unexpected displacement,J195-R003 frame 38,"Observed display only; later bearing loss, true positions/path unverified."
+195,navigation,energy,14.5,display units,Apparent coordinates during unexpected displacement,J195-R003 frame 38,"Observed display only; later bearing loss, true positions/path unverified."
+195,navigation,displayed x,152,map units,Apparent coordinates during unexpected displacement,J195-R003 frame 42,"Observed display only; later bearing loss, true positions/path unverified."
+195,navigation,displayed y,222,map units,Apparent coordinates during unexpected displacement,J195-R003 frame 42,"Observed display only; later bearing loss, true positions/path unverified."
+195,navigation,energy,14.4,display units,Apparent coordinates during unexpected displacement,J195-R003 frame 42,"Observed display only; later bearing loss, true positions/path unverified."
+195,navigation,displayed x,180,map units,Apparent coordinates during unexpected displacement,J195-R003 frame 45,"Observed display only; later bearing loss, true positions/path unverified."
+195,navigation,displayed y,125,map units,Apparent coordinates during unexpected displacement,J195-R003 frame 45,"Observed display only; later bearing loss, true positions/path unverified."
+195,navigation,energy,14.35,display units,Apparent coordinates during unexpected displacement,J195-R003 frame 45,"Observed display only; later bearing loss, true positions/path unverified."
+195,navigation,displayed x,180,map units,Apparent coordinates during unexpected displacement,J195-R003 frame 60,"Observed display only; later bearing loss, true positions/path unverified."
+195,navigation,displayed y,125,map units,Apparent coordinates during unexpected displacement,J195-R003 frame 60,"Observed display only; later bearing loss, true positions/path unverified."
+195,navigation,energy,14.3,display units,Apparent coordinates during unexpected displacement,J195-R003 frame 60,"Observed display only; later bearing loss, true positions/path unverified."
+195,navigation,displayed x,180,map units,Reopened bearing loss,J195-R007 frame 6,Displayed state persisted; reliable navigation not verified.
+195,navigation,displayed y,125,map units,Reopened bearing loss,J195-R007 frame 6,Displayed state persisted; reliable navigation not verified.
+195,navigation,energy,14.3,display units,Reopened bearing loss,J195-R007 frame 6,Displayed state persisted; reliable navigation not verified.
+195,navigation,cargo,14,%,Reopened bearing loss,J195-R007 frame 6,Displayed state persisted; reliable navigation not verified.
+195,crew,science,150,skill units,Opening plant record,J195-R004 frame 6,Direct display observation; limited to this trial.
+195,crew,navigation,40,skill units,Opening plant record,J195-R004 frame 6,Direct display observation; limited to this trial.
+195,crew,engineering,10,skill units,Opening plant record,J195-R004 frame 6,Direct display observation; limited to this trial.
+195,crew,communication,50,skill units,Opening plant record,J195-R004 frame 6,Direct display observation; limited to this trial.
+195,crew,medicine,80,skill units,Opening plant record,J195-R004 frame 6,Direct display observation; limited to this trial.
+195,crew,vitality,100,%,Opening plant record,J195-R004 frame 6,Direct display observation; limited to this trial.
+195,crew,durability,2,display units,Opening plant record,J195-R004 frame 6,Direct display observation; limited to this trial.
+195,crew,science,250,skill units,Opening human record and allocation,J195-R004 frame 24,Direct display observation; limited to this trial.
+195,crew,navigation,200,skill units,Opening human record and allocation,J195-R004 frame 24,Direct display observation; limited to this trial.
+195,crew,engineering,30,skill units,Opening human record and allocation,J195-R004 frame 24,Direct display observation; limited to this trial.
+195,crew,communication,200,skill units,Opening human record and allocation,J195-R004 frame 24,Direct display observation; limited to this trial.
+195,crew,medicine,30,skill units,Opening human record and allocation,J195-R004 frame 24,Direct display observation; limited to this trial.
+195,crew,vitality,79,%,Opening human record and allocation,J195-R004 frame 24,Direct display observation; limited to this trial.
+195,crew,durability,6,display units,Opening human record and allocation,J195-R004 frame 24,Direct display observation; limited to this trial.
+195,crew,human roles,6,roles,Opening human record and allocation,J195-R004 frame 24,Direct display observation; limited to this trial.
+195,crew,plant roles,2,roles,Final allocation independently reopened,J195-R008 frame 6,Direct display observation; limited to this trial.
+195,crew,human roles,4,roles,Final allocation independently reopened,J195-R008 frame 6,Direct display observation; limited to this trial.
+195,mining,fuel held,14.4,m³,Reopened landed manifest,J195-R005 frame 9,Direct display observation; limited to this trial.

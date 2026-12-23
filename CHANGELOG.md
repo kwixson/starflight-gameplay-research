@@ -1,5 +1,11 @@
 # Changelog
 
+## Journal 195 — 2026-12-23
+
+- Added one archive, 8 runs, 414 matching captures, 427 attempted inputs, 90 curated observations, and no digest exceptions.
+- Recorded a southern landing, local traverse and return.
+- Verified separate trade entries, uncertain navigation readings and dual-role allocation.
+
 ## Journal 194 — 2026-12-23
 
 - Added one archive, 7 runs, 467 matching captures, 365 attempted inputs, 85 curated observations, and no digest exceptions.
