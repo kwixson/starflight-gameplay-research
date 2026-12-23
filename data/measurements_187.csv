@@ -1,0 +1,73 @@
+journal,category,metric,value,unit,context,source_reference,qualification
+187,navigation,energy,13.4,units,Home-sector source,J187-R001 frame 6,Direct display observation; limited to this trial.
+187,navigation,cargo_used,36,percent,Home-sector source,J187-R001 frame 6,Direct display observation; limited to this trial.
+187,navigation,dock_invitation,1,observed,Controlled normal return replay,J187-R001 frame 94,Direct display observation; limited to this trial.
+187,navigation,bay_closure,1,observed,Controlled normal return replay,J187-R001 frame 101,Direct display observation; limited to this trial.
+187,navigation,docked,1,observed,Controlled normal return replay,J187-R001 frame 129,Direct display observation; limited to this trial.
+187,navigation,save_complete,1,observed,Controlled normal return replay,J187-R001 frame 143,Direct display observation; limited to this trial.
+187,crew,medicine,80,points,Plant candidate,J187-R002 frame 6,Direct display observation; limited to this trial.
+187,crew,vitality,100,points,Plant candidate,J187-R002 frame 6,Direct display observation; limited to this trial.
+187,crew,durability,2,points,Plant candidate,J187-R002 frame 6,Direct display observation; limited to this trial.
+187,crew,assigned_other_roles,5,roles,Human retained five other duties,J187-R002 frame 85,Direct display observation; limited to this trial.
+187,crew,doctor_medicine,80,points,New plant doctor assigned,J187-R002 frame 85,Direct display observation; limited to this trial.
+187,crew,patient_vitality,79,points,Human patient under new doctor,J187-R002 frame 126,Direct display observation; limited to this trial.
+187,crew,patient_durability,6,points,Human patient under new doctor,J187-R002 frame 126,Direct display observation; limited to this trial.
+187,crew,patient_vitality,79,points,Human patient under new doctor,J187-R002 frame 146,Direct display observation; limited to this trial.
+187,crew,patient_durability,6,points,Human patient under new doctor,J187-R002 frame 146,Direct display observation; limited to this trial.
+187,crew,active_treatment,1,observed,Fresh clinical assessment,J187-R002 frame 146,Direct display observation; limited to this trial.
+187,crew,active_treatment,1,observed,Independent reopen,J187-R007 frame 11,Direct display observation; limited to this trial.
+187,crew,patient_vitality,79,points,Independent reopen,J187-R007 frame 11,Direct display observation; limited to this trial.
+187,navigation,projected_fuel,7,units,Map cursor 175 x 94 from 156 x 98,J187-R003 frame 76,Map estimate only; no completed route from this source.
+187,navigation,projected_distance,18,display units,Map cursor 175 x 94 from 156 x 98,J187-R003 frame 76,Direct display observation; limited to this trial.
+187,navigation,destination_reached,0,observed,Failed local departure trial; different source later reached destination,J187-R003 frame 97,Direct display observation; limited to this trial.
+187,communication,energy,11.2,units,Peaceful contact branch,J187-R004 frame 6,Direct display observation; limited to this trial.
+187,communication,energy,11.2,units,Peaceful contact branch,J187-R004 frame 79,Direct display observation; limited to this trial.
+187,communication,additional_topic_queries,2,count,"Ancients and Old Empire inquiries, responses observed",J187-R004 frame 67,Direct display observation; limited to this trial.
+187,communication,encounter_terminated,1,observed,No damage on termination,J187-R004 frame 79,Direct display observation; limited to this trial.
+187,navigation,sector_x,145,coordinate,Separate high-reserve story-sector route,J187-R005 frame 6,Direct display observation; limited to this trial.
+187,navigation,sector_y,107,coordinate,Separate high-reserve story-sector route,J187-R005 frame 6,Direct display observation; limited to this trial.
+187,navigation,sector_x,146,coordinate,Separate high-reserve story-sector route,J187-R005 frame 11,Direct display observation; limited to this trial.
+187,navigation,sector_y,105,coordinate,Separate high-reserve story-sector route,J187-R005 frame 11,Direct display observation; limited to this trial.
+187,navigation,sector_x,151,coordinate,Separate high-reserve story-sector route,J187-R005 frame 15,Direct display observation; limited to this trial.
+187,navigation,sector_y,100,coordinate,Separate high-reserve story-sector route,J187-R005 frame 15,Direct display observation; limited to this trial.
+187,navigation,sector_x,156,coordinate,Separate high-reserve story-sector route,J187-R005 frame 19,Direct display observation; limited to this trial.
+187,navigation,sector_y,95,coordinate,Separate high-reserve story-sector route,J187-R005 frame 19,Direct display observation; limited to this trial.
+187,navigation,sector_x,157,coordinate,Separate high-reserve story-sector route,J187-R005 frame 22,Direct display observation; limited to this trial.
+187,navigation,sector_y,94,coordinate,Separate high-reserve story-sector route,J187-R005 frame 22,Direct display observation; limited to this trial.
+187,navigation,sector_x,163,coordinate,Separate high-reserve story-sector route,J187-R005 frame 26,Direct display observation; limited to this trial.
+187,navigation,sector_y,94,coordinate,Separate high-reserve story-sector route,J187-R005 frame 26,Direct display observation; limited to this trial.
+187,navigation,sector_x,169,coordinate,Separate high-reserve story-sector route,J187-R005 frame 30,Direct display observation; limited to this trial.
+187,navigation,sector_y,94,coordinate,Separate high-reserve story-sector route,J187-R005 frame 30,Direct display observation; limited to this trial.
+187,navigation,sector_x,173,coordinate,Separate high-reserve story-sector route,J187-R005 frame 34,Direct display observation; limited to this trial.
+187,navigation,sector_y,94,coordinate,Separate high-reserve story-sector route,J187-R005 frame 34,Direct display observation; limited to this trial.
+187,navigation,sector_x,175,coordinate,Separate high-reserve story-sector route,J187-R005 frame 39,Direct display observation; limited to this trial.
+187,navigation,sector_y,94,coordinate,Separate high-reserve story-sector route,J187-R005 frame 39,Direct display observation; limited to this trial.
+187,navigation,energy,26.1,units,Story-sector route display,J187-R005 frame 6,Intermediate display may be cached; final status freshly requested.
+187,navigation,energy,20.46,units,Story-sector route display,J187-R005 frame 22,Intermediate display may be cached; final status freshly requested.
+187,navigation,energy,14.28,units,Story-sector route display,J187-R005 frame 30,Intermediate display may be cached; final status freshly requested.
+187,navigation,energy,11.9,units,Story-sector route display,J187-R005 frame 93,Intermediate display may be cached; final status freshly requested.
+187,navigation,net_display_energy_change,-14.2,units,Final minus initial displayed energy,J187-R005 frame 93,Derived; elapsed activity not isolated.
+187,exploration,hail_recipient,0,observed,No recipient in bounded ordinary hail,J187-R005 frame 119,Direct display observation; limited to this trial.
+187,exploration,sensor_target,0,observed,No target in sampled field,J187-R005 frame 89,Direct display observation; limited to this trial.
+187,economy,bank_balance,27706,MU,Realized chromium sale chain,J187-R006 frame 52,Direct display observation; limited to this trial.
+187,economy,bank_balance,27706,MU,Realized chromium sale chain,J187-R006 frame 74,Direct display observation; limited to this trial.
+187,economy,bank_balance,28356,MU,Realized chromium sale chain,J187-R006 frame 95,Direct display observation; limited to this trial.
+187,economy,bank_balance,28356,MU,Realized chromium sale chain,J187-R006 frame 128,Direct display observation; limited to this trial.
+187,trade,tungsten,7.7,m3,Prior inventory and quotes,J187-R006 frame 74,Direct display observation; limited to this trial.
+187,trade,chromium,11.4,m3,Prior inventory and quotes,J187-R006 frame 74,Direct display observation; limited to this trial.
+187,trade,promethium,4.3,m3,Prior inventory and quotes,J187-R006 frame 74,Direct display observation; limited to this trial.
+187,trade,fuel,13.4,m3,Prior inventory and quotes,J187-R006 frame 74,Direct display observation; limited to this trial.
+187,trade,chromium_sale_quote,260,MU/m3,Prior inventory and quotes,J187-R006 frame 74,Direct display observation; limited to this trial.
+187,trade,chromium,8.9,m3,After sale,J187-R006 frame 95,Direct display observation; limited to this trial.
+187,trade,chromium_sold,2.5,m3,Prior less subsequent volume,J187-R006 frame 95,Derived from observed 11.4 and 8.9.
+187,economy,realized_proceeds,650,MU,"Change in depot balance, observed bank posting",J187-R006 frame 128,Direct display observation; limited to this trial.
+187,economy,bank_balance,28356,MU,Independent reopen bank,J187-R008 frame 11,Direct display observation; limited to this trial.
+187,economy,trade_credit,650,MU,Independent reopen bank,J187-R008 frame 11,Direct display observation; limited to this trial.
+187,trade,tungsten,7.7,m3,Independent reopen depot,J187-R008 frame 35,Direct display observation; limited to this trial.
+187,trade,chromium,8.9,m3,Independent reopen depot,J187-R008 frame 35,Direct display observation; limited to this trial.
+187,trade,promethium,4.3,m3,Independent reopen depot,J187-R008 frame 35,Direct display observation; limited to this trial.
+187,trade,fuel,13.4,m3,Independent reopen depot,J187-R008 frame 35,Direct display observation; limited to this trial.
+187,navigation,sector_x,175,coordinate,Independent reopen at reported story sector,J187-R009 frame 6,Direct display observation; limited to this trial.
+187,navigation,sector_y,94,coordinate,Independent reopen at reported story sector,J187-R009 frame 6,Direct display observation; limited to this trial.
+187,navigation,energy,11.9,units,Independent reopen at reported story sector,J187-R009 frame 6,Direct display observation; limited to this trial.
+187,navigation,cargo,11,%,Independent reopen at reported story sector,J187-R009 frame 6,Direct display observation; limited to this trial.

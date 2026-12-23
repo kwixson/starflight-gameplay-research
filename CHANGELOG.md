@@ -1,5 +1,11 @@
 # Changelog
 
+## Journal 187 — 2026-12-23
+
+- Added one archive, 9 runs, 839 matching captures, 1704 attempted inputs, 72 curated observations, and no digest exceptions.
+- Confirmed realized chromium sale, bank posting and medical assignment persistence.
+- Reached reported story sector with independent reopen; no signal source verified. Two new historical alien inquiries yielded no verified clue.
+
 ## Journal 186 — 2026-12-23
 
 - Added one archive, 8 runs, 924 matching captures, 1021 attempted inputs, 83 curated observations, and no digest exceptions.
