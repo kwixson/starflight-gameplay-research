@@ -1,0 +1,68 @@
+journal,category,metric,value,unit,context,source_reference,qualification
+190,navigation,sector_x,163,coordinate,G-class system before and after bounded maneuver,J190-R001 frame 6,Direct display observation; limited to this trial.
+190,navigation,sector_y,119,coordinate,G-class system before and after bounded maneuver,J190-R001 frame 6,Direct display observation; limited to this trial.
+190,navigation,energy,17.7,units,G-class system before and after bounded maneuver,J190-R001 frame 6,Direct display observation; limited to this trial.
+190,navigation,ship_cargo,17,percent,G-class system before and after bounded maneuver,J190-R001 frame 6,Direct display observation; limited to this trial.
+190,navigation,sector_x,163,coordinate,G-class system before and after bounded maneuver,J190-R001 frame 90,Direct display observation; limited to this trial.
+190,navigation,sector_y,119,coordinate,G-class system before and after bounded maneuver,J190-R001 frame 90,Direct display observation; limited to this trial.
+190,navigation,energy,17.7,units,G-class system before and after bounded maneuver,J190-R001 frame 90,Direct display observation; limited to this trial.
+190,navigation,ship_cargo,17,percent,G-class system before and after bounded maneuver,J190-R001 frame 90,Direct display observation; limited to this trial.
+190,exploration,new_orbit_established,0,boolean,Bounded local maneuver trial; no witnessed approach invitation or orbit,J190-R001 frame 90,Failed objective; does not establish impossibility.
+190,exploration,sensor_target_found,0,boolean,Fresh sensor query near bright point,J190-R001 frame 112,Negative query at attempted cursor; no identified target.
+190,mining,silver_volume,1.3,m3,Fresh inventory after planetary ascent,J190-R002 frame 79,Direct display observation; limited to this trial.
+190,mining,silver_quote,360,MU/m3,Fresh inventory after planetary ascent,J190-R002 frame 79,Direct display observation; limited to this trial.
+190,mining,fuel_volume,14.8,m3,Fresh inventory after planetary ascent,J190-R002 frame 79,Direct display observation; limited to this trial.
+190,navigation,energy,14.8,units,"Orbital fresh status, undamaged",J190-R002 frame 103,Direct display observation; limited to this trial.
+190,navigation,ship_cargo,16,percent,"Orbital fresh status, undamaged",J190-R002 frame 103,Direct display observation; limited to this trial.
+190,navigation,fuel_volume_change,-0.1,m3,J189-R003 f183 landed 14.9 to J190-R002 f79 orbital 14.8,J190-R002 frame 79,Calculated display change across ascent and subsequent menu actions; not isolated fuel cost.
+190,mining,silver_volume,1.3,m3,Independently reopened orbital manifest,J190-R006 frame 23,Direct display observation; limited to this trial.
+190,mining,silver_quote,360,MU/m3,Independently reopened orbital manifest,J190-R006 frame 23,Direct display observation; limited to this trial.
+190,mining,fuel_volume,14.8,m3,Independently reopened orbital manifest,J190-R006 frame 23,Direct display observation; limited to this trial.
+190,navigation,energy,14.8,units,Independently reopened orbital status,J190-R006 frame 6,Direct display observation; limited to this trial.
+190,navigation,ship_cargo,16,percent,Independently reopened orbital status,J190-R006 frame 6,Direct display observation; limited to this trial.
+190,trade,account_balance,15956,MU,Before last-pod sale,J190-R003 frame 28,Direct display observation; limited to this trial.
+190,trade,cargo_pods,1,count,Before last-pod sale,J190-R003 frame 28,Direct display observation; limited to this trial.
+190,trade,ship_mass,115,tons,Before last-pod sale,J190-R003 frame 28,Direct display observation; limited to this trial.
+190,trade,rated_acceleration,4,G,Before last-pod sale,J190-R003 frame 28,Direct display observation; limited to this trial.
+190,trade,fuel_volume,13.4,m3,Before last-pod sale,J190-R003 frame 28,Direct display observation; limited to this trial.
+190,trade,shield_class,2,class,Before last-pod sale,J190-R003 frame 28,Direct display observation; limited to this trial.
+190,trade,pod_sale_quote,500,MU,Last pod sale quote,J190-R003 frame 33,Direct display observation; limited to this trial.
+190,trade,account_balance,16456,MU,After actual loaded last-pod sale,J190-R003 frame 37,Direct display observation; limited to this trial.
+190,trade,cargo_pods,0,count,After actual loaded last-pod sale,J190-R003 frame 37,Direct display observation; limited to this trial.
+190,trade,ship_mass,105,tons,After actual loaded last-pod sale,J190-R003 frame 37,Direct display observation; limited to this trial.
+190,trade,rated_acceleration,4,G,After actual loaded last-pod sale,J190-R003 frame 37,Direct display observation; limited to this trial.
+190,trade,fuel_volume,13.4,m3,After actual loaded last-pod sale,J190-R003 frame 37,Direct display observation; limited to this trial.
+190,trade,shield_class,2,class,After actual loaded last-pod sale,J190-R003 frame 37,Direct display observation; limited to this trial.
+190,trade,pod_sale_credit,500,MU,Actual account increase,J190-R003 frame 37,Calculated from before/after balance
+190,trade,tungsten_volume,7.7,m3,Fresh depot inventory after last-pod sale,J190-R003 frame 90,Direct display observation; limited to this trial.
+190,trade,chromium_volume,8.9,m3,Fresh depot inventory after last-pod sale,J190-R003 frame 90,Direct display observation; limited to this trial.
+190,trade,promethium_volume,4.3,m3,Fresh depot inventory after last-pod sale,J190-R003 frame 90,Direct display observation; limited to this trial.
+190,trade,fuel_volume,13.4,m3,Fresh depot inventory after last-pod sale,J190-R003 frame 90,Direct display observation; limited to this trial.
+190,trade,account_balance,16456,MU,Fresh depot inventory after last-pod sale,J190-R003 frame 90,Direct display observation; limited to this trial.
+190,trade,listed_element_volume,34.3,m3,Sum across four listed element rows; excludes other goods,J190-R003 frame 90,"Calculated sum, not a capacity measurement."
+190,trade,purchase_prompt_reached,0,boolean,Purchase list displayed but attempted scrolling and selection did not reach quantity prompt,J190-R003 frame 116,"Failed purchase-limit trial; cause not isolated, no attempted quantity or transaction."
+190,crew,vitality,48,percent,Orbital active-care exam; restored starting report at f6,J190-R004 frame 6,Direct display observation; limited to this trial.
+190,crew,durability,6,score,Orbital active-care exam; restored starting report at f6,J190-R004 frame 6,Direct display observation; limited to this trial.
+190,crew,energy,10.5,units,Orbital active-care exam; restored starting report at f6,J190-R004 frame 6,Direct display observation; limited to this trial.
+190,crew,vitality,48,percent,Orbital active-care exam; restored starting report at f6,J190-R004 frame 17,Direct display observation; limited to this trial.
+190,crew,durability,6,score,Orbital active-care exam; restored starting report at f6,J190-R004 frame 17,Direct display observation; limited to this trial.
+190,crew,energy,10.5,units,Orbital active-care exam; restored starting report at f6,J190-R004 frame 17,Direct display observation; limited to this trial.
+190,crew,vitality,52,percent,Orbital active-care exam; restored starting report at f6,J190-R004 frame 27,Direct display observation; limited to this trial.
+190,crew,durability,6,score,Orbital active-care exam; restored starting report at f6,J190-R004 frame 27,Direct display observation; limited to this trial.
+190,crew,energy,10.5,units,Orbital active-care exam; restored starting report at f6,J190-R004 frame 27,Direct display observation; limited to this trial.
+190,crew,vitality_change,4,percentage points,Fresh f17 to fresh f27; no travel,J190-R004 frame 27,"Calculated progression, no untreated comparator."
+190,crew,passive_wait,105,seconds,Three initial and four subsequent 15-second passive captures,J190-R004 frame 21,Requested cumulative passive duration; not a rate measurement.
+190,crew,vitality,52,percent,Independent fresh exam; treatment and moderate injury persisted,J190-R005 frame 12,Direct display observation; limited to this trial.
+190,crew,durability,6,score,Independent fresh exam; treatment and moderate injury persisted,J190-R005 frame 12,Direct display observation; limited to this trial.
+190,crew,energy,10.5,units,Independent fresh exam; treatment and moderate injury persisted,J190-R005 frame 12,Direct display observation; limited to this trial.
+190,navigation,directional_key_attempts,260,count,Bounded maneuver f22–63,J190-R001 frame 63,Count of logged directional key attempts; not accepted movement steps.
+190,trade,account_balance,16456,MU,Fresh bank ledger after last-pod sale,J190-R003 frame 140,Direct display observation; limited to this trial.
+190,trade,configuration_credit,500,MU,Fresh bank ledger after last-pod sale,J190-R003 frame 140,Direct display observation; limited to this trial.
+190,trade,account_balance,16456,MU,Independent fresh bank ledger,J190-R007 frame 11,Direct display observation; limited to this trial.
+190,trade,configuration_credit,500,MU,Independent fresh bank ledger,J190-R007 frame 11,Direct display observation; limited to this trial.
+190,trade,account_balance,16456,MU,Independent reopened configuration,J190-R007 frame 38,Direct display observation; limited to this trial.
+190,trade,cargo_pods,0,count,Independent reopened configuration,J190-R007 frame 38,Direct display observation; limited to this trial.
+190,trade,ship_mass,105,tons,Independent reopened configuration,J190-R007 frame 38,Direct display observation; limited to this trial.
+190,trade,rated_acceleration,4,G,Independent reopened configuration,J190-R007 frame 38,Direct display observation; limited to this trial.
+190,trade,fuel_volume,13.4,m3,Independent reopened configuration,J190-R007 frame 38,Direct display observation; limited to this trial.
+190,trade,shield_class,2,class,Independent reopened configuration,J190-R007 frame 38,Direct display observation; limited to this trial.

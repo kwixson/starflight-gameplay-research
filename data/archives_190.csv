@@ -1,0 +1,2 @@
+journal,archive_filename,research_title,archive_bytes,archive_sha256,zip_crc,run_logs,capture_records,hash_match,hash_mismatch,file_missing,key_attempts,first_utc,last_utc,archive_crc32
+190,Starflight_Journal_190.zip,"Care classification change, silver cargo ascent, loaded pod removal and bounded orbit approach",3108591,76c61b6c03895d978cfcd0f4a176dc555e51ca8d6d4e9dcf6464cbfaf6a3c001,pass,7,521,521,0,0,608,2026-12-23T13:24:47.559160+00:00,2026-12-23T13:35:05.243974+00:00,52912b43

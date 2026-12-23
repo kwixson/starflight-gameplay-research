@@ -1,5 +1,11 @@
 # Changelog
 
+## Journal 190 — 2026-12-23
+
+- Added one archive, 7 runs, 521 matching captures, 608 attempted inputs, 67 curated observations, and no digest exceptions.
+- Observed moderate injury classification after elapsed orbital care; no untreated comparator.
+- Verified silver cargo persistence after ascent and loaded last-pod sale; local approach failed.
+
 ## Journal 189 — 2026-12-23
 
 - Added one archive, 10 runs, 712 matching captures, 486 attempted inputs, 122 curated observations, and no digest exceptions.
