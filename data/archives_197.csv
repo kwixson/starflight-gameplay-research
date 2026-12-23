@@ -1,0 +1,2 @@
+journal,archive_filename,research_title,archive_bytes,archive_sha256,zip_crc,run_logs,capture_records,hash_match,hash_mismatch,file_missing,key_attempts,first_utc,last_utc,archive_crc32
+197,Starflight_Journal_197.zip,"Orbital cargo retention, promethium round trip, nearby chart arrival and engineer assignment",2621548,2644e32669eaa39e6364ac5245e7cedb9b33f631dcfc68dbf93a9929e55b82be,pass,8,370,370,0,0,584,2026-12-23T20:25:59.709462+00:00,2026-12-23T20:35:23.430604+00:00,3874d229

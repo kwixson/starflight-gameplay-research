@@ -1,5 +1,11 @@
 # Changelog
 
+## Journal 197 — 2026-12-23
+
+- Added one archive, 8 runs, 370 matching captures, 584 attempted inputs, 98 curated observations, no digest exceptions.
+- Verified cargo retention through ascent, full mineral disposal and partial repurchase, a new system arrival and mixed-species crew assignment.
+- Four normal-save checkpoints independently reopened; docking and contact remained incomplete.
+
 ## Journal 196 — 2026-12-23
 
 - Added one archive, 7 runs, 481 matching captures, 715 attempted inputs, 98 curated observations, and no digest exceptions.

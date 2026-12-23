@@ -1,0 +1,99 @@
+journal,category,metric,value,unit,context,source_reference,qualification
+197,mining,tungsten,7.7,m3,Orbital cargo after ascent,J197-R001 frame 30,Direct display observation; limited to this trial.
+197,mining,chromium,11.4,m3,Orbital cargo after ascent,J197-R001 frame 30,Direct display observation; limited to this trial.
+197,mining,promethium,14.5,m3,Orbital cargo after ascent,J197-R001 frame 30,Direct display observation; limited to this trial.
+197,mining,fuel,13.4,m3,Orbital cargo after ascent,J197-R001 frame 30,Direct display observation; limited to this trial.
+197,mining,promethium_retained_delta,10.2,m3,Previous J196 held 4.3 before collecting two deposits; f30 orbital holding 14.5,J197-R001 frame 30,"Derived using J196 baseline, not an additional pickup."
+197,navigation,sector_x,125,coordinate,Local system after orbit departure,J197-R001 frame 48,Direct display observation; limited to this trial.
+197,navigation,sector_y,100,coordinate,Local system after orbit departure,J197-R001 frame 48,Direct display observation; limited to this trial.
+197,navigation,ecosphere_low,3,orbit,Local system after orbit departure,J197-R001 frame 48,Direct display observation; limited to this trial.
+197,navigation,ecosphere_high,5,orbit,Local system after orbit departure,J197-R001 frame 48,Direct display observation; limited to this trial.
+197,navigation,spectral_class,G,category,Local system after orbit departure,J197-R001 frame 48,Direct display observation; limited to this trial.
+197,navigation,cargo_fill,47,percent,After bounded local maneuver,J197-R001 frame 110,Direct display observation; limited to this trial.
+197,navigation,energy,13.4,display units,After bounded local maneuver,J197-R001 frame 110,Direct display observation; limited to this trial.
+197,navigation,damage,none,state,After bounded local maneuver,J197-R001 frame 110,Direct display observation; limited to this trial.
+197,navigation,dock_completed,0,boolean,Bounded local maneuver; no docking or sale of acquired minerals,J197-R001 frame 110,"Failed/incomplete trial, not a universal restriction."
+197,trade,account_balance,13646,MU,Before full sale,J197-R002 frame 30,Direct display observation; limited to this trial.
+197,trade,promethium_held,4.3,m3,Before full sale,J197-R002 frame 30,Direct display observation; limited to this trial.
+197,trade,sale_unit_price,300,MU/m3,Before full sale,J197-R002 frame 30,Direct display observation; limited to this trial.
+197,trade,sale_prompt_max,4.3,m3,Before full sale,J197-R002 frame 30,Direct display observation; limited to this trial.
+197,trade,account_balance,14936,MU,Immediately after full sale,J197-R002 frame 33,Direct display observation; limited to this trial.
+197,trade,promethium_sell_row_present,0,boolean,Immediately after full sale,J197-R002 frame 33,Direct display observation; limited to this trial.
+197,trade,sale_credit,1290,MU,4.3 × 300,J197-R002 frame 33,Derived and verified from displayed balance difference.
+197,trade,promethium_held,0,m3,Buy inventory immediately after sale,J197-R002 frame 39,Direct display observation; limited to this trial.
+197,trade,buy_unit_price,600,MU/m3,Buy inventory immediately after sale,J197-R002 frame 39,Direct display observation; limited to this trial.
+197,trade,buy_sell_quote_ratio,2,ratio,600 / 300,J197-R002 frame 39,Derived from this commodity and visit.
+197,trade,buy_prompt_max,24.8,m3,Balance14936; price600,J197-R002 frame 43,Displayed maximum; limiting factor not isolated.
+197,trade,promethium_held,1,m3,After repurchase,J197-R002 frame 46,Direct display observation; limited to this trial.
+197,trade,account_balance,14336,MU,After repurchase,J197-R002 frame 46,Direct display observation; limited to this trial.
+197,trade,buy_debit,600,MU,After repurchase arithmetic,J197-R002 frame 46,Derived from f30–46 display values.
+197,trade,net_balance_change,690,MU,After repurchase arithmetic,J197-R002 frame 46,Derived from f30–46 display values.
+197,trade,net_quantity_change,-3.3,m3,After repurchase arithmetic,J197-R002 frame 46,Derived from f30–46 display values.
+197,trade,balance,14336,MU,Independent bank record,J197-R002 frame 63,Direct display observation; limited to this trial.
+197,trade,new_entry_count,1,count,Independent bank record,J197-R002 frame 63,Direct display observation; limited to this trial.
+197,trade,new_entry_value,690,MU,Independent bank record,J197-R002 frame 63,Direct display observation; limited to this trial.
+197,trade,balance,14336,MU,Fresh reopen bank,J197-R006 frame 6,Direct display observation; limited to this trial.
+197,trade,new_entry_value,690,MU,Fresh reopen bank,J197-R006 frame 6,Direct display observation; limited to this trial.
+197,navigation,destination_x,198,coordinate,Chart cursor only; actual ship 145×107,J197-R003 frame 9,Direct display observation; limited to this trial.
+197,navigation,destination_y,107,coordinate,Chart cursor only; actual ship 145×107,J197-R003 frame 9,Direct display observation; limited to this trial.
+197,navigation,estimated_distance,53,display units,Chart cursor only; actual ship 145×107,J197-R003 frame 9,Direct display observation; limited to this trial.
+197,navigation,estimated_fuel,25,display units,Chart cursor only; actual ship 145×107,J197-R003 frame 9,Direct display observation; limited to this trial.
+197,navigation,destination_x,161,coordinate,Chart cursor only; actual ship 145×107,J197-R003 frame 11,Direct display observation; limited to this trial.
+197,navigation,destination_y,107,coordinate,Chart cursor only; actual ship 145×107,J197-R003 frame 11,Direct display observation; limited to this trial.
+197,navigation,estimated_distance,16,display units,Chart cursor only; actual ship 145×107,J197-R003 frame 11,Direct display observation; limited to this trial.
+197,navigation,estimated_fuel,7,display units,Chart cursor only; actual ship 145×107,J197-R003 frame 11,Direct display observation; limited to this trial.
+197,navigation,destination_x,157,coordinate,Chart cursor only; actual ship 145×107,J197-R003 frame 17,Direct display observation; limited to this trial.
+197,navigation,destination_y,111,coordinate,Chart cursor only; actual ship 145×107,J197-R003 frame 17,Direct display observation; limited to this trial.
+197,navigation,estimated_distance,12,display units,Chart cursor only; actual ship 145×107,J197-R003 frame 17,Direct display observation; limited to this trial.
+197,navigation,estimated_fuel,5,display units,Chart cursor only; actual ship 145×107,J197-R003 frame 17,Direct display observation; limited to this trial.
+197,navigation,destination_x,151,coordinate,Chart cursor only; actual ship 145×107,J197-R003 frame 24,Direct display observation; limited to this trial.
+197,navigation,destination_y,117,coordinate,Chart cursor only; actual ship 145×107,J197-R003 frame 24,Direct display observation; limited to this trial.
+197,navigation,estimated_distance,11,display units,Chart cursor only; actual ship 145×107,J197-R003 frame 24,Direct display observation; limited to this trial.
+197,navigation,estimated_fuel,5,display units,Chart cursor only; actual ship 145×107,J197-R003 frame 24,Direct display observation; limited to this trial.
+197,navigation,sector_x,145,coordinate,Actual ship position and displayed status,J197-R003 frame 6,Direct display; status may refresh discretely.
+197,navigation,sector_y,107,coordinate,Actual ship position and displayed status,J197-R003 frame 6,Direct display; status may refresh discretely.
+197,navigation,energy,26.2,display units,Actual ship position and displayed status,J197-R003 frame 6,Direct display; status may refresh discretely.
+197,navigation,cargo_fill,26,percent,Actual ship position and displayed status,J197-R003 frame 6,Direct display; status may refresh discretely.
+197,navigation,sector_x,148,coordinate,Actual ship position and displayed status,J197-R003 frame 37,Direct display; status may refresh discretely.
+197,navigation,sector_y,110,coordinate,Actual ship position and displayed status,J197-R003 frame 37,Direct display; status may refresh discretely.
+197,navigation,energy,26.14,display units,Actual ship position and displayed status,J197-R003 frame 37,Direct display; status may refresh discretely.
+197,navigation,cargo_fill,26,percent,Actual ship position and displayed status,J197-R003 frame 37,Direct display; status may refresh discretely.
+197,navigation,sector_x,150,coordinate,Actual ship position and displayed status,J197-R003 frame 40,Direct display; status may refresh discretely.
+197,navigation,sector_y,112,coordinate,Actual ship position and displayed status,J197-R003 frame 40,Direct display; status may refresh discretely.
+197,navigation,energy,26.14,display units,Actual ship position and displayed status,J197-R003 frame 40,Direct display; status may refresh discretely.
+197,navigation,cargo_fill,26,percent,Actual ship position and displayed status,J197-R003 frame 40,Direct display; status may refresh discretely.
+197,navigation,sector_x,151,coordinate,Actual ship position and displayed status,J197-R003 frame 45,Direct display; status may refresh discretely.
+197,navigation,sector_y,118,coordinate,Actual ship position and displayed status,J197-R003 frame 45,Direct display; status may refresh discretely.
+197,navigation,energy,23.08,display units,Actual ship position and displayed status,J197-R003 frame 45,Direct display; status may refresh discretely.
+197,navigation,cargo_fill,23,percent,Actual ship position and displayed status,J197-R003 frame 45,Direct display; status may refresh discretely.
+197,exploration,sector_x,151,coordinate,New local system reached,J197-R003 frame 49,Direct display observation; limited to this trial.
+197,exploration,sector_y,119,coordinate,New local system reached,J197-R003 frame 49,Direct display observation; limited to this trial.
+197,exploration,spectral_class,A,category,New local system reached,J197-R003 frame 49,Direct display observation; limited to this trial.
+197,exploration,ecosphere_low,5,orbit,New local system reached,J197-R003 frame 49,Direct display observation; limited to this trial.
+197,exploration,ecosphere_high,7,orbit,New local system reached,J197-R003 frame 49,Direct display observation; limited to this trial.
+197,exploration,stability,slight instability,category,New local system reached,J197-R003 frame 49,Direct display observation; limited to this trial.
+197,exploration,sector_x,151,coordinate,Fresh reopen new system,J197-R007 frame 6,Direct display observation; limited to this trial.
+197,exploration,sector_y,119,coordinate,Fresh reopen new system,J197-R007 frame 6,Direct display observation; limited to this trial.
+197,exploration,spectral_class,A,category,Fresh reopen new system,J197-R007 frame 6,Direct display observation; limited to this trial.
+197,communication,identified_contact,0,boolean,Motion evidence only; no new exchange,J197-R003 frame 45,Incomplete trial; contact identity unknown.
+197,crew,engineering,30,skill,Human incumbent engineer,J197-R004 frame 36,Direct display observation; limited to this trial.
+197,crew,vitality,79,percent,Human incumbent engineer,J197-R004 frame 36,Direct display observation; limited to this trial.
+197,crew,engineering,50,skill,New insectoid personnel candidate,J197-R004 frame 17,Direct display observation; limited to this trial.
+197,crew,science,30,skill,New insectoid personnel candidate,J197-R004 frame 17,Direct display observation; limited to this trial.
+197,crew,navigation,50,skill,New insectoid personnel candidate,J197-R004 frame 17,Direct display observation; limited to this trial.
+197,crew,communications,0,skill,New insectoid personnel candidate,J197-R004 frame 17,Direct display observation; limited to this trial.
+197,crew,medicine,0,skill,New insectoid personnel candidate,J197-R004 frame 17,Direct display observation; limited to this trial.
+197,crew,vitality,100,percent,New insectoid personnel candidate,J197-R004 frame 17,Direct display observation; limited to this trial.
+197,crew,durability,8,rating,New insectoid personnel candidate,J197-R004 frame 17,Direct display observation; limited to this trial.
+197,crew,learning_rate,6,rating,New insectoid personnel candidate,J197-R004 frame 17,Direct display observation; limited to this trial.
+197,crew,engineering_rating_delta,20,skill,New engineer compared to incumbent,J197-R004 frame 42,"Derived rating difference, not observed performance."
+197,crew,human_roles,5,count,Assigned roles confirmed,J197-R004 frame 48,Direct display observation; limited to this trial.
+197,crew,insectoid_roles,1,count,Assigned roles confirmed,J197-R004 frame 48,Direct display observation; limited to this trial.
+197,crew,occupied_roles,6,count,Assigned roles confirmed,J197-R004 frame 48,Direct display observation; limited to this trial.
+197,crew,human_roles,5,count,Independent fresh reopened assignment,J197-R005 frame 6,Direct display observation; limited to this trial.
+197,crew,insectoid_roles,1,count,Independent fresh reopened assignment,J197-R005 frame 6,Direct display observation; limited to this trial.
+197,crew,occupied_roles,6,count,Independent fresh reopened assignment,J197-R005 frame 6,Direct display observation; limited to this trial.
+197,navigation,sector_x,125,coordinate,Fresh reopen local resource checkpoint,J197-R008 frame 6,Direct display observation; limited to this trial.
+197,navigation,sector_y,100,coordinate,Fresh reopen local resource checkpoint,J197-R008 frame 6,Direct display observation; limited to this trial.
+197,navigation,energy,13.4,display units,Fresh reopen local resource checkpoint,J197-R008 frame 6,Direct display observation; limited to this trial.
+197,navigation,cargo_fill,47,percent,Fresh reopen local resource checkpoint,J197-R008 frame 6,Direct display observation; limited to this trial.
