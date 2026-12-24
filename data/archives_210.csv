@@ -1,0 +1,2 @@
+journal,archive_filename,research_title,archive_bytes,archive_sha256,zip_crc,run_logs,capture_records,hash_match,hash_mismatch,file_missing,key_attempts,first_utc,last_utc,archive_crc32
+210,Starflight_Journal_210.zip,"Live alien statement, equipped flight, mineral prospect and market reconciliation",2752194,38e60109117870c3c3a663f712470ad70736dbb67a6540c81e58d2fb8f913c92,pass,7,410,410,0,0,369,2026-12-24T09:23:42.238217+00:00,2026-12-24T09:30:54.594207+00:00,7b262dac

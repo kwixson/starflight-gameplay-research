@@ -1,0 +1,106 @@
+journal,category,metric,value,unit,context,source_reference,qualification
+210,contact,position_x,116,display_coord,initial active encounter,J210-R001 frame 6,Direct display observation; limited to this trial.
+210,contact,position_y,146,display_coord,initial active encounter,J210-R001 frame 6,Direct display observation; limited to this trial.
+210,contact,energy,11.2,display_units,initial active encounter,J210-R001 frame 6,Direct display observation; limited to this trial.
+210,contact,cargo_fill,27,percent,initial active encounter,J210-R001 frame 6,Direct display observation; limited to this trial.
+210,contact,shield_up,0,boolean,initial active encounter,J210-R001 frame 6,Direct display observation; limited to this trial.
+210,contact,weapons_armed,0,boolean,initial active encounter,J210-R001 frame 6,Direct display observation; limited to this trial.
+210,contact,friendly_statement_transmitted,1,boolean,active encounter,J210-R001 frame 23,Direct display observation; limited to this trial.
+210,contact,recognition_question_seen,1,boolean,after friendly statement,J210-R001 frame 30,Direct display observation; limited to this trial.
+210,contact,opponent_armed,1,boolean,after negative response,J210-R001 frame 39,Observed sequence; no causal attribution.
+210,contact,enemy_disarm_message,1,boolean,after deferential re-hail,J210-R001 frame 68,"Observed sequence, previous combat and time differ."
+210,contact,position_x,116,display_coord,encounter termination,J210-R001 frame 70,Direct display observation; limited to this trial.
+210,contact,position_y,145,display_coord,encounter termination,J210-R001 frame 70,Direct display observation; limited to this trial.
+210,contact,energy,11.2,display_units,encounter termination,J210-R001 frame 70,Direct display observation; limited to this trial.
+210,contact,cargo_fill,27,percent,encounter termination,J210-R001 frame 70,Direct display observation; limited to this trial.
+210,contact,encounter_terminated,1,boolean,encounter termination,J210-R001 frame 70,Direct display observation; limited to this trial.
+210,crew,vitality,21,display_percent,fresh exam before treatment,J210-R001 frame 83,Direct display observation; limited to this trial.
+210,crew,durability,6,display_units,fresh exam before treatment,J210-R001 frame 83,Direct display observation; limited to this trial.
+210,crew,heavily_wounded,1,boolean,fresh exam before treatment,J210-R001 frame 83,Direct display observation; limited to this trial.
+210,crew,vitality,22,display_percent,fresh exam after treatment started,J210-R001 frame 99,Direct display observation; limited to this trial.
+210,crew,durability,6,display_units,fresh exam after treatment started,J210-R001 frame 99,Direct display observation; limited to this trial.
+210,crew,treatment_active,1,boolean,fresh exam after treatment started,J210-R001 frame 99,Direct display observation; limited to this trial.
+210,crew,vitality,22,display_percent,fresh exam after independent reopen,J210-R005 frame 17,Direct display observation; limited to this trial.
+210,crew,durability,6,display_units,fresh exam after independent reopen,J210-R005 frame 17,Direct display observation; limited to this trial.
+210,crew,treatment_active,1,boolean,fresh exam after independent reopen,J210-R005 frame 17,Direct display observation; limited to this trial.
+210,navigation,position_x,123,display_coord,equipped flight before contact,J210-R002 frame 12,Direct display observation; limited to this trial.
+210,navigation,position_y,107,display_coord,equipped flight before contact,J210-R002 frame 12,Direct display observation; limited to this trial.
+210,navigation,energy,13.0,display_units,equipped flight before contact,J210-R002 frame 12,Direct display observation; limited to this trial.
+210,navigation,cargo_fill,14,percent,equipped flight before contact,J210-R002 frame 12,Direct display observation; limited to this trial.
+210,navigation,position_x,124,display_coord,equipped flight before contact,J210-R002 frame 18,Direct display observation; limited to this trial.
+210,navigation,position_y,107,display_coord,equipped flight before contact,J210-R002 frame 18,Direct display observation; limited to this trial.
+210,navigation,energy,12.44,display_units,equipped flight before contact,J210-R002 frame 18,Direct display observation; limited to this trial.
+210,navigation,cargo_fill,14,percent,equipped flight before contact,J210-R002 frame 18,Direct display observation; limited to this trial.
+210,navigation,position_x,126,display_coord,equipped flight before contact,J210-R002 frame 23,Direct display observation; limited to this trial.
+210,navigation,position_y,109,display_coord,equipped flight before contact,J210-R002 frame 23,Direct display observation; limited to this trial.
+210,navigation,energy,11.52,display_units,equipped flight before contact,J210-R002 frame 23,Direct display observation; limited to this trial.
+210,navigation,cargo_fill,12,percent,equipped flight before contact,J210-R002 frame 23,Direct display observation; limited to this trial.
+210,combat,shield_up,1,boolean,shield and weapon status,J210-R002 frame 12,Direct display observation; limited to this trial.
+210,combat,weapons_armed,1,boolean,shield and weapon status,J210-R002 frame 12,Direct display observation; limited to this trial.
+210,contact,unsolicited_alien_greeting,1,boolean,partly translated encounter,J210-R002 frame 28,Direct display observation; limited to this trial.
+210,contact,opponent_armed,1,boolean,after negative answer,J210-R002 frame 67,"Observed sequence, not isolated causal effect."
+210,combat,energy,11.2,display_units,actual combat,J210-R002 frame 103,Direct display observation; limited to this trial.
+210,combat,energy,11.1,display_units,pre-damage combat status,J210-R002 frame 107,Direct display observation; limited to this trial.
+210,combat,shield_up,1,boolean,pre-damage combat status,J210-R002 frame 107,Direct display observation; limited to this trial.
+210,combat,weapons_armed,1,boolean,pre-damage combat status,J210-R002 frame 107,Direct display observation; limited to this trial.
+210,combat,firing_attempt,1,count,combat input attempt,J210-R002 frame 108,Attempt only; no confirmed outgoing projectile or hit.
+210,crew,slightly_wounded_crew_count,2,count,after attack while shielded,J210-R002 frame 110,Distinct crew names in attack messages; no independent medical exam.
+210,combat,position_x,126,display_coord,bounded unsuccessful withdrawal,J210-R002 frame 125,Failed attempt; no verified travel or safe save.
+210,combat,position_y,109,display_coord,bounded unsuccessful withdrawal,J210-R002 frame 125,Failed attempt; no verified travel or safe save.
+210,combat,position_x,126,display_coord,bounded unsuccessful withdrawal,J210-R002 frame 130,Failed attempt; no verified travel or safe save.
+210,combat,position_y,109,display_coord,bounded unsuccessful withdrawal,J210-R002 frame 130,Failed attempt; no verified travel or safe save.
+210,combat,position_x,126,display_coord,bounded unsuccessful withdrawal,J210-R002 frame 135,Failed attempt; no verified travel or safe save.
+210,combat,position_y,109,display_coord,bounded unsuccessful withdrawal,J210-R002 frame 135,Failed attempt; no verified travel or safe save.
+210,surface,rover_energy,100,percent,distinct prospect and return,J210-R003 frame 27,Direct display observation; limited to this trial.
+210,surface,efficiency,18,percent,distinct prospect and return,J210-R003 frame 27,Direct display observation; limited to this trial.
+210,surface,crew_vitality,100,percent,distinct prospect and return,J210-R003 frame 27,Direct display observation; limited to this trial.
+210,surface,rover_cargo_fill,0,percent,distinct prospect and return,J210-R003 frame 27,Direct display observation; limited to this trial.
+210,surface,rover_energy,95,percent,distinct prospect and return,J210-R003 frame 37,Direct display observation; limited to this trial.
+210,surface,efficiency,23,percent,distinct prospect and return,J210-R003 frame 37,Direct display observation; limited to this trial.
+210,surface,crew_vitality,100,percent,distinct prospect and return,J210-R003 frame 37,Direct display observation; limited to this trial.
+210,surface,rover_cargo_fill,0,percent,distinct prospect and return,J210-R003 frame 37,Direct display observation; limited to this trial.
+210,surface,rover_energy,88,percent,distinct prospect and return,J210-R003 frame 43,Direct display observation; limited to this trial.
+210,surface,efficiency,15,percent,distinct prospect and return,J210-R003 frame 43,Direct display observation; limited to this trial.
+210,surface,crew_vitality,100,percent,distinct prospect and return,J210-R003 frame 43,Direct display observation; limited to this trial.
+210,surface,rover_cargo_fill,0,percent,distinct prospect and return,J210-R003 frame 43,Direct display observation; limited to this trial.
+210,surface,rover_energy,83,percent,distinct prospect and return,J210-R003 frame 49,Direct display observation; limited to this trial.
+210,surface,efficiency,14,percent,distinct prospect and return,J210-R003 frame 49,Direct display observation; limited to this trial.
+210,surface,crew_vitality,100,percent,distinct prospect and return,J210-R003 frame 49,Direct display observation; limited to this trial.
+210,surface,rover_cargo_fill,0,percent,distinct prospect and return,J210-R003 frame 49,Direct display observation; limited to this trial.
+210,surface,rover_energy,80,percent,distinct prospect and return,J210-R003 frame 65,Direct display observation; limited to this trial.
+210,surface,efficiency,17,percent,distinct prospect and return,J210-R003 frame 65,Direct display observation; limited to this trial.
+210,surface,crew_vitality,100,percent,distinct prospect and return,J210-R003 frame 65,Direct display observation; limited to this trial.
+210,surface,rover_cargo_fill,0,percent,distinct prospect and return,J210-R003 frame 65,Direct display observation; limited to this trial.
+210,surface,rover_energy,79,percent,distinct prospect and return,J210-R003 frame 69,Direct display observation; limited to this trial.
+210,surface,efficiency,19,percent,distinct prospect and return,J210-R003 frame 69,Direct display observation; limited to this trial.
+210,surface,crew_vitality,100,percent,distinct prospect and return,J210-R003 frame 69,Direct display observation; limited to this trial.
+210,surface,rover_cargo_fill,0,percent,distinct prospect and return,J210-R003 frame 69,Direct display observation; limited to this trial.
+210,surface,latitude,76,display_deg,different prospect corridor,J210-R003 frame 37,Direct display observation; limited to this trial.
+210,surface,longitude,-175,display_deg,different prospect corridor,J210-R003 frame 37,Direct display observation; limited to this trial.
+210,surface,ship_distance,7,km,different prospect corridor,J210-R003 frame 37,Direct display observation; limited to this trial.
+210,surface,latitude,76,display_deg,different prospect corridor,J210-R003 frame 43,Direct display observation; limited to this trial.
+210,surface,longitude,-173,display_deg,different prospect corridor,J210-R003 frame 43,Direct display observation; limited to this trial.
+210,surface,ship_distance,9,km,different prospect corridor,J210-R003 frame 43,Direct display observation; limited to this trial.
+210,surface,latitude,75,display_deg,different prospect corridor,J210-R003 frame 49,Direct display observation; limited to this trial.
+210,surface,longitude,-172,display_deg,different prospect corridor,J210-R003 frame 49,Direct display observation; limited to this trial.
+210,surface,ship_distance,9,km,different prospect corridor,J210-R003 frame 49,Direct display observation; limited to this trial.
+210,surface,latitude,74,display_deg,different prospect corridor,J210-R003 frame 65,Direct display observation; limited to this trial.
+210,surface,longitude,-173,display_deg,different prospect corridor,J210-R003 frame 65,Direct display observation; limited to this trial.
+210,surface,ship_distance,3,km,different prospect corridor,J210-R003 frame 65,Direct display observation; limited to this trial.
+210,mining,positive_ground_items,0,count,empty local cargo list,J210-R003 frame 56,Negative local inspection only.
+210,surface,thunderstorm,1,boolean,nearby ship during return,J210-R003 frame 69,Direct display observation; limited to this trial.
+210,surface,locator_present,0,boolean,storm display,J210-R003 frame 69,Direct display observation; limited to this trial.
+210,cargo,magnesium,1.7,display_volume,landed ship cargo manifest,J210-R003 frame 9,Direct display observation; limited to this trial.
+210,cargo,fuel,12.5,display_volume,landed ship cargo manifest,J210-R003 frame 9,Direct display observation; limited to this trial.
+210,cargo,magnesium,1.7,display_volume,landed ship cargo manifest,J210-R003 frame 83,Direct display observation; limited to this trial.
+210,cargo,fuel,12.5,display_volume,landed ship cargo manifest,J210-R003 frame 83,Direct display observation; limited to this trial.
+210,cargo,magnesium,1.7,display_volume,landed ship cargo manifest,J210-R006 frame 14,Direct display observation; limited to this trial.
+210,cargo,fuel,12.5,display_volume,landed ship cargo manifest,J210-R006 frame 14,Direct display observation; limited to this trial.
+210,trade,closing_balance,11,MU,bank ledger mixed transaction reconciliation,J210-R004 frame 20,Observed ledger; no new trade or accrued interest.
+210,trade,net_depot_transaction,-29454,MU,bank ledger mixed transaction reconciliation,J210-R004 frame 20,Observed ledger; no new trade or accrued interest.
+210,trade,preceding_depot_transaction,1770,MU,bank ledger mixed transaction reconciliation,J210-R004 frame 20,Observed ledger; no new trade or accrued interest.
+210,trade,posted_interest_rate,12,percent,bank ledger mixed transaction reconciliation,J210-R004 frame 20,Observed ledger; no new trade or accrued interest.
+210,trade,closing_balance,11,MU,bank ledger mixed transaction reconciliation,J210-R007 frame 6,Observed ledger; no new trade or accrued interest.
+210,trade,net_depot_transaction,-29454,MU,bank ledger mixed transaction reconciliation,J210-R007 frame 6,Observed ledger; no new trade or accrued interest.
+210,trade,preceding_depot_transaction,1770,MU,bank ledger mixed transaction reconciliation,J210-R007 frame 6,Observed ledger; no new trade or accrued interest.
+210,trade,posted_interest_rate,12,percent,bank ledger mixed transaction reconciliation,J210-R007 frame 6,Observed ledger; no new trade or accrued interest.

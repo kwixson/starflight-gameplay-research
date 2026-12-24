@@ -1,5 +1,11 @@
 # Changelog
 
+## Journal 210 — 2026-12-24
+
+- Added one archive, 7 runs, 410 matching captures, 369 attempted inputs, 105 curated observations, no digest exceptions.
+- Extended live contact, equipped flight, distinct mineral prospecting and market reconciliation.
+- Normal-save checkpoints independently reopened; no universal equipment, navigation or environmental mechanism asserted.
+
 ## Journal 209 — 2026-12-24
 
 - Added one archive, 10 runs, 617 matching captures, 428 attempted inputs, 101 curated observations, no digest exceptions.
