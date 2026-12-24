@@ -1,0 +1,102 @@
+journal,category,metric,value,unit,context,source_reference,qualification
+209,inventory,fuel,12.5,m3,Landed bio-data category,J209-R001 frame 9,Direct display observation; limited to this trial.
+209,inventory,bio_data_display_volume,0,m3,Landed bio-data category,J209-R001 frame 9,Direct display observation; limited to this trial.
+209,inventory,bio_data_value,127,MU,Landed bio-data category,J209-R001 frame 9,Direct display observation; limited to this trial.
+209,planet,orbital_number,5,index,Fresh orbital reading,J209-R001 frame 52,Direct display observation; limited to this trial.
+209,planet,mass_displayed,6e+21,tons,Fresh orbital reading,J209-R001 frame 52,Direct display observation; limited to this trial.
+209,planet,bio_index,25,display index,Fresh orbital reading,J209-R001 frame 52,Direct display observation; limited to this trial.
+209,planet,mineral_index,20,display index,Fresh orbital reading,J209-R001 frame 52,Direct display observation; limited to this trial.
+209,planet,gravity,1.05,G,Fresh orbital reading,J209-R001 frame 52,Direct display observation; limited to this trial.
+209,planet,atmosphere,thin,category,Fresh orbital reading,J209-R001 frame 52,Direct display observation; limited to this trial.
+209,planet,temperature,arctic to tropical,category,Fresh orbital reading,J209-R001 frame 52,Direct display observation; limited to this trial.
+209,planet,weather,moderate,category,Fresh orbital reading,J209-R001 frame 52,Direct display observation; limited to this trial.
+209,status,fuel,12.3,display energy,Post ascent,J209-R001 frame 57,Direct display observation; limited to this trial.
+209,status,cargo,28,%,Post ascent,J209-R001 frame 57,Direct display observation; limited to this trial.
+209,status,damage,none,category,Post ascent,J209-R001 frame 57,Direct display observation; limited to this trial.
+209,status,shield_state,down,category,Post ascent,J209-R001 frame 57,Direct display observation; limited to this trial.
+209,status,weapons,unarmed,category,Post ascent,J209-R001 frame 57,Direct display observation; limited to this trial.
+209,inventory,specimen_volume,16.3,m3,Post ascent specimen category,J209-R001 frame 85,Direct display observation; limited to this trial.
+209,inventory,specimen_value,1017,MU,Post ascent specimen category,J209-R001 frame 85,Direct display observation; limited to this trial.
+209,inventory,fuel,12.3,m3,Post ascent specimen category,J209-R001 frame 85,Direct display observation; limited to this trial.
+209,inventory,bio_data_display_volume,0,m3,Independent orbital reopen,J209-R008 frame 16,Direct display observation; limited to this trial.
+209,inventory,bio_data_value,127,MU,Independent orbital reopen,J209-R008 frame 16,Direct display observation; limited to this trial.
+209,inventory,specimen_volume,16.3,m3,Independent orbital reopen specimen,J209-R008 frame 22,Direct display observation; limited to this trial.
+209,inventory,specimen_value,1017,MU,Independent orbital reopen specimen,J209-R008 frame 22,Direct display observation; limited to this trial.
+209,inventory,fuel,12.3,m3,Independent orbital reopen specimen,J209-R008 frame 22,Direct display observation; limited to this trial.
+209,equipment,ship_shield_activation,rejected,outcome,Landed carrying surface-protection artifact; ship lacks shields,J209-R002 frame 28,"Observed rejection, not a test of actual field protection."
+209,inventory,artifact_volume,0.3,m3,Prior to ascent,J209-R002 frame 54,Direct display observation; limited to this trial.
+209,inventory,artifact_value,15000,MU,Prior to ascent,J209-R002 frame 54,Direct display observation; limited to this trial.
+209,inventory,specimen_volume,5.4,m3,Prior to ascent,J209-R002 frame 54,Direct display observation; limited to this trial.
+209,inventory,specimen_value,144,MU,Prior to ascent,J209-R002 frame 54,Direct display observation; limited to this trial.
+209,inventory,fuel,12.3,m3,Landed cargo,J209-R002 frame 63,Direct display observation; limited to this trial.
+209,inventory,artifact_volume,0.3,m3,After ascent,J209-R002 frame 101,Direct display observation; limited to this trial.
+209,inventory,artifact_value,15000,MU,After ascent,J209-R002 frame 101,Direct display observation; limited to this trial.
+209,inventory,specimen_volume,5.4,m3,After ascent,J209-R002 frame 101,Direct display observation; limited to this trial.
+209,inventory,specimen_value,144,MU,After ascent,J209-R002 frame 101,Direct display observation; limited to this trial.
+209,inventory,fuel,11.7,m3,Reopened orbital cargo,J209-R007 frame 17,Direct display observation; limited to this trial.
+209,inventory,artifact_volume,0.3,m3,Reopened orbital cargo,J209-R007 frame 17,Direct display observation; limited to this trial.
+209,inventory,artifact_value,15000,MU,Reopened orbital cargo,J209-R007 frame 17,Direct display observation; limited to this trial.
+209,inventory,specimen_volume,5.4,m3,Reopened orbital specimen,J209-R007 frame 23,Direct display observation; limited to this trial.
+209,inventory,specimen_value,144,MU,Reopened orbital specimen,J209-R007 frame 23,Direct display observation; limited to this trial.
+209,navigation,sector_x,145,sector,Local star system confirmed,J209-R003 frame 21,Direct display observation; limited to this trial.
+209,navigation,sector_y,107,sector,Local star system confirmed,J209-R003 frame 21,Direct display observation; limited to this trial.
+209,navigation,stellar_class,F,category,Local star system confirmed,J209-R003 frame 21,Direct display observation; limited to this trial.
+209,navigation,ecosphere_lower,4,orbit index,Local star system confirmed,J209-R003 frame 21,Direct display observation; limited to this trial.
+209,navigation,ecosphere_upper,6,orbit index,Local star system confirmed,J209-R003 frame 21,Direct display observation; limited to this trial.
+209,navigation,stability,slightly unstable,category,Local star system confirmed,J209-R003 frame 21,Direct display observation; limited to this trial.
+209,navigation,target_reached,not confirmed,outcome,Bounded local maneuver; no orbit/hyperspace/contact confirmed,J209-R003 frame 42,Failed trial relative to intended target; not impossibility.
+209,planet,sector_x,131,sector,Fresh scan of rocky world,J209-R004 frame 18,Direct display observation; limited to this trial.
+209,planet,sector_y,116,sector,Fresh scan of rocky world,J209-R004 frame 18,Direct display observation; limited to this trial.
+209,planet,orbital_number,4,index,Fresh scan of rocky world,J209-R004 frame 18,Direct display observation; limited to this trial.
+209,planet,mass_displayed,1e+21,tons,Fresh scan of rocky world,J209-R004 frame 18,Direct display observation; limited to this trial.
+209,planet,bio_index,0,display index,Fresh scan of rocky world,J209-R004 frame 18,Direct display observation; limited to this trial.
+209,planet,mineral_index,9,display index,Fresh scan of rocky world,J209-R004 frame 18,Direct display observation; limited to this trial.
+209,planet,gravity,0.24,G,Fresh scan of rocky world,J209-R004 frame 18,Direct display observation; limited to this trial.
+209,planet,atmosphere,none,category,Fresh scan of rocky world,J209-R004 frame 18,Direct display observation; limited to this trial.
+209,planet,weather,none,category,Fresh scan of rocky world,J209-R004 frame 18,Direct display observation; limited to this trial.
+209,planet,temperature,temperate to inferno,category,Fresh scan of rocky world,J209-R004 frame 18,Direct display observation; limited to this trial.
+209,planet,latitude,31,deg N,Confirmed landing,J209-R004 frame 64,Direct display observation; limited to this trial.
+209,planet,longitude,17,deg E,Confirmed landing,J209-R004 frame 64,Direct display observation; limited to this trial.
+209,planet,landing,safe,outcome,Confirmed landing,J209-R004 frame 64,Direct display observation; limited to this trial.
+209,rover,energy,100,%,Initial move mode,J209-R004 frame 114,Direct display observation; limited to this trial.
+209,rover,efficiency,14,%,Initial move mode,J209-R004 frame 114,Direct display observation; limited to this trial.
+209,rover,cargo,0,%,Initial move mode,J209-R004 frame 114,Direct display observation; limited to this trial.
+209,rover,crew_vitality,100,%,Initial move mode,J209-R004 frame 114,Direct display observation; limited to this trial.
+209,rover,ship_distance,1,km displayed,Initial move mode,J209-R004 frame 114,Direct display observation; limited to this trial.
+209,rover,energy,96,%,Six westward attempts,J209-R004 frame 117,Direct display observation; limited to this trial.
+209,rover,efficiency,14,%,Six westward attempts,J209-R004 frame 117,Direct display observation; limited to this trial.
+209,rover,cargo,0,%,Six westward attempts,J209-R004 frame 117,Direct display observation; limited to this trial.
+209,rover,crew_vitality,100,%,Six westward attempts,J209-R004 frame 117,Direct display observation; limited to this trial.
+209,rover,ship_distance,6,km displayed,Six westward attempts,J209-R004 frame 117,Direct display observation; limited to this trial.
+209,rover,energy,92,%,Return six eastward then one northward attempt,J209-R004 frame 125,Direct display observation; limited to this trial.
+209,rover,efficiency,14,%,Return six eastward then one northward attempt,J209-R004 frame 125,Direct display observation; limited to this trial.
+209,rover,cargo,0,%,Return six eastward then one northward attempt,J209-R004 frame 125,Direct display observation; limited to this trial.
+209,rover,crew_vitality,100,%,Return six eastward then one northward attempt,J209-R004 frame 125,Direct display observation; limited to this trial.
+209,rover,ship_distance,0,km displayed,Return six eastward then one northward attempt,J209-R004 frame 125,Direct display observation; limited to this trial.
+209,rover,mineral_collected,0,observed cargo increase,Short out-and-back; no positive mineral identification,J209-R004 frame 125,"No increase in displayed cargo, not evidence of no deposits."
+209,trade,account_balance,29465,MU,Before sale,J209-R005 frame 38,Direct display observation; limited to this trial.
+209,trade,chromium_volume,7.9,m3,Before sale,J209-R005 frame 38,Direct display observation; limited to this trial.
+209,trade,chromium_unit_value,260,MU/m3,Before sale,J209-R005 frame 38,Direct display observation; limited to this trial.
+209,trade,account_balance,30011,MU,After selling measured chromium volume,J209-R005 frame 46,Displayed before/after difference; credit equals quote × volume.
+209,trade,chromium_volume,5.8,m3,After selling measured chromium volume,J209-R005 frame 46,Displayed before/after difference; credit equals quote × volume.
+209,trade,chromium_sold,2.1,m3,After selling measured chromium volume,J209-R005 frame 46,Displayed before/after difference; credit equals quote × volume.
+209,trade,sale_credit,546,MU,After selling measured chromium volume,J209-R005 frame 46,Displayed before/after difference; credit equals quote × volume.
+209,trade,offer_price,30000,MU,Artifact offer,J209-R005 frame 83,Direct display observation; limited to this trial.
+209,trade,artifact_volume,0.3,m3,Artifact offer,J209-R005 frame 83,Direct display observation; limited to this trial.
+209,trade,balance_before_purchase,30011,MU,Artifact offer,J209-R005 frame 83,Direct display observation; limited to this trial.
+209,trade,pre_sale_shortfall,535,MU,29465 starting funds compared with subsequently observed offer of 30000,J209-R005 frame 83,Derived arithmetic; no actual pre-sale refusal attempt.
+209,trade,balance_after_purchase,11,MU,Purchase removed item from available list,J209-R005 frame 89,Direct display observation; limited to this trial.
+209,trade,account_balance,11,MU,Fresh full cargo manifest after purchase,J209-R005 frame 105,Direct display observation; limited to this trial.
+209,trade,tungsten_volume,1.1,m3,Fresh full cargo manifest after purchase,J209-R005 frame 105,Direct display observation; limited to this trial.
+209,trade,chromium_volume,5.8,m3,Fresh full cargo manifest after purchase,J209-R005 frame 105,Direct display observation; limited to this trial.
+209,trade,promethium_volume,4.3,m3,Fresh full cargo manifest after purchase,J209-R005 frame 105,Direct display observation; limited to this trial.
+209,trade,fuel,13.4,m3,Fresh full cargo manifest after purchase,J209-R005 frame 105,Direct display observation; limited to this trial.
+209,trade,artifact_volume,0.3,m3,Fresh full cargo manifest after purchase,J209-R005 frame 105,Direct display observation; limited to this trial.
+209,trade,artifact_resale_value,15000,MU,Fresh full cargo manifest after purchase,J209-R005 frame 105,Direct display observation; limited to this trial.
+209,trade,account_balance,11,MU,Fresh full cargo manifest after purchase,J209-R009 frame 13,Direct display observation; limited to this trial.
+209,trade,tungsten_volume,1.1,m3,Fresh full cargo manifest after purchase,J209-R009 frame 13,Direct display observation; limited to this trial.
+209,trade,chromium_volume,5.8,m3,Fresh full cargo manifest after purchase,J209-R009 frame 13,Direct display observation; limited to this trial.
+209,trade,promethium_volume,4.3,m3,Fresh full cargo manifest after purchase,J209-R009 frame 13,Direct display observation; limited to this trial.
+209,trade,fuel,13.4,m3,Fresh full cargo manifest after purchase,J209-R009 frame 13,Direct display observation; limited to this trial.
+209,trade,artifact_volume,0.3,m3,Fresh full cargo manifest after purchase,J209-R009 frame 13,Direct display observation; limited to this trial.
+209,trade,artifact_resale_value,15000,MU,Fresh full cargo manifest after purchase,J209-R009 frame 13,Direct display observation; limited to this trial.

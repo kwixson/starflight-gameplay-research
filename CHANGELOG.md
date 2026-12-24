@@ -1,5 +1,11 @@
 # Changelog
 
+## Journal 209 — 2026-12-24
+
+- Added one archive, 10 runs, 617 matching captures, 428 attempted inputs, 101 curated observations, no digest exceptions.
+- Observed a near-threshold artifact purchase funded by a measured mineral sale, specimen retention on ascent, contrasting planetary environments and a short rover traverse.
+- Normal-save checkpoints independently reopened; no universal equipment, navigation or environmental mechanism asserted.
+
 ## Journal 208 — 2026-12-24
 
 - Added one archive, 8 runs, 736 matching captures, 1923 attempted inputs, 125 curated observations, no digest exceptions.
