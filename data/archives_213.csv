@@ -1,0 +1,2 @@
+journal,archive_filename,research_title,archive_bytes,archive_sha256,zip_crc,run_logs,capture_records,hash_match,hash_mismatch,file_missing,key_attempts,first_utc,last_utc,archive_crc32
+213,Starflight_Journal_213.zip,"Gold shipment ascent, commodity substitution, affirmative diplomatic response, electrical storm abort",3373886,322ff616d56235863b2ede533c5d55a805efa740e5845522fa1627aa30136f28,pass,8,484,484,0,0,659,2026-12-24T12:30:22.682870+00:00,2026-12-24T12:39:29.138713+00:00,fa98f4ce

@@ -1,0 +1,135 @@
+journal,category,metric,value,unit,context,source_reference,qualification
+213,mining,gold_volume,3.6,display_volume,landed starting cargo,J213-R001 frame 28,Direct display observation; limited to this trial.
+213,mining,gold_unit_quote,380,MU_per_display_volume,landed starting cargo,J213-R001 frame 28,Direct display observation; limited to this trial.
+213,mining,fuel_volume,13.8,display_volume,landed starting cargo,J213-R001 frame 28,Direct display observation; limited to this trial.
+213,mining,gold_volume,3.6,display_volume,fresh cargo in orbit,J213-R001 frame 63,Direct display observation; limited to this trial.
+213,mining,gold_unit_quote,380,MU_per_display_volume,fresh cargo in orbit,J213-R001 frame 63,Direct display observation; limited to this trial.
+213,mining,fuel_volume,13.7,display_volume,fresh cargo in orbit,J213-R001 frame 63,Direct display observation; limited to this trial.
+213,exploration,sector_x,143,display_coordinate,local stellar system after orbit departure,J213-R001 frame 86,Direct display observation; limited to this trial.
+213,exploration,sector_y,82,display_coordinate,local stellar system after orbit departure,J213-R001 frame 86,Direct display observation; limited to this trial.
+213,exploration,ecosphere_lower,4,display_index,local stellar system after orbit departure,J213-R001 frame 86,Direct display observation; limited to this trial.
+213,exploration,ecosphere_upper,6,display_index,local stellar system after orbit departure,J213-R001 frame 86,Direct display observation; limited to this trial.
+213,exploration,sector_x,143,display_coordinate,"bounded maneuver endpoint, no verified hyperspace exit",J213-R001 frame 108,No confirmed transition in this bounded trial; not proof impossible.
+213,exploration,sector_y,82,display_coordinate,"bounded maneuver endpoint, no verified hyperspace exit",J213-R001 frame 108,No confirmed transition in this bounded trial; not proof impossible.
+213,exploration,hyperspace_transition_confirmed,0,boolean,"bounded maneuver endpoint, no verified hyperspace exit",J213-R001 frame 108,No confirmed transition in this bounded trial; not proof impossible.
+213,mining,gold_volume,3.6,display_volume,fresh cargo after local movement,J213-R001 frame 127,Direct display observation; limited to this trial.
+213,mining,fuel_volume,13.7,display_volume,fresh cargo after local movement,J213-R001 frame 127,Direct display observation; limited to this trial.
+213,mining,indicative_quote_total,1368,MU,"3.6 times displayed quote 380, not realized proceeds",J213-R001 frame 28,Calculated from display values. Sale not attempted.
+213,mining,gold_volume,3.6,display_volume,fresh independent reload local cargo,J213-R008 frame 9,Direct display observation; limited to this trial.
+213,mining,gold_unit_quote,380,MU_per_display_volume,fresh independent reload local cargo,J213-R008 frame 9,Direct display observation; limited to this trial.
+213,mining,fuel_volume,13.7,display_volume,fresh independent reload local cargo,J213-R008 frame 9,Direct display observation; limited to this trial.
+213,mining,sector_x,143,display_coordinate,fresh independent reload local cargo,J213-R008 frame 9,Direct display observation; limited to this trial.
+213,mining,sector_y,82,display_coordinate,fresh independent reload local cargo,J213-R008 frame 9,Direct display observation; limited to this trial.
+213,trade,balance,22566,MU,starting bank,J213-R002 frame 6,Direct display observation; limited to this trial.
+213,trade,last_depot_posting,-8200,MU,starting bank,J213-R002 frame 6,Direct display observation; limited to this trial.
+213,trade,molybdenum_volume,5,display_volume,initial visible buy inventory,J213-R002 frame 20,Scope is visible depot buy stock; not a sale refusal.
+213,trade,molybdenum_buy_quote,320,MU_per_display_volume,initial visible buy inventory,J213-R002 frame 20,Scope is visible depot buy stock; not a sale refusal.
+213,trade,cobalt_volume,0,display_volume,initial visible buy inventory,J213-R002 frame 20,Scope is visible depot buy stock; not a sale refusal.
+213,trade,cobalt_buy_quote,160,MU_per_display_volume,initial visible buy inventory,J213-R002 frame 20,Scope is visible depot buy stock; not a sale refusal.
+213,trade,gold_listed_for_purchase,0,boolean,initial visible buy inventory,J213-R002 frame 20,Scope is visible depot buy stock; not a sale refusal.
+213,trade,molybdenum_purchase_maximum,51.6,display_volume,starting actual quantity prompt,J213-R002 frame 32,Direct display observation; limited to this trial.
+213,trade,molybdenum_volume,5,display_volume,initial sale inventory,J213-R002 frame 41,Direct display observation; limited to this trial.
+213,trade,molybdenum_sell_quote,160,MU_per_display_volume,initial sale inventory,J213-R002 frame 41,Direct display observation; limited to this trial.
+213,trade,tungsten_volume,7.7,display_volume,initial sale inventory,J213-R002 frame 41,Direct display observation; limited to this trial.
+213,trade,chromium_volume,11.4,display_volume,initial sale inventory,J213-R002 frame 41,Direct display observation; limited to this trial.
+213,trade,promethium_volume,4.3,display_volume,initial sale inventory,J213-R002 frame 41,Direct display observation; limited to this trial.
+213,trade,fuel_volume,20,display_volume,initial sale inventory,J213-R002 frame 41,Direct display observation; limited to this trial.
+213,trade,balance,22566,MU,initial sale inventory,J213-R002 frame 41,Direct display observation; limited to this trial.
+213,trade,molybdenum_sell_maximum,5,display_volume,actual sale prompt,J213-R002 frame 45,Direct display observation; limited to this trial.
+213,trade,molybdenum_volume,3,display_volume,after sale,J213-R002 frame 48,Direct display observation; limited to this trial.
+213,trade,balance,22886,MU,after sale,J213-R002 frame 48,Direct display observation; limited to this trial.
+213,trade,sale_credit,320,MU,balance 22886 less 22566,J213-R002 frame 48,Calculated from frames 41 and 48.
+213,trade,molybdenum_purchase_maximum,53.6,display_volume,after sale actual quantity prompt,J213-R002 frame 61,Direct display observation; limited to this trial.
+213,trade,cobalt_volume,0,display_volume,actual cobalt purchase prompt,J213-R002 frame 67,Direct display observation; limited to this trial.
+213,trade,cobalt_buy_quote,160,MU_per_display_volume,actual cobalt purchase prompt,J213-R002 frame 67,Direct display observation; limited to this trial.
+213,trade,cobalt_purchase_maximum,53.6,display_volume,actual cobalt purchase prompt,J213-R002 frame 67,Direct display observation; limited to this trial.
+213,trade,cobalt_volume,2,display_volume,after cobalt purchase,J213-R002 frame 70,Direct display observation; limited to this trial.
+213,trade,balance,22566,MU,after cobalt purchase,J213-R002 frame 70,Direct display observation; limited to this trial.
+213,trade,purchase_cost,320,MU,balance22886 less22566,J213-R002 frame 70,Calculated from frames 67 and 70.
+213,trade,molybdenum_purchase_maximum,51.6,display_volume,after cobalt substitution actual quantity prompt,J213-R002 frame 74,Direct display observation; limited to this trial.
+213,trade,cobalt_volume,2,display_volume,final depot sale inventory,J213-R002 frame 83,Direct display observation; limited to this trial.
+213,trade,cobalt_sell_quote,80,MU_per_display_volume,final depot sale inventory,J213-R002 frame 83,Direct display observation; limited to this trial.
+213,trade,molybdenum_volume,3,display_volume,final depot sale inventory,J213-R002 frame 83,Direct display observation; limited to this trial.
+213,trade,molybdenum_sell_quote,160,MU_per_display_volume,final depot sale inventory,J213-R002 frame 83,Direct display observation; limited to this trial.
+213,trade,tungsten_volume,7.7,display_volume,final depot sale inventory,J213-R002 frame 83,Direct display observation; limited to this trial.
+213,trade,chromium_volume,11.4,display_volume,final depot sale inventory,J213-R002 frame 83,Direct display observation; limited to this trial.
+213,trade,promethium_volume,4.3,display_volume,final depot sale inventory,J213-R002 frame 83,Direct display observation; limited to this trial.
+213,trade,fuel_volume,20,display_volume,final depot sale inventory,J213-R002 frame 83,Direct display observation; limited to this trial.
+213,trade,balance,22566,MU,final depot sale inventory,J213-R002 frame 83,Direct display observation; limited to this trial.
+213,trade,cobalt_volume,2,display_volume,fresh reload independent sale inventory,J213-R007 frame 24,Direct display observation; limited to this trial.
+213,trade,cobalt_sell_quote,80,MU_per_display_volume,fresh reload independent sale inventory,J213-R007 frame 24,Direct display observation; limited to this trial.
+213,trade,molybdenum_volume,3,display_volume,fresh reload independent sale inventory,J213-R007 frame 24,Direct display observation; limited to this trial.
+213,trade,molybdenum_sell_quote,160,MU_per_display_volume,fresh reload independent sale inventory,J213-R007 frame 24,Direct display observation; limited to this trial.
+213,trade,tungsten_volume,7.7,display_volume,fresh reload independent sale inventory,J213-R007 frame 24,Direct display observation; limited to this trial.
+213,trade,chromium_volume,11.4,display_volume,fresh reload independent sale inventory,J213-R007 frame 24,Direct display observation; limited to this trial.
+213,trade,promethium_volume,4.3,display_volume,fresh reload independent sale inventory,J213-R007 frame 24,Direct display observation; limited to this trial.
+213,trade,fuel_volume,20,display_volume,fresh reload independent sale inventory,J213-R007 frame 24,Direct display observation; limited to this trial.
+213,trade,balance,22566,MU,fresh reload independent sale inventory,J213-R007 frame 24,Direct display observation; limited to this trial.
+213,trade,balance,22566,MU,bank confirms new posting,J213-R002 frame 100,Direct display observation; limited to this trial.
+213,trade,new_depot_posting,0,MU,bank confirms new posting,J213-R002 frame 100,Direct display observation; limited to this trial.
+213,trade,balance,22566,MU,bank confirms new posting,J213-R007 frame 9,Direct display observation; limited to this trial.
+213,trade,new_depot_posting,0,MU,bank confirms new posting,J213-R007 frame 9,Direct display observation; limited to this trial.
+213,communication,sector_x,116,display_coordinate,starting contact,J213-R003 frame 6,Direct display observation; limited to this trial.
+213,communication,sector_y,146,display_coordinate,starting contact,J213-R003 frame 6,Direct display observation; limited to this trial.
+213,communication,energy,11.2,display_energy,starting contact,J213-R003 frame 6,Direct display observation; limited to this trial.
+213,communication,cargo_fill,27,display_percent,starting contact,J213-R003 frame 6,Direct display observation; limited to this trial.
+213,communication,damage_reported,0,boolean,starting contact,J213-R003 frame 6,Direct display observation; limited to this trial.
+213,communication,shields_raised,0,boolean,starting contact,J213-R003 frame 6,Direct display observation; limited to this trial.
+213,communication,weapons_armed,0,boolean,starting contact,J213-R003 frame 6,Direct display observation; limited to this trial.
+213,communication,sector_x,116,display_coordinate,affirmative exchange,J213-R003 frame 64,Direct display observation; limited to this trial.
+213,communication,sector_y,146,display_coordinate,affirmative exchange,J213-R003 frame 64,Direct display observation; limited to this trial.
+213,communication,energy,11.2,display_energy,affirmative exchange,J213-R003 frame 64,Direct display observation; limited to this trial.
+213,communication,cargo_fill,27,display_percent,affirmative exchange,J213-R003 frame 64,Direct display observation; limited to this trial.
+213,communication,damage_reported,0,boolean,affirmative exchange,J213-R003 frame 64,Direct display observation; limited to this trial.
+213,communication,shields_raised,0,boolean,affirmative exchange,J213-R003 frame 64,Direct display observation; limited to this trial.
+213,communication,weapons_armed,0,boolean,affirmative exchange,J213-R003 frame 64,Direct display observation; limited to this trial.
+213,communication,sector_x,116,display_coordinate,encounter terminated,J213-R003 frame 70,Direct display observation; limited to this trial.
+213,communication,sector_y,145,display_coordinate,encounter terminated,J213-R003 frame 70,Direct display observation; limited to this trial.
+213,communication,energy,11.2,display_energy,encounter terminated,J213-R003 frame 70,Direct display observation; limited to this trial.
+213,communication,cargo_fill,27,display_percent,encounter terminated,J213-R003 frame 70,Direct display observation; limited to this trial.
+213,communication,damage_reported,0,boolean,encounter terminated,J213-R003 frame 70,Direct display observation; limited to this trial.
+213,communication,shields_raised,0,boolean,encounter terminated,J213-R003 frame 70,Direct display observation; limited to this trial.
+213,communication,weapons_armed,0,boolean,encounter terminated,J213-R003 frame 70,Direct display observation; limited to this trial.
+213,communication,sector_x,116,display_coordinate,fresh reload termination,J213-R005 frame 6,Direct display observation; limited to this trial.
+213,communication,sector_y,145,display_coordinate,fresh reload termination,J213-R005 frame 6,Direct display observation; limited to this trial.
+213,communication,energy,11.2,display_energy,fresh reload termination,J213-R005 frame 6,Direct display observation; limited to this trial.
+213,communication,cargo_fill,27,display_percent,fresh reload termination,J213-R005 frame 6,Direct display observation; limited to this trial.
+213,communication,damage_reported,0,boolean,fresh reload termination,J213-R005 frame 6,Direct display observation; limited to this trial.
+213,communication,shields_raised,0,boolean,fresh reload termination,J213-R005 frame 6,Direct display observation; limited to this trial.
+213,communication,weapons_armed,0,boolean,fresh reload termination,J213-R005 frame 6,Direct display observation; limited to this trial.
+213,communication,recognition_affirmative_transmitted,1,boolean,new affirmative recognition branch,J213-R003 frame 45,Direct display observation; limited to this trial.
+213,communication,readiness_affirmative_transmitted,1,boolean,already inactive defenses,J213-R003 frame 54,Direct display observation; limited to this trial.
+213,communication,encounter_terminated,1,boolean,explicit successful termination,J213-R003 frame 70,Direct display observation; limited to this trial.
+213,exploration,energy,12.3,display_energy,starting biological orbit status,J213-R004 frame 6,Direct display observation; limited to this trial.
+213,exploration,cargo_fill,28,display_percent,starting biological orbit status,J213-R004 frame 6,Direct display observation; limited to this trial.
+213,exploration,damage_reported,0,boolean,starting biological orbit status,J213-R004 frame 6,Direct display observation; limited to this trial.
+213,exploration,latitude,18,degrees_north,new site safe descent,J213-R004 frame 27,Direct display observation; limited to this trial.
+213,exploration,longitude,179,degrees_east,new site safe descent,J213-R004 frame 27,Direct display observation; limited to this trial.
+213,exploration,safe_landing,1,boolean,new site safe descent,J213-R004 frame 27,Direct display observation; limited to this trial.
+213,exploration,vitality,99,display_percent,electrical storm first sample,J213-R004 frame 30,Direct display observation; limited to this trial.
+213,exploration,vehicle_energy,100,display_percent,electrical storm first sample,J213-R004 frame 30,Direct display observation; limited to this trial.
+213,exploration,vehicle_efficiency,34,display_percent,electrical storm first sample,J213-R004 frame 30,Direct display observation; limited to this trial.
+213,exploration,cargo_fill,0,display_percent,electrical storm first sample,J213-R004 frame 30,Direct display observation; limited to this trial.
+213,exploration,vitality,83,display_percent,later storm sample,J213-R004 frame 32,Direct display observation; limited to this trial.
+213,exploration,vehicle_energy,100,display_percent,later storm sample,J213-R004 frame 32,Direct display observation; limited to this trial.
+213,exploration,vehicle_efficiency,17,display_percent,later storm sample,J213-R004 frame 32,Direct display observation; limited to this trial.
+213,exploration,cargo_fill,0,display_percent,later storm sample,J213-R004 frame 32,Direct display observation; limited to this trial.
+213,exploration,ship_tracking_lost,1,boolean,later storm sample,J213-R004 frame 32,Direct display observation; limited to this trial.
+213,exploration,vitality,83,display_percent,return transfer,J213-R004 frame 37,Direct display observation; limited to this trial.
+213,exploration,vehicle_energy,99,display_percent,return transfer,J213-R004 frame 37,Direct display observation; limited to this trial.
+213,exploration,vehicle_efficiency,18,display_percent,return transfer,J213-R004 frame 37,Direct display observation; limited to this trial.
+213,exploration,cargo_fill,0,display_percent,return transfer,J213-R004 frame 37,Direct display observation; limited to this trial.
+213,exploration,fuel_volume,12.1,display_volume,fresh onboard bio-data and fuel,J213-R004 frame 50,Direct display observation; limited to this trial.
+213,exploration,bio_data_volume,0,display_volume,fresh onboard bio-data and fuel,J213-R004 frame 50,Direct display observation; limited to this trial.
+213,exploration,bio_data_quote,127,MU,fresh onboard bio-data and fuel,J213-R004 frame 50,Direct display observation; limited to this trial.
+213,exploration,specimen_volume,16.3,display_volume,fresh onboard physical specimen,J213-R004 frame 55,Direct display observation; limited to this trial.
+213,exploration,specimen_quote,1017,MU,fresh onboard physical specimen,J213-R004 frame 55,Direct display observation; limited to this trial.
+213,crew,vitality,84,display_percent,fresh exam after storm abort,J213-R004 frame 76,Direct display observation; limited to this trial.
+213,crew,durability,6,display_index,fresh exam after storm abort,J213-R004 frame 76,Direct display observation; limited to this trial.
+213,crew,wounded,1,boolean,fresh exam after storm abort,J213-R004 frame 76,Direct display observation; limited to this trial.
+213,crew,vitality,84,display_percent,new active treatment exam,J213-R004 frame 89,Direct display observation; limited to this trial.
+213,crew,durability,6,display_index,new active treatment exam,J213-R004 frame 89,Direct display observation; limited to this trial.
+213,crew,active_treatment,1,boolean,new active treatment exam,J213-R004 frame 89,Direct display observation; limited to this trial.
+213,crew,vitality,84,display_percent,fresh independent medical exam,J213-R006 frame 11,Direct display observation; limited to this trial.
+213,crew,durability,6,display_index,fresh independent medical exam,J213-R006 frame 11,Direct display observation; limited to this trial.
+213,crew,active_treatment,1,boolean,fresh independent medical exam,J213-R006 frame 11,Direct display observation; limited to this trial.

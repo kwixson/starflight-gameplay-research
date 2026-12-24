@@ -1,5 +1,11 @@
 # Changelog
 
+## Journal 213 — 2026-12-24
+
+- Added one archive, 8 runs, 484 matching captures, 659 attempted inputs, 134 curated observations, no digest exceptions.
+- Observed gold retention through ascent, equal-credit substitution with restored amount ceiling, affirmative dialogue termination and electrical storm abort.
+- Four normal-save checkpoints independently reopened; no new story discovery or universal causal model asserted.
+
 ## Journal 212 — 2026-12-24
 
 - Added one archive, 8 runs, 524 matching captures, 613 attempted inputs, 101 curated observations, no digest exceptions.

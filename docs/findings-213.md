@@ -1,0 +1,19 @@
+# Journal 213 — observed gameplay results
+
+Four independent alternative histories and separate checkpoint reopenings. The outcomes are limited to these trials and figures quoted by the game display.
+
+## Gold shipment through ascent and local transition (J213-R001, R008)
+
+At the previous gold-collection site, the fresh manifest showed gold 3.6 displayed volume at quote 380 and fuel 13.8 (R001 frame 28). Successful ascent to orbit retained the gold and showed fuel 13.7 (58,63). Local departure established sector 143×82 with F-class star, ecosphere 4–6 and slight instability (86). Several east/northeast maneuvers changed the viewport/heading (95,98,103), but no hyperspace transition, new sector or docking was verified (108). Fresh inventory (127; R008 frame9) retained gold 3.6, fuel 13.7. No realized sale or established interstellar route; calculated indicative value 1368 is not credit. Movement attempts and displayed fuel precision are not calibrated distance or consumption measures.
+
+## Equal-credit substitution and quantity ceiling (J213-R002, R007)
+
+A distinct station visit started with balance 22,566 and molybdenum 5.0, buy quote 320, actual maximum amount 51.6 (20,32). The visible buy list did not include gold; this says nothing about its eligibility for sale. Sold 2.0 molybdenum at 160 (41,48), raising balance to 22,886 with the holding reduced to 3.0. A new molybdenum prompt allowed 53.6 (61). Bought 2.0 cobalt at 160 from a zero holding (67,70); balance returned to 22,566. Another molybdenum prompt allowed exactly 51.6 again (74). Fresh sell list confirmed cobalt 2.0, molybdenum 3.0, other mineral and fuel holdings unchanged (83). Thus the same volume and same cash were restored using different commodities, consistent with shared volume limit rather than commodity-specific holding limit in these sampled conditions. No universal capacity law inferred. Bank displayed an additional zero-net depot posting (100), independently corroborated after reopen (R007 frame 9), with a fresh sell manifest confirming the substituted holdings (R007 frame24). No interest experiment.
+
+## Affirmative recognition and readiness request (J213-R003, R005)
+
+From the same earlier pre-response checkpoint as the negative recognition history, starting sector 116×146, energy 11.20, no damage, cargo27%, defenses inactive (6). After the same conversational topic appeared (35), affirmative recognition prompted a request regarding inactive defenses (45). Another affirmative answer (54,64) was accepted in this exchange; no actual shield or weapons transition since both were already inactive. Conversation and encounter terminated without new displayed damage (70), sector 116×145, energy11.20/cargo27%, also confirmed after independent reopen (R005 frame6). Unlike the previous negative-answer history, no observed hostile escalation here. Elapsed timing and subsequent answers were not identical, so not a universal rule or isolated proof of causality. No verbatim dialogue or claim of a new story discovery.
+
+## Electrical storm abort (J213-R004, R006)
+
+Different site at 18° N, 179° E, successful descent (16,27). Immediately on disembarkation, local electrical storm co-occurred with vitality99%, energy100%, efficiency34%, empty cargo (30). Injury notice (31); vitality83%, efficiency17%, locator lost, energy100% (32). Immediate successful reboarding, no new collected specimen (37,45,50,55). Preexisting biological data 0.0 displayed volume/value127 and physical specimen16.3/value1017 retained, fuel12.1 versus prior orbital12.3. Medical examination vitality84, durability6, slight wound (76); active care confirmed (89; independently R006 frame11). No inferred precise storm damage rate, isolated cause, or universal protection mechanism. Old specimens are not newly obtained.
