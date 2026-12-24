@@ -1,5 +1,11 @@
 # Changelog
 
+## Journal 219 — 2026-12-24
+
+- Added one archive, 7 runs, 394 matching captures, 260 attempted inputs, 114 curated observations, no digest exceptions.
+- Observed armor purchase and resale tradeoffs, a crew vitality increase during active care in orbit, confirmed rover refueling, and two negative local sensor trials.
+- Normal-save checkpoints independently reopened; refer to findings for experimental limits.
+
 ## Journal 218 — 2026-12-24
 
 - Added one archive, 6 runs, 342 matching captures, 538 attempted inputs, 112 curated observations, no digest exceptions.

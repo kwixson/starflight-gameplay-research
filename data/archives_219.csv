@@ -1,0 +1,2 @@
+journal,archive_filename,research_title,archive_bytes,archive_sha256,zip_crc,run_logs,capture_records,hash_match,hash_mismatch,file_missing,key_attempts,first_utc,last_utc,archive_crc32
+219,Starflight_Journal_219.zip,"Armor configuration, orbital recuperation, rover refuel and local sensor checks",2459537,ced94053d8d53a460e2a6ba32f2195ff8138266bcbcd7b3c58fc0f4166123a0d,pass,7,394,394,0,0,260,2026-12-24T18:26:11.415475+00:00,2026-12-24T18:33:54.572016+00:00,58182c74
