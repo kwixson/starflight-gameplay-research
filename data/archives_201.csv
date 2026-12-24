@@ -1,0 +1,2 @@
+journal,archive_filename,research_title,archive_bytes,archive_sha256,zip_crc,run_logs,capture_records,hash_match,hash_mismatch,file_missing,key_attempts,first_utc,last_utc,archive_crc32
+201,Starflight_Journal_201.zip,"Matched artifact transfer, emergency medical response and recorded signal",1836214,4f13c152e057debfeebc7cbf3d66e29ae8ddf5bba3e2eeded768682a1229042a,pass,6,299,299,0,0,178,2026-12-24T00:25:20.391049+00:00,2026-12-24T00:32:59.594280+00:00,d1c5e3b6

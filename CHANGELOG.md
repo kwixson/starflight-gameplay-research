@@ -1,5 +1,11 @@
 # Changelog
 
+## Journal 201 — 2026-12-23
+
+- Added one archive, 6 runs, 299 matching captures, 178 attempted inputs, 83 curated observations, no digest exceptions.
+- Compared matched loaded and unloaded vehicle mobility, recovered the whole item, initiated medical treatment after a storm, and distinguished a recorded signal from live conversation.
+- Two normal-save checkpoints independently reopened; benign vehicle comparison does not establish protective effectiveness.
+
 ## Journal 200 — 2026-12-23
 
 - Added one archive, 7 runs, 457 matching captures, 657 attempted inputs, 93 curated observations, no digest exceptions.

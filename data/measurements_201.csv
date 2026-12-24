@@ -1,0 +1,84 @@
+journal,category,metric,value,unit,context,source_reference,qualification
+201,exploration,latitude,72,degree,Matched-source deployment in clear local weather,J201-R001 frame 12,Direct display observation; limited to this trial.
+201,exploration,longitude,0,degree,Matched-source deployment in clear local weather,J201-R001 frame 12,Direct display observation; limited to this trial.
+201,exploration,rover_energy,100,percent,Matched-source deployment in clear local weather,J201-R001 frame 12,Direct display observation; limited to this trial.
+201,exploration,efficiency,15,percent,Matched-source deployment in clear local weather,J201-R001 frame 12,Direct display observation; limited to this trial.
+201,exploration,vitality,100,percent,Matched-source deployment in clear local weather,J201-R001 frame 12,Direct display observation; limited to this trial.
+201,exploration,cargo_fill,1,percent,Matched-source deployment in clear local weather,J201-R001 frame 12,Direct display observation; limited to this trial.
+201,exploration,ship_distance,1,km,Matched-source deployment in clear local weather,J201-R001 frame 12,Direct display observation; limited to this trial.
+201,exploration,latitude,72,degree,Matched-source deployment in clear local weather,J201-R002 frame 12,Direct display observation; limited to this trial.
+201,exploration,longitude,0,degree,Matched-source deployment in clear local weather,J201-R002 frame 12,Direct display observation; limited to this trial.
+201,exploration,rover_energy,100,percent,Matched-source deployment in clear local weather,J201-R002 frame 12,Direct display observation; limited to this trial.
+201,exploration,efficiency,15,percent,Matched-source deployment in clear local weather,J201-R002 frame 12,Direct display observation; limited to this trial.
+201,exploration,vitality,100,percent,Matched-source deployment in clear local weather,J201-R002 frame 12,Direct display observation; limited to this trial.
+201,exploration,cargo_fill,1,percent,Matched-source deployment in clear local weather,J201-R002 frame 12,Direct display observation; limited to this trial.
+201,exploration,ship_distance,1,km,Matched-source deployment in clear local weather,J201-R002 frame 12,Direct display observation; limited to this trial.
+201,cargo,item_volume,0.3,m3,Artifact placed on surface; whole-item transfer,J201-R002 frame 26,Direct display observation; limited to this trial.
+201,cargo,displayed_value,15000,MU,Artifact placed on surface; whole-item transfer,J201-R002 frame 26,Direct display observation; limited to this trial.
+201,cargo,cargo_fill,0,percent,Artifact placed on surface; whole-item transfer,J201-R002 frame 26,Direct display observation; limited to this trial.
+201,cargo,rover_energy,100,percent,Artifact placed on surface; whole-item transfer,J201-R002 frame 26,Direct display observation; limited to this trial.
+201,exploration,rover_energy,97,percent,Four eastward key attempts following selected movement,J201-R001 frame 36,Direct display observation; limited to this trial.
+201,exploration,efficiency,15,percent,Four eastward key attempts following selected movement,J201-R001 frame 36,Direct display observation; limited to this trial.
+201,exploration,vitality,100,percent,Four eastward key attempts following selected movement,J201-R001 frame 36,Direct display observation; limited to this trial.
+201,exploration,cargo_fill,1,percent,Four eastward key attempts following selected movement,J201-R001 frame 36,Direct display observation; limited to this trial.
+201,exploration,ship_distance,4,km,Four eastward key attempts following selected movement,J201-R001 frame 36,Direct display observation; limited to this trial.
+201,exploration,rover_energy,97,percent,Four eastward key attempts following selected movement,J201-R002 frame 34,Direct display observation; limited to this trial.
+201,exploration,efficiency,15,percent,Four eastward key attempts following selected movement,J201-R002 frame 34,Direct display observation; limited to this trial.
+201,exploration,vitality,100,percent,Four eastward key attempts following selected movement,J201-R002 frame 34,Direct display observation; limited to this trial.
+201,exploration,cargo_fill,0,percent,Four eastward key attempts following selected movement,J201-R002 frame 34,Direct display observation; limited to this trial.
+201,exploration,ship_distance,4,km,Four eastward key attempts following selected movement,J201-R002 frame 34,Direct display observation; limited to this trial.
+201,exploration,rover_energy,95,percent,Four westward key attempts; returned close to ship,J201-R001 frame 42,Direct display observation; limited to this trial.
+201,exploration,efficiency,15,percent,Four westward key attempts; returned close to ship,J201-R001 frame 42,Direct display observation; limited to this trial.
+201,exploration,vitality,100,percent,Four westward key attempts; returned close to ship,J201-R001 frame 42,Direct display observation; limited to this trial.
+201,exploration,cargo_fill,1,percent,Four westward key attempts; returned close to ship,J201-R001 frame 42,Direct display observation; limited to this trial.
+201,exploration,ship_distance,1,km,Four westward key attempts; returned close to ship,J201-R001 frame 42,Direct display observation; limited to this trial.
+201,exploration,rover_energy,95,percent,Four westward key attempts; returned close to ship,J201-R002 frame 40,Direct display observation; limited to this trial.
+201,exploration,efficiency,15,percent,Four westward key attempts; returned close to ship,J201-R002 frame 40,Direct display observation; limited to this trial.
+201,exploration,vitality,100,percent,Four westward key attempts; returned close to ship,J201-R002 frame 40,Direct display observation; limited to this trial.
+201,exploration,cargo_fill,0,percent,Four westward key attempts; returned close to ship,J201-R002 frame 40,Direct display observation; limited to this trial.
+201,exploration,ship_distance,1,km,Four westward key attempts; returned close to ship,J201-R002 frame 40,Direct display observation; limited to this trial.
+201,cargo,item_volume,0.3,m3,Whole artifact recovered from surface,J201-R002 frame 47,Direct display observation; limited to this trial.
+201,cargo,displayed_value,15000,MU,Whole artifact recovered from surface,J201-R002 frame 47,Direct display observation; limited to this trial.
+201,cargo,cargo_fill,1,percent,Whole artifact recovered from surface,J201-R002 frame 47,Direct display observation; limited to this trial.
+201,cargo,vitality,100,percent,Whole artifact recovered from surface,J201-R002 frame 47,Direct display observation; limited to this trial.
+201,cargo,fuel,12.3,m3,After reboarding; item and fuel same in both branches,J201-R001 frame 64,Direct display observation; limited to this trial.
+201,cargo,artifact_volume,0.3,m3,After reboarding; item and fuel same in both branches,J201-R001 frame 64,Direct display observation; limited to this trial.
+201,cargo,displayed_value,15000,MU,After reboarding; item and fuel same in both branches,J201-R001 frame 64,Direct display observation; limited to this trial.
+201,cargo,fuel,12.3,m3,After reboarding; item and fuel same in both branches,J201-R002 frame 62,Direct display observation; limited to this trial.
+201,cargo,artifact_volume,0.3,m3,After reboarding; item and fuel same in both branches,J201-R002 frame 62,Direct display observation; limited to this trial.
+201,cargo,displayed_value,15000,MU,After reboarding; item and fuel same in both branches,J201-R002 frame 62,Direct display observation; limited to this trial.
+201,crew,rover_energy,100,percent,Storm at first surface deployment; locator unavailable,J201-R003 frame 12,Direct display observation; limited to this trial.
+201,crew,efficiency,11,percent,Storm at first surface deployment; locator unavailable,J201-R003 frame 12,Direct display observation; limited to this trial.
+201,crew,vitality,98,percent,Storm at first surface deployment; locator unavailable,J201-R003 frame 12,Direct display observation; limited to this trial.
+201,crew,locator_available,0,boolean,Storm at first surface deployment; locator unavailable,J201-R003 frame 12,Direct display observation; limited to this trial.
+201,crew,weather,thunderstorm,category,Storm at first surface deployment; locator unavailable,J201-R003 frame 12,Direct display observation; limited to this trial.
+201,crew,rover_energy,99,percent,Immediate return movement and transfer/refueling,J201-R003 frame 19,Direct display observation; limited to this trial.
+201,crew,vitality,74,percent,Immediate return movement and transfer/refueling,J201-R003 frame 19,Direct display observation; limited to this trial.
+201,crew,efficiency,11,percent,Immediate return movement and transfer/refueling,J201-R003 frame 19,Direct display observation; limited to this trial.
+201,crew,locator_available,0,boolean,Immediate return movement and transfer/refueling,J201-R003 frame 19,Direct display observation; limited to this trial.
+201,crew,vitality_display_delta,-24,percentage points,Difference between rover readings f12 and f19,J201-R003 frame 19,"Derived arithmetic; storm association, mechanism unisolated."
+201,crew,vitality,75,percent,Post-reboarding physician examination,J201-R003 frame 55,Direct display observation; limited to this trial.
+201,crew,durability,6,display units,Post-reboarding physician examination,J201-R003 frame 55,Direct display observation; limited to this trial.
+201,crew,wound,moderate,category,Post-reboarding physician examination,J201-R003 frame 55,Direct display observation; limited to this trial.
+201,crew,vitality,75,percent,Treatment confirmed active,J201-R003 frame 67,Direct display observation; limited to this trial.
+201,crew,durability,6,display units,Treatment confirmed active,J201-R003 frame 67,Direct display observation; limited to this trial.
+201,crew,treatment_active,1,boolean,Treatment confirmed active,J201-R003 frame 67,Direct display observation; limited to this trial.
+201,communications,sector_x,175,coordinate,Cached sensor display during recording,J201-R004 frame 6,Direct display observation; limited to this trial.
+201,communications,sector_y,94,coordinate,Cached sensor display during recording,J201-R004 frame 6,Direct display observation; limited to this trial.
+201,communications,mass,2000,tons,Cached sensor display during recording,J201-R004 frame 6,Direct display observation; limited to this trial.
+201,communications,bio,0,display units,Cached sensor display during recording,J201-R004 frame 6,Direct display observation; limited to this trial.
+201,communications,energy,0,display units,Cached sensor display during recording,J201-R004 frame 6,Direct display observation; limited to this trial.
+201,communications,recording_received,1,boolean,Self-identifying recording after identity question f13,J201-R004 frame 15,Observed sequence; causality not isolated.
+201,communications,recording_conclusion_received,1,boolean,Sequence after generic statement f23,J201-R004 frame 26,Observed sequence; causality not isolated.
+201,communications,same_recording_received,1,boolean,Same opening after other-groups question f33; compare f15,J201-R004 frame 35,"Observed repeated content, not proof that question triggered repeat."
+201,communications,terminated,1,boolean,Explicitly ended interaction,J201-R004 frame 44,Direct display observation; limited to this trial.
+201,cargo,latitude,72,degree,Independent recovered-item reopen; new onboard cargo view,J201-R005 frame 9,Direct display observation; limited to this trial.
+201,cargo,longitude,0,degree,Independent recovered-item reopen; new onboard cargo view,J201-R005 frame 9,Direct display observation; limited to this trial.
+201,cargo,fuel,12.3,m3,Independent recovered-item reopen; new onboard cargo view,J201-R005 frame 9,Direct display observation; limited to this trial.
+201,cargo,artifact_volume,0.3,m3,Independent recovered-item reopen; new onboard cargo view,J201-R005 frame 9,Direct display observation; limited to this trial.
+201,cargo,displayed_value,15000,MU,Independent recovered-item reopen; new onboard cargo view,J201-R005 frame 9,Direct display observation; limited to this trial.
+201,crew,latitude,30,degree,Independent fresh physician examination after normal save,J201-R006 frame 15,Direct display observation; limited to this trial.
+201,crew,longitude,-22,degree,Independent fresh physician examination after normal save,J201-R006 frame 15,Direct display observation; limited to this trial.
+201,crew,vitality,75,percent,Independent fresh physician examination after normal save,J201-R006 frame 15,Direct display observation; limited to this trial.
+201,crew,durability,6,display units,Independent fresh physician examination after normal save,J201-R006 frame 15,Direct display observation; limited to this trial.
+201,crew,treatment_active,1,boolean,Independent fresh physician examination after normal save,J201-R006 frame 15,Direct display observation; limited to this trial.
