@@ -1,0 +1,74 @@
+journal,category,metric,value,unit,context,source_reference,qualification
+215,navigation,sector_x,125,coordinate,verified local starting status,J215-R001 frame 6,Direct display observation; limited to this trial.
+215,navigation,sector_y,100,coordinate,verified local starting status,J215-R001 frame 6,Direct display observation; limited to this trial.
+215,navigation,energy,9.5,display units,verified local starting status,J215-R001 frame 6,Direct display observation; limited to this trial.
+215,navigation,cargo,10,percent,verified local starting status,J215-R001 frame 6,Direct display observation; limited to this trial.
+215,navigation,damage,none,category,verified local starting status,J215-R001 frame 6,Direct display observation; limited to this trial.
+215,navigation,shields_raised,0,boolean,verified local starting status,J215-R001 frame 6,Direct display observation; limited to this trial.
+215,navigation,weapons_armed,1,boolean,verified local starting status,J215-R001 frame 6,Direct display observation; limited to this trial.
+215,exploration,spectral_class,G,category,local system and maneuver selection,J215-R001 frame 17,Direct display observation; limited to this trial.
+215,exploration,ecosphere_min,3,orbit index,local system and maneuver selection,J215-R001 frame 17,Direct display observation; limited to this trial.
+215,exploration,ecosphere_max,5,orbit index,local system and maneuver selection,J215-R001 frame 17,Direct display observation; limited to this trial.
+215,exploration,stability,slightly unstable,category,local system and maneuver selection,J215-R001 frame 17,Direct display observation; limited to this trial.
+215,navigation,new_orbit_confirmed,0,boolean,"bounded directional trial, no orbital confirmation",J215-R001 frame 35,Negative trial; movement/accepted attempts not individually established.
+215,navigation,sector_x,125,coordinate,fresh reopened local system view,J215-R005 frame 6,Direct display observation; limited to this trial.
+215,navigation,sector_y,100,coordinate,fresh reopened local system view,J215-R005 frame 6,Direct display observation; limited to this trial.
+215,equipment,engine_class,3,class,source configuration,J215-R002 frame 6,Direct display observation; limited to this trial.
+215,equipment,shield_class,2,class,source configuration,J215-R002 frame 6,Direct display observation; limited to this trial.
+215,equipment,cargo_pods,2,count,source configuration,J215-R002 frame 6,Direct display observation; limited to this trial.
+215,equipment,mass,125,tons,source configuration,J215-R002 frame 6,Direct display observation; limited to this trial.
+215,equipment,acceleration_rating,12,G,source configuration,J215-R002 frame 6,Direct display observation; limited to this trial.
+215,equipment,fuel,13.4,m3,source configuration,J215-R002 frame 6,Direct display observation; limited to this trial.
+215,equipment,balance,2409,MU,source configuration,J215-R002 frame 6,Direct display observation; limited to this trial.
+215,equipment,engine_class3_purchase_quote,20000,MU,source configuration,J215-R002 frame 6,Direct display observation; limited to this trial.
+215,equipment,engine_class3_sale_quote,19000,MU,sale selection,J215-R002 frame 14,Direct display observation; limited to this trial.
+215,equipment,engine_installed,0,boolean,actual engine removal,J215-R002 frame 16,Direct display observation; limited to this trial.
+215,equipment,mass,75,tons,actual engine removal,J215-R002 frame 16,Direct display observation; limited to this trial.
+215,equipment,acceleration_rating,0,G,actual engine removal,J215-R002 frame 16,Direct display observation; limited to this trial.
+215,equipment,balance,21409,MU,actual engine removal,J215-R002 frame 16,Direct display observation; limited to this trial.
+215,equipment,fuel,13.4,m3,actual engine removal,J215-R002 frame 16,Direct display observation; limited to this trial.
+215,equipment,engine_class,2,class,actual class 2 purchase,J215-R002 frame 26,Direct display observation; limited to this trial.
+215,equipment,shield_class,2,class,actual class 2 purchase,J215-R002 frame 26,Direct display observation; limited to this trial.
+215,equipment,cargo_pods,2,count,actual class 2 purchase,J215-R002 frame 26,Direct display observation; limited to this trial.
+215,equipment,mass,125,tons,actual class 2 purchase,J215-R002 frame 26,Direct display observation; limited to this trial.
+215,equipment,acceleration_rating,8,G,actual class 2 purchase,J215-R002 frame 26,Direct display observation; limited to this trial.
+215,equipment,fuel,13.4,m3,actual class 2 purchase,J215-R002 frame 26,Direct display observation; limited to this trial.
+215,equipment,balance,13409,MU,actual class 2 purchase,J215-R002 frame 26,Direct display observation; limited to this trial.
+215,equipment,engine_class2_purchase_quote,8000,MU,actual class 2 purchase,J215-R002 frame 26,Direct display observation; limited to this trial.
+215,equipment,sale_credit,19000,MU,actual balance change,J215-R002 frame 16,Derived from frames 6 and 16.
+215,equipment,purchase_debit,8000,MU,actual balance change,J215-R002 frame 26,Derived from frames 16 and 26.
+215,equipment,net_cash_release,11000,MU,class 3 to class 2 downgrade,J215-R002 frame 26,Derived from frames 6 and 26; shield and pod counts unchanged.
+215,equipment,acceleration_rating_delta,-4,G,class 3 to class 2 downgrade,J215-R002 frame 26,Derived from frames 6 and 26; no actual flight test.
+215,equipment,engine_class,2,class,independently loaded final configuration,J215-R006 frame 6,Direct display observation; limited to this trial.
+215,equipment,shield_class,2,class,independently loaded final configuration,J215-R006 frame 6,Direct display observation; limited to this trial.
+215,equipment,cargo_pods,2,count,independently loaded final configuration,J215-R006 frame 6,Direct display observation; limited to this trial.
+215,equipment,mass,125,tons,independently loaded final configuration,J215-R006 frame 6,Direct display observation; limited to this trial.
+215,equipment,acceleration_rating,8,G,independently loaded final configuration,J215-R006 frame 6,Direct display observation; limited to this trial.
+215,equipment,fuel,13.4,m3,independently loaded final configuration,J215-R006 frame 6,Direct display observation; limited to this trial.
+215,equipment,balance,13409,MU,independently loaded final configuration,J215-R006 frame 6,Direct display observation; limited to this trial.
+215,colonization,sector_x,123,coordinate,cached analysis from restored candidate orbit,J215-R003 frame 6,Direct display observation; limited to this trial.
+215,colonization,sector_y,101,coordinate,cached analysis from restored candidate orbit,J215-R003 frame 6,Direct display observation; limited to this trial.
+215,colonization,orbit,2,orbit index,cached analysis from restored candidate orbit,J215-R003 frame 6,Direct display observation; limited to this trial.
+215,colonization,mass,1e+22,tons,cached analysis from restored candidate orbit,J215-R003 frame 6,Direct display observation; limited to this trial.
+215,colonization,bio,34,index,cached analysis from restored candidate orbit,J215-R003 frame 6,Direct display observation; limited to this trial.
+215,colonization,mineral,20,index,cached analysis from restored candidate orbit,J215-R003 frame 6,Direct display observation; limited to this trial.
+215,colonization,gravity,2.5,G,cached analysis from restored candidate orbit,J215-R003 frame 6,Direct display observation; limited to this trial.
+215,colonization,surface,liquid,category,cached analysis from restored candidate orbit,J215-R003 frame 6,Direct display observation; limited to this trial.
+215,colonization,atmosphere_density,moderate,category,cached analysis from restored candidate orbit,J215-R003 frame 6,Direct display observation; limited to this trial.
+215,colonization,temperature_range,temperate to searing,category,cached analysis from restored candidate orbit,J215-R003 frame 6,Direct display observation; limited to this trial.
+215,colonization,global_weather,moderate,category,cached analysis from restored candidate orbit,J215-R003 frame 6,Direct display observation; limited to this trial.
+215,colonization,recommendation_logged,1,boolean,actual candidate record,J215-R003 frame 28,Direct display observation; limited to this trial.
+215,rescue,retrieval_complete,1,boolean,confirmed docked retrieval from candidate,J215-R003 frame 65,Direct display observation; limited to this trial.
+215,validation,sector_x,68,coordinate,"aborted boot wrong source, not trial",J215-R004 frame 6,"Failed setup; original baseline rather than intended pair, no experimental input after bootstrap."
+215,validation,sector_y,66,coordinate,"aborted boot wrong source, not trial",J215-R004 frame 6,"Failed setup; original baseline rather than intended pair, no experimental input after bootstrap."
+215,rescue,towing_fine,15000,MU,supplementary station evaluation,J215-R003 frame 118,Direct display observation; limited to this trial.
+215,colonization,recommendation_number,2,index,actual station evaluation,J215-R003 frame 128,Direct display observation; limited to this trial.
+215,colonization,sector_x,123,coordinate,actual station evaluation,J215-R003 frame 128,Direct display observation; limited to this trial.
+215,colonization,sector_y,101,coordinate,actual station evaluation,J215-R003 frame 128,Direct display observation; limited to this trial.
+215,colonization,orbit,2,orbit index,actual station evaluation,J215-R003 frame 128,Direct display observation; limited to this trial.
+215,colonization,accepted,0,boolean,actual station evaluation,J215-R003 frame 128,Direct display observation; limited to this trial.
+215,colonization,rejection_reason,excessive gravity,category,actual station evaluation,J215-R003 frame 128,Direct display observation; limited to this trial.
+215,colonization,colony_fine,100,MU,actual station evaluation,J215-R003 frame 128,Direct display observation; limited to this trial.
+215,economy,colony_fine_debit,100,MU,actual post-evaluation ledger,J215-R003 frame 158,Direct display observation; limited to this trial.
+215,economy,towing_fine_debit,15000,MU,actual post-evaluation ledger,J215-R003 frame 158,Direct display observation; limited to this trial.
+215,economy,balance,15628,MU,actual post-evaluation ledger,J215-R003 frame 158,Direct display observation; limited to this trial.

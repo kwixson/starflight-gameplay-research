@@ -1,0 +1,2 @@
+journal,archive_filename,research_title,archive_bytes,archive_sha256,zip_crc,run_logs,capture_records,hash_match,hash_mismatch,file_missing,key_attempts,first_utc,last_utc,archive_crc32
+215,Starflight_Journal_215.zip,"Bounded local maneuver, engine downgrade economics, and colony evaluation",1939709,b86f3fceaa2a696d4c87a0adc70210fe93f8b0613a60ca9cdb57f2e7ae3a79a1,pass,6,261,261,0,0,247,2026-12-24T14:28:28.600402+00:00,2026-12-24T14:36:30.014859+00:00,dcc9f658

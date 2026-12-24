@@ -1,5 +1,11 @@
 # Changelog
 
+## Journal 215 — 2026-12-24
+
+- Added one archive, 6 runs, 261 matching captures, 247 attempted inputs, 73 curated observations, no digest exceptions.
+- Observed actual engine downgrade net cash release and gravity-based colony rejection; bounded local maneuver did not confirm a new orbit.
+- Two normal-save checkpoints independently reopened; one setup abort retained; no new story discovery or universal causal model asserted.
+
 ## Journal 214 — 2026-12-24
 
 - Added one archive, 6 runs, 391 matching captures, 341 attempted inputs, 102 curated observations, no digest exceptions.
