@@ -1,0 +1,2 @@
+journal,archive_filename,research_title,archive_bytes,archive_sha256,zip_crc,run_logs,capture_records,hash_match,hash_mismatch,file_missing,key_attempts,first_utc,last_utc,archive_crc32
+202,Starflight_Journal_202.zip,"Recovery under treatment, cash-limited trade and terrain efficiency",2367065,a1c750023f29b5d23816da203ac37f693e28447b025123e65e769c9c00dcf51b,pass,6,442,442,0,0,593,2026-12-24T01:26:08.121222+00:00,2026-12-24T01:36:52.522669+00:00,1f24ff0a

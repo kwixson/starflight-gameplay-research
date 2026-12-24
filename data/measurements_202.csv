@@ -1,0 +1,87 @@
+journal,category,metric,value,unit,context,source_reference,qualification
+202,crew,vitality,75,percent,Fresh initial physician examination,J202-R001 frame 15,Direct display observation; limited to this trial.
+202,crew,durability,6,display units,Fresh initial physician examination,J202-R001 frame 15,Direct display observation; limited to this trial.
+202,crew,treatment_active,1,boolean,Fresh initial physician examination,J202-R001 frame 15,Direct display observation; limited to this trial.
+202,crew,wound,moderate,category,Fresh initial physician examination,J202-R001 frame 15,Direct display observation; limited to this trial.
+202,crew,vitality,77,percent,Fresh intermediate physician examination,J202-R001 frame 49,Direct display observation; limited to this trial.
+202,crew,durability,6,display units,Fresh intermediate physician examination,J202-R001 frame 49,Direct display observation; limited to this trial.
+202,crew,treatment_active,1,boolean,Fresh intermediate physician examination,J202-R001 frame 49,Direct display observation; limited to this trial.
+202,crew,wound,moderate,category,Fresh intermediate physician examination,J202-R001 frame 49,Direct display observation; limited to this trial.
+202,crew,vitality,79,percent,Fresh final physician examination,J202-R001 frame 59,Direct display observation; limited to this trial.
+202,crew,durability,6,display units,Fresh final physician examination,J202-R001 frame 59,Direct display observation; limited to this trial.
+202,crew,treatment_active,1,boolean,Fresh final physician examination,J202-R001 frame 59,Direct display observation; limited to this trial.
+202,crew,wound,moderate,category,Fresh final physician examination,J202-R001 frame 59,Direct display observation; limited to this trial.
+202,crew,ship_energy,12.5,display units,Fresh final physician examination,J202-R001 frame 59,Direct display observation; limited to this trial.
+202,crew,cargo_fill,28,percent,Fresh final physician examination,J202-R001 frame 59,Direct display observation; limited to this trial.
+202,crew,vitality_change,4,percentage points,Fresh examinations f15 to f59 during passive waiting on landed ship,J202-R001 frame 59,"Derived arithmetic; recovery under treatment, not controlled against untreated injury."
+202,crew,vitality,79,percent,Independent reopen and fresh exam,J202-R005 frame 15,Direct display observation; limited to this trial.
+202,crew,durability,6,display units,Independent reopen and fresh exam,J202-R005 frame 15,Direct display observation; limited to this trial.
+202,crew,treatment_active,1,boolean,Independent reopen and fresh exam,J202-R005 frame 15,Direct display observation; limited to this trial.
+202,crew,ship_energy,12.5,display units,Independent reopen and fresh exam,J202-R005 frame 15,Direct display observation; limited to this trial.
+202,exploration,sector_x,157,coordinate,Stellar entry confirmed,J202-R002 frame 6,Direct display observation; limited to this trial.
+202,exploration,sector_y,98,coordinate,Stellar entry confirmed,J202-R002 frame 6,Direct display observation; limited to this trial.
+202,exploration,ecosphere_inner,1,orbit,Stellar entry confirmed,J202-R002 frame 6,Direct display observation; limited to this trial.
+202,exploration,ecosphere_outer,3,orbit,Stellar entry confirmed,J202-R002 frame 6,Direct display observation; limited to this trial.
+202,exploration,ship_energy,12.5,display units,Fresh pre-navigation status,J202-R002 frame 23,Direct display observation; limited to this trial.
+202,exploration,cargo_fill,12,percent,Fresh pre-navigation status,J202-R002 frame 23,Direct display observation; limited to this trial.
+202,exploration,orbit_confirmed,0,boolean,"Bounded navigation trial; object positioning not resolved; f65, f74, f92, f101",J202-R002 frame 101,"Failed trial; no orbit invitation observed in captured frames, not proof of no accessible orbit."
+202,trade,balance,22566,MU,Fresh post-prior-save inventory,J202-R003 frame 34,Direct display observation; limited to this trial.
+202,trade,molybdenum,5.0,m3,Fresh post-prior-save inventory,J202-R003 frame 34,Direct display observation; limited to this trial.
+202,trade,tungsten,7.7,m3,Fresh post-prior-save inventory,J202-R003 frame 34,Direct display observation; limited to this trial.
+202,trade,chromium,11.4,m3,Fresh post-prior-save inventory,J202-R003 frame 34,Direct display observation; limited to this trial.
+202,trade,promethium,4.3,m3,Fresh post-prior-save inventory,J202-R003 frame 34,Direct display observation; limited to this trial.
+202,trade,fuel,20.0,m3,Fresh post-prior-save inventory,J202-R003 frame 34,Direct display observation; limited to this trial.
+202,trade,purchase_limit,22.5,m3,Fuel purchase quote,J202-R003 frame 81,Direct display observation; limited to this trial.
+202,trade,unit_price,1000,MU/m3,Fuel purchase quote,J202-R003 frame 81,Direct display observation; limited to this trial.
+202,trade,balance,22566,MU,Fuel purchase quote,J202-R003 frame 81,Direct display observation; limited to this trial.
+202,trade,fuel,42.5,m3,Purchase at quoted limit,J202-R003 frame 84,Direct display observation; limited to this trial.
+202,trade,balance,66,MU,Purchase at quoted limit,J202-R003 frame 84,Direct display observation; limited to this trial.
+202,trade,unit_price,1000,MU/m3,Purchase at quoted limit,J202-R003 frame 84,Direct display observation; limited to this trial.
+202,trade,purchase_limit,0.2,m3,Remaining cash limits another material quote,J202-R003 frame 91,Direct display observation; limited to this trial.
+202,trade,unit_price,320,MU/m3,Remaining cash limits another material quote,J202-R003 frame 91,Direct display observation; limited to this trial.
+202,trade,balance,66,MU,Remaining cash limits another material quote,J202-R003 frame 91,Direct display observation; limited to this trial.
+202,trade,fuel,42.5,m3,Fresh sell list after canceling second purchase,J202-R003 frame 100,Direct display observation; limited to this trial.
+202,trade,unit_value,1000,MU/m3,Fresh sell list after canceling second purchase,J202-R003 frame 100,Direct display observation; limited to this trial.
+202,trade,balance,66,MU,Fresh sell list after canceling second purchase,J202-R003 frame 100,Direct display observation; limited to this trial.
+202,exploration,latitude,-29,degree,Distinct southern site safe landing,J202-R004 frame 57,Direct display observation; limited to this trial.
+202,exploration,longitude,124,degree,Distinct southern site safe landing,J202-R004 frame 57,Direct display observation; limited to this trial.
+202,exploration,rover_energy,100,percent,Initial disembark at new site,J202-R004 frame 62,Direct display observation; limited to this trial.
+202,exploration,efficiency,43,percent,Initial disembark at new site,J202-R004 frame 62,Direct display observation; limited to this trial.
+202,exploration,cargo_fill,0,percent,Initial disembark at new site,J202-R004 frame 62,Direct display observation; limited to this trial.
+202,exploration,vitality,100,percent,Initial disembark at new site,J202-R004 frame 62,Direct display observation; limited to this trial.
+202,exploration,ship_distance,1,km,Initial disembark at new site,J202-R004 frame 62,Direct display observation; limited to this trial.
+202,exploration,rover_energy,99,percent,Four southward attempts; next terrain,J202-R004 frame 71,Direct display observation; limited to this trial.
+202,exploration,efficiency,48,percent,Four southward attempts; next terrain,J202-R004 frame 71,Direct display observation; limited to this trial.
+202,exploration,cargo_fill,0,percent,Four southward attempts; next terrain,J202-R004 frame 71,Direct display observation; limited to this trial.
+202,exploration,vitality,100,percent,Four southward attempts; next terrain,J202-R004 frame 71,Direct display observation; limited to this trial.
+202,exploration,ship_distance,5,km,Four southward attempts; next terrain,J202-R004 frame 71,Direct display observation; limited to this trial.
+202,exploration,rover_energy,98,percent,Four more southward attempts; visually different ground,J202-R004 frame 77,Direct display observation; limited to this trial.
+202,exploration,efficiency,69,percent,Four more southward attempts; visually different ground,J202-R004 frame 77,Direct display observation; limited to this trial.
+202,exploration,cargo_fill,0,percent,Four more southward attempts; visually different ground,J202-R004 frame 77,Direct display observation; limited to this trial.
+202,exploration,vitality,100,percent,Four more southward attempts; visually different ground,J202-R004 frame 77,Direct display observation; limited to this trial.
+202,exploration,ship_distance,9,km,Four more southward attempts; visually different ground,J202-R004 frame 77,Direct display observation; limited to this trial.
+202,exploration,rover_energy,97,percent,Eight northward attempts; back near ship,J202-R004 frame 87,Direct display observation; limited to this trial.
+202,exploration,efficiency,43,percent,Eight northward attempts; back near ship,J202-R004 frame 87,Direct display observation; limited to this trial.
+202,exploration,cargo_fill,0,percent,Eight northward attempts; back near ship,J202-R004 frame 87,Direct display observation; limited to this trial.
+202,exploration,vitality,100,percent,Eight northward attempts; back near ship,J202-R004 frame 87,Direct display observation; limited to this trial.
+202,exploration,ship_distance,1,km,Eight northward attempts; back near ship,J202-R004 frame 87,Direct display observation; limited to this trial.
+202,exploration,rover_energy,97,percent,At ship position,J202-R004 frame 91,Direct display observation; limited to this trial.
+202,exploration,efficiency,37,percent,At ship position,J202-R004 frame 91,Direct display observation; limited to this trial.
+202,exploration,vitality,100,percent,At ship position,J202-R004 frame 91,Direct display observation; limited to this trial.
+202,exploration,ship_distance,0,km,At ship position,J202-R004 frame 91,Direct display observation; limited to this trial.
+202,exploration,fuel,14.1,m3,After return to orbit; manifest only fuel,J202-R004 frame 112,Direct display observation; limited to this trial.
+202,exploration,mineral_acquisition,0,m3,After return to orbit; manifest only fuel,J202-R004 frame 112,Direct display observation; limited to this trial.
+202,exploration,fuel_delta,-0.2,m3,Prior verified J192 fuel14.3 to current fresh manifest14.1,J202-R004 frame 112,"Derived aggregate change over descent, rover travel, ascent and menus; not per-action rate."
+202,trade,fuel,20.0,m3,Resale at same unit value,J202-R003 frame 112,Direct display observation; limited to this trial.
+202,trade,balance,22566,MU,Resale at same unit value,J202-R003 frame 112,Direct display observation; limited to this trial.
+202,trade,sale_volume,22.5,m3,Resale at same unit value,J202-R003 frame 112,Direct display observation; limited to this trial.
+202,trade,unit_value,1000,MU/m3,Resale at same unit value,J202-R003 frame 112,Direct display observation; limited to this trial.
+202,trade,net_cash_change,0,MU,Round trip at displayed identical price; f34 to f112,J202-R003 frame 112,"Derived arithmetic; one trial, no claim about all items or locations."
+202,trade,molybdenum,5.0,m3,Final full manifest after round trip,J202-R003 frame 118,Direct display observation; limited to this trial.
+202,trade,tungsten,7.7,m3,Final full manifest after round trip,J202-R003 frame 118,Direct display observation; limited to this trial.
+202,trade,chromium,11.4,m3,Final full manifest after round trip,J202-R003 frame 118,Direct display observation; limited to this trial.
+202,trade,promethium,4.3,m3,Final full manifest after round trip,J202-R003 frame 118,Direct display observation; limited to this trial.
+202,trade,fuel,20.0,m3,Final full manifest after round trip,J202-R003 frame 118,Direct display observation; limited to this trial.
+202,trade,balance,22566,MU,Final full manifest after round trip,J202-R003 frame 118,Direct display observation; limited to this trial.
+202,exploration,latitude,-29,degree,Independent restored orbital save,J202-R006 frame 6,Direct display observation; limited to this trial.
+202,exploration,longitude,124,degree,Independent restored orbital save,J202-R006 frame 6,Direct display observation; limited to this trial.

@@ -1,5 +1,11 @@
 # Changelog
 
+## Journal 202 — 2026-12-23
+
+- Added one archive, 6 runs, 442 matching captures, 593 attempted inputs, 86 curated observations, no digest exceptions.
+- Observed partial medical recovery under treatment, a cash-limited fuel purchase and resale round trip, terrain-dependent rover efficiency and an unsuccessful orbit approach.
+- Two normal-save checkpoints independently reopened; no untreated control, no confirmed mineral pickup or new orbit.
+
 ## Journal 201 — 2026-12-23
 
 - Added one archive, 6 runs, 299 matching captures, 178 attempted inputs, 83 curated observations, no digest exceptions.
