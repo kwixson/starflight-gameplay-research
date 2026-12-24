@@ -1,0 +1,113 @@
+journal,category,metric,value,unit,context,source_reference,qualification
+218,trade,balance,28975,MU,restored depot buy inventory,J218-R001 frame 13,Direct display observation; limited to this trial.
+218,trade,fuel,13.4,m3,restored depot buy inventory,J218-R001 frame 13,Direct display observation; limited to this trial.
+218,trade,fuel_buy_quote,1000,MU/m3,restored depot buy inventory,J218-R001 frame 13,Direct display observation; limited to this trial.
+218,trade,maximum_buy,28.9,m3,initial actual quantity prompt,J218-R001 frame 23,Cash-limited interpretation consistent with display; beyond this trial untested.
+218,trade,balance,21675,MU,after actual fuel purchase,J218-R001 frame 26,Direct display observation; limited to this trial.
+218,trade,fuel,20.7,m3,after actual fuel purchase,J218-R001 frame 26,Direct display observation; limited to this trial.
+218,trade,fuel_buy_quote,1000,MU/m3,after actual fuel purchase,J218-R001 frame 26,Direct display observation; limited to this trial.
+218,trade,purchase_quantity,7.3,m3,actual trade,J218-R001 frame 26,Difference between frames 13 and 26.
+218,trade,purchase_debit,7300,MU,actual trade,J218-R001 frame 26,Difference between frames 13 and 26.
+218,trade,maximum_buy,21.6,m3,postpurchase actual quantity prompt,J218-R001 frame 29,Direct display observation; limited to this trial.
+218,trade,tungsten,1.1,m3,postpurchase sell inventory,J218-R001 frame 39,Direct display observation; limited to this trial.
+218,trade,chromium,7.9,m3,postpurchase sell inventory,J218-R001 frame 39,Direct display observation; limited to this trial.
+218,trade,promethium,4.3,m3,postpurchase sell inventory,J218-R001 frame 39,Direct display observation; limited to this trial.
+218,trade,fuel,20.7,m3,postpurchase sell inventory,J218-R001 frame 39,Direct display observation; limited to this trial.
+218,trade,fuel_sell_quote,1000,MU/m3,postpurchase sell inventory,J218-R001 frame 39,Direct display observation; limited to this trial.
+218,trade,maximum_sale,20.7,m3,fuel sale quantity prompt,J218-R001 frame 47,Direct display observation; limited to this trial.
+218,trade,fuel,18.1,m3,after actual partial resale,J218-R001 frame 50,Direct display observation; limited to this trial.
+218,trade,balance,24275,MU,after actual partial resale,J218-R001 frame 50,Direct display observation; limited to this trial.
+218,trade,fuel_sell_quote,1000,MU/m3,after actual partial resale,J218-R001 frame 50,Direct display observation; limited to this trial.
+218,trade,sale_quantity,2.6,m3,actual partial resale,J218-R001 frame 50,Difference between frames 39 and 50.
+218,trade,sale_credit,2600,MU,actual partial resale,J218-R001 frame 50,Difference between frames 26 and 50.
+218,trade,maximum_buy,24.2,m3,postresale fresh quantity prompt,J218-R001 frame 66,Direct display observation; limited to this trial.
+218,trade,balance,24275,MU,final fresh sell inventory,J218-R001 frame 77,Direct display observation; limited to this trial.
+218,trade,fuel,18.1,m3,final fresh sell inventory,J218-R001 frame 77,Direct display observation; limited to this trial.
+218,trade,tungsten,1.1,m3,final fresh sell inventory,J218-R001 frame 77,Direct display observation; limited to this trial.
+218,trade,chromium,7.9,m3,final fresh sell inventory,J218-R001 frame 77,Direct display observation; limited to this trial.
+218,trade,promethium,4.3,m3,final fresh sell inventory,J218-R001 frame 77,Direct display observation; limited to this trial.
+218,trade,net_fuel_gain,4.7,m3,purchase then partial resale,J218-R001 frame 77,Derived from f13 and f77; displayed precision only.
+218,trade,net_cash_delta,-4700,MU,purchase then partial resale,J218-R001 frame 77,Derived from f13 and f77; equal marginal purchase and sale price for fuel in this trial.
+218,surface,latitude_south,6,degree,initial vehicle state,J218-R002 frame 11,Direct display observation; limited to this trial.
+218,surface,longitude_east,38,degree,initial vehicle state,J218-R002 frame 11,Direct display observation; limited to this trial.
+218,surface,energy,100,percent,initial vehicle state,J218-R002 frame 11,Direct display observation; limited to this trial.
+218,surface,efficiency,32,percent,initial vehicle state,J218-R002 frame 11,Direct display observation; limited to this trial.
+218,surface,vitality,100,percent,initial vehicle state,J218-R002 frame 11,Direct display observation; limited to this trial.
+218,surface,cargo,0,percent,initial vehicle state,J218-R002 frame 11,Direct display observation; limited to this trial.
+218,surface,ship_range,1,km,initial vehicle state,J218-R002 frame 11,Direct display observation; limited to this trial.
+218,surface,gravity,0.7,display units,initial map report,J218-R002 frame 14,Direct display observation; limited to this trial.
+218,surface,temperature,subfreezing,category,initial map report,J218-R002 frame 14,Direct display observation; limited to this trial.
+218,surface,sky,overcast,category,initial map report,J218-R002 frame 14,Direct display observation; limited to this trial.
+218,surface,hydrosphere,methane,category,initial map report,J218-R002 frame 14,Direct display observation; limited to this trial.
+218,surface,latitude_south,7,degree,six southward steps,J218-R002 frame 41,Direct display observation; limited to this trial.
+218,surface,longitude_east,38,degree,six southward steps,J218-R002 frame 41,Direct display observation; limited to this trial.
+218,surface,energy,98,percent,six southward steps,J218-R002 frame 41,Direct display observation; limited to this trial.
+218,surface,efficiency,26,percent,six southward steps,J218-R002 frame 41,Direct display observation; limited to this trial.
+218,surface,vitality,100,percent,six southward steps,J218-R002 frame 41,Direct display observation; limited to this trial.
+218,surface,cargo,0,percent,six southward steps,J218-R002 frame 41,Direct display observation; limited to this trial.
+218,surface,ship_range,7,km,six southward steps,J218-R002 frame 41,Direct display observation; limited to this trial.
+218,surface,latitude_south,8,degree,"ten southward steps, new map sample",J218-R002 frame 50,Direct display observation; limited to this trial.
+218,surface,longitude_east,38,degree,"ten southward steps, new map sample",J218-R002 frame 50,Direct display observation; limited to this trial.
+218,surface,energy,97,percent,"ten southward steps, new map sample",J218-R002 frame 50,Direct display observation; limited to this trial.
+218,surface,efficiency,26,percent,"ten southward steps, new map sample",J218-R002 frame 50,Direct display observation; limited to this trial.
+218,surface,vitality,100,percent,"ten southward steps, new map sample",J218-R002 frame 50,Direct display observation; limited to this trial.
+218,surface,cargo,0,percent,"ten southward steps, new map sample",J218-R002 frame 50,Direct display observation; limited to this trial.
+218,surface,ship_range,11,km,"ten southward steps, new map sample",J218-R002 frame 50,Direct display observation; limited to this trial.
+218,surface,gravity,0.7,display units,"ten southward steps, new map sample",J218-R002 frame 50,Direct display observation; limited to this trial.
+218,surface,resource_listing_detected,0,boolean,bounded cargo inspection in southern sampled area,J218-R002 frame 57,No resource item visible in this attempt; not proof of absence in the area.
+218,surface,look_result_visible,0,boolean,bounded east-directed look attempt,J218-R002 frame 68,No identification visible; target selection itself unconfirmed.
+218,surface,latitude_south,6,degree,returned to original ship vicinity,J218-R002 frame 74,Direct display observation; limited to this trial.
+218,surface,longitude_east,38,degree,returned to original ship vicinity,J218-R002 frame 74,Direct display observation; limited to this trial.
+218,surface,energy,94,percent,returned to original ship vicinity,J218-R002 frame 74,Direct display observation; limited to this trial.
+218,surface,efficiency,32,percent,returned to original ship vicinity,J218-R002 frame 74,Direct display observation; limited to this trial.
+218,surface,vitality,100,percent,returned to original ship vicinity,J218-R002 frame 74,Direct display observation; limited to this trial.
+218,surface,ship_range,1,km,returned to original ship vicinity,J218-R002 frame 74,Direct display observation; limited to this trial.
+218,navigation,sector_x,145,coordinate,restored hyperspace start,J218-R003 frame 6,Direct display observation; limited to this trial.
+218,navigation,sector_y,107,coordinate,restored hyperspace start,J218-R003 frame 6,Direct display observation; limited to this trial.
+218,navigation,energy,26.2,display units,restored hyperspace start,J218-R003 frame 6,Direct display observation; limited to this trial.
+218,navigation,cargo,26,percent,restored hyperspace start,J218-R003 frame 6,Direct display observation; limited to this trial.
+218,navigation,damage,none,category,restored hyperspace start,J218-R003 frame 6,Direct display observation; limited to this trial.
+218,navigation,destination_x,166,coordinate,chart cursor rather than exact star center,J218-R003 frame 35,Direct display observation; limited to this trial.
+218,navigation,destination_y,120,coordinate,chart cursor rather than exact star center,J218-R003 frame 35,Direct display observation; limited to this trial.
+218,navigation,estimated_distance,24,display units,chart cursor rather than exact star center,J218-R003 frame 35,Direct display observation; limited to this trial.
+218,navigation,estimated_fuel,11,display units,chart cursor rather than exact star center,J218-R003 frame 35,Direct display observation; limited to this trial.
+218,navigation,energy,26.14,display units,chart exit before travel,J218-R003 frame 41,Direct display observation; limited to this trial.
+218,navigation,cargo,26,percent,chart exit before travel,J218-R003 frame 41,Direct display observation; limited to this trial.
+218,navigation,sector_x,157,coordinate,en route,J218-R003 frame 61,Direct display observation; limited to this trial.
+218,navigation,sector_y,119,coordinate,en route,J218-R003 frame 61,Direct display observation; limited to this trial.
+218,navigation,energy,21.16,display units,en route,J218-R003 frame 61,Direct display observation; limited to this trial.
+218,navigation,cargo,21,percent,en route,J218-R003 frame 61,Direct display observation; limited to this trial.
+218,navigation,sector_x,162,coordinate,last hyperspace status before entry,J218-R003 frame 67,Direct display observation; limited to this trial.
+218,navigation,sector_y,119,coordinate,last hyperspace status before entry,J218-R003 frame 67,Direct display observation; limited to this trial.
+218,navigation,energy,18.1,display units,last hyperspace status before entry,J218-R003 frame 67,Direct display observation; limited to this trial.
+218,navigation,cargo,18,percent,last hyperspace status before entry,J218-R003 frame 67,Direct display observation; limited to this trial.
+218,navigation,damage,none,category,last hyperspace status before entry,J218-R003 frame 67,Direct display observation; limited to this trial.
+218,navigation,energy_delta,-8.04,display units,chart exit to last pre-entry display,J218-R003 frame 67,Derived from frames 41 and 67. Not full route cost or matched chart endpoint.
+218,navigation,system_entry_confirmed,1,boolean,nearby actual stellar entry,J218-R003 frame 68,Direct display observation; limited to this trial.
+218,navigation,sector_x,163,coordinate,new local system visible,J218-R003 frame 69,Direct display observation; limited to this trial.
+218,navigation,sector_y,119,coordinate,new local system visible,J218-R003 frame 69,Direct display observation; limited to this trial.
+218,navigation,spectral_class,G,category,new local system visible,J218-R003 frame 69,Direct display observation; limited to this trial.
+218,navigation,ecosphere_min,3,orbit index,new local system visible,J218-R003 frame 69,Direct display observation; limited to this trial.
+218,navigation,ecosphere_max,5,orbit index,new local system visible,J218-R003 frame 69,Direct display observation; limited to this trial.
+218,navigation,stability,slightly unstable,category,new local system visible,J218-R003 frame 69,Direct display observation; limited to this trial.
+218,surface,ship_range,0,km,actual return to ship position,J218-R002 frame 85,Direct display observation; limited to this trial.
+218,surface,energy,93,percent,actual return to ship position,J218-R002 frame 85,Direct display observation; limited to this trial.
+218,surface,efficiency,39,percent,actual return to ship position,J218-R002 frame 85,Direct display observation; limited to this trial.
+218,surface,cargo,0,percent,actual return to ship position,J218-R002 frame 85,Direct display observation; limited to this trial.
+218,surface,vitality,100,percent,actual return to ship position,J218-R002 frame 85,Direct display observation; limited to this trial.
+218,surface,ship_range,0,km,independent normal save reopening,J218-R005 frame 6,Direct display observation; limited to this trial.
+218,surface,energy,93,percent,independent normal save reopening,J218-R005 frame 6,Direct display observation; limited to this trial.
+218,surface,efficiency,39,percent,independent normal save reopening,J218-R005 frame 6,Direct display observation; limited to this trial.
+218,surface,cargo,0,percent,independent normal save reopening,J218-R005 frame 6,Direct display observation; limited to this trial.
+218,surface,vitality,100,percent,independent normal save reopening,J218-R005 frame 6,Direct display observation; limited to this trial.
+218,navigation,sector_x,163,coordinate,independent normal save reopening,J218-R006 frame 6,Direct display observation; limited to this trial.
+218,navigation,sector_y,119,coordinate,independent normal save reopening,J218-R006 frame 6,Direct display observation; limited to this trial.
+218,navigation,spectral_class,G,category,independent normal save reopening,J218-R006 frame 6,Direct display observation; limited to this trial.
+218,navigation,ecosphere_min,3,orbit index,independent normal save reopening,J218-R006 frame 6,Direct display observation; limited to this trial.
+218,navigation,ecosphere_max,5,orbit index,independent normal save reopening,J218-R006 frame 6,Direct display observation; limited to this trial.
+218,navigation,stability,slightly unstable,category,independent normal save reopening,J218-R006 frame 6,Direct display observation; limited to this trial.
+218,trade,balance,24275,MU,"independent normal save reopening, fresh manifest",J218-R004 frame 21,Direct display observation; limited to this trial.
+218,trade,fuel,18.1,m3,"independent normal save reopening, fresh manifest",J218-R004 frame 21,Direct display observation; limited to this trial.
+218,trade,tungsten,1.1,m3,"independent normal save reopening, fresh manifest",J218-R004 frame 21,Direct display observation; limited to this trial.
+218,trade,chromium,7.9,m3,"independent normal save reopening, fresh manifest",J218-R004 frame 21,Direct display observation; limited to this trial.
+218,trade,promethium,4.3,m3,"independent normal save reopening, fresh manifest",J218-R004 frame 21,Direct display observation; limited to this trial.

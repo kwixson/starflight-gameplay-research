@@ -1,0 +1,2 @@
+journal,archive_filename,research_title,archive_bytes,archive_sha256,zip_crc,run_logs,capture_records,hash_match,hash_mismatch,file_missing,key_attempts,first_utc,last_utc,archive_crc32
+218,Starflight_Journal_218.zip,"Realized fuel resale, frozen southern traverse, and chart-guided stellar arrival",2165120,b1fdf1094b114d74af4f07d86f53e3e097b04275f749ee0d305d49c8f3c65e82,pass,6,342,342,0,0,538,2026-12-24T17:29:33.651319+00:00,2026-12-24T17:37:09.766686+00:00,a10c439e

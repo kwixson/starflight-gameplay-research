@@ -1,5 +1,11 @@
 # Changelog
 
+## Journal 218 — 2026-12-24
+
+- Added one archive, 6 runs, 342 matching captures, 538 attempted inputs, 112 curated observations, no digest exceptions.
+- Observed realized equal unit fuel buy/sell rates, a bounded frozen-world excursion, and chart-guided stellar entry.
+- Normal-save checkpoints independently reopened; refer to findings for experimental limits.
+
 ## Journal 217 — 2026-12-24
 
 - Added one archive, 7 runs, 788 matching captures, 1896 attempted inputs, 125 curated observations, no digest exceptions.
