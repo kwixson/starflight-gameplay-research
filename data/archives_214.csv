@@ -1,0 +1,2 @@
+journal,archive_filename,research_title,archive_bytes,archive_sha256,zip_crc,run_logs,capture_records,hash_match,hash_mismatch,file_missing,key_attempts,first_utc,last_utc,archive_crc32
+214,Starflight_Journal_214.zip,"Chart-guided stellar arrival, sensor repair, artifact-bearing storm abort",2409972,6e9c2ebeb8ab9e04be1bb956d1e19811b66f22fccd55f185d967609a8975dc20,pass,6,391,391,0,0,341,2026-12-24T13:28:59.659157+00:00,2026-12-24T13:36:45.857550+00:00,d432f7ee

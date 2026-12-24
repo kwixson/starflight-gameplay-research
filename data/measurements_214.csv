@@ -1,0 +1,103 @@
+journal,category,metric,value,unit,context,source_reference,qualification
+214,navigation,sector_x,123,coordinate,loaded interstellar source,J214-R001 frame 6,Direct display observation; limited to this trial.
+214,navigation,sector_y,107,coordinate,loaded interstellar source,J214-R001 frame 6,Direct display observation; limited to this trial.
+214,navigation,energy,13,display units,loaded interstellar source,J214-R001 frame 6,Direct display observation; limited to this trial.
+214,navigation,cargo,14,percent,loaded interstellar source,J214-R001 frame 6,Direct display observation; limited to this trial.
+214,navigation,weapons_armed,1,boolean,loaded interstellar source,J214-R001 frame 6,Direct display observation; limited to this trial.
+214,navigation,shields_raised,0,boolean,loaded interstellar source,J214-R001 frame 6,Direct display observation; limited to this trial.
+214,navigation,chart_destination_x,123,coordinate,"overshot chart cursor, not ship movement",J214-R001 frame 11,Direct display observation; limited to this trial.
+214,navigation,chart_destination_y,74,coordinate,"overshot chart cursor, not ship movement",J214-R001 frame 11,Direct display observation; limited to this trial.
+214,navigation,chart_distance,32,display units,"overshot chart cursor, not ship movement",J214-R001 frame 11,Direct display observation; limited to this trial.
+214,navigation,chart_estimated_fuel,15,display units,"overshot chart cursor, not ship movement",J214-R001 frame 11,Direct display observation; limited to this trial.
+214,navigation,sector_x,123,coordinate,selected chart destination,J214-R001 frame 40,Direct display observation; limited to this trial.
+214,navigation,sector_y,107,coordinate,selected chart destination,J214-R001 frame 40,Direct display observation; limited to this trial.
+214,navigation,chart_destination_x,125,coordinate,selected chart destination,J214-R001 frame 40,Direct display observation; limited to this trial.
+214,navigation,chart_destination_y,100,coordinate,selected chart destination,J214-R001 frame 40,Direct display observation; limited to this trial.
+214,navigation,chart_distance,6,display units,selected chart destination,J214-R001 frame 40,Direct display observation; limited to this trial.
+214,navigation,chart_estimated_fuel,2,display units,selected chart destination,J214-R001 frame 40,Direct display observation; limited to this trial.
+214,navigation,energy,12.94,display units,"map closed, ship still at source sector",J214-R001 frame 45,Direct display observation; limited to this trial.
+214,navigation,sector_x,123,coordinate,bounded chart route,J214-R001 frame 68,Direct display observation; limited to this trial.
+214,navigation,sector_y,105,coordinate,bounded chart route,J214-R001 frame 68,Direct display observation; limited to this trial.
+214,navigation,energy,12.54,display units,bounded chart route,J214-R001 frame 68,Direct display observation; limited to this trial.
+214,navigation,sector_x,125,coordinate,bounded chart route,J214-R001 frame 72,Direct display observation; limited to this trial.
+214,navigation,sector_y,104,coordinate,bounded chart route,J214-R001 frame 72,Direct display observation; limited to this trial.
+214,navigation,energy,11.7,display units,bounded chart route,J214-R001 frame 72,Direct display observation; limited to this trial.
+214,navigation,sector_x,125,coordinate,bounded chart route,J214-R001 frame 76,Direct display observation; limited to this trial.
+214,navigation,sector_y,102,coordinate,bounded chart route,J214-R001 frame 76,Direct display observation; limited to this trial.
+214,navigation,energy,10.38,display units,bounded chart route,J214-R001 frame 76,Direct display observation; limited to this trial.
+214,navigation,sector_x,125,coordinate,bounded chart route,J214-R001 frame 78,Direct display observation; limited to this trial.
+214,navigation,sector_y,101,coordinate,bounded chart route,J214-R001 frame 78,Direct display observation; limited to this trial.
+214,navigation,energy,10.38,display units,bounded chart route,J214-R001 frame 78,Direct display observation; limited to this trial.
+214,exploration,sector_x,125,coordinate,actual local-system arrival,J214-R001 frame 82,Direct display observation; limited to this trial.
+214,exploration,sector_y,100,coordinate,actual local-system arrival,J214-R001 frame 82,Direct display observation; limited to this trial.
+214,exploration,spectral_class,G,category,actual local-system arrival,J214-R001 frame 82,Direct display observation; limited to this trial.
+214,exploration,ecosphere_min,3,orbit index,actual local-system arrival,J214-R001 frame 82,Direct display observation; limited to this trial.
+214,exploration,ecosphere_max,5,orbit index,actual local-system arrival,J214-R001 frame 82,Direct display observation; limited to this trial.
+214,exploration,stability,slightly unstable,category,actual local-system arrival,J214-R001 frame 82,Direct display observation; limited to this trial.
+214,navigation,energy,9.5,display units,fresh science status after arrival,J214-R001 frame 98,Direct display observation; limited to this trial.
+214,navigation,cargo,10,percent,fresh science status after arrival,J214-R001 frame 98,Direct display observation; limited to this trial.
+214,navigation,weapons_armed,1,boolean,fresh science status after arrival,J214-R001 frame 98,Direct display observation; limited to this trial.
+214,navigation,shields_raised,0,boolean,fresh science status after arrival,J214-R001 frame 98,Direct display observation; limited to this trial.
+214,navigation,damage,none,category,fresh science status after arrival,J214-R001 frame 98,Direct display observation; limited to this trial.
+214,navigation,aggregate_energy_decline,3.5,display units,loaded 13.00 to post-arrival 9.50,J214-R001 frame 98,"Derived from frames 6 and 98; includes menu time and maneuver attempts, not a calibrated rate."
+214,navigation,sector_x,125,coordinate,independent reopen status,J214-R004 frame 8,Direct display observation; limited to this trial.
+214,navigation,sector_y,100,coordinate,independent reopen status,J214-R004 frame 8,Direct display observation; limited to this trial.
+214,navigation,energy,9.5,display units,independent reopen status,J214-R004 frame 8,Direct display observation; limited to this trial.
+214,crew,vitality,100,percent,fresh sole visible combat-history record,J214-R002 frame 16,Direct display observation; limited to this trial.
+214,crew,durability,6,display units,fresh sole visible combat-history record,J214-R002 frame 16,Direct display observation; limited to this trial.
+214,crew,wounded,0,boolean,fresh sole visible combat-history record,J214-R002 frame 16,Direct display observation; limited to this trial.
+214,crew,treatment_eligible,0,boolean,actual treatment refusal,J214-R002 frame 49,Direct display observation; limited to this trial.
+214,repair,hull_efficiency,50,percent,hull before sensor job,J214-R002 frame 78,Direct display observation; limited to this trial.
+214,repair,repair_estimate,3,days,hull before sensor job,J214-R002 frame 78,Direct display observation; limited to this trial.
+214,repair,sensor_efficiency,38,percent,sensor before selected job,J214-R002 frame 81,Direct display observation; limited to this trial.
+214,repair,sensor_operative,1,boolean,sensor before selected job,J214-R002 frame 81,Direct display observation; limited to this trial.
+214,repair,repair_estimate,3,days,sensor before selected job,J214-R002 frame 81,Direct display observation; limited to this trial.
+214,repair,damage_severity,heavy,category,sensor before selected job,J214-R002 frame 81,Direct display observation; limited to this trial.
+214,repair,sensor_job_started,1,boolean,actual repair start,J214-R002 frame 84,Direct display observation; limited to this trial.
+214,contact,unidentified_object_warning,1,boolean,object warning while repair underway; no identity or confirmed attack,J214-R002 frame 88,Direct display observation; limited to this trial.
+214,repair,sensor_efficiency,40,percent,fresh sensor job status,J214-R002 frame 93,Direct display observation; limited to this trial.
+214,repair,sensor_operative,1,boolean,fresh sensor job status,J214-R002 frame 93,Direct display observation; limited to this trial.
+214,repair,repair_estimate,3,days,fresh sensor job status,J214-R002 frame 93,Direct display observation; limited to this trial.
+214,repair,repair_active,1,boolean,fresh sensor job status,J214-R002 frame 93,Direct display observation; limited to this trial.
+214,repair,damage_severity,moderate,category,fresh sensor job status,J214-R002 frame 93,Direct display observation; limited to this trial.
+214,repair,hull_efficiency,50,percent,fresh reopen hull,J214-R005 frame 9,Direct display observation; limited to this trial.
+214,repair,sensor_efficiency,40,percent,fresh reopen sensor job,J214-R005 frame 12,Direct display observation; limited to this trial.
+214,repair,repair_active,1,boolean,fresh reopen sensor job,J214-R005 frame 12,Direct display observation; limited to this trial.
+214,surface,latitude,56,degrees north,new landing selection,J214-R003 frame 29,Direct display observation; limited to this trial.
+214,surface,longitude,160,degrees east,new landing selection,J214-R003 frame 29,Direct display observation; limited to this trial.
+214,surface,vitality,84,percent,electrical storm abort sample,J214-R003 frame 43,"Direct sampled display; prior vitality, causes, and rate not isolated."
+214,surface,rover_energy,100,percent,electrical storm abort sample,J214-R003 frame 43,"Direct sampled display; prior vitality, causes, and rate not isolated."
+214,surface,rover_efficiency,21,percent,electrical storm abort sample,J214-R003 frame 43,"Direct sampled display; prior vitality, causes, and rate not isolated."
+214,surface,rover_cargo,1,percent,electrical storm abort sample,J214-R003 frame 43,"Direct sampled display; prior vitality, causes, and rate not isolated."
+214,surface,vitality,64,percent,electrical storm abort sample,J214-R003 frame 46,"Direct sampled display; prior vitality, causes, and rate not isolated."
+214,surface,rover_energy,100,percent,electrical storm abort sample,J214-R003 frame 46,"Direct sampled display; prior vitality, causes, and rate not isolated."
+214,surface,rover_efficiency,14,percent,electrical storm abort sample,J214-R003 frame 46,"Direct sampled display; prior vitality, causes, and rate not isolated."
+214,surface,rover_cargo,1,percent,electrical storm abort sample,J214-R003 frame 46,"Direct sampled display; prior vitality, causes, and rate not isolated."
+214,surface,vitality,54,percent,electrical storm abort sample,J214-R003 frame 65,"Direct sampled display; prior vitality, causes, and rate not isolated."
+214,surface,rover_energy,100,percent,electrical storm abort sample,J214-R003 frame 65,"Direct sampled display; prior vitality, causes, and rate not isolated."
+214,surface,rover_efficiency,14,percent,electrical storm abort sample,J214-R003 frame 65,"Direct sampled display; prior vitality, causes, and rate not isolated."
+214,surface,rover_cargo,1,percent,electrical storm abort sample,J214-R003 frame 65,"Direct sampled display; prior vitality, causes, and rate not isolated."
+214,surface,vitality,55,percent,electrical storm abort sample,J214-R003 frame 69,"Direct sampled display; prior vitality, causes, and rate not isolated."
+214,surface,rover_energy,99,percent,electrical storm abort sample,J214-R003 frame 69,"Direct sampled display; prior vitality, causes, and rate not isolated."
+214,surface,rover_efficiency,13,percent,electrical storm abort sample,J214-R003 frame 69,"Direct sampled display; prior vitality, causes, and rate not isolated."
+214,surface,rover_cargo,1,percent,electrical storm abort sample,J214-R003 frame 69,"Direct sampled display; prior vitality, causes, and rate not isolated."
+214,surface,gravity,2.5,G,new locality conditions,J214-R003 frame 46,Direct display observation; limited to this trial.
+214,surface,local_temperature,tropical,category,new locality conditions,J214-R003 frame 46,Direct display observation; limited to this trial.
+214,surface,ship_locator_lost,1,boolean,new locality conditions,J214-R003 frame 46,Direct display observation; limited to this trial.
+214,surface,cargo_transfer_confirmed,1,boolean,actual emergency return while locator lost,J214-R003 frame 70,Direct display observation; limited to this trial.
+214,cargo,fuel_volume,11.1,display volume,fresh onboard after abort,J214-R003 frame 80,Direct display observation; limited to this trial.
+214,cargo,radial_specimen_volume,5.4,display volume,fresh onboard after abort,J214-R003 frame 80,Direct display observation; limited to this trial.
+214,cargo,radial_specimen_value,144,MU,fresh onboard after abort,J214-R003 frame 80,Direct display observation; limited to this trial.
+214,cargo,artifact_volume,0.3,display volume,artifact retained; efficacy not established,J214-R003 frame 84,Direct display observation; limited to this trial.
+214,cargo,artifact_value,15000,MU,artifact retained; efficacy not established,J214-R003 frame 84,Direct display observation; limited to this trial.
+214,crew,vitality,56,percent,fresh medical record after abort,J214-R003 frame 104,Direct display observation; limited to this trial.
+214,crew,durability,6,display units,fresh medical record after abort,J214-R003 frame 104,Direct display observation; limited to this trial.
+214,crew,treatment_started,1,boolean,actual care start,J214-R003 frame 109,Direct display observation; limited to this trial.
+214,crew,treatment_active,1,boolean,fresh exam,J214-R003 frame 114,Direct display observation; limited to this trial.
+214,crew,vitality,56,percent,fresh independent exam,J214-R006 frame 10,Direct display observation; limited to this trial.
+214,crew,durability,6,display units,fresh independent exam,J214-R006 frame 10,Direct display observation; limited to this trial.
+214,crew,treatment_active,1,boolean,fresh independent exam,J214-R006 frame 10,Direct display observation; limited to this trial.
+214,cargo,fuel_volume,11.1,display volume,fresh independent manifest,J214-R006 frame 26,Direct display observation; limited to this trial.
+214,cargo,radial_specimen_volume,5.4,display volume,fresh independent manifest,J214-R006 frame 26,Direct display observation; limited to this trial.
+214,cargo,artifact_volume,0.3,display volume,fresh independent artifact manifest,J214-R006 frame 30,Direct display observation; limited to this trial.
+214,cargo,artifact_value,15000,MU,fresh independent artifact manifest,J214-R006 frame 30,Direct display observation; limited to this trial.

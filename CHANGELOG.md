@@ -1,5 +1,11 @@
 # Changelog
 
+## Journal 214 — 2026-12-24
+
+- Added one archive, 6 runs, 391 matching captures, 341 attempted inputs, 102 curated observations, no digest exceptions.
+- Observed chart target arrival, operative sensor repair, and successful emergency return from a hazardous site with retained artifact.
+- Three normal-save checkpoints independently reopened; no new story discovery or universal causal model asserted.
+
 ## Journal 213 — 2026-12-24
 
 - Added one archive, 8 runs, 484 matching captures, 659 attempted inputs, 134 curated observations, no digest exceptions.
