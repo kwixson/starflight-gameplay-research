@@ -1,0 +1,2 @@
+journal,archive_filename,research_title,archive_bytes,archive_sha256,zip_crc,run_logs,capture_records,hash_match,hash_mismatch,file_missing,key_attempts,first_utc,last_utc,archive_crc32
+204,Starflight_Journal_204.zip,"Alternate diplomatic response, biological hazard, zinc docking and officer training",3849786,b60a50875c0dca4a9b8c93eaf23f6229c4621a85e4075ad6ff23ef716fa121b5,pass,7,744,744,0,0,1601,2026-12-24T03:24:06.404837+00:00,2026-12-24T03:37:21.804404+00:00,251d2262

@@ -1,0 +1,42 @@
+journal,category,metric,value,unit,context,source_reference,qualification
+204,travel,ecosphere_low,3,display units,G-class destination,J204-R001 frame 33,Direct display observation; limited to this trial.
+204,travel,ecosphere_high,5,display units,G-class destination,J204-R001 frame 33,Direct display observation; limited to this trial.
+204,diplomacy,binary_questions_observed,2,prompts,negative first answer then affirmative second; not controlled,J204-R001 frame 172,Direct display observation; limited to this trial.
+204,combat,missile_class,3,display class,"hostile encounter, withdrawal unverified",J204-R001 frame 192,Direct display observation; limited to this trial.
+204,biology,specimen_volume,16.3,m3,"existing cargo, not a new sample",J204-R002 frame 14,Direct display observation; limited to this trial.
+204,biology,specimen_display_value,1017,display units,"existing cargo, not a new sample",J204-R002 frame 14,Direct display observation; limited to this trial.
+204,exploration,latitude,32,degrees north,selected new landing,J204-R002 frame 63,Direct display observation; limited to this trial.
+204,exploration,longitude,117,degrees east,selected new landing,J204-R002 frame 63,Direct display observation; limited to this trial.
+204,biology,vitality,97,%,initial rover display,J204-R002 frame 77,Direct display observation; limited to this trial.
+204,biology,energy,100,%,initial rover display,J204-R002 frame 77,Direct display observation; limited to this trial.
+204,biology,efficiency,28,%,initial rover display,J204-R002 frame 77,Direct display observation; limited to this trial.
+204,biology,vitality,78,%,reptilian attack and locator lost,J204-R002 frame 80,Direct display observation; limited to this trial.
+204,biology,efficiency,14,%,reptilian attack and locator lost,J204-R002 frame 80,Direct display observation; limited to this trial.
+204,biology,energy,100,%,reptilian attack and locator lost,J204-R002 frame 80,Direct display observation; limited to this trial.
+204,biology,vitality,68,%,continued surface hazard,J204-R002 frame 81,Direct display observation; limited to this trial.
+204,biology,vitality,48,%,withdrawal not confirmed,J204-R002 frame 88,Direct display observation; limited to this trial.
+204,biology,energy,100,%,withdrawal not confirmed,J204-R002 frame 88,Direct display observation; limited to this trial.
+204,biology,rover_cargo,0,display units,withdrawal not confirmed,J204-R002 frame 88,Direct display observation; limited to this trial.
+204,mining,zinc,9.0,m3,cargo after lifting off,J204-R003 frame 32,Direct display observation; limited to this trial.
+204,mining,titanium,1.1,m3,cargo after lifting off,J204-R003 frame 32,Direct display observation; limited to this trial.
+204,mining,fuel,13.4,m3,cargo after lifting off,J204-R003 frame 32,Direct display observation; limited to this trial.
+204,exploration,mineral_abundance,23,display units,orbital readings; displayed lithosphere list not exhaustive in this case,J204-R003 frame 54,Direct display observation; limited to this trial.
+204,exploration,biological_abundance,0,display units,orbital readings; displayed lithosphere list not exhaustive in this case,J204-R003 frame 54,Direct display observation; limited to this trial.
+204,exploration,gravity,0.04,G,orbit analysis,J204-R003 frame 58,Direct display observation; limited to this trial.
+204,crew,assignment_slots_same_file,6,slots,distinct reassignment not confirmed,J204-R004 frame 26,Direct display observation; limited to this trial.
+204,finance,balance,19566,MU,before training,J204-R005 frame 6,Direct display observation; limited to this trial.
+204,crew,science,203,skill units,human file before training,J204-R005 frame 28,Direct display observation; limited to this trial.
+204,crew,communications,30,skill units,human file before training,J204-R005 frame 28,Direct display observation; limited to this trial.
+204,crew,learning_rate,9,display units,human file before training,J204-R005 frame 28,Direct display observation; limited to this trial.
+204,crew,session_cost,300,MU,communications quote,J204-R005 frame 38,Direct display observation; limited to this trial.
+204,crew,communications,192,skill units,18 sessions completed,J204-R005 frame 42,Direct display observation; limited to this trial.
+204,finance,balance,14166,MU,quote after eighteen sessions,J204-R005 frame 50,Direct display observation; limited to this trial.
+204,crew,communications,200,skill units,"one further session, increase eight",J204-R005 frame 54,Direct display observation; limited to this trial.
+204,crew,communications_maximum_report,1,event,further attempt refused,J204-R005 frame 62,Direct display observation; limited to this trial.
+204,crew,empty_file_training_refusal,1,event,empty file,J204-R005 frame 69,Direct display observation; limited to this trial.
+204,crew,available_sessions,6,sessions,science quote,J204-R005 frame 85,Direct display observation; limited to this trial.
+204,crew,balance,13866,MU,science quote,J204-R005 frame 85,Direct display observation; limited to this trial.
+204,crew,session_cost,300,MU,science quote,J204-R005 frame 85,Direct display observation; limited to this trial.
+204,crew,science,250,skill units,six more sessions; capped gain,J204-R005 frame 89,Direct display observation; limited to this trial.
+204,crew,science_maximum_report,1,event,further attempt refused,J204-R005 frame 95,Direct display observation; limited to this trial.
+204,finance,balance,12066,MU,fresh navigation quote; 7500 spent as calculated from start balance,J204-R005 frame 120,Direct display observation; limited to this trial.

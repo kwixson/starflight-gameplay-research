@@ -1,5 +1,11 @@
 # Changelog
 
+## Journal 204 — 2026-12-23
+
+- Added one archive, 7 runs, 744 matching captures, 1601 attempted inputs, 41 curated observations, no digest exceptions.
+- Observed a different binary reply in a repeat encounter, hostile biological contact, orbital resources and communications training.
+- Normal-save checkpoints independently reopened; no universal diplomatic, weather, or training mechanism asserted.
+
 ## Journal 203 — 2026-12-23
 
 - Added one archive, 8 runs, 534 matching captures, 957 attempted inputs, 95 curated observations, no digest exceptions.
