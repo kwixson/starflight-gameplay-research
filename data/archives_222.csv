@@ -1,0 +1,2 @@
+journal,archive_filename,research_title,archive_bytes,archive_sha256,zip_crc,run_logs,capture_records,hash_match,hash_mismatch,file_missing,key_attempts,first_utc,last_utc,archive_crc32
+222,Starflight_Journal_222.zip,"Mixed ore delivery feasibility, depot commodity trial, crew training and contact questions",3205393,f812218ac8afc17c965aa8f296a6ef3b0fed7ee464b00b7f35c8cc687b80f1f3,pass,8,466,466,0,0,848,2026-12-24T21:22:55.162071+00:00,2026-12-24T21:31:04.577009+00:00,aa5f8ab3

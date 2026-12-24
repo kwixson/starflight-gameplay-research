@@ -1,5 +1,11 @@
 # Changelog
 
+## Journal 222 — 2026-12-24
+
+- Added one archive, 8 runs, 466 matching captures, 848 attempted inputs, 131 curated observations, no digest exceptions.
+- Observed interstellar departure with retained mixed ore, partial aluminum resale, an engineering training cap with a partial final increment, and unverified historical speaker claims.
+- Normal-save checkpoints independently reopened; refer to findings for experimental limits.
+
 ## Journal 221 — 2026-12-24
 
 - Added one archive, 8 runs, 547 matching captures, 320 attempted inputs, 126 curated observations, no digest exceptions.

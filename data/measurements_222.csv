@@ -1,0 +1,132 @@
+journal,category,metric,value,unit,context,source_reference,qualification
+222,exploration,platinum,8.6,m3,Post-ascent mixed manifest,J222-R001 frame 31,Direct display observation; limited to this trial.
+222,exploration,gold,3.6,m3,Post-ascent mixed manifest,J222-R001 frame 31,Direct display observation; limited to this trial.
+222,exploration,fuel,13.7,m3,Post-ascent mixed manifest,J222-R001 frame 31,Direct display observation; limited to this trial.
+222,exploration,platinum_unit_quote,400,MU/m3,Post-ascent mixed manifest,J222-R001 frame 31,Direct display observation; limited to this trial.
+222,exploration,gold_unit_quote,380,MU/m3,Post-ascent mixed manifest,J222-R001 frame 31,Direct display observation; limited to this trial.
+222,exploration,sector_x,143,coordinate,Local system after orbit departure,J222-R001 frame 51,Direct display observation; limited to this trial.
+222,exploration,sector_y,82,coordinate,Local system after orbit departure,J222-R001 frame 51,Direct display observation; limited to this trial.
+222,exploration,spectral_class,F,class,Local system after orbit departure,J222-R001 frame 51,Direct display observation; limited to this trial.
+222,exploration,ecosphere_inner,4,orbit,Local system after orbit departure,J222-R001 frame 51,Direct display observation; limited to this trial.
+222,exploration,ecosphere_outer,6,orbit,Local system after orbit departure,J222-R001 frame 51,Direct display observation; limited to this trial.
+222,exploration,stability,slightly unstable,category,Local system after orbit departure,J222-R001 frame 51,Direct display observation; limited to this trial.
+222,navigation,initial_west_attempt,no visible movement,outcome,Local map and main view sampled from f51 to f59,J222-R001 frame 59,Failed bounded attempts; movement activation uncertain.
+222,navigation,marker_horizontal_change,48,display pixels,Small white map marker f65 to f74,J222-R001 frame 74,"Measured screenshot centroid displacement, not distance or per-input speed."
+222,navigation,marker_vertical_change,-26,display pixels,Small white map marker f74 to f80,J222-R001 frame 80,"Measured screenshot displacement, not distance."
+222,navigation,marker_vertical_change,-14,display pixels,Small white map marker f80 to f85,J222-R001 frame 85,"Measured screenshot displacement, not distance."
+222,navigation,sector_x,143,coordinate,Explicit system departure,J222-R001 frame 90,"Status sampled during transition, later fresh value differs; do not treat as stabilized."
+222,navigation,sector_y,89,coordinate,Explicit system departure,J222-R001 frame 90,"Status sampled during transition, later fresh value differs; do not treat as stabilized."
+222,navigation,energy_transition_display,13.7,display units,Explicit system departure,J222-R001 frame 90,"Status sampled during transition, later fresh value differs; do not treat as stabilized."
+222,navigation,cargo_transition_display,25,%,Explicit system departure,J222-R001 frame 90,"Status sampled during transition, later fresh value differs; do not treat as stabilized."
+222,navigation,damage,none,category,Explicit system departure,J222-R001 frame 90,"Status sampled during transition, later fresh value differs; do not treat as stabilized."
+222,navigation,current_x,143,coordinate,Verified home chart target,J222-R001 frame 109,Direct display observation; limited to this trial.
+222,navigation,current_y,89,coordinate,Verified home chart target,J222-R001 frame 109,Direct display observation; limited to this trial.
+222,navigation,destination_x,125,coordinate,Verified home chart target,J222-R001 frame 109,Direct display observation; limited to this trial.
+222,navigation,destination_y,100,coordinate,Verified home chart target,J222-R001 frame 109,Direct display observation; limited to this trial.
+222,navigation,estimated_distance,21,display units,Verified home chart target,J222-R001 frame 109,Direct display observation; limited to this trial.
+222,navigation,estimated_fuel,10,display units,Verified home chart target,J222-R001 frame 109,Direct display observation; limited to this trial.
+222,navigation,energy,10.7,display units,Postchart fresh status,J222-R001 frame 113,Direct display observation; limited to this trial.
+222,navigation,cargo,22,%,Postchart fresh status,J222-R001 frame 113,Direct display observation; limited to this trial.
+222,navigation,damage,none,category,Postchart fresh status,J222-R001 frame 113,Direct display observation; limited to this trial.
+222,navigation,shields,down,category,Postchart fresh status,J222-R001 frame 113,Direct display observation; limited to this trial.
+222,navigation,weapons,unarmed,category,Postchart fresh status,J222-R001 frame 113,Direct display observation; limited to this trial.
+222,navigation,platinum,8.6,m3,Fresh mixed ore interstellar manifest,J222-R001 frame 137,Direct display observation; limited to this trial.
+222,navigation,gold,3.6,m3,Fresh mixed ore interstellar manifest,J222-R001 frame 137,Direct display observation; limited to this trial.
+222,navigation,fuel,10.6,m3,Fresh mixed ore interstellar manifest,J222-R001 frame 137,Direct display observation; limited to this trial.
+222,navigation,energy,10.6,display units,Fresh mixed ore interstellar manifest,J222-R001 frame 137,Direct display observation; limited to this trial.
+222,navigation,cargo,22,%,Fresh mixed ore interstellar manifest,J222-R001 frame 137,Direct display observation; limited to this trial.
+222,navigation,margin_over_estimate,0.6,display units,Fuel10.6 compared with chart estimate10,J222-R001 frame 137,Arithmetic only; not safe reserve or guarantee of arrival.
+222,navigation,aggregate_display_fuel_change,-3.2,m3,J221 landed manifest 13.8 to f137 10.6,J222-R001 frame 137,"Not a rate; ascent, motion and intervening actions included."
+222,trade,listed_elements_including_fuel,6,count,Full sampled buy list,J222-R002 frame 16,"Specific sampled list, not universal stock."
+222,trade,platinum_buy_listing,absent,category,Full sampled buy list,J222-R002 frame 16,"Specific sampled list, not universal stock."
+222,trade,gold_buy_listing,absent,category,Full sampled buy list,J222-R002 frame 16,"Specific sampled list, not universal stock."
+222,trade,aluminum_holding,0,m3,Full sampled buy list,J222-R002 frame 16,"Specific sampled list, not universal stock."
+222,trade,aluminum_buy_quote,440,MU/m3,Full sampled buy list,J222-R002 frame 16,"Specific sampled list, not universal stock."
+222,trade,balance,24275,MU,Full sampled buy list,J222-R002 frame 16,"Specific sampled list, not universal stock."
+222,trade,aluminum_buy_quantity_ceiling,55.1,m3,Buy prompt,J222-R002 frame 32,Consistent with cash rounding; other constraints not isolated.
+222,trade,aluminum_holding,2.5,m3,After actual purchase,J222-R002 frame 36,Direct display observation; limited to this trial.
+222,trade,balance,23175,MU,After actual purchase,J222-R002 frame 36,Direct display observation; limited to this trial.
+222,trade,purchase_debit,1100,MU,After actual purchase,J222-R002 frame 36,Direct display observation; limited to this trial.
+222,trade,aluminum_holding,2.5,m3,Fresh sell view,J222-R002 frame 43,Direct display observation; limited to this trial.
+222,trade,aluminum_sell_quote,220,MU/m3,Fresh sell view,J222-R002 frame 43,Direct display observation; limited to this trial.
+222,trade,tungsten,1.1,m3,Fresh sell view,J222-R002 frame 43,Direct display observation; limited to this trial.
+222,trade,chromium,7.9,m3,Fresh sell view,J222-R002 frame 43,Direct display observation; limited to this trial.
+222,trade,promethium,4.3,m3,Fresh sell view,J222-R002 frame 43,Direct display observation; limited to this trial.
+222,trade,fuel,18.1,m3,Fresh sell view,J222-R002 frame 43,Direct display observation; limited to this trial.
+222,trade,aluminum_sale_quantity_ceiling,2.5,m3,Sale prompt,J222-R002 frame 48,Direct display observation; limited to this trial.
+222,trade,aluminum_holding,1.5,m3,After actual partial sale,J222-R002 frame 52,Direct display observation; limited to this trial.
+222,trade,balance,23395,MU,After actual partial sale,J222-R002 frame 52,Direct display observation; limited to this trial.
+222,trade,sale_credit,220,MU,After actual partial sale,J222-R002 frame 52,Direct display observation; limited to this trial.
+222,trade,net_cash_change,-880,MU,After actual partial sale,J222-R002 frame 52,Direct display observation; limited to this trial.
+222,trade,tungsten,1.1,m3,After actual partial sale,J222-R002 frame 52,Direct display observation; limited to this trial.
+222,trade,chromium,7.9,m3,After actual partial sale,J222-R002 frame 52,Direct display observation; limited to this trial.
+222,trade,promethium,4.3,m3,After actual partial sale,J222-R002 frame 52,Direct display observation; limited to this trial.
+222,trade,fuel,18.1,m3,After actual partial sale,J222-R002 frame 52,Direct display observation; limited to this trial.
+222,trade,quoted_resale_fraction,50,%,Sell quote 220 / buy quote 440,J222-R002 frame 43,Calculated for this commodity and sampled depot.
+222,trade,aluminum,1.5,m3,Independently reopened sell manifest,J222-R006 frame 16,Direct display observation; limited to this trial.
+222,trade,balance,23395,MU,Independently reopened sell manifest,J222-R006 frame 16,Direct display observation; limited to this trial.
+222,trade,tungsten,1.1,m3,Independently reopened sell manifest,J222-R006 frame 16,Direct display observation; limited to this trial.
+222,trade,chromium,7.9,m3,Independently reopened sell manifest,J222-R006 frame 16,Direct display observation; limited to this trial.
+222,trade,promethium,4.3,m3,Independently reopened sell manifest,J222-R006 frame 16,Direct display observation; limited to this trial.
+222,trade,fuel,18.1,m3,Independently reopened sell manifest,J222-R006 frame 16,Direct display observation; limited to this trial.
+222,crew,engineering,50,skill points,Insectoid engineer before training,J222-R003 frame 60,Direct display observation; limited to this trial.
+222,crew,science,30,skill points,Insectoid engineer before training,J222-R003 frame 60,Direct display observation; limited to this trial.
+222,crew,navigation,50,skill points,Insectoid engineer before training,J222-R003 frame 60,Direct display observation; limited to this trial.
+222,crew,communications,0,skill points,Insectoid engineer before training,J222-R003 frame 60,Direct display observation; limited to this trial.
+222,crew,medicine,0,skill points,Insectoid engineer before training,J222-R003 frame 60,Direct display observation; limited to this trial.
+222,crew,learning_rate,6,display units,Insectoid engineer before training,J222-R003 frame 60,Direct display observation; limited to this trial.
+222,crew,durability,8,display units,Insectoid engineer before training,J222-R003 frame 60,Direct display observation; limited to this trial.
+222,crew,vitality,100,%,Insectoid engineer before training,J222-R003 frame 60,Direct display observation; limited to this trial.
+222,crew,balance,20622,MU,Engineering training quote,J222-R003 frame 70,Direct display observation; limited to this trial.
+222,crew,session_cost,300,MU/session,Engineering training quote,J222-R003 frame 70,Direct display observation; limited to this trial.
+222,crew,session_ceiling,34,sessions,Engineering training quote,J222-R003 frame 70,Direct display observation; limited to this trial.
+222,crew,engineering,248,skill points,After 33 sessions,J222-R003 frame 75,Direct display observation; limited to this trial.
+222,crew,sessions,33,sessions,After 33 sessions,J222-R003 frame 75,Direct display observation; limited to this trial.
+222,crew,gain,198,skill points,After 33 sessions,J222-R003 frame 75,Direct display observation; limited to this trial.
+222,crew,balance,10722,MU,Final engineering session prompt,J222-R003 frame 82,Direct display observation; limited to this trial.
+222,crew,session_ceiling,1,sessions,Final engineering session prompt,J222-R003 frame 82,Direct display observation; limited to this trial.
+222,crew,session_cost,300,MU/session,Final engineering session prompt,J222-R003 frame 82,Direct display observation; limited to this trial.
+222,crew,engineering,250,skill points,After final session,J222-R003 frame 88,Direct display observation; limited to this trial.
+222,crew,marginal_gain,2,skill points,After final session,J222-R003 frame 88,Direct display observation; limited to this trial.
+222,crew,science,30,skill points,After final session,J222-R003 frame 88,Direct display observation; limited to this trial.
+222,crew,navigation,50,skill points,After final session,J222-R003 frame 88,Direct display observation; limited to this trial.
+222,crew,communications,0,skill points,After final session,J222-R003 frame 88,Direct display observation; limited to this trial.
+222,crew,medicine,0,skill points,After final session,J222-R003 frame 88,Direct display observation; limited to this trial.
+222,crew,vitality,100,%,After final session,J222-R003 frame 88,Direct display observation; limited to this trial.
+222,crew,durability,8,display units,After final session,J222-R003 frame 88,Direct display observation; limited to this trial.
+222,crew,cap_reselection,denied at maximum,outcome,Engineering selection after 34 sessions,J222-R003 frame 96,Direct display observation; limited to this trial.
+222,crew,empty_file_training,refused,outcome,Incidental file4 attempt,J222-R003 frame 101,Direct display observation; limited to this trial.
+222,crew,balance,10422,MU,Fresh other-skill prompt canceled without training,J222-R003 frame 110,Direct display observation; limited to this trial.
+222,crew,total_training_debit,10200,MU,From 20622 to 10422,J222-R003 frame 110,Calculated 34 x 300; final two-point increment still full price.
+222,crew,total_engineering_gain,200,skill points,From 50 to 250,J222-R003 frame 88,Calculated; does not indicate repair performance.
+222,crew,engineering,250,skill points,Independent reopened engineer,J222-R007 frame 6,Direct display observation; limited to this trial.
+222,crew,vitality,100,%,Independent reopened engineer,J222-R007 frame 6,Direct display observation; limited to this trial.
+222,crew,durability,8,display units,Independent reopened engineer,J222-R007 frame 6,Direct display observation; limited to this trial.
+222,crew,balance,10422,MU,"Reopened training quote, canceled",J222-R007 frame 13,Direct display observation; limited to this trial.
+222,communication,sector_x,150,coordinate,Recognized active contact,J222-R004 frame 6,Direct display observation; limited to this trial.
+222,communication,sector_y,98,coordinate,Recognized active contact,J222-R004 frame 6,Direct display observation; limited to this trial.
+222,communication,energy,15.4,display units,Recognized active contact,J222-R004 frame 6,Direct display observation; limited to this trial.
+222,communication,cargo,15,%,Recognized active contact,J222-R004 frame 6,Direct display observation; limited to this trial.
+222,communication,damage,none,category,Recognized active contact,J222-R004 frame 6,Direct display observation; limited to this trial.
+222,story,historical_response,substantive claim,outcome,Past imperial conflict inquiry,J222-R004 frame 26,"Speaker assertion, not verified history; paraphrased."
+222,story,reported_societies_destroyed,2,count,Historical inquiry,J222-R004 frame 26,"Speaker claim, not verified history or gameplay casualties."
+222,story,reported_ship_losses,4,ships,Other-races inquiry,J222-R004 frame 40,"Speaker claim about past conflict, not actual encounter outcome."
+222,story,reported_opposing_ships,1,ship,Other-races inquiry,J222-R004 frame 40,"Speaker claim, not independently verified."
+222,communication,sector_x,150,coordinate,Terminated recognized encounter,J222-R004 frame 52,Direct display observation; limited to this trial.
+222,communication,sector_y,98,coordinate,Terminated recognized encounter,J222-R004 frame 52,Direct display observation; limited to this trial.
+222,communication,energy,15.4,display units,Terminated recognized encounter,J222-R004 frame 52,Direct display observation; limited to this trial.
+222,communication,cargo,15,%,Terminated recognized encounter,J222-R004 frame 52,Direct display observation; limited to this trial.
+222,communication,damage,none,category,Terminated recognized encounter,J222-R004 frame 52,Direct display observation; limited to this trial.
+222,communication,encounter,terminated,category,Terminated recognized encounter,J222-R004 frame 52,Direct display observation; limited to this trial.
+222,communication,energy,15.4,display units,Independent reopened encounter,J222-R008 frame 6,Direct display observation; limited to this trial.
+222,communication,cargo,15,%,Independent reopened encounter,J222-R008 frame 6,Direct display observation; limited to this trial.
+222,communication,damage,none,category,Independent reopened encounter,J222-R008 frame 6,Direct display observation; limited to this trial.
+222,communication,encounter,terminated,category,Independent reopened encounter,J222-R008 frame 6,Direct display observation; limited to this trial.
+222,exploration,sector_x,143,coordinate,Independent reopened interstellar checkpoint,J222-R005 frame 6,Direct display observation; limited to this trial.
+222,exploration,sector_y,89,coordinate,Independent reopened interstellar checkpoint,J222-R005 frame 6,Direct display observation; limited to this trial.
+222,exploration,energy,10.6,display units,Independent reopened interstellar checkpoint,J222-R005 frame 6,Direct display observation; limited to this trial.
+222,exploration,cargo,22,%,Independent reopened interstellar checkpoint,J222-R005 frame 6,Direct display observation; limited to this trial.
+222,exploration,damage,none,category,Independent reopened interstellar checkpoint,J222-R005 frame 6,Direct display observation; limited to this trial.
+222,mining,platinum,8.6,m3,Fresh independent reopened cargo,J222-R005 frame 10,Direct display observation; limited to this trial.
+222,mining,gold,3.6,m3,Fresh independent reopened cargo,J222-R005 frame 10,Direct display observation; limited to this trial.
+222,mining,fuel,10.6,m3,Fresh independent reopened cargo,J222-R005 frame 10,Direct display observation; limited to this trial.
