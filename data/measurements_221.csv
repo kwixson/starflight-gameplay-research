@@ -1,0 +1,127 @@
+journal,category,metric,value,unit,context,source_reference,qualification
+221,mining,gold,3.6,m3,Starting ship manifest,J221-R001 frame 28,Direct display observation; limited to this trial.
+221,mining,fuel,13.8,m3,Starting ship manifest,J221-R001 frame 28,Direct display observation; limited to this trial.
+221,mining,rover_energy,100,%,Rover deployment,J221-R001 frame 36,Direct display observation; limited to this trial.
+221,mining,rover_vitality,100,%,Rover deployment,J221-R001 frame 36,Direct display observation; limited to this trial.
+221,mining,efficiency,20,%,Rover deployment,J221-R001 frame 36,Direct display observation; limited to this trial.
+221,mining,rover_cargo,0,%,Rover deployment,J221-R001 frame 36,Direct display observation; limited to this trial.
+221,mining,range_to_ship,1,km,Rover deployment,J221-R001 frame 36,Direct display observation; limited to this trial.
+221,exploration,gravity,0.41,G,Local survey,J221-R001 frame 39,Direct display observation; limited to this trial.
+221,exploration,atmosphere,none,category,Local survey,J221-R001 frame 39,Direct display observation; limited to this trial.
+221,exploration,temperature,extreme heat,category,Local survey,J221-R001 frame 39,Direct display observation; limited to this trial.
+221,mining,latitude,1,deg N,Northward exploration,J221-R001 frame 61,Direct display observation; limited to this trial.
+221,mining,longitude,110,deg W,Northward exploration,J221-R001 frame 61,Direct display observation; limited to this trial.
+221,mining,rover_energy,97,%,Northward exploration,J221-R001 frame 61,Direct display observation; limited to this trial.
+221,mining,efficiency,18,%,Northward exploration,J221-R001 frame 61,Direct display observation; limited to this trial.
+221,mining,rover_vitality,100,%,Northward exploration,J221-R001 frame 61,Direct display observation; limited to this trial.
+221,mining,range_to_ship,5,km,Northward exploration,J221-R001 frame 61,Direct display observation; limited to this trial.
+221,mining,latitude,1,deg N,Platinum located,J221-R001 frame 71,Direct display observation; limited to this trial.
+221,mining,longitude,110,deg W,Platinum located,J221-R001 frame 71,Direct display observation; limited to this trial.
+221,mining,range_to_ship,7,km,Platinum located,J221-R001 frame 71,Direct display observation; limited to this trial.
+221,mining,rover_energy,96,%,Platinum located,J221-R001 frame 71,Direct display observation; limited to this trial.
+221,mining,efficiency,17,%,Platinum located,J221-R001 frame 71,Direct display observation; limited to this trial.
+221,mining,rover_vitality,100,%,Platinum located,J221-R001 frame 71,Direct display observation; limited to this trial.
+221,mining,rover_cargo,0,%,Platinum located,J221-R001 frame 71,Direct display observation; limited to this trial.
+221,mining,platinum_ground,8.6,m3,Platinum located,J221-R001 frame 71,Direct display observation; limited to this trial.
+221,mining,platinum_unit_quote,400,MU/m3,Platinum located,J221-R001 frame 71,Direct display observation; limited to this trial.
+221,mining,potential_gross_value,3440,MU,Platinum quantity times quote,J221-R001 frame 71,Calculated 8.6 x 400; not realized sale.
+221,mining,platinum_in_rover,8.6,m3,After collection,J221-R001 frame 83,Direct display observation; limited to this trial.
+221,mining,rover_cargo,17,%,After collection,J221-R001 frame 83,Direct display observation; limited to this trial.
+221,mining,latitude,0,deg,Return to ship,J221-R001 frame 99,Direct display observation; limited to this trial.
+221,mining,longitude,110,deg W,Return to ship,J221-R001 frame 99,Direct display observation; limited to this trial.
+221,mining,range_to_ship,0,km,Return to ship,J221-R001 frame 99,Direct display observation; limited to this trial.
+221,mining,rover_energy,93,%,Return to ship,J221-R001 frame 99,Direct display observation; limited to this trial.
+221,mining,efficiency,21,%,Return to ship,J221-R001 frame 99,Direct display observation; limited to this trial.
+221,mining,rover_vitality,100,%,Return to ship,J221-R001 frame 99,Direct display observation; limited to this trial.
+221,mining,rover_cargo,17,%,Return to ship,J221-R001 frame 99,Direct display observation; limited to this trial.
+221,mining,energy_change,-7,percentage points,Rover from f36 to f99,J221-R001 frame 99,Calculated difference; not per-distance rate.
+221,mining,platinum,8.6,m3,Post-reboard manifest,J221-R001 frame 112,Direct display observation; limited to this trial.
+221,mining,gold,3.6,m3,Post-reboard manifest,J221-R001 frame 112,Direct display observation; limited to this trial.
+221,mining,fuel,13.8,m3,Post-reboard manifest,J221-R001 frame 112,Direct display observation; limited to this trial.
+221,mining,platinum,8.6,m3,Independent reopen manifest,J221-R006 frame 10,Direct display observation; limited to this trial.
+221,mining,gold,3.6,m3,Independent reopen manifest,J221-R006 frame 10,Direct display observation; limited to this trial.
+221,mining,fuel,13.8,m3,Independent reopen manifest,J221-R006 frame 10,Direct display observation; limited to this trial.
+221,mining,initial_save_attempt,failed,outcome,Cargo menu still open,J221-R001 frame 125,No completed save observed until f138.
+221,communication,sector_x,116,coordinate,Starting contact,J221-R002 frame 6,Direct display observation; limited to this trial.
+221,communication,sector_y,146,coordinate,Starting contact,J221-R002 frame 6,Direct display observation; limited to this trial.
+221,communication,energy,11.2,display units,Starting contact,J221-R002 frame 6,Direct display observation; limited to this trial.
+221,communication,cargo,27,%,Starting contact,J221-R002 frame 6,Direct display observation; limited to this trial.
+221,communication,damage,none,category,Starting contact,J221-R002 frame 6,Direct display observation; limited to this trial.
+221,communication,sensor_identification,empty,outcome,First moving target attempt,J221-R002 frame 31,Failed trial; motion and alignment unresolved.
+221,communication,sensor_identification,empty,outcome,Second moving target attempt,J221-R002 frame 41,Failed trial; contact was offset at f38.
+221,communication,posture,friendly,category,Outbound attempt,J221-R002 frame 69,Direct display observation; limited to this trial.
+221,communication,other_party_armed,yes,category,Before question,J221-R002 frame 85,Direct display observation; limited to this trial.
+221,communication,binary_response,affirmative,category,Question about fear/intimidation,J221-R002 frame 88,Direct display observation; limited to this trial.
+221,communication,other_party_armed,no,category,After affirmative response,J221-R002 frame 91,Sequence only; no causal attribution.
+221,story,old_empire_useful_detail,none observed,outcome,Historical inquiry,J221-R002 frame 106,Reply was dismissive; does not rule out other responses.
+221,story,ancient_veneration_claim,present,outcome,Ancient-history inquiry,J221-R002 frame 120,"Claim by interlocutor, not independently established history."
+221,communication,sector_x,116,coordinate,Termination readback,J221-R002 frame 129,Direct display observation; limited to this trial.
+221,communication,sector_y,145,coordinate,Termination readback,J221-R002 frame 129,Direct display observation; limited to this trial.
+221,communication,energy,11.2,display units,Termination readback,J221-R002 frame 129,Direct display observation; limited to this trial.
+221,communication,cargo,27,%,Termination readback,J221-R002 frame 129,Direct display observation; limited to this trial.
+221,communication,damage,none,category,Termination readback,J221-R002 frame 129,Direct display observation; limited to this trial.
+221,communication,shields,down,category,Termination readback,J221-R002 frame 129,Direct display observation; limited to this trial.
+221,communication,weapons,unarmed,category,Termination readback,J221-R002 frame 129,Direct display observation; limited to this trial.
+221,communication,energy,11.2,display units,Independent reopen,J221-R007 frame 6,Direct display observation; limited to this trial.
+221,communication,cargo,27,%,Independent reopen,J221-R007 frame 6,Direct display observation; limited to this trial.
+221,communication,damage,none,category,Independent reopen,J221-R007 frame 6,Direct display observation; limited to this trial.
+221,communication,encounter,terminated,category,Independent reopen,J221-R007 frame 6,Direct display observation; limited to this trial.
+221,combat,sector_x,123,coordinate,Prior armed state,J221-R003 frame 6,Direct display observation; limited to this trial.
+221,combat,sector_y,107,coordinate,Prior armed state,J221-R003 frame 6,Direct display observation; limited to this trial.
+221,combat,energy,13.0,display units,Prior armed state,J221-R003 frame 6,Direct display observation; limited to this trial.
+221,combat,cargo,14,%,Prior armed state,J221-R003 frame 6,Direct display observation; limited to this trial.
+221,combat,weapons,armed,category,Prior armed state,J221-R003 frame 6,Direct display observation; limited to this trial.
+221,combat,energy,12.84,display units,Shields raised after disarm,J221-R003 frame 22,Direct display observation; limited to this trial.
+221,combat,shields,up,category,Shields raised after disarm,J221-R003 frame 22,Direct display observation; limited to this trial.
+221,combat,weapons,unarmed,category,Shields raised after disarm,J221-R003 frame 22,Direct display observation; limited to this trial.
+221,combat,sector_x,126,coordinate,Travel then contact,J221-R003 frame 53,Direct display observation; limited to this trial.
+221,combat,sector_y,109,coordinate,Travel then contact,J221-R003 frame 53,Direct display observation; limited to this trial.
+221,combat,energy,11.34,display units,Travel then contact,J221-R003 frame 53,Direct display observation; limited to this trial.
+221,combat,cargo,12,%,Travel then contact,J221-R003 frame 53,Direct display observation; limited to this trial.
+221,combat,combat_menu_entry,accepted,outcome,Weapons disarmed,J221-R003 frame 64,Direct display observation; limited to this trial.
+221,combat,firing_attempts,1,attempt,Disarmed trigger trial,J221-R003 frame 65,Direct display observation; limited to this trial.
+221,combat,firing_result,explicit refusal,outcome,Disarmed trigger trial,J221-R003 frame 65,No successful outgoing discharge observed.
+221,combat,energy,11.2,display units,After refused trigger,J221-R003 frame 71,Direct display observation; limited to this trial.
+221,combat,damage,none,category,After refused trigger,J221-R003 frame 71,Direct display observation; limited to this trial.
+221,combat,weapons,unarmed,category,After refused trigger,J221-R003 frame 71,Direct display observation; limited to this trial.
+221,combat,full_engineering_bars,7,bars,Fresh engineering visit,J221-R003 frame 90,Visual count only; not numeric component levels.
+221,communication,tribute_transfer,not observed,outcome,Terminated partial communication,J221-R003 frame 135,No agreed transfer observed; not a definitive inventory audit.
+221,combat,other_party_armed,yes,category,After communications terminated,J221-R003 frame 139,Direct display observation; limited to this trial.
+221,combat,sector_x,126,coordinate,Last observed hostile state,J221-R003 frame 149,Direct display observation; limited to this trial.
+221,combat,sector_y,109,coordinate,Last observed hostile state,J221-R003 frame 149,Direct display observation; limited to this trial.
+221,combat,energy,10.8,display units,Last observed hostile state,J221-R003 frame 149,Direct display observation; limited to this trial.
+221,combat,cargo,11,%,Last observed hostile state,J221-R003 frame 149,Direct display observation; limited to this trial.
+221,combat,damage,none,category,Last observed hostile state,J221-R003 frame 149,Direct display observation; limited to this trial.
+221,combat,shields,up,category,Last observed hostile state,J221-R003 frame 149,Direct display observation; limited to this trial.
+221,combat,weapons,unarmed,category,Last observed hostile state,J221-R003 frame 149,Direct display observation; limited to this trial.
+221,combat,energy,10.8,display units,Research-only state independently reopened,J221-R008 frame 6,Direct display observation; limited to this trial.
+221,combat,cargo,11,%,Research-only state independently reopened,J221-R008 frame 6,Direct display observation; limited to this trial.
+221,combat,damage,none,category,Research-only state independently reopened,J221-R008 frame 6,Direct display observation; limited to this trial.
+221,combat,weapons,unarmed,category,Research-only state independently reopened,J221-R008 frame 6,Direct display observation; limited to this trial.
+221,combat,hostile_contact,still present,category,Research-only state independently reopened,J221-R008 frame 6,Direct display observation; limited to this trial.
+221,equipment,mass,134,t,Before laser purchase,J221-R004 frame 6,Direct display observation; limited to this trial.
+221,equipment,rated_acceleration,7,G,Before laser purchase,J221-R004 frame 6,Direct display observation; limited to this trial.
+221,equipment,fuel,13.4,m3,Before laser purchase,J221-R004 frame 6,Direct display observation; limited to this trial.
+221,equipment,balance,11609,MU,Before laser purchase,J221-R004 frame 6,Direct display observation; limited to this trial.
+221,equipment,cargo_pods,2,count,Before laser purchase,J221-R004 frame 6,Direct display observation; limited to this trial.
+221,equipment,engine_class,2,class,Before laser purchase,J221-R004 frame 6,Direct display observation; limited to this trial.
+221,equipment,shield_class,2,class,Before laser purchase,J221-R004 frame 6,Direct display observation; limited to this trial.
+221,equipment,armor_class,1,class,Before laser purchase,J221-R004 frame 6,Direct display observation; limited to this trial.
+221,equipment,laser_class,0,class,Before laser purchase,J221-R004 frame 6,Direct display observation; limited to this trial.
+221,equipment,laser_purchase_quote,8000,MU,Class 1 laser,J221-R004 frame 13,Direct display observation; limited to this trial.
+221,equipment,mass,139,t,After purchase,J221-R004 frame 17,Direct display observation; limited to this trial.
+221,equipment,rated_acceleration,7,G,After purchase,J221-R004 frame 17,Direct display observation; limited to this trial.
+221,equipment,fuel,13.4,m3,After purchase,J221-R004 frame 17,Direct display observation; limited to this trial.
+221,equipment,balance,3609,MU,After purchase,J221-R004 frame 17,Direct display observation; limited to this trial.
+221,equipment,laser_class,1,class,After purchase,J221-R004 frame 17,Direct display observation; limited to this trial.
+221,equipment,mass_change,5,t,Before/after f6 and f17,J221-R004 frame 17,Calculated; no actual acceleration trial.
+221,equipment,balance_change,-8000,MU,Before/after f6 and f17,J221-R004 frame 17,Calculated actual debit.
+221,equipment,replacement_reselection,removal required,outcome,Laser category reselected,J221-R004 frame 30,Not affordability denial.
+221,equipment,laser_resale_quote,7600,MU,Class 1 laser,J221-R004 frame 52,Quote only; no sale.
+221,equipment,quoted_resale_fraction,95,%,Quote divided by purchase,J221-R004 frame 52,Calculated; unrealized.
+221,equipment,quoted_spread,400,MU,Purchase less resale quote,J221-R004 frame 52,Calculated; unrealized.
+221,equipment,mass,139,t,Independent reopen,J221-R005 frame 6,Direct display observation; limited to this trial.
+221,equipment,rated_acceleration,7,G,Independent reopen,J221-R005 frame 6,Direct display observation; limited to this trial.
+221,equipment,fuel,13.4,m3,Independent reopen,J221-R005 frame 6,Direct display observation; limited to this trial.
+221,equipment,balance,3609,MU,Independent reopen,J221-R005 frame 6,Direct display observation; limited to this trial.
+221,equipment,laser_class,1,class,Independent reopen,J221-R005 frame 6,Direct display observation; limited to this trial.

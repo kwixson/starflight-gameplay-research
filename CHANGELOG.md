@@ -1,5 +1,11 @@
 # Changelog
 
+## Journal 221 — 2026-12-24
+
+- Added one archive, 8 runs, 547 matching captures, 320 attempted inputs, 126 curated observations, no digest exceptions.
+- Observed platinum retrieval and transfer, historical-contact responses and failed scans, a disarmed weapon firing refusal, and laser purchase and quoted resale tradeoffs.
+- Normal-save checkpoints independently reopened; refer to findings for experimental limits.
+
 ## Journal 220 — 2026-12-24
 
 - Added one archive, 8 runs, 450 capture records, 449 matching, 345 attempted inputs, 94 curated observations, one retained filename-reuse digest mismatch.
