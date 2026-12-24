@@ -1,5 +1,11 @@
 # Changelog
 
+## Journal 205 — 2026-12-23
+
+- Added one archive, 7 runs, 547 matching captures, 1098 attempted inputs, 61 curated observations, no digest exceptions.
+- Continued material delivery, personnel records and exploration experiments.
+- Normal-save checkpoints independently reopened; no universal trade or environmental mechanism asserted.
+
 ## Journal 204 — 2026-12-23
 
 - Added one archive, 7 runs, 744 matching captures, 1601 attempted inputs, 41 curated observations, no digest exceptions.

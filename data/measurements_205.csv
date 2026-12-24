@@ -1,0 +1,62 @@
+journal,category,metric,value,unit,context,source_reference,qualification
+205,trade,zinc_volume,9.0,m3,reopened shipment market sell list,J205-R001 frame 42,Direct display observation; limited to this trial.
+205,trade,zinc_unit_value,140,MU/m3,reopened shipment market sell list,J205-R001 frame 42,Direct display observation; limited to this trial.
+205,trade,titanium_volume,1.1,m3,reopened shipment market sell list,J205-R001 frame 42,Direct display observation; limited to this trial.
+205,trade,titanium_unit_value,240,MU/m3,reopened shipment market sell list,J205-R001 frame 42,Direct display observation; limited to this trial.
+205,trade,fuel_volume,13.4,m3,reopened shipment market sell list,J205-R001 frame 42,Direct display observation; limited to this trial.
+205,trade,balance,32485,MU,reopened shipment market sell list,J205-R001 frame 42,Direct display observation; limited to this trial.
+205,trade,maximum_zinc_sale_quantity,9.0,m3,sell prompt,J205-R001 frame 60,Direct display observation; limited to this trial.
+205,trade,balance,33745,MU,whole zinc quantity sold,J205-R001 frame 64,Direct display observation; limited to this trial.
+205,trade,zinc_remaining,0,m3,whole zinc quantity sold,J205-R001 frame 64,Direct display observation; limited to this trial.
+205,trade,titanium_remaining,1.1,m3,whole zinc quantity sold,J205-R001 frame 64,Direct display observation; limited to this trial.
+205,trade,zinc_credit,1260,MU,calculated from balance change f42 to f64,J205-R001 frame 64,Derived arithmetic from observed balances; limited to this trial.
+205,trade,balance,34009,MU,whole titanium quantity sold; only fuel remains,J205-R001 frame 70,Direct display observation; limited to this trial.
+205,trade,titanium_remaining,0,m3,whole titanium quantity sold; only fuel remains,J205-R001 frame 70,Direct display observation; limited to this trial.
+205,trade,fuel_volume,13.4,m3,whole titanium quantity sold; only fuel remains,J205-R001 frame 70,Direct display observation; limited to this trial.
+205,trade,titanium_credit,264,MU,calculated from balance change f64 to f70,J205-R001 frame 70,Derived arithmetic from observed balances; limited to this trial.
+205,finance,balance,34009,MU,independent reopen bank,J205-R005 frame 6,Direct display observation; limited to this trial.
+205,finance,net_trade_entry,1524,MU,independent reopen bank,J205-R005 frame 6,Direct display observation; limited to this trial.
+205,finance,balance,34009,MU,fresh bank visit; combined trade transaction,J205-R001 frame 128,Direct display observation; limited to this trial.
+205,finance,net_trade_entry,1524,MU,fresh bank visit; combined trade transaction,J205-R001 frame 128,Direct display observation; limited to this trial.
+205,crew,science,250,skill units,human starting skills,J205-R002 frame 6,Direct display observation; limited to this trial.
+205,crew,communications,200,skill units,human starting skills,J205-R002 frame 6,Direct display observation; limited to this trial.
+205,crew,science,50,skill units,new synthetic candidate created in file 2,J205-R002 frame 24,Direct display observation; limited to this trial.
+205,crew,navigation,150,skill units,new synthetic candidate created in file 2,J205-R002 frame 24,Direct display observation; limited to this trial.
+205,crew,engineering,100,skill units,new synthetic candidate created in file 2,J205-R002 frame 24,Direct display observation; limited to this trial.
+205,crew,communications,0,skill units,new synthetic candidate created in file 2,J205-R002 frame 24,Direct display observation; limited to this trial.
+205,crew,medicine,20,skill units,new synthetic candidate created in file 2,J205-R002 frame 24,Direct display observation; limited to this trial.
+205,crew,vitality,100,%,new synthetic candidate created in file 2,J205-R002 frame 24,Direct display observation; limited to this trial.
+205,crew,durability,10,display units,new synthetic candidate created in file 2,J205-R002 frame 24,Direct display observation; limited to this trial.
+205,crew,learning_rate,0,display units,new synthetic candidate created in file 2,J205-R002 frame 24,Direct display observation; limited to this trial.
+205,crew,training_refused,1,event,synthetic candidate explicit refusal,J205-R002 frame 27,Direct display observation; limited to this trial.
+205,crew,synthetic_assignments,1,roles,engineering only,J205-R002 frame 68,Direct display observation; limited to this trial.
+205,crew,synthetic_assignments,2,roles,two distinct officers; selected synthetic navigator and engineer,J205-R002 frame 83,Direct display observation; limited to this trial.
+205,crew,human_assignments,4,roles,two distinct officers; selected synthetic navigator and engineer,J205-R002 frame 83,Direct display observation; limited to this trial.
+205,exploration,latitude,57,degrees north,new landing site,J205-R003 frame 32,Direct display observation; limited to this trial.
+205,exploration,longitude,125,degrees west,new landing site,J205-R003 frame 32,Direct display observation; limited to this trial.
+205,exploration,vitality,100,%,rover deployment,J205-R003 frame 38,Direct display observation; limited to this trial.
+205,exploration,energy,100,%,rover deployment,J205-R003 frame 38,Direct display observation; limited to this trial.
+205,exploration,efficiency,32,%,rover deployment,J205-R003 frame 38,Direct display observation; limited to this trial.
+205,exploration,ship_distance,1,km,rover deployment,J205-R003 frame 38,Direct display observation; limited to this trial.
+205,exploration,cargo,0,% full,rover deployment,J205-R003 frame 38,Direct display observation; limited to this trial.
+205,exploration,ship_distance,6,km,after east and south movement attempts,J205-R003 frame 64,Direct display observation; limited to this trial.
+205,exploration,vitality,100,%,after east and south movement attempts,J205-R003 frame 64,Direct display observation; limited to this trial.
+205,exploration,energy,98,%,after east and south movement attempts,J205-R003 frame 64,Direct display observation; limited to this trial.
+205,exploration,efficiency,37,%,after east and south movement attempts,J205-R003 frame 64,Direct display observation; limited to this trial.
+205,exploration,ship_distance,0,km,successful rover return,J205-R003 frame 75,Direct display observation; limited to this trial.
+205,exploration,vitality,100,%,successful rover return,J205-R003 frame 75,Direct display observation; limited to this trial.
+205,exploration,energy,96,%,successful rover return,J205-R003 frame 75,Direct display observation; limited to this trial.
+205,exploration,efficiency,30,%,successful rover return,J205-R003 frame 75,Direct display observation; limited to this trial.
+205,exploration,cargo,0,% full,successful rover return,J205-R003 frame 75,Direct display observation; limited to this trial.
+205,exploration,fuel_after_ascent,13.9,m3,only fuel present in ship manifest,J205-R003 frame 100,Direct display observation; limited to this trial.
+205,exploration,fuel_change,-0.2,m3,"versus J202 R004 end manifest, combined roundtrip difference",J205-R003 frame 100,Derived difference; no isolated rate.
+205,travel,energy,20.5,display units,"end of unsuccessful approach, no new orbit",J205-R004 frame 117,Direct display observation; limited to this trial.
+205,travel,cargo,20,%,"end of unsuccessful approach, no new orbit",J205-R004 frame 117,Direct display observation; limited to this trial.
+205,travel,damage_present,0,boolean,"end of unsuccessful approach, no new orbit",J205-R004 frame 117,Direct display observation; limited to this trial.
+205,crew,synthetic_assignments,2,roles,independent reopen assignment,J205-R006 frame 6,Direct display observation; limited to this trial.
+205,crew,human_assignments,4,roles,independent reopen assignment,J205-R006 frame 6,Direct display observation; limited to this trial.
+205,crew,navigation,150,skill units,independent reopen assignment,J205-R006 frame 6,Direct display observation; limited to this trial.
+205,crew,engineering,100,skill units,independent reopen assignment,J205-R006 frame 6,Direct display observation; limited to this trial.
+205,crew,navigator_assignment_verified,1,event,operational navigator control label matched assigned officer; docked,J205-R006 frame 33,Direct display observation; limited to this trial.
+205,crew,engineer_assignment_verified,1,event,operational engineer control label matched assigned officer; docked,J205-R006 frame 50,Direct display observation; limited to this trial.
+205,exploration,reopened_fuel,13.9,m3,independent fresh cargo manifest,J205-R007 frame 9,Direct display observation; limited to this trial.

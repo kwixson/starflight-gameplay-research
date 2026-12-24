@@ -1,0 +1,2 @@
+journal,archive_filename,research_title,archive_bytes,archive_sha256,zip_crc,run_logs,capture_records,hash_match,hash_mismatch,file_missing,key_attempts,first_utc,last_utc,archive_crc32
+205,Starflight_Journal_205.zip,"Zinc trade, personnel diversification and exploration",3356610,73ad541db2c3868ffb36dd77b9af7a0c6a644d6270e0dadb90fa99161618c5b0,pass,7,547,547,0,0,1098,2026-12-24T04:28:10.924087+00:00,2026-12-24T04:37:07.497657+00:00,2e83c263
