@@ -1,5 +1,11 @@
 # Changelog
 
+## Journal 207 — 2026-12-24
+
+- Added one archive, 10 runs, 473 matching captures, 669 attempted inputs, 108 curated observations, no digest exceptions.
+- Compared engine replacement under heavier equipment load, repeat mineral transfer, specialist training and bounded flight trials.
+- Normal-save checkpoints independently reopened; no universal equipment, navigation or environmental mechanism asserted.
+
 ## Journal 206 — 2026-12-24
 
 - Added one archive, 9 runs, 829 matching captures, 1030 attempted inputs, 117 curated observations, no digest exceptions.

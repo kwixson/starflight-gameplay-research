@@ -1,0 +1,109 @@
+journal,category,metric,value,unit,context,source_reference,qualification
+207,equipment,engine_class,1,class,Initial,J207-R001 frame 6,Docked configuration rating only; not measured in flight.
+207,equipment,ship_mass,125,tons,Initial,J207-R001 frame 6,Docked configuration rating only; not measured in flight.
+207,equipment,rated_acceleration,4,G,Initial,J207-R001 frame 6,Docked configuration rating only; not measured in flight.
+207,equipment,bank_balance,21509,MU,Initial,J207-R001 frame 6,Docked configuration rating only; not measured in flight.
+207,equipment,shield_class,2,class,Initial,J207-R001 frame 6,Docked configuration rating only; not measured in flight.
+207,equipment,cargo_pods,2,count,Initial,J207-R001 frame 6,Docked configuration rating only; not measured in flight.
+207,equipment,fuel,13.4,m3,Initial,J207-R001 frame 6,Docked configuration rating only; not measured in flight.
+207,equipment,engine_class,0,class,Engine removed,J207-R001 frame 15,Docked configuration rating only; not measured in flight.
+207,equipment,ship_mass,75,tons,Engine removed,J207-R001 frame 15,Docked configuration rating only; not measured in flight.
+207,equipment,rated_acceleration,0,G,Engine removed,J207-R001 frame 15,Docked configuration rating only; not measured in flight.
+207,equipment,bank_balance,22409,MU,Engine removed,J207-R001 frame 15,Docked configuration rating only; not measured in flight.
+207,equipment,shield_class,2,class,Engine removed,J207-R001 frame 15,Docked configuration rating only; not measured in flight.
+207,equipment,cargo_pods,2,count,Engine removed,J207-R001 frame 15,Docked configuration rating only; not measured in flight.
+207,equipment,fuel,13.4,m3,Engine removed,J207-R001 frame 15,Docked configuration rating only; not measured in flight.
+207,equipment,engine_class,3,class,Class 3 installed,J207-R001 frame 24,Docked configuration rating only; not measured in flight.
+207,equipment,ship_mass,125,tons,Class 3 installed,J207-R001 frame 24,Docked configuration rating only; not measured in flight.
+207,equipment,rated_acceleration,12,G,Class 3 installed,J207-R001 frame 24,Docked configuration rating only; not measured in flight.
+207,equipment,bank_balance,2409,MU,Class 3 installed,J207-R001 frame 24,Docked configuration rating only; not measured in flight.
+207,equipment,shield_class,2,class,Class 3 installed,J207-R001 frame 24,Docked configuration rating only; not measured in flight.
+207,equipment,cargo_pods,2,count,Class 3 installed,J207-R001 frame 24,Docked configuration rating only; not measured in flight.
+207,equipment,fuel,13.4,m3,Class 3 installed,J207-R001 frame 24,Docked configuration rating only; not measured in flight.
+207,equipment,engine_class,3,class,Independent reopen,J207-R007 frame 6,Docked configuration rating only; not measured in flight.
+207,equipment,ship_mass,125,tons,Independent reopen,J207-R007 frame 6,Docked configuration rating only; not measured in flight.
+207,equipment,rated_acceleration,12,G,Independent reopen,J207-R007 frame 6,Docked configuration rating only; not measured in flight.
+207,equipment,bank_balance,2409,MU,Independent reopen,J207-R007 frame 6,Docked configuration rating only; not measured in flight.
+207,equipment,shield_class,2,class,Independent reopen,J207-R007 frame 6,Docked configuration rating only; not measured in flight.
+207,equipment,cargo_pods,2,count,Independent reopen,J207-R007 frame 6,Docked configuration rating only; not measured in flight.
+207,equipment,fuel,13.4,m3,Independent reopen,J207-R007 frame 6,Docked configuration rating only; not measured in flight.
+207,equipment,direct_replacement_completed,0,boolean,Installed engine obstruction,J207-R001 frame 9,"Failed trial; unchanged balance, engine still fitted."
+207,equipment,sale_credit,900,MU,Bank difference with engine removed,J207-R001 frame 15,Calculated 22409 minus 21509.
+207,equipment,replacement_debit,20000,MU,Bank difference after class 3 fitted,J207-R001 frame 24,Calculated 22409 minus 2409.
+207,mining,rover_energy,100,%,Initial rover,J207-R002 frame 16,Direct display observation; limited to this trial.
+207,mining,rover_cargo,0,%,Initial rover,J207-R002 frame 16,Direct display observation; limited to this trial.
+207,mining,ship_distance,1,km,Initial rover,J207-R002 frame 16,Direct display observation; limited to this trial.
+207,mining,crew_vitality,100,%,Initial rover,J207-R002 frame 16,Direct display observation; limited to this trial.
+207,mining,efficiency,18,%,Initial rover,J207-R002 frame 16,Direct display observation; limited to this trial.
+207,mining,rover_energy,99,%,Positive marker,J207-R002 frame 24,Direct display observation; limited to this trial.
+207,mining,rover_cargo,0,%,Positive marker,J207-R002 frame 24,Direct display observation; limited to this trial.
+207,mining,ship_distance,2,km,Positive marker,J207-R002 frame 24,Direct display observation; limited to this trial.
+207,mining,crew_vitality,100,%,Positive marker,J207-R002 frame 24,Direct display observation; limited to this trial.
+207,mining,efficiency,18,%,Positive marker,J207-R002 frame 24,Direct display observation; limited to this trial.
+207,mining,rover_energy,99,%,After collection,J207-R002 frame 30,Direct display observation; limited to this trial.
+207,mining,rover_cargo,11,%,After collection,J207-R002 frame 30,Direct display observation; limited to this trial.
+207,mining,ship_distance,2,km,After collection,J207-R002 frame 30,Direct display observation; limited to this trial.
+207,mining,crew_vitality,100,%,After collection,J207-R002 frame 30,Direct display observation; limited to this trial.
+207,mining,efficiency,18,%,After collection,J207-R002 frame 30,Direct display observation; limited to this trial.
+207,mining,rover_energy,98,%,At ship,J207-R002 frame 36,Direct display observation; limited to this trial.
+207,mining,rover_cargo,11,%,At ship,J207-R002 frame 36,Direct display observation; limited to this trial.
+207,mining,ship_distance,0,km,At ship,J207-R002 frame 36,Direct display observation; limited to this trial.
+207,mining,crew_vitality,100,%,At ship,J207-R002 frame 36,Direct display observation; limited to this trial.
+207,mining,efficiency,18,%,At ship,J207-R002 frame 36,Direct display observation; limited to this trial.
+207,mining,promethium_volume,5.9,m3,Surface deposit,J207-R002 frame 24,Direct display observation; limited to this trial.
+207,mining,promethium_display_value,300,MU/m3,Surface deposit,J207-R002 frame 24,Direct display observation; limited to this trial.
+207,mining,promethium_volume,5.9,m3,Surface deposit,J207-R006 frame 24,Direct display observation; limited to this trial.
+207,mining,promethium_display_value,300,MU/m3,Surface deposit,J207-R006 frame 24,Direct display observation; limited to this trial.
+207,mining,tungsten,1.1,m3,Onboard post-transfer manifest,J207-R002 frame 49,Direct display observation; limited to this trial.
+207,mining,chromium,7.9,m3,Onboard post-transfer manifest,J207-R002 frame 49,Direct display observation; limited to this trial.
+207,mining,promethium,10.2,m3,Onboard post-transfer manifest,J207-R002 frame 49,Direct display observation; limited to this trial.
+207,mining,fuel,13.4,m3,Onboard post-transfer manifest,J207-R002 frame 49,Direct display observation; limited to this trial.
+207,mining,tungsten,1.1,m3,Onboard post-transfer manifest,J207-R006 frame 49,Direct display observation; limited to this trial.
+207,mining,chromium,7.9,m3,Onboard post-transfer manifest,J207-R006 frame 49,Direct display observation; limited to this trial.
+207,mining,promethium,10.2,m3,Onboard post-transfer manifest,J207-R006 frame 49,Direct display observation; limited to this trial.
+207,mining,fuel,13.4,m3,Onboard post-transfer manifest,J207-R006 frame 49,Direct display observation; limited to this trial.
+207,mining,tungsten,1.1,m3,Onboard post-transfer manifest,J207-R009 frame 10,Direct display observation; limited to this trial.
+207,mining,chromium,7.9,m3,Onboard post-transfer manifest,J207-R009 frame 10,Direct display observation; limited to this trial.
+207,mining,promethium,10.2,m3,Onboard post-transfer manifest,J207-R009 frame 10,Direct display observation; limited to this trial.
+207,mining,fuel,13.4,m3,Onboard post-transfer manifest,J207-R009 frame 10,Direct display observation; limited to this trial.
+207,validation,independent_load_success,0,boolean,"First attempted save, open overlay",J207-R008 frame 6,Unsaved state refused; not validated checkpoint.
+207,validation,independent_load_success,1,boolean,Normal saved replacement,J207-R009 frame 10,Direct display observation; limited to this trial.
+207,navigation,sector_x,156,display units,Orbital status,J207-R005 frame 6,Direct display observation; limited to this trial.
+207,navigation,sector_y,94,display units,Orbital status,J207-R005 frame 6,Direct display observation; limited to this trial.
+207,navigation,energy,18,display units,Orbital status,J207-R005 frame 6,Direct display observation; limited to this trial.
+207,navigation,cargo,18,%,Orbital status,J207-R005 frame 6,Direct display observation; limited to this trial.
+207,navigation,sector_x,156,display units,Local B class stellar system,J207-R005 frame 20,Direct display observation; limited to this trial.
+207,navigation,sector_y,94,display units,Local B class stellar system,J207-R005 frame 20,Direct display observation; limited to this trial.
+207,navigation,ecosphere_low,6,orbit,Local B class stellar system,J207-R005 frame 20,Direct display observation; limited to this trial.
+207,navigation,ecosphere_high,8,orbit,Local B class stellar system,J207-R005 frame 20,Direct display observation; limited to this trial.
+207,navigation,new_contact_confirmed,0,boolean,Bounded grouped maneuver,J207-R005 frame 59,No verified sector exit or new contact; not an encounter rate.
+207,crew,science,10,skill,Plant species candidate,J207-R004 frame 37,Direct display observation; limited to this trial.
+207,crew,navigation,30,skill,Plant species candidate,J207-R004 frame 37,Direct display observation; limited to this trial.
+207,crew,engineering,10,skill,Plant species candidate,J207-R004 frame 37,Direct display observation; limited to this trial.
+207,crew,communication,50,skill,Plant species candidate,J207-R004 frame 37,Direct display observation; limited to this trial.
+207,crew,medicine,50,skill,Plant species candidate,J207-R004 frame 37,Direct display observation; limited to this trial.
+207,crew,learning_rate,10,display units,Plant species candidate,J207-R004 frame 37,Direct display observation; limited to this trial.
+207,crew,durability,2,display units,Plant species candidate,J207-R004 frame 37,Direct display observation; limited to this trial.
+207,crew,vitality,100,%,Plant species candidate,J207-R004 frame 37,Direct display observation; limited to this trial.
+207,crew,medicine,50,skill,Initial medicine training offer,J207-R004 frame 56,Direct display observation; limited to this trial.
+207,crew,balance,12066,MU,Initial medicine training offer,J207-R004 frame 56,Direct display observation; limited to this trial.
+207,crew,cost_per_session,300,MU,Initial medicine training offer,J207-R004 frame 56,Direct display observation; limited to this trial.
+207,crew,maximum_sessions,20,count,Initial medicine training offer,J207-R004 frame 56,Direct display observation; limited to this trial.
+207,crew,medicine,90,skill,Following four sessions,J207-R004 frame 67,Direct display observation; limited to this trial.
+207,crew,balance,10866,MU,Following four sessions,J207-R004 frame 67,Direct display observation; limited to this trial.
+207,crew,cost_per_session,300,MU,Following four sessions,J207-R004 frame 67,Direct display observation; limited to this trial.
+207,crew,maximum_sessions,16,count,Following four sessions,J207-R004 frame 67,Direct display observation; limited to this trial.
+207,crew,medicine_gain,40,skill,Four sessions; calculated difference,J207-R004 frame 60,Direct display observation; limited to this trial.
+207,crew,training_debit,1200,MU,Four sessions; calculated difference,J207-R004 frame 67,Direct display observation; limited to this trial.
+207,crew,distinct_assigned_records,3,count,Three-record assignment confirmed,J207-R004 frame 150,Direct display observation; limited to this trial.
+207,crew,doctor_medicine,90,skill,Three-record assignment confirmed,J207-R004 frame 150,Direct display observation; limited to this trial.
+207,crew,doctor_vitality,100,%,Three-record assignment confirmed,J207-R004 frame 150,Direct display observation; limited to this trial.
+207,crew,synthetic_assigned_roles,2,count,Three-record assignment confirmed,J207-R004 frame 150,Direct display observation; limited to this trial.
+207,crew,plant_assigned_roles,1,count,Three-record assignment confirmed,J207-R004 frame 150,Direct display observation; limited to this trial.
+207,crew,human_assigned_roles,3,count,Three-record assignment confirmed,J207-R004 frame 150,Direct display observation; limited to this trial.
+207,crew,distinct_assigned_records,3,count,Three-record assignment confirmed,J207-R010 frame 6,Direct display observation; limited to this trial.
+207,crew,doctor_medicine,90,skill,Three-record assignment confirmed,J207-R010 frame 6,Direct display observation; limited to this trial.
+207,crew,doctor_vitality,100,%,Three-record assignment confirmed,J207-R010 frame 6,Direct display observation; limited to this trial.
+207,crew,synthetic_assigned_roles,2,count,Three-record assignment confirmed,J207-R010 frame 6,Direct display observation; limited to this trial.
+207,crew,plant_assigned_roles,1,count,Three-record assignment confirmed,J207-R010 frame 6,Direct display observation; limited to this trial.
+207,crew,human_assigned_roles,3,count,Three-record assignment confirmed,J207-R010 frame 6,Direct display observation; limited to this trial.

@@ -1,0 +1,2 @@
+journal,archive_filename,research_title,archive_bytes,archive_sha256,zip_crc,run_logs,capture_records,hash_match,hash_mismatch,file_missing,key_attempts,first_utc,last_utc,archive_crc32
+207,Starflight_Journal_207.zip,"Engine replacement, repeat mineral transfer and specialist crew training",2895029,4f6caeb8492b6b374d405bfdaa8d02d1b7014dc10de356f5cfed0ae6415be67d,pass,10,473,473,0,0,669,2026-12-24T06:27:06.943473+00:00,2026-12-24T06:37:16.947311+00:00,694f3acf
