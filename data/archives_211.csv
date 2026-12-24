@@ -1,0 +1,2 @@
+journal,archive_filename,research_title,archive_bytes,archive_sha256,zip_crc,run_logs,capture_records,hash_match,hash_mismatch,file_missing,key_attempts,first_utc,last_utc,archive_crc32
+211,Starflight_Journal_211.zip,"Concurrent field repair and treatment, biological hazard, selective artifact sale, distress response",3425971,3b89a9faf6e442e5b2d56ad34e75b9cecab3904f108ff0d617f7d3e99d1d36d2,pass,8,527,527,0,0,476,2026-12-24T10:25:15.337022+00:00,2026-12-24T10:34:32.753025+00:00,1e15ea7e

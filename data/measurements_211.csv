@@ -1,0 +1,114 @@
+journal,category,metric,value,unit,context,source_reference,qualification
+211,crew,vitality,22,display_percent,starting field treatment,J211-R001 frame 6,Direct display observation; limited to this trial.
+211,crew,durability,6,display_units,starting field treatment,J211-R001 frame 6,Direct display observation; limited to this trial.
+211,crew,treatment_active,1,boolean,starting field treatment,J211-R001 frame 6,Direct display observation; limited to this trial.
+211,crew,heavy_wound,1,boolean,starting field treatment,J211-R001 frame 6,Direct display observation; limited to this trial.
+211,navigation,position_x,116,display_coord,starting field state,J211-R001 frame 6,Direct display observation; limited to this trial.
+211,navigation,position_y,145,display_coord,starting field state,J211-R001 frame 6,Direct display observation; limited to this trial.
+211,navigation,energy,11.2,display_units,starting field state,J211-R001 frame 6,Direct display observation; limited to this trial.
+211,navigation,cargo_fill,27,percent,starting field state,J211-R001 frame 6,Direct display observation; limited to this trial.
+211,engineering,hull_efficiency,77,percent,hull before job,J211-R001 frame 23,Direct display observation; limited to this trial.
+211,engineering,estimated_repair_days,1,game_day,hull before job,J211-R001 frame 23,Direct display observation; limited to this trial.
+211,engineering,repair_start,1,boolean,hull job,J211-R001 frame 28,Direct display observation; limited to this trial.
+211,engineering,hull_efficiency,80,percent,active hull repair fresh reading,J211-R001 frame 36,Direct display observation; limited to this trial.
+211,engineering,estimated_repair_days,1,game_day,active hull repair fresh reading,J211-R001 frame 36,Direct display observation; limited to this trial.
+211,engineering,repair_active,1,boolean,active hull repair fresh reading,J211-R001 frame 36,Direct display observation; limited to this trial.
+211,engineering,repair_switch_accepted,1,boolean,hull to engines,J211-R001 frame 48,Direct display observation; limited to this trial.
+211,engineering,engine_efficiency,74,percent,first engine job reading,J211-R001 frame 57,Direct display observation; limited to this trial.
+211,engineering,estimated_repair_days,1,game_day,first engine job reading,J211-R001 frame 57,Direct display observation; limited to this trial.
+211,engineering,repair_active,1,boolean,first engine job reading,J211-R001 frame 57,Direct display observation; limited to this trial.
+211,engineering,repair_switch_declined,1,boolean,engines to sensors; continuation confirmed,J211-R001 frame 71,Direct display observation; limited to this trial.
+211,crew,vitality,24,display_percent,fresh field medical exam during active repair,J211-R001 frame 82,Direct display observation; limited to this trial.
+211,crew,durability,6,display_units,fresh field medical exam during active repair,J211-R001 frame 82,Direct display observation; limited to this trial.
+211,crew,treatment_active,1,boolean,fresh field medical exam during active repair,J211-R001 frame 82,Direct display observation; limited to this trial.
+211,engineering,engine_efficiency,74,percent,last fresh engine reading before save,J211-R001 frame 99,Direct display observation; limited to this trial.
+211,engineering,repair_active,1,boolean,last fresh engine reading before save,J211-R001 frame 99,Direct display observation; limited to this trial.
+211,engineering,engine_efficiency,75,percent,fresh independent reopen engine reading,J211-R005 frame 12,Later time-dependent sample; not exact freeze of prior state.
+211,engineering,repair_active,1,boolean,fresh independent reopen engine reading,J211-R005 frame 12,Later time-dependent sample; not exact freeze of prior state.
+211,crew,vitality,24,display_percent,fresh independent reopen medical exam,J211-R005 frame 30,Direct display observation; limited to this trial.
+211,crew,durability,6,display_units,fresh independent reopen medical exam,J211-R005 frame 30,Direct display observation; limited to this trial.
+211,crew,treatment_active,1,boolean,fresh independent reopen medical exam,J211-R005 frame 30,Direct display observation; limited to this trial.
+211,surface,latitude,4,display_deg,new landing,J211-R002 frame 31,Direct display observation; limited to this trial.
+211,surface,longitude,12,display_deg,new landing,J211-R002 frame 31,Direct display observation; limited to this trial.
+211,surface,safe_landing,1,boolean,new landing,J211-R002 frame 31,Direct display observation; limited to this trial.
+211,surface,crew_vitality,94,percent,hazard and emergency return,J211-R002 frame 38,Sampled display; storm and organism attack overlap.
+211,surface,rover_energy,100,percent,hazard and emergency return,J211-R002 frame 38,Sampled display; storm and organism attack overlap.
+211,surface,efficiency,13,percent,hazard and emergency return,J211-R002 frame 38,Sampled display; storm and organism attack overlap.
+211,surface,rover_cargo_fill,0,percent,hazard and emergency return,J211-R002 frame 38,Sampled display; storm and organism attack overlap.
+211,surface,ship_locator_lost,1,boolean,hazard and emergency return,J211-R002 frame 38,Sampled display; storm and organism attack overlap.
+211,surface,crew_vitality,84,percent,hazard and emergency return,J211-R002 frame 42,Sampled display; storm and organism attack overlap.
+211,surface,rover_energy,100,percent,hazard and emergency return,J211-R002 frame 42,Sampled display; storm and organism attack overlap.
+211,surface,efficiency,13,percent,hazard and emergency return,J211-R002 frame 42,Sampled display; storm and organism attack overlap.
+211,surface,rover_cargo_fill,0,percent,hazard and emergency return,J211-R002 frame 42,Sampled display; storm and organism attack overlap.
+211,surface,ship_locator_lost,1,boolean,hazard and emergency return,J211-R002 frame 42,Sampled display; storm and organism attack overlap.
+211,surface,crew_vitality,84,percent,hazard and emergency return,J211-R002 frame 45,Sampled display; storm and organism attack overlap.
+211,surface,rover_energy,99,percent,hazard and emergency return,J211-R002 frame 45,Sampled display; storm and organism attack overlap.
+211,surface,efficiency,14,percent,hazard and emergency return,J211-R002 frame 45,Sampled display; storm and organism attack overlap.
+211,surface,rover_cargo_fill,0,percent,hazard and emergency return,J211-R002 frame 45,Sampled display; storm and organism attack overlap.
+211,surface,ship_locator_lost,1,boolean,hazard and emergency return,J211-R002 frame 45,Sampled display; storm and organism attack overlap.
+211,surface,crew_vitality,84,percent,hazard and emergency return,J211-R002 frame 49,Sampled display; storm and organism attack overlap.
+211,surface,rover_energy,99,percent,hazard and emergency return,J211-R002 frame 49,Sampled display; storm and organism attack overlap.
+211,surface,efficiency,14,percent,hazard and emergency return,J211-R002 frame 49,Sampled display; storm and organism attack overlap.
+211,surface,rover_cargo_fill,0,percent,hazard and emergency return,J211-R002 frame 49,Sampled display; storm and organism attack overlap.
+211,surface,ship_locator_lost,1,boolean,hazard and emergency return,J211-R002 frame 49,Sampled display; storm and organism attack overlap.
+211,surface,thunderstorm_reported,1,boolean,deployment,J211-R002 frame 38,Direct display observation; limited to this trial.
+211,surface,lifeform_attack_reported,1,boolean,vitality changed from 94 to 84,J211-R002 frame 42,No isolated weather versus combat causal estimate.
+211,surface,attack_miss_reported,1,boolean,subsequent sampled attack,J211-R002 frame 45,Direct display observation; limited to this trial.
+211,surface,successful_reboard,1,boolean,emergency return,J211-R002 frame 55,Direct display observation; limited to this trial.
+211,cargo,fuel,12.1,display_volume,fresh onboard manifest,J211-R002 frame 60,Direct display observation; limited to this trial.
+211,cargo,biological_data_volume,0.0,display_volume,fresh onboard manifest,J211-R002 frame 60,Direct display observation; limited to this trial.
+211,cargo,biological_data_value,127,MU,fresh onboard manifest,J211-R002 frame 60,Direct display observation; limited to this trial.
+211,cargo,specimen_volume,16.3,display_volume,preexisting specimen retained,J211-R002 frame 63,Direct display observation; limited to this trial.
+211,cargo,specimen_value,1017,MU,preexisting specimen retained,J211-R002 frame 63,Direct display observation; limited to this trial.
+211,crew,vitality,85,display_percent,fresh medical examination,J211-R002 frame 88,Direct display observation; limited to this trial.
+211,crew,durability,6,display_units,fresh medical examination,J211-R002 frame 88,Direct display observation; limited to this trial.
+211,crew,vitality,85,display_percent,fresh medical examination,J211-R002 frame 103,Direct display observation; limited to this trial.
+211,crew,durability,6,display_units,fresh medical examination,J211-R002 frame 103,Direct display observation; limited to this trial.
+211,crew,treatment_active,1,boolean,fresh examination,J211-R002 frame 103,Direct display observation; limited to this trial.
+211,crew,vitality,85,display_percent,fresh medical examination,J211-R006 frame 12,Direct display observation; limited to this trial.
+211,crew,durability,6,display_units,fresh medical examination,J211-R006 frame 12,Direct display observation; limited to this trial.
+211,crew,treatment_active,1,boolean,fresh examination,J211-R006 frame 12,Direct display observation; limited to this trial.
+211,trade,balance,45,MU,before selective artifact sale,J211-R003 frame 51,Direct display observation; limited to this trial.
+211,trade,titanium,1.1,display_volume,before selective artifact sale,J211-R003 frame 51,Direct display observation; limited to this trial.
+211,trade,fuel,10.8,display_volume,before selective artifact sale,J211-R003 frame 51,Direct display observation; limited to this trial.
+211,trade,smaller_artifact_volume,0.2,display_volume,before selective artifact sale,J211-R003 frame 51,Direct display observation; limited to this trial.
+211,trade,smaller_artifact_sale_quote,3000,MU,before selective artifact sale,J211-R003 frame 51,Direct display observation; limited to this trial.
+211,trade,larger_artifact_volume,0.3,display_volume,before selective artifact sale,J211-R003 frame 51,Direct display observation; limited to this trial.
+211,trade,larger_artifact_sale_quote,15000,MU,before selective artifact sale,J211-R003 frame 51,Direct display observation; limited to this trial.
+211,trade,balance,3045,MU,after actual selective sale,J211-R003 frame 62,Credit calculated from displayed before/after balance.
+211,trade,actual_sale_credit,3000,MU,after actual selective sale,J211-R003 frame 62,Credit calculated from displayed before/after balance.
+211,trade,larger_artifact_volume,0.3,display_volume,after actual selective sale,J211-R003 frame 62,Credit calculated from displayed before/after balance.
+211,trade,smaller_artifact_buy_quote,6000,MU,buy list after sale,J211-R003 frame 70,Direct display observation; limited to this trial.
+211,trade,fuel_buy_quote,1000,MU_per_display_volume,buy list after sale,J211-R003 frame 70,Direct display observation; limited to this trial.
+211,trade,max_fuel_purchase,3.0,display_volume,actual purchase prompt,J211-R003 frame 81,Direct display observation; limited to this trial.
+211,trade,balance,45,MU,after actual fuel purchase,J211-R003 frame 94,Debit calculated from displayed before/after balance.
+211,trade,fuel,13.8,display_volume,after actual fuel purchase,J211-R003 frame 94,Debit calculated from displayed before/after balance.
+211,trade,titanium,1.1,display_volume,after actual fuel purchase,J211-R003 frame 94,Debit calculated from displayed before/after balance.
+211,trade,larger_artifact_volume,0.3,display_volume,after actual fuel purchase,J211-R003 frame 94,Debit calculated from displayed before/after balance.
+211,trade,larger_artifact_sale_quote,15000,MU,after actual fuel purchase,J211-R003 frame 94,Debit calculated from displayed before/after balance.
+211,trade,actual_purchase_debit,3000,MU,after actual fuel purchase,J211-R003 frame 94,Debit calculated from displayed before/after balance.
+211,trade,net_depot_entry,0,MU,fresh bank ledger,J211-R003 frame 136,Zero-net row observed; prior debit unrelated to new trial; no new interest accrual.
+211,trade,balance,45,MU,fresh bank ledger,J211-R003 frame 136,Zero-net row observed; prior debit unrelated to new trial; no new interest accrual.
+211,trade,posted_interest_rate,12,percent,fresh bank ledger,J211-R003 frame 136,Zero-net row observed; prior debit unrelated to new trial; no new interest accrual.
+211,trade,preceding_depot_entry,-33400,MU,fresh bank ledger,J211-R003 frame 136,Zero-net row observed; prior debit unrelated to new trial; no new interest accrual.
+211,communication,general_information_request_transmitted,1,boolean,recorded distress signal trial,J211-R004 frame 20,Direct display observation; limited to this trial.
+211,communication,race_information_request_transmitted,1,boolean,recorded distress signal trial,J211-R004 frame 43,Direct display observation; limited to this trial.
+211,communication,recorded_distress_content_received,1,boolean,two distinct inquiry intervals,J211-R004 frame 29,Recorded content repeated; topic-specific response and causal retransmission unconfirmed.
+211,communication,recorded_distress_content_received,1,boolean,two distinct inquiry intervals,J211-R004 frame 47,Recorded content repeated; topic-specific response and causal retransmission unconfirmed.
+211,communication,communication_terminated,1,boolean,normal termination,J211-R004 frame 55,Direct display observation; limited to this trial.
+211,crew,vitality,100,display_percent,fresh doctor exam,J211-R004 frame 70,Direct display observation; limited to this trial.
+211,crew,durability,6,display_units,fresh doctor exam,J211-R004 frame 70,Direct display observation; limited to this trial.
+211,navigation,position_x,175,display_coord,status after distress inquiry,J211-R004 frame 87,Direct display observation; limited to this trial.
+211,navigation,position_y,94,display_coord,status after distress inquiry,J211-R004 frame 87,Direct display observation; limited to this trial.
+211,navigation,energy,12.0,display_units,status after distress inquiry,J211-R004 frame 87,Direct display observation; limited to this trial.
+211,navigation,cargo_fill,12,percent,status after distress inquiry,J211-R004 frame 87,Direct display observation; limited to this trial.
+211,navigation,damage_present,0,boolean,status after distress inquiry,J211-R004 frame 87,Direct display observation; limited to this trial.
+211,navigation,position_x,175,display_coord,status after distress inquiry,J211-R008 frame 6,Direct display observation; limited to this trial.
+211,navigation,position_y,94,display_coord,status after distress inquiry,J211-R008 frame 6,Direct display observation; limited to this trial.
+211,navigation,energy,12.0,display_units,status after distress inquiry,J211-R008 frame 6,Direct display observation; limited to this trial.
+211,navigation,cargo_fill,12,percent,status after distress inquiry,J211-R008 frame 6,Direct display observation; limited to this trial.
+211,navigation,damage_present,0,boolean,status after distress inquiry,J211-R008 frame 6,Direct display observation; limited to this trial.
+211,trade,net_depot_entry,0,MU,independent reopen ledger,J211-R007 frame 6,Visible independently reopened ledger; prior debit not part of trial.
+211,trade,balance,45,MU,independent reopen ledger,J211-R007 frame 6,Visible independently reopened ledger; prior debit not part of trial.
+211,trade,posted_interest_rate,12,percent,independent reopen ledger,J211-R007 frame 6,Visible independently reopened ledger; prior debit not part of trial.
+211,trade,preceding_depot_entry,-33400,MU,independent reopen ledger,J211-R007 frame 6,Visible independently reopened ledger; prior debit not part of trial.

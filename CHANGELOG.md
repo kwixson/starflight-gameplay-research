@@ -1,5 +1,11 @@
 # Changelog
 
+## Journal 211 — 2026-12-24
+
+- Added one archive, 8 runs, 527 matching captures, 476 attempted inputs, 113 curated observations, no digest exceptions.
+- Extended field repair, surface hazard return, selective artifact sale and distress beacon inquiry.
+- Normal-save checkpoints independently reopened; no universal equipment, navigation or environmental mechanism asserted.
+
 ## Journal 210 — 2026-12-24
 
 - Added one archive, 7 runs, 410 matching captures, 369 attempted inputs, 105 curated observations, no digest exceptions.
