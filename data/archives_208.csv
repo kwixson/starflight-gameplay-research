@@ -1,0 +1,2 @@
+journal,archive_filename,research_title,archive_bytes,archive_sha256,zip_crc,run_logs,capture_records,hash_match,hash_mismatch,file_missing,key_attempts,first_utc,last_utc,archive_crc32
+208,Starflight_Journal_208.zip,"Armor and cargo tradeoffs, matched medical intervention and mineral sale",4185498,8c20db2df134fabb9bce4cc3662bb81eacecac678d1b23ee80e887e2b3033093,pass,8,736,736,0,0,1923,2026-12-24T07:21:06.130033+00:00,2026-12-24T07:33:15.000279+00:00,f7385c23

@@ -1,0 +1,126 @@
+journal,category,metric,value,unit,context,source_reference,qualification
+208,equipment,engine_class,3,class,Initial fit,J208-R002 frame 6,Docked configuration readout; not measured while in flight.
+208,equipment,shield_class,2,class,Initial fit,J208-R002 frame 6,Docked configuration readout; not measured while in flight.
+208,equipment,armor_class,0,class,Initial fit,J208-R002 frame 6,Docked configuration readout; not measured while in flight.
+208,equipment,cargo_pods,2,count,Initial fit,J208-R002 frame 6,Docked configuration readout; not measured while in flight.
+208,equipment,ship_mass,125,tons,Initial fit,J208-R002 frame 6,Docked configuration readout; not measured while in flight.
+208,equipment,rated_acceleration,12,G,Initial fit,J208-R002 frame 6,Docked configuration readout; not measured while in flight.
+208,equipment,bank_balance,2409,MU,Initial fit,J208-R002 frame 6,Docked configuration readout; not measured while in flight.
+208,equipment,fuel,13.4,m3,Initial fit,J208-R002 frame 6,Docked configuration readout; not measured while in flight.
+208,equipment,engine_class,3,class,Class 1 armor fitted,J208-R002 frame 14,Docked configuration readout; not measured while in flight.
+208,equipment,shield_class,2,class,Class 1 armor fitted,J208-R002 frame 14,Docked configuration readout; not measured while in flight.
+208,equipment,armor_class,1,class,Class 1 armor fitted,J208-R002 frame 14,Docked configuration readout; not measured while in flight.
+208,equipment,cargo_pods,2,count,Class 1 armor fitted,J208-R002 frame 14,Docked configuration readout; not measured while in flight.
+208,equipment,ship_mass,134,tons,Class 1 armor fitted,J208-R002 frame 14,Docked configuration readout; not measured while in flight.
+208,equipment,rated_acceleration,11,G,Class 1 armor fitted,J208-R002 frame 14,Docked configuration readout; not measured while in flight.
+208,equipment,bank_balance,909,MU,Class 1 armor fitted,J208-R002 frame 14,Docked configuration readout; not measured while in flight.
+208,equipment,fuel,13.4,m3,Class 1 armor fitted,J208-R002 frame 14,Docked configuration readout; not measured while in flight.
+208,equipment,engine_class,3,class,One pod sold,J208-R002 frame 22,Docked configuration readout; not measured while in flight.
+208,equipment,shield_class,2,class,One pod sold,J208-R002 frame 22,Docked configuration readout; not measured while in flight.
+208,equipment,armor_class,1,class,One pod sold,J208-R002 frame 22,Docked configuration readout; not measured while in flight.
+208,equipment,cargo_pods,1,count,One pod sold,J208-R002 frame 22,Docked configuration readout; not measured while in flight.
+208,equipment,ship_mass,124,tons,One pod sold,J208-R002 frame 22,Docked configuration readout; not measured while in flight.
+208,equipment,rated_acceleration,12,G,One pod sold,J208-R002 frame 22,Docked configuration readout; not measured while in flight.
+208,equipment,bank_balance,1409,MU,One pod sold,J208-R002 frame 22,Docked configuration readout; not measured while in flight.
+208,equipment,fuel,13.4,m3,One pod sold,J208-R002 frame 22,Docked configuration readout; not measured while in flight.
+208,equipment,engine_class,3,class,Independent reopened armored fit,J208-R006 frame 6,Docked configuration readout; not measured while in flight.
+208,equipment,shield_class,2,class,Independent reopened armored fit,J208-R006 frame 6,Docked configuration readout; not measured while in flight.
+208,equipment,armor_class,1,class,Independent reopened armored fit,J208-R006 frame 6,Docked configuration readout; not measured while in flight.
+208,equipment,cargo_pods,1,count,Independent reopened armored fit,J208-R006 frame 6,Docked configuration readout; not measured while in flight.
+208,equipment,ship_mass,124,tons,Independent reopened armored fit,J208-R006 frame 6,Docked configuration readout; not measured while in flight.
+208,equipment,rated_acceleration,12,G,Independent reopened armored fit,J208-R006 frame 6,Docked configuration readout; not measured while in flight.
+208,equipment,bank_balance,1409,MU,Independent reopened armored fit,J208-R006 frame 6,Docked configuration readout; not measured while in flight.
+208,equipment,fuel,13.4,m3,Independent reopened armored fit,J208-R006 frame 6,Docked configuration readout; not measured while in flight.
+208,equipment,armor_purchase_debit,1500,MU,Class 1 armor,J208-R002 frame 14,Calculated balance difference 2409−909.
+208,equipment,armor_added_mass,9,tons,Class 1 armor,J208-R002 frame 14,Calculated mass difference 134−125.
+208,equipment,pod_sale_credit,500,MU,Single pod sale,J208-R002 frame 22,Calculated balance difference 1409−909.
+208,equipment,pod_removed_mass,10,tons,Single pod sale,J208-R002 frame 22,Calculated mass difference 134−124.
+208,equipment,pod_total_quote,1000,MU,"Two installed pods, sell list",J208-R002 frame 19,Displayed total; not a realized sale of two pods.
+208,validation,independent_load_success,1,boolean,Armored fit,J208-R006 frame 6,Direct display observation; limited to this trial.
+208,crew,vitality,79,%,"Brief cessation/restart attempts, fresh examination",J208-R003 frame 60,"Fresh examination; one human record, no confirmed untreated comparator."
+208,crew,durability,6,display units,"Brief cessation/restart attempts, fresh examination",J208-R003 frame 60,"Fresh examination; one human record, no confirmed untreated comparator."
+208,crew,wound_status,moderate,category,"Brief cessation/restart attempts, fresh examination",J208-R003 frame 60,"Fresh examination; one human record, no confirmed untreated comparator."
+208,crew,active_treatment,1,boolean,"Brief cessation/restart attempts, fresh examination",J208-R003 frame 60,"Fresh examination; one human record, no confirmed untreated comparator."
+208,crew,vitality,81,%,"Intervention end, fresh examination",J208-R003 frame 100,"Fresh examination; one human record, no confirmed untreated comparator."
+208,crew,durability,6,display units,"Intervention end, fresh examination",J208-R003 frame 100,"Fresh examination; one human record, no confirmed untreated comparator."
+208,crew,wound_status,slight,category,"Intervention end, fresh examination",J208-R003 frame 100,"Fresh examination; one human record, no confirmed untreated comparator."
+208,crew,active_treatment,1,boolean,"Intervention end, fresh examination",J208-R003 frame 100,"Fresh examination; one human record, no confirmed untreated comparator."
+208,crew,vitality,79,%,"Declined cessation, fresh examination",J208-R004 frame 26,"Fresh examination; one human record, no confirmed untreated comparator."
+208,crew,durability,6,display units,"Declined cessation, fresh examination",J208-R004 frame 26,"Fresh examination; one human record, no confirmed untreated comparator."
+208,crew,wound_status,moderate,category,"Declined cessation, fresh examination",J208-R004 frame 26,"Fresh examination; one human record, no confirmed untreated comparator."
+208,crew,active_treatment,1,boolean,"Declined cessation, fresh examination",J208-R004 frame 26,"Fresh examination; one human record, no confirmed untreated comparator."
+208,crew,vitality,80,%,"Continued treatment, fresh examination",J208-R004 frame 73,"Fresh examination; one human record, no confirmed untreated comparator."
+208,crew,durability,6,display units,"Continued treatment, fresh examination",J208-R004 frame 73,"Fresh examination; one human record, no confirmed untreated comparator."
+208,crew,wound_status,moderate,category,"Continued treatment, fresh examination",J208-R004 frame 73,"Fresh examination; one human record, no confirmed untreated comparator."
+208,crew,active_treatment,1,boolean,"Continued treatment, fresh examination",J208-R004 frame 73,"Fresh examination; one human record, no confirmed untreated comparator."
+208,crew,vitality,81,%,"Continued treatment end, fresh examination",J208-R004 frame 106,"Fresh examination; one human record, no confirmed untreated comparator."
+208,crew,durability,6,display units,"Continued treatment end, fresh examination",J208-R004 frame 106,"Fresh examination; one human record, no confirmed untreated comparator."
+208,crew,wound_status,slight,category,"Continued treatment end, fresh examination",J208-R004 frame 106,"Fresh examination; one human record, no confirmed untreated comparator."
+208,crew,active_treatment,1,boolean,"Continued treatment end, fresh examination",J208-R004 frame 106,"Fresh examination; one human record, no confirmed untreated comparator."
+208,crew,vitality,81,%,"Independent reopened continued treatment, fresh examination",J208-R007 frame 15,"Fresh examination; one human record, no confirmed untreated comparator."
+208,crew,durability,6,display units,"Independent reopened continued treatment, fresh examination",J208-R007 frame 15,"Fresh examination; one human record, no confirmed untreated comparator."
+208,crew,wound_status,slight,category,"Independent reopened continued treatment, fresh examination",J208-R007 frame 15,"Fresh examination; one human record, no confirmed untreated comparator."
+208,crew,active_treatment,1,boolean,"Independent reopened continued treatment, fresh examination",J208-R007 frame 15,"Fresh examination; one human record, no confirmed untreated comparator."
+208,crew,ship_energy,12.5,display units,Intervention early,J208-R003 frame 60,Direct display observation; limited to this trial.
+208,crew,cargo,28,%,Intervention early,J208-R003 frame 60,Direct display observation; limited to this trial.
+208,crew,ship_damage,0,boolean,Intervention early,J208-R003 frame 60,Direct display observation; limited to this trial.
+208,crew,ship_energy,12.5,display units,Intervention end,J208-R003 frame 100,Direct display observation; limited to this trial.
+208,crew,cargo,28,%,Intervention end,J208-R003 frame 100,Direct display observation; limited to this trial.
+208,crew,ship_damage,0,boolean,Intervention end,J208-R003 frame 100,Direct display observation; limited to this trial.
+208,crew,ship_energy,12.5,display units,Control early,J208-R004 frame 26,Direct display observation; limited to this trial.
+208,crew,cargo,28,%,Control early,J208-R004 frame 26,Direct display observation; limited to this trial.
+208,crew,ship_damage,0,boolean,Control early,J208-R004 frame 26,Direct display observation; limited to this trial.
+208,crew,ship_energy,12.5,display units,Control end,J208-R004 frame 106,Direct display observation; limited to this trial.
+208,crew,cargo,28,%,Control end,J208-R004 frame 106,Direct display observation; limited to this trial.
+208,crew,ship_damage,0,boolean,Control end,J208-R004 frame 106,Direct display observation; limited to this trial.
+208,crew,ship_energy,12.5,display units,Independent reopen,J208-R007 frame 15,Direct display observation; limited to this trial.
+208,crew,cargo,28,%,Independent reopen,J208-R007 frame 15,Direct display observation; limited to this trial.
+208,crew,ship_damage,0,boolean,Independent reopen,J208-R007 frame 15,Direct display observation; limited to this trial.
+208,crew,cessation_message,1,boolean,First interruption,J208-R003 frame 17,Displayed cessation message; not independently confirmed sustained cessation.
+208,crew,restart_message,1,boolean,Same person,J208-R003 frame 19,Displayed treatment restart.
+208,crew,cessation_message,1,boolean,Second interruption,J208-R003 frame 28,Displayed cessation message; escape then resume did not establish untreated state.
+208,crew,sustained_untreated_comparator,0,boolean,Fresh exam after selector escape/resume,J208-R003 frame 60,Failed experimental condition; patient actively treated.
+208,validation,independent_load_success,1,boolean,Continued treatment recovery pair,J208-R007 frame 15,Direct display observation; limited to this trial.
+208,mining,tungsten,1.1,m3,Onboard manifest before voyage,J208-R001 frame 9,Direct display observation; limited to this trial.
+208,mining,chromium,7.9,m3,Onboard manifest before voyage,J208-R001 frame 9,Direct display observation; limited to this trial.
+208,mining,promethium,10.2,m3,Onboard manifest before voyage,J208-R001 frame 9,Direct display observation; limited to this trial.
+208,mining,fuel,13.4,m3,Onboard manifest before voyage,J208-R001 frame 9,Direct display observation; limited to this trial.
+208,navigation,sector_x,125,display units,After departure from orbit,J208-R001 frame 55,Direct display observation; limited to this trial.
+208,navigation,sector_y,100,display units,After departure from orbit,J208-R001 frame 55,Direct display observation; limited to this trial.
+208,navigation,spectral_class,G,category,After departure from orbit,J208-R001 frame 55,Direct display observation; limited to this trial.
+208,navigation,ecosphere_min,3,orbit number,After departure from orbit,J208-R001 frame 55,Direct display observation; limited to this trial.
+208,navigation,ecosphere_max,5,orbit number,After departure from orbit,J208-R001 frame 55,Direct display observation; limited to this trial.
+208,navigation,sector_x,175,display units,Local system after departure,J208-R005 frame 19,Direct display observation; limited to this trial.
+208,navigation,sector_y,94,display units,Local system after departure,J208-R005 frame 19,Direct display observation; limited to this trial.
+208,navigation,spectral_class,M,category,Local system after departure,J208-R005 frame 19,Direct display observation; limited to this trial.
+208,navigation,ecosphere_min,1,orbit number,Local system after departure,J208-R005 frame 19,Direct display observation; limited to this trial.
+208,navigation,ecosphere_max,3,orbit number,Local system after departure,J208-R005 frame 19,Direct display observation; limited to this trial.
+208,navigation,hyperspace_chart_available,0,boolean,Starmap request after local maneuver attempts,J208-R005 frame 84,Explicitly refused outside hyperspace; did not verify a departure.
+208,navigation,new_sector_confirmed,0,boolean,Bounded local departure trial,J208-R005 frame 84,Failed trial; not proof that transit is impossible.
+208,navigation,station_docking_confirmed,1,boolean,Airlock closure and actual disembarkation,J208-R001 frame 251,Direct display observation; limited to this trial.
+208,navigation,station_docking_confirmed,0,boolean,Initial range confirmation attempt,J208-R001 frame 151,"Failed trial, later approach succeeded."
+208,trade,tungsten,1.1,m3,Arrival depot manifest,J208-R001 frame 289,Direct display observation; limited to this trial.
+208,trade,chromium,7.9,m3,Arrival depot manifest,J208-R001 frame 289,Direct display observation; limited to this trial.
+208,trade,promethium,10.2,m3,Arrival depot manifest,J208-R001 frame 289,Direct display observation; limited to this trial.
+208,trade,fuel,13.4,m3,Arrival depot manifest,J208-R001 frame 289,Direct display observation; limited to this trial.
+208,trade,bank_balance,27695,MU,Arrival depot manifest,J208-R001 frame 289,Direct display observation; limited to this trial.
+208,trade,tungsten,1.1,m3,Post-sale full depot manifest,J208-R001 frame 332,Direct display observation; limited to this trial.
+208,trade,chromium,7.9,m3,Post-sale full depot manifest,J208-R001 frame 332,Direct display observation; limited to this trial.
+208,trade,promethium,4.3,m3,Post-sale full depot manifest,J208-R001 frame 332,Direct display observation; limited to this trial.
+208,trade,fuel,13.4,m3,Post-sale full depot manifest,J208-R001 frame 332,Direct display observation; limited to this trial.
+208,trade,bank_balance,29465,MU,Post-sale full depot manifest,J208-R001 frame 332,Direct display observation; limited to this trial.
+208,trade,unit_value,300,MU/m3,Promethium quote and maximum,J208-R001 frame 321,Direct display observation; limited to this trial.
+208,trade,maximum_sale_volume,10.2,m3,Promethium quote and maximum,J208-R001 frame 321,Direct display observation; limited to this trial.
+208,trade,promethium_sale_volume,5.9,m3,Actual partial sale,J208-R001 frame 325,"Calculated 10.2−4.3 m³; equals J207 added volume, no individually identified units."
+208,trade,actual_sale_credit,1770,MU,Actual partial sale,J208-R001 frame 325,Calculated 29465−27695; equals 5.9 × 300.
+208,crew,displayed_game_date,06.20-01-4620,game date,Status adjoining fresh examination,J208-R003 frame 60,Displayed in-game date; not a real-world timestamp.
+208,crew,displayed_game_date,07.03-01-4620,game date,Status adjoining fresh examination,J208-R003 frame 100,Displayed in-game date; not a real-world timestamp.
+208,crew,displayed_game_date,06.19-01-4620,game date,Status adjoining fresh examination,J208-R004 frame 26,Displayed in-game date; not a real-world timestamp.
+208,crew,displayed_game_date,07.02-01-4620,game date,Status adjoining fresh examination,J208-R004 frame 106,Displayed in-game date; not a real-world timestamp.
+208,crew,displayed_game_date,07.03-01-4620,game date,Status adjoining fresh examination,J208-R007 frame 15,Displayed in-game date; not a real-world timestamp.
+208,trade,tungsten,1.1,m3,Independent reopened manifest,J208-R008 frame 15,Direct display observation; limited to this trial.
+208,trade,chromium,7.9,m3,Independent reopened manifest,J208-R008 frame 15,Direct display observation; limited to this trial.
+208,trade,promethium,4.3,m3,Independent reopened manifest,J208-R008 frame 15,Direct display observation; limited to this trial.
+208,trade,fuel,13.4,m3,Independent reopened manifest,J208-R008 frame 15,Direct display observation; limited to this trial.
+208,trade,bank_balance,29465,MU,Independent reopened manifest,J208-R008 frame 15,Direct display observation; limited to this trial.
+208,validation,independent_load_success,1,boolean,Partial-sale checkpoint,J208-R008 frame 15,Direct display observation; limited to this trial.

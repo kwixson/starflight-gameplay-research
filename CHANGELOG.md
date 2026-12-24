@@ -1,5 +1,11 @@
 # Changelog
 
+## Journal 208 — 2026-12-24
+
+- Added one archive, 8 runs, 736 matching captures, 1923 attempted inputs, 125 curated observations, no digest exceptions.
+- Compared armor and cargo-pod changes, a matched medical intervention, successful mineral delivery and sale, and bounded exploration.
+- Normal-save checkpoints independently reopened; no universal equipment, navigation or environmental mechanism asserted.
+
 ## Journal 207 — 2026-12-24
 
 - Added one archive, 10 runs, 473 matching captures, 669 attempted inputs, 108 curated observations, no digest exceptions.
