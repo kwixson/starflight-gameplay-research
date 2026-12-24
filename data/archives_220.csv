@@ -1,0 +1,2 @@
+journal,archive_filename,research_title,archive_bytes,archive_sha256,zip_crc,run_logs,capture_records,hash_match,hash_mismatch,file_missing,key_attempts,first_utc,last_utc,archive_crc32
+220,Starflight_Journal_220.zip,"Recognized contact story inquiries, temperate landing, communications repair and bank idle check",3213042,1b2b423dbe54016adadf6242115f410f26865cad4d3820389971d1cedaacad20,pass,8,450,449,1,0,345,2026-12-24T19:27:32.625525+00:00,2026-12-24T19:36:20.420553+00:00,af3643b2

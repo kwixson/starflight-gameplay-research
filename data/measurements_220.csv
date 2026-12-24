@@ -1,0 +1,95 @@
+journal,category,metric,value,unit,context,source_reference,qualification
+220,navigation,sector_x,156,coordinate,fresh status in restored outer-world orbit,J220-R001 frame 6,Direct display observation; limited to this trial.
+220,navigation,sector_y,94,coordinate,fresh status in restored outer-world orbit,J220-R001 frame 6,Direct display observation; limited to this trial.
+220,navigation,energy,18.0,display units,fresh status in restored outer-world orbit,J220-R001 frame 6,Direct display observation; limited to this trial.
+220,navigation,cargo,18,percent,fresh status in restored outer-world orbit,J220-R001 frame 6,Direct display observation; limited to this trial.
+220,navigation,damage,none,category,fresh status in restored outer-world orbit,J220-R001 frame 6,Direct display observation; limited to this trial.
+220,navigation,shields,down,category,fresh status in restored outer-world orbit,J220-R001 frame 6,Direct display observation; limited to this trial.
+220,navigation,weapons,unarmed,category,fresh status in restored outer-world orbit,J220-R001 frame 6,Direct display observation; limited to this trial.
+220,exploration,latitude,56,degrees N,selected contrasting landing site,J220-R001 frame 31,Direct display observation; limited to this trial.
+220,exploration,longitude,179,degrees E,selected contrasting landing site,J220-R001 frame 31,Direct display observation; limited to this trial.
+220,exploration,safe_landing_confirmed,1,boolean,contrasting site actual descent,J220-R001 frame 38,Direct display observation; limited to this trial.
+220,surface,energy,100,percent,fresh rover after temperate landing,J220-R001 frame 54,Direct display observation; limited to this trial.
+220,surface,efficiency,14,percent,fresh rover after temperate landing,J220-R001 frame 54,Direct display observation; limited to this trial.
+220,surface,vitality,100,percent,fresh rover after temperate landing,J220-R001 frame 54,Direct display observation; limited to this trial.
+220,surface,cargo,0,percent,fresh rover after temperate landing,J220-R001 frame 54,Direct display observation; limited to this trial.
+220,surface,ship_range,1,km,fresh rover after temperate landing,J220-R001 frame 54,Direct display observation; limited to this trial.
+220,surface,gravity,1.07,G,fresh rover after temperate landing,J220-R001 frame 54,Direct display observation; limited to this trial.
+220,surface,temperature,temperate,category,fresh rover after temperate landing,J220-R001 frame 54,Direct display observation; limited to this trial.
+220,surface,weather,overcast,category,fresh rover after temperate landing,J220-R001 frame 54,Direct display observation; limited to this trial.
+220,exploration,positive_survey_marker,0,boolean,bounded zoomed map check,J220-R001 frame 65,No positive material cue identified in sampled view; not proof of absence.
+220,surface,loose_cargo_found,0,boolean,fresh local cargo check,J220-R001 frame 71,No loose material or rover cargo displayed.
+220,surface,latitude,57,degrees N,one actual northward movement,J220-R001 frame 77,Direct display observation; limited to this trial.
+220,surface,longitude,179,degrees E,one actual northward movement,J220-R001 frame 77,Direct display observation; limited to this trial.
+220,surface,ship_range,0,km,one actual northward movement,J220-R001 frame 77,Direct display observation; limited to this trial.
+220,surface,energy,99,percent,one actual northward movement,J220-R001 frame 77,Direct display observation; limited to this trial.
+220,surface,efficiency,14,percent,one actual northward movement,J220-R001 frame 77,Direct display observation; limited to this trial.
+220,surface,vitality,100,percent,one actual northward movement,J220-R001 frame 77,Direct display observation; limited to this trial.
+220,surface,cargo,0,percent,one actual northward movement,J220-R001 frame 77,Direct display observation; limited to this trial.
+220,surface,reboard_confirmed,1,boolean,actual return to ship and fresh manifest,J220-R001 frame 88,Direct display observation; limited to this trial.
+220,trade,ship_fuel,17.8,m3,fresh onboard manifest,J220-R001 frame 88,Direct display observation; limited to this trial.
+220,trade,ship_fuel,17.8,m3,independent normal-save reopening,J220-R005 frame 9,Direct display observation; limited to this trial.
+220,communication,sector_x,150,coordinate,recognized established contact,J220-R002 frame 6,Direct display observation; limited to this trial.
+220,communication,sector_y,98,coordinate,recognized established contact,J220-R002 frame 6,Direct display observation; limited to this trial.
+220,communication,energy,15.4,display units,recognized established contact,J220-R002 frame 6,Direct display observation; limited to this trial.
+220,communication,cargo,15,percent,recognized established contact,J220-R002 frame 6,Direct display observation; limited to this trial.
+220,communication,damage,none,category,recognized established contact,J220-R002 frame 6,Direct display observation; limited to this trial.
+220,communication,shields,down,category,recognized established contact,J220-R002 frame 6,Direct display observation; limited to this trial.
+220,communication,weapons,unarmed,category,recognized established contact,J220-R002 frame 6,Direct display observation; limited to this trial.
+220,story,substantive_response_received,1,boolean,first ancient-civilization inquiry,J220-R002 frame 23,"Speaker claim, not independently verified story fact."
+220,story,substantive_response_received,1,boolean,second ancient-civilization inquiry,J220-R002 frame 38,"Distinct speaker claim, not an independent fact verification."
+220,story,distinct_substantive_responses,2,count,successive inquiry results f23 and f38,J220-R002 frame 38,Order and general repeatability uncertain.
+220,communication,energy,15.4,display units,explicit encounter termination,J220-R002 frame 46,Direct display observation; limited to this trial.
+220,communication,damage,none,category,explicit encounter termination,J220-R002 frame 46,Direct display observation; limited to this trial.
+220,communication,shields,down,category,explicit encounter termination,J220-R002 frame 46,Direct display observation; limited to this trial.
+220,communication,weapons,unarmed,category,explicit encounter termination,J220-R002 frame 46,Direct display observation; limited to this trial.
+220,communication,termination_confirmed,1,boolean,explicit encounter termination,J220-R002 frame 46,Direct display observation; limited to this trial.
+220,navigation,energy_display_delta,0,display units,fresh f6 to encounter termination f46,J220-R002 frame 46,At displayed precision only.
+220,repair,hull_efficiency,80,percent,fresh damage examination,J220-R003 frame 9,Direct display observation; limited to this trial.
+220,repair,engine_efficiency,75,percent,fresh engine check before switch,J220-R003 frame 12,Direct display observation; limited to this trial.
+220,repair,engine_functional,1,boolean,fresh engine check before switch,J220-R003 frame 12,Direct display observation; limited to this trial.
+220,repair,estimated_completion,1,days,fresh engine check before switch,J220-R003 frame 12,Direct display observation; limited to this trial.
+220,repair,repair_active,1,boolean,fresh engine check before switch,J220-R003 frame 12,Direct display observation; limited to this trial.
+220,repair,engine_efficiency,75,percent,fresh engine check after three requested eight-second waits,J220-R003 frame 19,Direct display observation; limited to this trial.
+220,repair,repair_active,1,boolean,fresh engine check after three requested eight-second waits,J220-R003 frame 19,Direct display observation; limited to this trial.
+220,communication,response_blocked,1,boolean,actual response attempt reports communications malfunction,J220-R003 frame 41,No successful outgoing response or posture choice.
+220,repair,communications_efficiency,41,percent,fresh communications examination before switching,J220-R003 frame 59,Direct display observation; limited to this trial.
+220,repair,communications_functional,0,boolean,fresh communications examination before switching,J220-R003 frame 59,Direct display observation; limited to this trial.
+220,repair,estimated_completion,3,days,fresh communications examination before switching,J220-R003 frame 59,Direct display observation; limited to this trial.
+220,repair,damage,moderate,category,fresh communications examination before switching,J220-R003 frame 59,Direct display observation; limited to this trial.
+220,repair,repair_target_switched,1,boolean,confirmed cessation of engine repair and initiation of communications repair,J220-R003 frame 63,Direct display observation; limited to this trial.
+220,repair,communications_efficiency,41,percent,fresh communications examination after four requested eight-second waits,J220-R003 frame 76,Direct display observation; limited to this trial.
+220,repair,communications_functional,0,boolean,fresh communications examination after four requested eight-second waits,J220-R003 frame 76,Direct display observation; limited to this trial.
+220,repair,repair_active,1,boolean,fresh communications examination after four requested eight-second waits,J220-R003 frame 76,Direct display observation; limited to this trial.
+220,repair,estimated_completion,3,days,fresh communications examination after four requested eight-second waits,J220-R003 frame 76,Direct display observation; limited to this trial.
+220,crew,vitality,28,percent,fresh doctor examination with prior natural wound,J220-R003 frame 99,Direct display observation; limited to this trial.
+220,crew,durability,6,display units,fresh doctor examination with prior natural wound,J220-R003 frame 99,Direct display observation; limited to this trial.
+220,crew,treatment_active,1,boolean,fresh doctor examination with prior natural wound,J220-R003 frame 99,Direct display observation; limited to this trial.
+220,navigation,sector_x,116,coordinate,encounter termination,J220-R003 frame 100,Direct display observation; limited to this trial.
+220,navigation,sector_y,145,coordinate,encounter termination,J220-R003 frame 100,Direct display observation; limited to this trial.
+220,navigation,energy,11.2,display units,encounter termination,J220-R003 frame 100,Direct display observation; limited to this trial.
+220,navigation,cargo,27,percent,encounter termination,J220-R003 frame 100,Direct display observation; limited to this trial.
+220,navigation,damage,moderate,category,encounter termination,J220-R003 frame 100,Direct display observation; limited to this trial.
+220,navigation,shields,down,category,encounter termination,J220-R003 frame 100,Direct display observation; limited to this trial.
+220,navigation,weapons,unarmed,category,encounter termination,J220-R003 frame 100,Direct display observation; limited to this trial.
+220,repair,communications_efficiency,42,percent,fresh post-termination engineering examination,J220-R003 frame 117,Direct display observation; limited to this trial.
+220,repair,communications_functional,0,boolean,fresh post-termination engineering examination,J220-R003 frame 117,Direct display observation; limited to this trial.
+220,repair,repair_active,1,boolean,fresh post-termination engineering examination,J220-R003 frame 117,Direct display observation; limited to this trial.
+220,repair,estimated_completion,3,days,fresh post-termination engineering examination,J220-R003 frame 117,Direct display observation; limited to this trial.
+220,repair,communications_efficiency_change,1,percentage points,fresh f59/f76 to f117,J220-R003 frame 117,Additional actions and termination intervened; game time not calibrated; no restored functionality.
+220,trade,balance,28975,MU,"fresh depot buy list, no purchase",J220-R004 frame 13,Direct display observation; limited to this trial.
+220,trade,balance,28975,MU,fresh bank ledger,J220-R004 frame 96,Direct display observation; limited to this trial.
+220,trade,displayed_interest_rate,12,percent,fresh bank ledger,J220-R004 frame 96,Direct display observation; limited to this trial.
+220,trade,historical_interest_day02,4,MU,fresh bank ledger,J220-R004 frame 96,Direct display observation; limited to this trial.
+220,trade,historical_interest_day04,9,MU,fresh bank ledger,J220-R004 frame 96,Direct display observation; limited to this trial.
+220,trade,historical_interest_day06,22,MU,fresh bank ledger,J220-R004 frame 96,Direct display observation; limited to this trial.
+220,trade,last_trade_credit,1280,MU,fresh bank ledger,J220-R004 frame 96,Direct display observation; limited to this trial.
+220,trade,balance,28975,MU,after four requested ten-second idle captures and fresh reentry,J220-R004 frame 107,Fresh ledger; game date not calibrated.
+220,trade,new_interest_posting_observed,0,boolean,fresh f96 vs f107 ledger,J220-R004 frame 107,Bounded failed posting trial; no inference about accrual period.
+220,repair,communications_efficiency,42,percent,independent normal-save reopening,J220-R007 frame 6,Direct display observation; limited to this trial.
+220,repair,communications_functional,0,boolean,independent normal-save reopening,J220-R007 frame 6,Direct display observation; limited to this trial.
+220,repair,repair_active,1,boolean,independent normal-save reopening,J220-R007 frame 6,Direct display observation; limited to this trial.
+220,repair,estimated_completion,3,days,independent normal-save reopening,J220-R007 frame 6,Direct display observation; limited to this trial.
+220,trade,balance,28975,MU,independent normal-save reopening and fresh ledger,J220-R008 frame 10,Direct display observation; limited to this trial.
+220,trade,displayed_interest_rate,12,percent,independent normal-save reopening and fresh ledger,J220-R008 frame 10,Direct display observation; limited to this trial.
+220,trade,last_trade_credit,1280,MU,independent normal-save reopening and fresh ledger,J220-R008 frame 10,Direct display observation; limited to this trial.

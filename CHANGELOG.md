@@ -1,5 +1,11 @@
 # Changelog
 
+## Journal 220 — 2026-12-24
+
+- Added one archive, 8 runs, 450 capture records, 449 matching, 345 attempted inputs, 94 curated observations, one retained filename-reuse digest mismatch.
+- Observed two distinct story claims during recognized contact, a safe temperate landing, communications failure and active repair, and no fresh interest posting after a bounded bank idle check.
+- Normal-save checkpoints independently reopened; refer to findings for experimental limits.
+
 ## Journal 219 — 2026-12-24
 
 - Added one archive, 7 runs, 394 matching captures, 260 attempted inputs, 114 curated observations, no digest exceptions.
