@@ -1,0 +1,118 @@
+journal,category,metric,value,unit,context,source_reference,qualification
+206,crew,synthetic_assignments,2,roles,fresh assigned synthetic officer,J206-R001 frame 6,Direct display observation; limited to this trial.
+206,crew,navigation,150,skill units,fresh assigned synthetic officer,J206-R001 frame 6,Direct display observation; limited to this trial.
+206,crew,engineering,100,skill units,fresh assigned synthetic officer,J206-R001 frame 6,Direct display observation; limited to this trial.
+206,travel,energy,20.0,display units,docked prelaunch bridge,J206-R001 frame 102,Direct display observation; limited to this trial.
+206,travel,cargo,48,%,docked prelaunch bridge,J206-R001 frame 102,Direct display observation; limited to this trial.
+206,travel,damage_present,0,boolean,docked prelaunch bridge,J206-R001 frame 102,Direct display observation; limited to this trial.
+206,travel,launch_completed,0,boolean,launch attempt halted at authentication prompt,J206-R001 frame 116,Failed trial; no answer entered or flight claimed.
+206,equipment,cargo_pods,1,count,starting configuration,J206-R002 frame 23,Direct display observation; limited to this trial.
+206,equipment,engine_class,1,class,starting configuration,J206-R002 frame 23,Direct display observation; limited to this trial.
+206,equipment,shield_class,0,class,starting configuration,J206-R002 frame 23,Direct display observation; limited to this trial.
+206,equipment,mass,110,tons,starting configuration,J206-R002 frame 23,Direct display observation; limited to this trial.
+206,equipment,rated_acceleration,4,G,starting configuration,J206-R002 frame 23,Direct display observation; limited to this trial.
+206,equipment,fuel,13.4,m3,starting configuration,J206-R002 frame 23,Direct display observation; limited to this trial.
+206,equipment,balance,34009,MU,starting configuration,J206-R002 frame 23,Direct display observation; limited to this trial.
+206,equipment,shield_class,2,class,shield class 2 quote and installation,J206-R002 frame 36,Direct display observation; limited to this trial.
+206,equipment,shield_price,12000,MU,shield class 2 quote and installation,J206-R002 frame 36,Direct display observation; limited to this trial.
+206,equipment,mass,115,tons,shield class 2 quote and installation,J206-R002 frame 36,Direct display observation; limited to this trial.
+206,equipment,rated_acceleration,4,G,shield class 2 quote and installation,J206-R002 frame 36,Direct display observation; limited to this trial.
+206,equipment,balance,22009,MU,shield class 2 quote and installation,J206-R002 frame 36,Direct display observation; limited to this trial.
+206,equipment,fuel,13.4,m3,shield class 2 quote and installation,J206-R002 frame 36,Direct display observation; limited to this trial.
+206,equipment,shield_mass_increment,5,tons,derived from f23 and f36,J206-R002 frame 36,Derived from displayed masses.
+206,equipment,cargo_pods,2,count,additional pod bought,J206-R002 frame 43,Direct display observation; limited to this trial.
+206,equipment,pod_price,500,MU,additional pod bought,J206-R002 frame 43,Direct display observation; limited to this trial.
+206,equipment,mass,125,tons,additional pod bought,J206-R002 frame 43,Direct display observation; limited to this trial.
+206,equipment,rated_acceleration,4,G,additional pod bought,J206-R002 frame 43,Direct display observation; limited to this trial.
+206,equipment,fuel,13.4,m3,additional pod bought,J206-R002 frame 43,Direct display observation; limited to this trial.
+206,equipment,balance,21509,MU,additional pod bought,J206-R002 frame 43,Direct display observation; limited to this trial.
+206,equipment,pod_mass_increment,10,tons,derived from f36 and f43,J206-R002 frame 43,Derived from displayed masses.
+206,equipment,total_purchase_debit,12500,MU,derived from f23 and f43,J206-R002 frame 43,Derived from displayed balances.
+206,story,initial_allowance,12000,MU,first dated station notice,J206-R003 frame 51,In-world report; not the balance of the current branch.
+206,story,new_colony_recommendations,0,count,evaluation screen,J206-R003 frame 158,Explicit no new recommendations; not historical cumulative count.
+206,exploration,latitude,43,degrees north,northern rover start,J206-R004 frame 12,Direct display observation; limited to this trial.
+206,exploration,longitude,19,degrees west,northern rover start,J206-R004 frame 12,Direct display observation; limited to this trial.
+206,exploration,energy,100,%,northern rover start,J206-R004 frame 12,Direct display observation; limited to this trial.
+206,exploration,vitality,100,%,northern rover start,J206-R004 frame 12,Direct display observation; limited to this trial.
+206,exploration,efficiency,16,%,northern rover start,J206-R004 frame 12,Direct display observation; limited to this trial.
+206,exploration,cargo,0,% full,northern rover start,J206-R004 frame 12,Direct display observation; limited to this trial.
+206,exploration,ship_distance,1,km,northern rover start,J206-R004 frame 12,Direct display observation; limited to this trial.
+206,exploration,ship_distance,20,km,northern circuit,J206-R004 frame 25,Direct display observation; limited to this trial.
+206,exploration,energy,80,%,northern circuit,J206-R004 frame 25,Direct display observation; limited to this trial.
+206,exploration,vitality,100,%,northern circuit,J206-R004 frame 25,Direct display observation; limited to this trial.
+206,exploration,cargo,0,% full,northern circuit,J206-R004 frame 25,Direct display observation; limited to this trial.
+206,exploration,ship_distance,1,km,returned close to ship; no pickup,J206-R004 frame 33,Direct display observation; limited to this trial.
+206,exploration,energy,67,%,returned close to ship; no pickup,J206-R004 frame 33,Direct display observation; limited to this trial.
+206,exploration,vitality,100,%,returned close to ship; no pickup,J206-R004 frame 33,Direct display observation; limited to this trial.
+206,exploration,cargo,0,% full,returned close to ship; no pickup,J206-R004 frame 33,Direct display observation; limited to this trial.
+206,exploration,latitude,0,degrees,new equatorial landing,J206-R004 frame 136,Direct display observation; limited to this trial.
+206,exploration,longitude,18,degrees east,new equatorial landing,J206-R004 frame 136,Direct display observation; limited to this trial.
+206,exploration,energy,100,%,second rover deployment,J206-R004 frame 145,Direct display observation; limited to this trial.
+206,exploration,vitality,100,%,second rover deployment,J206-R004 frame 145,Direct display observation; limited to this trial.
+206,exploration,efficiency,18,%,second rover deployment,J206-R004 frame 145,Direct display observation; limited to this trial.
+206,exploration,cargo,0,% full,second rover deployment,J206-R004 frame 145,Direct display observation; limited to this trial.
+206,exploration,ship_distance,1,km,second rover deployment,J206-R004 frame 145,Direct display observation; limited to this trial.
+206,exploration,gravity,0.04,G,"local report, furnace temperature category",J206-R004 frame 150,Direct display observation; limited to this trial.
+206,mining,tungsten_volume,1.1,m3,observed tungsten deposit,J206-R004 frame 203,Direct display observation; limited to this trial.
+206,mining,displayed_unit_value,340,MU/m3,observed tungsten deposit,J206-R004 frame 203,Direct display observation; limited to this trial.
+206,mining,ship_distance,11,km,observed tungsten deposit,J206-R004 frame 203,Direct display observation; limited to this trial.
+206,mining,vehicle_cargo,2,% full,pickup complete,J206-R004 frame 213,Direct display observation; limited to this trial.
+206,mining,energy,95,%,pickup complete,J206-R004 frame 213,Direct display observation; limited to this trial.
+206,mining,vitality,100,%,pickup complete,J206-R004 frame 213,Direct display observation; limited to this trial.
+206,mining,ship_distance,0,km,return and transfer,J206-R004 frame 225,Direct display observation; limited to this trial.
+206,mining,energy,91,%,return and transfer,J206-R004 frame 225,Direct display observation; limited to this trial.
+206,mining,vitality,100,%,return and transfer,J206-R004 frame 225,Direct display observation; limited to this trial.
+206,mining,vehicle_cargo,2,% full,return and transfer,J206-R004 frame 225,Direct display observation; limited to this trial.
+206,mining,tungsten_volume,1.1,m3,onboard manifest after transfer,J206-R004 frame 243,Direct display observation; limited to this trial.
+206,mining,chromium_volume,7.9,m3,onboard manifest after transfer,J206-R004 frame 243,Direct display observation; limited to this trial.
+206,mining,promethium_volume,4.3,m3,onboard manifest after transfer,J206-R004 frame 243,Direct display observation; limited to this trial.
+206,mining,fuel_volume,13.4,m3,onboard manifest after transfer,J206-R004 frame 243,Direct display observation; limited to this trial.
+206,travel,sector_x,143,coordinate,unsuccessful route or orbit attempt; final refreshed status,J206-R005 frame 111,Direct display observation; limited to this trial.
+206,travel,sector_y,82,coordinate,unsuccessful route or orbit attempt; final refreshed status,J206-R005 frame 111,Direct display observation; limited to this trial.
+206,travel,energy,13.9,display units,unsuccessful route or orbit attempt; final refreshed status,J206-R005 frame 111,Direct display observation; limited to this trial.
+206,travel,cargo,13,%,unsuccessful route or orbit attempt; final refreshed status,J206-R005 frame 111,Direct display observation; limited to this trial.
+206,travel,damage_present,0,boolean,unsuccessful route or orbit attempt; final refreshed status,J206-R005 frame 111,Direct display observation; limited to this trial.
+206,travel,sector_x,145,coordinate,displayed location and energy along course,J206-R006 frame 6,Direct display observation; limited to this trial.
+206,travel,sector_y,107,coordinate,displayed location and energy along course,J206-R006 frame 6,Direct display observation; limited to this trial.
+206,travel,energy,26.2,display units,displayed location and energy along course,J206-R006 frame 6,Direct display observation; limited to this trial.
+206,travel,sector_x,150,coordinate,displayed location and energy along course,J206-R006 frame 15,Direct display observation; limited to this trial.
+206,travel,sector_y,102,coordinate,displayed location and energy along course,J206-R006 frame 15,Direct display observation; limited to this trial.
+206,travel,energy,24.46,display units,displayed location and energy along course,J206-R006 frame 15,Direct display observation; limited to this trial.
+206,travel,sector_x,156,coordinate,displayed location and energy along course,J206-R006 frame 22,Direct display observation; limited to this trial.
+206,travel,sector_y,96,coordinate,displayed location and energy along course,J206-R006 frame 22,Direct display observation; limited to this trial.
+206,travel,energy,22.3,display units,displayed location and energy along course,J206-R006 frame 22,Direct display observation; limited to this trial.
+206,travel,sector_x,163,coordinate,displayed location and energy along course,J206-R006 frame 30,Direct display observation; limited to this trial.
+206,travel,sector_y,90,coordinate,displayed location and energy along course,J206-R006 frame 30,Direct display observation; limited to this trial.
+206,travel,energy,18.46,display units,displayed location and energy along course,J206-R006 frame 30,Direct display observation; limited to this trial.
+206,travel,sector_x,169,coordinate,displayed location and energy along course,J206-R006 frame 37,Direct display observation; limited to this trial.
+206,travel,sector_y,93,coordinate,displayed location and energy along course,J206-R006 frame 37,Direct display observation; limited to this trial.
+206,travel,energy,16.3,display units,displayed location and energy along course,J206-R006 frame 37,Direct display observation; limited to this trial.
+206,travel,displayed_sector_x,19,coordinate,anomalous displayed position during short direction groups,J206-R006 frame 38,Display only; actual position and cause unverified.
+206,travel,displayed_sector_y,121,coordinate,anomalous displayed position during short direction groups,J206-R006 frame 38,Display only; actual position and cause unverified.
+206,travel,displayed_sector_x,39,coordinate,anomalous displayed position during short direction groups,J206-R006 frame 40,Display only; actual position and cause unverified.
+206,travel,displayed_sector_y,205,coordinate,anomalous displayed position during short direction groups,J206-R006 frame 40,Display only; actual position and cause unverified.
+206,travel,displayed_sector_x,7,coordinate,anomalous displayed position during short direction groups,J206-R006 frame 41,Display only; actual position and cause unverified.
+206,travel,displayed_sector_y,215,coordinate,anomalous displayed position during short direction groups,J206-R006 frame 41,Display only; actual position and cause unverified.
+206,travel,displayed_sector_x,144,coordinate,anomalous displayed position during short direction groups,J206-R006 frame 42,Display only; actual position and cause unverified.
+206,travel,displayed_sector_y,150,coordinate,anomalous displayed position during short direction groups,J206-R006 frame 42,Display only; actual position and cause unverified.
+206,travel,displayed_sector_x,10,coordinate,anomalous displayed position during short direction groups,J206-R006 frame 43,Display only; actual position and cause unverified.
+206,travel,displayed_sector_y,12,coordinate,anomalous displayed position during short direction groups,J206-R006 frame 43,Display only; actual position and cause unverified.
+206,travel,displayed_sector_x,43,coordinate,anomalous displayed position during short direction groups,J206-R006 frame 44,Display only; actual position and cause unverified.
+206,travel,displayed_sector_y,49,coordinate,anomalous displayed position during short direction groups,J206-R006 frame 44,Display only; actual position and cause unverified.
+206,travel,energy,11.8,display units,starmap attempt unable to establish bearings,J206-R006 frame 51,Failed trial; actual position unknown.
+206,travel,bearing_available,0,boolean,starmap attempt unable to establish bearings,J206-R006 frame 51,Failed trial; actual position unknown.
+206,equipment,cargo_pods,2,count,independent fresh reopen,J206-R007 frame 6,Direct display observation; limited to this trial.
+206,equipment,shield_class,2,class,independent fresh reopen,J206-R007 frame 6,Direct display observation; limited to this trial.
+206,equipment,mass,125,tons,independent fresh reopen,J206-R007 frame 6,Direct display observation; limited to this trial.
+206,equipment,rated_acceleration,4,G,independent fresh reopen,J206-R007 frame 6,Direct display observation; limited to this trial.
+206,equipment,fuel,13.4,m3,independent fresh reopen,J206-R007 frame 6,Direct display observation; limited to this trial.
+206,equipment,balance,21509,MU,independent fresh reopen,J206-R007 frame 6,Direct display observation; limited to this trial.
+206,mining,tungsten_volume,1.1,m3,fresh reopen onboard manifest,J206-R008 frame 11,Direct display observation; limited to this trial.
+206,mining,chromium_volume,7.9,m3,fresh reopen onboard manifest,J206-R008 frame 11,Direct display observation; limited to this trial.
+206,mining,promethium_volume,4.3,m3,fresh reopen onboard manifest,J206-R008 frame 11,Direct display observation; limited to this trial.
+206,mining,fuel_volume,13.4,m3,fresh reopen onboard manifest,J206-R008 frame 11,Direct display observation; limited to this trial.
+206,travel,displayed_sector_x,43,coordinate,fresh reopen continued navigation failure,J206-R009 frame 12,Observed after independent reload and repeat starmap attempt; true position unknown.
+206,travel,displayed_sector_y,49,coordinate,fresh reopen continued navigation failure,J206-R009 frame 12,Observed after independent reload and repeat starmap attempt; true position unknown.
+206,travel,energy,11.8,display units,fresh reopen continued navigation failure,J206-R009 frame 12,Observed after independent reload and repeat starmap attempt; true position unknown.
+206,travel,bearing_available,0,boolean,fresh reopen continued navigation failure,J206-R009 frame 12,Observed after independent reload and repeat starmap attempt; true position unknown.
+206,travel,damage_present,0,boolean,fresh reopen continued navigation failure,J206-R009 frame 12,Observed after independent reload and repeat starmap attempt; true position unknown.

@@ -1,5 +1,11 @@
 # Changelog
 
+## Journal 206 — 2026-12-24
+
+- Added one archive, 9 runs, 829 matching captures, 1030 attempted inputs, 117 curated observations, no digest exceptions.
+- Compared shield and cargo pod purchases, station notices, surface and flight trials.
+- Normal-save checkpoints independently reopened; no universal equipment, navigation or environmental mechanism asserted.
+
 ## Journal 205 — 2026-12-23
 
 - Added one archive, 7 runs, 547 matching captures, 1098 attempted inputs, 61 curated observations, no digest exceptions.
