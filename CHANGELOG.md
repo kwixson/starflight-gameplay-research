@@ -1,5 +1,11 @@
 # Changelog
 
+## Journal 203 — 2026-12-23
+
+- Added one archive, 8 runs, 534 matching captures, 957 attempted inputs, 95 curated observations, no digest exceptions.
+- Observed a whole-artifact purchase and resale, mineral-positive surface extraction, safe return during hail, and a distinct stellar arrival and contact.
+- Normal-save checkpoints independently reopened; no universal market or weather mechanism asserted.
+
 ## Journal 202 — 2026-12-23
 
 - Added one archive, 6 runs, 442 matching captures, 593 attempted inputs, 86 curated observations, no digest exceptions.

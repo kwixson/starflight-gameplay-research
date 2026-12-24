@@ -1,0 +1,96 @@
+journal,category,metric,value,unit,context,source_reference,qualification
+203,trade,balance,22566,MU,Initial sale manifest and account,J203-R001 frame 34,Direct display observation; limited to this trial.
+203,trade,fuel,20.0,m3,Initial sale manifest and account,J203-R001 frame 34,Direct display observation; limited to this trial.
+203,trade,molybdenum,5.0,m3,Initial sale manifest and account,J203-R001 frame 34,Direct display observation; limited to this trial.
+203,trade,chromium,11.4,m3,Initial sale manifest and account,J203-R001 frame 34,Direct display observation; limited to this trial.
+203,trade,tungsten,7.7,m3,Initial sale manifest and account,J203-R001 frame 34,Direct display observation; limited to this trial.
+203,trade,promethium,4.3,m3,Initial sale manifest and account,J203-R001 frame 34,Direct display observation; limited to this trial.
+203,trade,artifact_rows,2,count,Analysis list includes two different artifacts; not proof of ownership,J203-R001 frame 41,Direct display observation; limited to this trial.
+203,trade,larger_artifact_volume,0.3,m3,Analysis list includes two different artifacts; not proof of ownership,J203-R001 frame 41,Direct display observation; limited to this trial.
+203,trade,larger_displayed_value,15000,MU,Analysis list includes two different artifacts; not proof of ownership,J203-R001 frame 41,Direct display observation; limited to this trial.
+203,trade,smaller_artifact_volume,0.2,m3,Analysis list includes two different artifacts; not proof of ownership,J203-R001 frame 41,Direct display observation; limited to this trial.
+203,trade,smaller_displayed_value,3000,MU,Analysis list includes two different artifacts; not proof of ownership,J203-R001 frame 41,Direct display observation; limited to this trial.
+203,trade,displayed_price,30000,MU,Whole larger artifact purchase refused,J203-R001 frame 62,Direct display observation; limited to this trial.
+203,trade,balance,22566,MU,Whole larger artifact purchase refused,J203-R001 frame 62,Direct display observation; limited to this trial.
+203,trade,transaction_realized,0,boolean,Whole larger artifact purchase refused,J203-R001 frame 62,Direct display observation; limited to this trial.
+203,trade,balance,16566,MU,After selecting smaller artifact in purchase list,J203-R001 frame 67,Direct resulting balance; debit derived from starting balance.
+203,trade,purchase_debit,6000,MU,After selecting smaller artifact in purchase list,J203-R001 frame 67,Direct resulting balance; debit derived from starting balance.
+203,trade,artifact_volume,0.2,m3,Purchased artifact newly included in sell inventory,J203-R001 frame 74,Direct display observation; limited to this trial.
+203,trade,displayed_value,3000,MU,Purchased artifact newly included in sell inventory,J203-R001 frame 74,Direct display observation; limited to this trial.
+203,trade,balance,16566,MU,Purchased artifact newly included in sell inventory,J203-R001 frame 74,Direct display observation; limited to this trial.
+203,trade,balance,19566,MU,Sale removed the selected artifact,J203-R001 frame 85,Direct balance; credit and net change derived arithmetically.
+203,trade,sale_credit,3000,MU,Sale removed the selected artifact,J203-R001 frame 85,Direct balance; credit and net change derived arithmetically.
+203,trade,net_cash_change,-3000,MU,Sale removed the selected artifact,J203-R001 frame 85,Direct balance; credit and net change derived arithmetically.
+203,trade,balance,19566,MU,Final full sell manifest; no artifact row,J203-R001 frame 94,Direct display observation; limited to this trial.
+203,trade,fuel,20.0,m3,Final full sell manifest; no artifact row,J203-R001 frame 94,Direct display observation; limited to this trial.
+203,trade,molybdenum,5,m3,Final full sell manifest; no artifact row,J203-R001 frame 94,Direct display observation; limited to this trial.
+203,trade,tungsten,7.7,m3,Final full sell manifest; no artifact row,J203-R001 frame 94,Direct display observation; limited to this trial.
+203,trade,chromium,11.4,m3,Final full sell manifest; no artifact row,J203-R001 frame 94,Direct display observation; limited to this trial.
+203,trade,promethium,4.3,m3,Final full sell manifest; no artifact row,J203-R001 frame 94,Direct display observation; limited to this trial.
+203,trade,artifact_sell_rows,0,count,Final full sell manifest; no artifact row,J203-R001 frame 94,Direct display observation; limited to this trial.
+203,trade,depot_debit,3000,MU,Bank shows single net debit,J203-R001 frame 116,Direct display observation; limited to this trial.
+203,trade,balance,19566,MU,Bank shows single net debit,J203-R001 frame 116,Direct display observation; limited to this trial.
+203,trade,depot_debit,3000,MU,Fresh independent bank reopen,J203-R006 frame 6,Direct display observation; limited to this trial.
+203,trade,balance,19566,MU,Fresh independent bank reopen,J203-R006 frame 6,Direct display observation; limited to this trial.
+203,crew,vitality,96,percent,Sudden local injury during repeat visit to prior resource site,J203-R002 frame 11,Direct display observation; limited to this trial.
+203,crew,rover_energy,100,percent,Sudden local injury during repeat visit to prior resource site,J203-R002 frame 11,Direct display observation; limited to this trial.
+203,crew,efficiency,14,percent,Sudden local injury during repeat visit to prior resource site,J203-R002 frame 11,Direct display observation; limited to this trial.
+203,crew,locator_available,0,boolean,Sudden local injury during repeat visit to prior resource site,J203-R002 frame 11,Direct display observation; limited to this trial.
+203,crew,vitality,96,percent,Hail reported; rover moved onto visually nearby ship,J203-R002 frame 18,Direct display observation; limited to this trial.
+203,crew,rover_energy,99,percent,Hail reported; rover moved onto visually nearby ship,J203-R002 frame 18,Direct display observation; limited to this trial.
+203,crew,locator_available,0,boolean,Hail reported; rover moved onto visually nearby ship,J203-R002 frame 18,Direct display observation; limited to this trial.
+203,crew,vitality,97,percent,Fresh medical examination after immediate return,J203-R002 frame 46,Direct display observation; limited to this trial.
+203,crew,durability,6,display units,Fresh medical examination after immediate return,J203-R002 frame 46,Direct display observation; limited to this trial.
+203,crew,wound,slight,category,Fresh medical examination after immediate return,J203-R002 frame 46,Direct display observation; limited to this trial.
+203,crew,vitality,97,percent,Fresh exam after treatment initiation,J203-R002 frame 62,Direct display observation; limited to this trial.
+203,crew,durability,6,display units,Fresh exam after treatment initiation,J203-R002 frame 62,Direct display observation; limited to this trial.
+203,crew,treatment_active,1,boolean,Fresh exam after treatment initiation,J203-R002 frame 62,Direct display observation; limited to this trial.
+203,crew,vitality,97,percent,Independent reopen of treatment status,J203-R007 frame 6,Direct display observation; limited to this trial.
+203,crew,durability,6,display units,Independent reopen of treatment status,J203-R007 frame 6,Direct display observation; limited to this trial.
+203,crew,treatment_active,1,boolean,Independent reopen of treatment status,J203-R007 frame 6,Direct display observation; limited to this trial.
+203,exploration,sector_x,145,coordinate,Interstellar source before directional travel,J203-R003 frame 6,Direct display observation; limited to this trial.
+203,exploration,sector_y,107,coordinate,Interstellar source before directional travel,J203-R003 frame 6,Direct display observation; limited to this trial.
+203,exploration,ship_energy,26.2,display units,Interstellar source before directional travel,J203-R003 frame 6,Direct display observation; limited to this trial.
+203,exploration,cargo_fill,26,percent,Interstellar source before directional travel,J203-R003 frame 6,Direct display observation; limited to this trial.
+203,exploration,sector_x,143,coordinate,Intermediate transit display,J203-R003 frame 26,Direct display observation; limited to this trial.
+203,exploration,sector_y,111,coordinate,Intermediate transit display,J203-R003 frame 26,Direct display observation; limited to this trial.
+203,exploration,ship_energy,24.7,display units,Intermediate transit display,J203-R003 frame 26,Direct display observation; limited to this trial.
+203,exploration,sector_x,143,coordinate,Confirmed distinct G stellar system entry,J203-R003 frame 33,Direct display observation; limited to this trial.
+203,exploration,sector_y,115,coordinate,Confirmed distinct G stellar system entry,J203-R003 frame 33,Direct display observation; limited to this trial.
+203,exploration,ecosphere_inner,3,orbit,Confirmed distinct G stellar system entry,J203-R003 frame 33,Direct display observation; limited to this trial.
+203,exploration,ecosphere_outer,5,orbit,Confirmed distinct G stellar system entry,J203-R003 frame 33,Direct display observation; limited to this trial.
+203,exploration,orbit_invitation,1,boolean,"Approached cyan body, transient invitation followed by loss of range",J203-R003 frame 93,Direct display observation; limited to this trial.
+203,communications,incoming_contact,1,boolean,Receiving/respond display and green marker after orbit attempt,J203-R003 frame 115,Observed incoming prompt; identity and relation to attempted orbit unconfirmed.
+203,story,existing_player_log_visible_text,0,count,Opened blank log; could not exit via attempted controls; no new story fact,J203-R004 frame 38,Bounded failed interface trial; no new save and no new story clue.
+203,mining,latitude,0,degree,Clear enough deployment at prior titanium source,J203-R005 frame 11,Direct display observation; limited to this trial.
+203,mining,longitude,0,degree,Clear enough deployment at prior titanium source,J203-R005 frame 11,Direct display observation; limited to this trial.
+203,mining,rover_energy,100,percent,Clear enough deployment at prior titanium source,J203-R005 frame 11,Direct display observation; limited to this trial.
+203,mining,efficiency,17,percent,Clear enough deployment at prior titanium source,J203-R005 frame 11,Direct display observation; limited to this trial.
+203,mining,vitality,100,percent,Clear enough deployment at prior titanium source,J203-R005 frame 11,Direct display observation; limited to this trial.
+203,mining,cargo_fill,0,percent,Clear enough deployment at prior titanium source,J203-R005 frame 11,Direct display observation; limited to this trial.
+203,mining,ship_distance,1,km,Clear enough deployment at prior titanium source,J203-R005 frame 11,Direct display observation; limited to this trial.
+203,mining,gravity,0.04,G,Map report from resource marker approach,J203-R005 frame 17,Direct display observation; limited to this trial.
+203,mining,rover_energy,100,percent,Map report from resource marker approach,J203-R005 frame 17,Direct display observation; limited to this trial.
+203,mining,zinc_volume,9,m3,Positive local marker reached; surface cargo report,J203-R005 frame 45,Direct display observation; limited to this trial.
+203,mining,displayed_unit_value,140,MU/m3,Positive local marker reached; surface cargo report,J203-R005 frame 45,Direct display observation; limited to this trial.
+203,mining,rover_energy,95,percent,Positive local marker reached; surface cargo report,J203-R005 frame 45,Direct display observation; limited to this trial.
+203,mining,ship_distance,8,km,Positive local marker reached; surface cargo report,J203-R005 frame 45,Direct display observation; limited to this trial.
+203,mining,zinc_volume,9,m3,After pickup; resource row now in terrain vehicle,J203-R005 frame 53,Direct display observation; limited to this trial.
+203,mining,cargo_fill,18,percent,After pickup; resource row now in terrain vehicle,J203-R005 frame 53,Direct display observation; limited to this trial.
+203,mining,rover_energy,95,percent,After pickup; resource row now in terrain vehicle,J203-R005 frame 53,Direct display observation; limited to this trial.
+203,mining,vitality,100,percent,After pickup; resource row now in terrain vehicle,J203-R005 frame 53,Direct display observation; limited to this trial.
+203,mining,ship_distance,0,km,Return to ship,J203-R005 frame 71,Direct display observation; limited to this trial.
+203,mining,rover_energy,91,percent,Return to ship,J203-R005 frame 71,Direct display observation; limited to this trial.
+203,mining,efficiency,17,percent,Return to ship,J203-R005 frame 71,Direct display observation; limited to this trial.
+203,mining,cargo_fill,18,percent,Return to ship,J203-R005 frame 71,Direct display observation; limited to this trial.
+203,mining,vitality,100,percent,Return to ship,J203-R005 frame 71,Direct display observation; limited to this trial.
+203,mining,zinc_volume,9,m3,Onboard manifest after reboarding,J203-R005 frame 82,Direct display observation; limited to this trial.
+203,mining,titanium_volume,1.1,m3,Onboard manifest after reboarding,J203-R005 frame 82,Direct display observation; limited to this trial.
+203,mining,fuel,13.4,m3,Onboard manifest after reboarding,J203-R005 frame 82,Direct display observation; limited to this trial.
+203,mining,zinc_volume,9,m3,Independent reopen and fresh onboard cargo query,J203-R008 frame 9,Direct display observation; limited to this trial.
+203,mining,titanium_volume,1.1,m3,Independent reopen and fresh onboard cargo query,J203-R008 frame 9,Direct display observation; limited to this trial.
+203,mining,fuel,13.4,m3,Independent reopen and fresh onboard cargo query,J203-R008 frame 9,Direct display observation; limited to this trial.
+203,communications,friendly_opening_sent,1,boolean,Friendly posture selected and opening sent,J203-R003 frame 157,Direct display observation; limited to this trial.
+203,communications,orbit_permission_granted,0,boolean,"After affirmative response, orbit permission refused and communication ended",J203-R003 frame 171,Observed sequence; meaning of ambiguous incoming characters not established.
+203,combat,other_ship_shields_raised,1,boolean,Status report after communication termination,J203-R003 frame 171,Direct display observation; limited to this trial.
+203,combat,other_ship_weapons_armed,1,boolean,Status report after communication termination,J203-R003 frame 171,Direct display observation; limited to this trial.
