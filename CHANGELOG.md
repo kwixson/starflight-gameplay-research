@@ -1,5 +1,11 @@
 # Changelog
 
+## Journal 216 — 2026-12-24
+
+- Added one archive, 5 runs, 498 matching captures, 848 attempted inputs, 98 curated observations, no digest exceptions.
+- Observed actual gold sale after costly retrieval, successful molybdenum transfer and return, and chart-guided stellar arrival.
+- Two normal-save checkpoints independently reopened; no normal-route trade delivery or new alien contact confirmed.
+
 ## Journal 215 — 2026-12-24
 
 - Added one archive, 6 runs, 261 matching captures, 247 attempted inputs, 73 curated observations, no digest exceptions.

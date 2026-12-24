@@ -1,0 +1,2 @@
+journal,archive_filename,research_title,archive_bytes,archive_sha256,zip_crc,run_logs,capture_records,hash_match,hash_mismatch,file_missing,key_attempts,first_utc,last_utc,archive_crc32
+216,Starflight_Journal_216.zip,"Gold retrieval and realized sale, molybdenum survey, and chart-guided arrival",2708129,65622b1f148227f36f60352c314c6e6ff1af4b344259a697efbd00b8bb30e1d8,pass,5,498,498,0,0,848,2026-12-24T15:25:17.484433+00:00,2026-12-24T15:35:56.737498+00:00,0d66973e

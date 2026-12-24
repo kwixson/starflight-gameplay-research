@@ -1,0 +1,99 @@
+journal,category,metric,value,unit,context,source_reference,qualification
+216,trade,gold_volume,3.6,m3,pre-retrieval inventory,J216-R001 frame 9,Direct display observation; limited to this trial.
+216,trade,gold_unit_quote,380,MU/m3,pre-retrieval inventory,J216-R001 frame 9,Direct display observation; limited to this trial.
+216,trade,fuel,13.7,m3,pre-retrieval inventory,J216-R001 frame 9,Direct display observation; limited to this trial.
+216,rescue,retrieval_complete,1,boolean,actual retrieval checkpoint,J216-R001 frame 38,Direct display observation; limited to this trial.
+216,trade,gold_volume,3.6,m3,post-retrieval cargo unchanged,J216-R001 frame 49,Direct display observation; limited to this trial.
+216,trade,fuel,13.7,m3,post-retrieval cargo unchanged,J216-R001 frame 49,Direct display observation; limited to this trial.
+216,rescue,towing_charge,34400,MU,Operations report on isolated rescue fork,J216-R001 frame 111,Direct display observation; limited to this trial.
+216,trade,balance,-34372,MU,depot before actual sale,J216-R001 frame 155,Direct display observation; limited to this trial.
+216,trade,gold_volume,3.6,m3,depot before actual sale,J216-R001 frame 155,Direct display observation; limited to this trial.
+216,trade,gold_unit_quote,380,MU/m3,depot before actual sale,J216-R001 frame 155,Direct display observation; limited to this trial.
+216,trade,fuel,13.7,m3,depot before actual sale,J216-R001 frame 155,Direct display observation; limited to this trial.
+216,trade,maximum_sale_quantity,3.6,m3,quantity prompt,J216-R001 frame 171,Direct display observation; limited to this trial.
+216,trade,balance,-33004,MU,after actual sale,J216-R001 frame 176,Direct display observation; limited to this trial.
+216,trade,gold_listed,0,boolean,after actual sale,J216-R001 frame 176,Direct display observation; limited to this trial.
+216,trade,fuel,13.7,m3,after actual sale,J216-R001 frame 176,Direct display observation; limited to this trial.
+216,trade,actual_sale_credit,1368,MU,full gold sale,J216-R001 frame 176,Derived from balance change frames 155 and 176; equals displayed quantity times quote.
+216,economy,sale_less_retrieval_charge,-33032,MU,isolated rescue fork,J216-R001 frame 176,"Derived from frames 111,155,176; not normal-route economics."
+216,economy,bank_reopened,0,boolean,bounded concourse navigation after sale,J216-R001 frame 207,"Negative trial; depot balance directly observed, bank ledger unverified."
+216,mining,tungsten_volume,1.1,m3,pre-deployment inventory,J216-R002 frame 9,Direct display observation; limited to this trial.
+216,mining,chromium_volume,7.9,m3,pre-deployment inventory,J216-R002 frame 9,Direct display observation; limited to this trial.
+216,mining,promethium_volume,4.3,m3,pre-deployment inventory,J216-R002 frame 9,Direct display observation; limited to this trial.
+216,mining,ship_fuel,13.4,m3,pre-deployment inventory,J216-R002 frame 9,Direct display observation; limited to this trial.
+216,surface,rover_energy,100,percent,initial rover display,J216-R002 frame 17,Direct display observation; limited to this trial.
+216,surface,vitality,100,percent,initial rover display,J216-R002 frame 17,Direct display observation; limited to this trial.
+216,surface,efficiency,18,percent,initial rover display,J216-R002 frame 17,Direct display observation; limited to this trial.
+216,surface,rover_cargo,0,percent,initial rover display,J216-R002 frame 17,Direct display observation; limited to this trial.
+216,surface,ship_distance,1,km,initial rover display,J216-R002 frame 17,Direct display observation; limited to this trial.
+216,surface,gravity,0.04,G,surface report,J216-R002 frame 20,Direct display observation; limited to this trial.
+216,surface,latitude,1,degrees N,westward survey sample,J216-R002 frame 33,Direct display observation; limited to this trial.
+216,surface,longitude,17,degrees E,westward survey sample,J216-R002 frame 33,Direct display observation; limited to this trial.
+216,surface,rover_energy,98,percent,westward survey sample,J216-R002 frame 33,Direct display observation; limited to this trial.
+216,surface,efficiency,25,percent,westward survey sample,J216-R002 frame 33,Direct display observation; limited to this trial.
+216,surface,ship_distance,6,km,westward survey sample,J216-R002 frame 33,Direct display observation; limited to this trial.
+216,surface,latitude,3,degrees N,western map sample,J216-R002 frame 44,Direct display observation; limited to this trial.
+216,surface,longitude,15,degrees E,western map sample,J216-R002 frame 44,Direct display observation; limited to this trial.
+216,surface,rover_energy,93,percent,western map sample,J216-R002 frame 44,Direct display observation; limited to this trial.
+216,surface,efficiency,21,percent,western map sample,J216-R002 frame 44,Direct display observation; limited to this trial.
+216,surface,ship_distance,23,km,western map sample,J216-R002 frame 44,Direct display observation; limited to this trial.
+216,mining,molybdenum_volume,8,m3,ground resource at 2N14E,J216-R002 frame 66,Direct display observation; limited to this trial.
+216,mining,molybdenum_unit_quote,160,MU/m3,ground resource at 2N14E,J216-R002 frame 66,Direct display observation; limited to this trial.
+216,mining,rover_energy,90,percent,ground resource at 2N14E,J216-R002 frame 66,Direct display observation; limited to this trial.
+216,mining,rover_cargo,0,percent,ground resource at 2N14E,J216-R002 frame 66,Direct display observation; limited to this trial.
+216,mining,vitality,100,percent,ground resource at 2N14E,J216-R002 frame 66,Direct display observation; limited to this trial.
+216,mining,ship_distance,27,km,ground resource at 2N14E,J216-R002 frame 66,Direct display observation; limited to this trial.
+216,mining,molybdenum_volume,8,m3,actual transfer to rover,J216-R002 frame 88,Direct display observation; limited to this trial.
+216,mining,rover_cargo,16,percent,actual transfer to rover,J216-R002 frame 88,Direct display observation; limited to this trial.
+216,mining,rover_energy,90,percent,actual transfer to rover,J216-R002 frame 88,Direct display observation; limited to this trial.
+216,mining,vitality,100,percent,actual transfer to rover,J216-R002 frame 88,Direct display observation; limited to this trial.
+216,surface,rover_energy,88,percent,return sample,J216-R002 frame 96,Direct display observation; limited to this trial.
+216,surface,ship_distance,21,km,return sample,J216-R002 frame 96,Direct display observation; limited to this trial.
+216,surface,rover_energy,84,percent,return sample,J216-R002 frame 100,Direct display observation; limited to this trial.
+216,surface,ship_distance,10,km,return sample,J216-R002 frame 100,Direct display observation; limited to this trial.
+216,surface,rover_energy,82,percent,return sample,J216-R002 frame 110,Direct display observation; limited to this trial.
+216,surface,ship_distance,4,km,return sample,J216-R002 frame 110,Direct display observation; limited to this trial.
+216,surface,latitude,0,degrees,return to ship,J216-R002 frame 115,Direct display observation; limited to this trial.
+216,surface,longitude,18,degrees E,return to ship,J216-R002 frame 115,Direct display observation; limited to this trial.
+216,surface,rover_energy,80,percent,return to ship,J216-R002 frame 115,Direct display observation; limited to this trial.
+216,surface,efficiency,18,percent,return to ship,J216-R002 frame 115,Direct display observation; limited to this trial.
+216,surface,rover_cargo,16,percent,return to ship,J216-R002 frame 115,Direct display observation; limited to this trial.
+216,surface,vitality,100,percent,return to ship,J216-R002 frame 115,Direct display observation; limited to this trial.
+216,surface,ship_distance,0,km,return to ship,J216-R002 frame 115,Direct display observation; limited to this trial.
+216,surface,rover_energy_delta,-20,percentage points,completed western circuit,J216-R002 frame 115,Derived frames 17 and 115; not per-distance burn.
+216,mining,molybdenum_volume,8,m3,reboarded cargo,J216-R002 frame 131,Direct display observation; limited to this trial.
+216,mining,molybdenum_unit_quote,160,MU/m3,reboarded cargo,J216-R002 frame 131,Direct display observation; limited to this trial.
+216,mining,ship_fuel,13.4,m3,reboarded cargo,J216-R002 frame 131,Direct display observation; limited to this trial.
+216,mining,implied_gross_quote,1280,MU,collected molybdenum,J216-R002 frame 131,Quantity times displayed quote; no actual sale.
+216,mining,molybdenum_volume,8,m3,independent reopen,J216-R004 frame 13,Direct display observation; limited to this trial.
+216,mining,ship_fuel,13.4,m3,independent reopen,J216-R004 frame 13,Direct display observation; limited to this trial.
+216,navigation,sector_x,145,coordinate,restored hyperspace display,J216-R003 frame 6,Direct display observation; limited to this trial.
+216,navigation,sector_y,107,coordinate,restored hyperspace display,J216-R003 frame 6,Direct display observation; limited to this trial.
+216,navigation,energy,26.2,display units,restored hyperspace display,J216-R003 frame 6,Direct display observation; limited to this trial.
+216,navigation,cargo,26,percent,restored hyperspace display,J216-R003 frame 6,Direct display observation; limited to this trial.
+216,navigation,damage,none,category,restored hyperspace display,J216-R003 frame 6,Direct display observation; limited to this trial.
+216,navigation,sector_x,135,coordinate,"charted destination, corrected cursor",J216-R003 frame 51,Direct display observation; limited to this trial.
+216,navigation,sector_y,96,coordinate,"charted destination, corrected cursor",J216-R003 frame 51,Direct display observation; limited to this trial.
+216,navigation,destination_x,114,coordinate,"charted destination, corrected cursor",J216-R003 frame 51,Direct display observation; limited to this trial.
+216,navigation,destination_y,93,coordinate,"charted destination, corrected cursor",J216-R003 frame 51,Direct display observation; limited to this trial.
+216,navigation,estimated_distance,20,display units,"charted destination, corrected cursor",J216-R003 frame 51,Direct display observation; limited to this trial.
+216,navigation,estimated_fuel,9,display units,"charted destination, corrected cursor",J216-R003 frame 51,Direct display observation; limited to this trial.
+216,navigation,energy,21.2,display units,chart exit,J216-R003 frame 54,Direct display observation; limited to this trial.
+216,navigation,sector_x,115,coordinate,prearrival display,J216-R003 frame 84,Direct display observation; limited to this trial.
+216,navigation,sector_y,93,coordinate,prearrival display,J216-R003 frame 84,Direct display observation; limited to this trial.
+216,navigation,energy,11.6,display units,prearrival display,J216-R003 frame 84,Direct display observation; limited to this trial.
+216,navigation,cargo,11,percent,prearrival display,J216-R003 frame 84,Direct display observation; limited to this trial.
+216,navigation,damage,none,category,prearrival display,J216-R003 frame 84,Direct display observation; limited to this trial.
+216,navigation,energy_delta,-14.6,display units,initial to prearrival,J216-R003 frame 84,Derived frames 6 and 84; includes initial southwest travel.
+216,navigation,energy_delta,-9.6,display units,chart exit to prearrival,J216-R003 frame 84,Derived frames 54 and 84; final movement excluded.
+216,exploration,sector_x,114,coordinate,actual arrival distinct from cursor target,J216-R003 frame 102,Direct display observation; limited to this trial.
+216,exploration,sector_y,92,coordinate,actual arrival distinct from cursor target,J216-R003 frame 102,Direct display observation; limited to this trial.
+216,exploration,spectral_class,G,category,actual arrival distinct from cursor target,J216-R003 frame 102,Direct display observation; limited to this trial.
+216,exploration,ecosphere_min,3,orbit index,actual arrival distinct from cursor target,J216-R003 frame 102,Direct display observation; limited to this trial.
+216,exploration,ecosphere_max,5,orbit index,actual arrival distinct from cursor target,J216-R003 frame 102,Direct display observation; limited to this trial.
+216,exploration,stability,slightly unstable,category,actual arrival distinct from cursor target,J216-R003 frame 102,Direct display observation; limited to this trial.
+216,exploration,sector_x,114,coordinate,fresh reopened arrival,J216-R005 frame 6,Direct display observation; limited to this trial.
+216,exploration,sector_y,92,coordinate,fresh reopened arrival,J216-R005 frame 6,Direct display observation; limited to this trial.
+216,exploration,spectral_class,G,category,fresh reopened arrival,J216-R005 frame 6,Direct display observation; limited to this trial.
+216,exploration,ecosphere_min,3,orbit index,fresh reopened arrival,J216-R005 frame 6,Direct display observation; limited to this trial.
+216,exploration,ecosphere_max,5,orbit index,fresh reopened arrival,J216-R005 frame 6,Direct display observation; limited to this trial.
