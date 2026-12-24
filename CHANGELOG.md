@@ -1,5 +1,11 @@
 # Changelog
 
+## Journal 212 — 2026-12-24
+
+- Added one archive, 8 runs, 524 matching captures, 613 attempted inputs, 101 curated observations, no digest exceptions.
+- Observed gold recovery, separate opposite-direction transaction postings, local hail despite global calm and three distinct healthy treatment controls.
+- Four normal-save checkpoints independently reopened; no new story discovery or universal causal model asserted.
+
 ## Journal 211 — 2026-12-24
 
 - Added one archive, 8 runs, 527 matching captures, 476 attempted inputs, 113 curated observations, no digest exceptions.

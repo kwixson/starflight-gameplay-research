@@ -1,0 +1,2 @@
+journal,archive_filename,research_title,archive_bytes,archive_sha256,zip_crc,run_logs,capture_records,hash_match,hash_mismatch,file_missing,key_attempts,first_utc,last_utc,archive_crc32
+212,Starflight_Journal_212.zip,"Gold acquisition, separate-visit trade, distress-site weather, three-person medical eligibility",3470778,922908bc4ff7b0907bd9ec31cca7b2ccaabdbf31c03b8b455342beb186728691,pass,8,524,524,0,0,613,2026-12-24T11:28:06.497382+00:00,2026-12-24T11:40:18.793245+00:00,c93d2b2b

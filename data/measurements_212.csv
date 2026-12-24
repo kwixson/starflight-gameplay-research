@@ -1,0 +1,102 @@
+journal,category,metric,value,unit,context,source_reference,qualification
+212,trade,balance,45,MU,starting bank,J212-R001 frame 6,Direct display observation; limited to this trial.
+212,trade,previous_trade_net,0,MU,starting bank,J212-R001 frame 6,Direct display observation; limited to this trial.
+212,trade,balance,45,MU,first depot visit before sale,J212-R001 frame 63,Direct display observation; limited to this trial.
+212,trade,titanium_volume,1.1,display_volume,first depot visit before sale,J212-R001 frame 63,Direct display observation; limited to this trial.
+212,trade,titanium_unit_quote,240,MU_per_display_volume,first depot visit before sale,J212-R001 frame 63,Direct display observation; limited to this trial.
+212,trade,fuel_volume,13.8,display_volume,first depot visit before sale,J212-R001 frame 63,Direct display observation; limited to this trial.
+212,trade,retained_artifact_volume,0.3,display_volume,first depot visit before sale,J212-R001 frame 63,Direct display observation; limited to this trial.
+212,trade,sale_maximum,1.1,display_volume,titanium prompt,J212-R001 frame 77,Direct display observation; limited to this trial.
+212,trade,titanium_volume,0.1,display_volume,first separate visit after sale,J212-R001 frame 81,Direct display observation; limited to this trial.
+212,trade,balance,285,MU,first separate visit after sale,J212-R001 frame 81,Direct display observation; limited to this trial.
+212,trade,balance,285,MU,second depot visit before buy,J212-R001 frame 95,Direct display observation; limited to this trial.
+212,trade,fuel_volume,13.8,display_volume,second depot visit before buy,J212-R001 frame 95,Direct display observation; limited to this trial.
+212,trade,fuel_unit_quote,1000,MU_per_display_volume,second depot visit before buy,J212-R001 frame 95,Direct display observation; limited to this trial.
+212,trade,purchase_maximum,0.2,display_volume,fuel prompt,J212-R001 frame 104,Direct display observation; limited to this trial.
+212,trade,fuel_volume,14,display_volume,after fuel purchase,J212-R001 frame 108,Direct display observation; limited to this trial.
+212,trade,balance,85,MU,after fuel purchase,J212-R001 frame 108,Direct display observation; limited to this trial.
+212,trade,titanium_volume,0.1,display_volume,final sell manifest,J212-R001 frame 116,Direct display observation; limited to this trial.
+212,trade,fuel_volume,14,display_volume,final sell manifest,J212-R001 frame 116,Direct display observation; limited to this trial.
+212,trade,retained_artifact_volume,0.3,display_volume,final sell manifest,J212-R001 frame 116,Direct display observation; limited to this trial.
+212,trade,balance,85,MU,final sell manifest,J212-R001 frame 116,Direct display observation; limited to this trial.
+212,trade,sale_credit,240,MU,bank separate visit entries,J212-R001 frame 133,Direct display observation; limited to this trial.
+212,trade,fuel_debit,-200,MU,bank separate visit entries,J212-R001 frame 133,Direct display observation; limited to this trial.
+212,trade,balance,85,MU,bank separate visit entries,J212-R001 frame 133,Direct display observation; limited to this trial.
+212,trade,new_trade_entries,2,count,bank separate visit entries,J212-R001 frame 133,Direct display observation; limited to this trial.
+212,trade,net_balance_change,40,MU,"opposite-direction transactions across visits, 85 minus 45",J212-R001 frame 133,"Calculated from bank frames 6 and 133, not a separate entry."
+212,trade,sold_volume,1,display_volume,titanium 1.1 to 0.1,J212-R001 frame 81,Difference from frame 63.
+212,trade,purchased_volume,0.2,display_volume,fuel 13.8 to 14.0,J212-R001 frame 108,Difference from frame 95.
+212,mining,latitude,0,degrees_north,new equatorial descent,J212-R002 frame 35,Direct display observation; limited to this trial.
+212,mining,longitude,-110,degrees_east,new equatorial descent,J212-R002 frame 35,Direct display observation; limited to this trial.
+212,mining,safe_landing,1,boolean,new equatorial descent,J212-R002 frame 35,Direct display observation; limited to this trial.
+212,mining,vehicle_energy,100,display_percent,first vehicle sample,J212-R002 frame 39,Direct display observation; limited to this trial.
+212,mining,vehicle_efficiency,20,display_percent,first vehicle sample,J212-R002 frame 39,Direct display observation; limited to this trial.
+212,mining,vitality,100,display_percent,first vehicle sample,J212-R002 frame 39,Direct display observation; limited to this trial.
+212,mining,cargo_fill,0,display_percent,first vehicle sample,J212-R002 frame 39,Direct display observation; limited to this trial.
+212,mining,ship_distance,1,km,first vehicle sample,J212-R002 frame 39,Direct display observation; limited to this trial.
+212,exploration,surface_gravity,0.41,G,airless hot sampled site,J212-R002 frame 42,Direct display observation; limited to this trial.
+212,mining,gold_volume,3.6,display_volume,surface mineral manifest,J212-R002 frame 66,Direct display observation; limited to this trial.
+212,mining,quoted_unit_value,380,MU_per_display_volume,surface mineral manifest,J212-R002 frame 66,Direct display observation; limited to this trial.
+212,mining,ship_distance,4,km,surface mineral manifest,J212-R002 frame 66,Direct display observation; limited to this trial.
+212,mining,vehicle_energy,97,display_percent,surface mineral manifest,J212-R002 frame 66,Direct display observation; limited to this trial.
+212,mining,vehicle_efficiency,18,display_percent,surface mineral manifest,J212-R002 frame 66,Direct display observation; limited to this trial.
+212,mining,vitality,100,display_percent,surface mineral manifest,J212-R002 frame 66,Direct display observation; limited to this trial.
+212,mining,gold_volume,3.6,display_volume,actual pickup,J212-R002 frame 77,Direct display observation; limited to this trial.
+212,mining,cargo_fill,7,display_percent,actual pickup,J212-R002 frame 77,Direct display observation; limited to this trial.
+212,mining,ship_distance,0,km,returned to ship,J212-R002 frame 86,Direct display observation; limited to this trial.
+212,mining,vehicle_energy,96,display_percent,returned to ship,J212-R002 frame 86,Direct display observation; limited to this trial.
+212,mining,vehicle_efficiency,21,display_percent,returned to ship,J212-R002 frame 86,Direct display observation; limited to this trial.
+212,mining,vitality,100,display_percent,returned to ship,J212-R002 frame 86,Direct display observation; limited to this trial.
+212,mining,cargo_fill,7,display_percent,returned to ship,J212-R002 frame 86,Direct display observation; limited to this trial.
+212,mining,gold_volume,3.6,display_volume,onboard manifest after reboarding,J212-R002 frame 95,Direct display observation; limited to this trial.
+212,mining,fuel_volume,13.8,display_volume,onboard manifest after reboarding,J212-R002 frame 95,Direct display observation; limited to this trial.
+212,mining,gold_volume,3.6,display_volume,fresh reload onboard inventory,J212-R006 frame 9,Direct display observation; limited to this trial.
+212,mining,fuel_volume,13.8,display_volume,fresh reload onboard inventory,J212-R006 frame 9,Direct display observation; limited to this trial.
+212,exploration,mass_tons,1e+22,display_tons,reestablished orbit fresh sensor,J212-R003 frame 39,Direct display observation; limited to this trial.
+212,exploration,biological_index,14,display_index,reestablished orbit fresh sensor,J212-R003 frame 39,Direct display observation; limited to this trial.
+212,exploration,mineral_index,14,display_index,reestablished orbit fresh sensor,J212-R003 frame 39,Direct display observation; limited to this trial.
+212,exploration,orbital_position,3,display_index,global orbital analysis,J212-R003 frame 44,Direct display observation; limited to this trial.
+212,exploration,gravity,1.8,G,global orbital analysis,J212-R003 frame 44,Direct display observation; limited to this trial.
+212,exploration,latitude,8,degrees_north,different region safe descent,J212-R003 frame 70,Direct display observation; limited to this trial.
+212,exploration,longitude,26,degrees_east,different region safe descent,J212-R003 frame 70,Direct display observation; limited to this trial.
+212,exploration,safe_landing,1,boolean,different region safe descent,J212-R003 frame 70,Direct display observation; limited to this trial.
+212,exploration,vehicle_energy,100,display_percent,local hail initial vehicle display,J212-R003 frame 72,Direct display observation; limited to this trial.
+212,exploration,vitality,100,display_percent,local hail initial vehicle display,J212-R003 frame 72,Direct display observation; limited to this trial.
+212,exploration,vehicle_efficiency,55,display_percent,local hail initial vehicle display,J212-R003 frame 72,Direct display observation; limited to this trial.
+212,exploration,cargo_fill,0,display_percent,local hail initial vehicle display,J212-R003 frame 72,Direct display observation; limited to this trial.
+212,exploration,vitality,95,display_percent,local hail later sample,J212-R003 frame 77,Direct display observation; limited to this trial.
+212,exploration,vehicle_energy,99,display_percent,local hail later sample,J212-R003 frame 77,Direct display observation; limited to this trial.
+212,exploration,vehicle_efficiency,26,display_percent,local hail later sample,J212-R003 frame 77,Direct display observation; limited to this trial.
+212,exploration,ship_tracking_lost,1,boolean,local hail later sample,J212-R003 frame 77,Direct display observation; limited to this trial.
+212,exploration,successful_reboarding,1,boolean,hazard-aborted traverse,J212-R003 frame 82,Direct display observation; limited to this trial.
+212,exploration,fuel_volume,11.6,display_volume,onboard manifest after abort,J212-R003 frame 89,Direct display observation; limited to this trial.
+212,crew,vitality,96,display_percent,fresh exam after hail exposure,J212-R003 frame 117,Direct display observation; limited to this trial.
+212,crew,durability,6,display_index,fresh exam after hail exposure,J212-R003 frame 117,Direct display observation; limited to this trial.
+212,crew,wounded,1,boolean,fresh exam after hail exposure,J212-R003 frame 117,Direct display observation; limited to this trial.
+212,crew,vitality,96,display_percent,fresh exam after treatment start,J212-R003 frame 132,Direct display observation; limited to this trial.
+212,crew,active_treatment,1,boolean,fresh exam after treatment start,J212-R003 frame 132,Direct display observation; limited to this trial.
+212,crew,vitality,96,display_percent,fresh reload active treatment,J212-R007 frame 12,Direct display observation; limited to this trial.
+212,crew,durability,6,display_index,fresh reload active treatment,J212-R007 frame 12,Direct display observation; limited to this trial.
+212,crew,active_treatment,1,boolean,fresh reload active treatment,J212-R007 frame 12,Direct display observation; limited to this trial.
+212,crew,vitality,100,display_percent,first healthy record,J212-R004 frame 21,Direct display observation; limited to this trial.
+212,crew,durability,6,display_index,first healthy record,J212-R004 frame 21,Direct display observation; limited to this trial.
+212,crew,wounded,0,boolean,first healthy record,J212-R004 frame 21,Direct display observation; limited to this trial.
+212,crew,vitality,100,display_percent,healthy physician,J212-R004 frame 27,Direct display observation; limited to this trial.
+212,crew,durability,2,display_index,healthy physician,J212-R004 frame 27,Direct display observation; limited to this trial.
+212,crew,wounded,0,boolean,healthy physician,J212-R004 frame 27,Direct display observation; limited to this trial.
+212,crew,vitality,100,display_percent,healthy navigator,J212-R004 frame 33,Direct display observation; limited to this trial.
+212,crew,durability,10,display_index,healthy navigator,J212-R004 frame 33,Direct display observation; limited to this trial.
+212,crew,wounded,0,boolean,healthy navigator,J212-R004 frame 33,Direct display observation; limited to this trial.
+212,crew,treatment_eligible,0,boolean,first healthy record treatment request,J212-R004 frame 42,"Explicit no-treatment-needed response; healthy negative control, not a healing-rate trial."
+212,crew,treatment_eligible,0,boolean,second healthy record treatment request,J212-R004 frame 49,"Explicit no-treatment-needed response; healthy negative control, not a healing-rate trial."
+212,crew,treatment_eligible,0,boolean,third healthy record treatment request,J212-R004 frame 63,"Explicit no-treatment-needed response; healthy negative control, not a healing-rate trial."
+212,crew,vitality,100,display_percent,fresh reload physician,J212-R005 frame 13,Direct display observation; limited to this trial.
+212,crew,durability,2,display_index,fresh reload physician,J212-R005 frame 13,Direct display observation; limited to this trial.
+212,crew,wounded,0,boolean,fresh reload physician,J212-R005 frame 13,Direct display observation; limited to this trial.
+212,crew,vitality,100,display_percent,fresh reload navigator,J212-R005 frame 24,Direct display observation; limited to this trial.
+212,crew,durability,10,display_index,fresh reload navigator,J212-R005 frame 24,Direct display observation; limited to this trial.
+212,crew,wounded,0,boolean,fresh reload navigator,J212-R005 frame 24,Direct display observation; limited to this trial.
+212,trade,sale_credit,240,MU,fresh reload bank ledger,J212-R008 frame 9,Direct display observation; limited to this trial.
+212,trade,fuel_debit,-200,MU,fresh reload bank ledger,J212-R008 frame 9,Direct display observation; limited to this trial.
+212,trade,balance,85,MU,fresh reload bank ledger,J212-R008 frame 9,Direct display observation; limited to this trial.
+212,trade,new_trade_entries,2,count,fresh reload bank ledger,J212-R008 frame 9,Direct display observation; limited to this trial.
