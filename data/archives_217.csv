@@ -1,0 +1,2 @@
+journal,archive_filename,research_title,archive_bytes,archive_sha256,zip_crc,run_logs,capture_records,hash_match,hash_mismatch,file_missing,key_attempts,first_utc,last_utc,archive_crc32
+217,Starflight_Journal_217.zip,"Tribute acceptance, medical specialization, and molybdenum delivery trial",4581598,a7591f7d724938c9663b6023a5b60985508040288d62435e6505ff05c0d03960,pass,7,788,788,0,0,1896,2026-12-24T16:24:37.581237+00:00,2026-12-24T16:39:27.495463+00:00,b55a414a

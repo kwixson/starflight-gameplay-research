@@ -1,5 +1,11 @@
 # Changelog
 
+## Journal 217 — 2026-12-24
+
+- Added one archive, 7 runs, 788 matching captures, 1896 attempted inputs, 125 curated observations, no digest exceptions.
+- Observed tribute acceptance and de-escalation, plant medical training to a displayed cap, and bounded molybdenum delivery trials.
+- Normal-save checkpoints independently reopened; refer to findings for delivery outcome and limits.
+
 ## Journal 216 — 2026-12-24
 
 - Added one archive, 5 runs, 498 matching captures, 848 attempted inputs, 98 curated observations, no digest exceptions.

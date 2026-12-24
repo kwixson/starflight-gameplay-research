@@ -1,0 +1,126 @@
+journal,category,metric,value,unit,context,source_reference,qualification
+217,mining,molybdenum_volume,8,m3,initial landed cargo manifest,J217-R001 frame 13,Direct display observation; limited to this trial.
+217,mining,molybdenum_unit_quote,160,MU/m3,initial landed cargo manifest,J217-R001 frame 13,Direct display observation; limited to this trial.
+217,mining,promethium_volume,4.3,m3,initial landed cargo manifest,J217-R001 frame 13,Direct display observation; limited to this trial.
+217,mining,promethium_unit_quote,300,MU/m3,initial landed cargo manifest,J217-R001 frame 13,Direct display observation; limited to this trial.
+217,mining,fuel,13.4,m3,initial landed cargo manifest,J217-R001 frame 13,Direct display observation; limited to this trial.
+217,mining,molybdenum_volume,8,m3,manifest after normal ascent,J217-R001 frame 45,Direct display observation; limited to this trial.
+217,mining,tungsten_volume,1.1,m3,manifest after normal ascent,J217-R001 frame 45,Direct display observation; limited to this trial.
+217,mining,chromium_volume,7.9,m3,manifest after normal ascent,J217-R001 frame 45,Direct display observation; limited to this trial.
+217,mining,promethium_volume,4.3,m3,manifest after normal ascent,J217-R001 frame 45,Direct display observation; limited to this trial.
+217,navigation,sector_x,125,coordinate,home local system after ascent,J217-R001 frame 60,Direct display observation; limited to this trial.
+217,navigation,sector_y,100,coordinate,home local system after ascent,J217-R001 frame 60,Direct display observation; limited to this trial.
+217,navigation,spectral_class,G,category,home local system after ascent,J217-R001 frame 60,Direct display observation; limited to this trial.
+217,navigation,ecosphere_min,3,orbit index,home local system after ascent,J217-R001 frame 60,Direct display observation; limited to this trial.
+217,navigation,ecosphere_max,5,orbit index,home local system after ascent,J217-R001 frame 60,Direct display observation; limited to this trial.
+217,navigation,stability,slightly unstable,category,home local system after ascent,J217-R001 frame 60,Direct display observation; limited to this trial.
+217,navigation,station_docking_confirmed,0,boolean,bounded initial normal delivery attempt,J217-R001 frame 137,"Failed docking trial, not a claim of impossibility."
+217,communication,sector_x,123,coordinate,restored hyperspace approach,J217-R002 frame 6,Direct display observation; limited to this trial.
+217,communication,sector_y,107,coordinate,restored hyperspace approach,J217-R002 frame 6,Direct display observation; limited to this trial.
+217,communication,energy,13,display units,restored hyperspace approach,J217-R002 frame 6,Direct display observation; limited to this trial.
+217,communication,cargo,14,percent,restored hyperspace approach,J217-R002 frame 6,Direct display observation; limited to this trial.
+217,communication,damage,none,category,restored hyperspace approach,J217-R002 frame 6,Direct display observation; limited to this trial.
+217,communication,shields,down,category,restored hyperspace approach,J217-R002 frame 6,Direct display observation; limited to this trial.
+217,communication,weapons,armed,category,restored hyperspace approach,J217-R002 frame 6,Direct display observation; limited to this trial.
+217,combat,energy,12.94,display units,own shields raised,J217-R002 frame 12,Direct display observation; limited to this trial.
+217,combat,shields,up,category,own shields raised,J217-R002 frame 12,Direct display observation; limited to this trial.
+217,combat,weapons,armed,category,own shields raised,J217-R002 frame 12,Direct display observation; limited to this trial.
+217,communication,sector_x,126,coordinate,approach,J217-R002 frame 30,Direct display observation; limited to this trial.
+217,communication,sector_y,109,coordinate,approach,J217-R002 frame 30,Direct display observation; limited to this trial.
+217,communication,energy,11.76,display units,approach,J217-R002 frame 30,Direct display observation; limited to this trial.
+217,communication,cargo,12,percent,approach,J217-R002 frame 30,Direct display observation; limited to this trial.
+217,communication,opponent_armed,1,boolean,other party arms before response,J217-R002 frame 91,Direct display observation; limited to this trial.
+217,communication,energy,11.4,display units,other party arms before response,J217-R002 frame 91,Direct display observation; limited to this trial.
+217,communication,cargo,12,percent,other party arms before response,J217-R002 frame 91,Direct display observation; limited to this trial.
+217,communication,damage,none,category,other party arms before response,J217-R002 frame 91,Direct display observation; limited to this trial.
+217,communication,energy,11.4,display units,explicit tribute request before affirmative reply,J217-R002 frame 117,Direct display observation; limited to this trial.
+217,communication,cargo,12,percent,explicit tribute request before affirmative reply,J217-R002 frame 117,Direct display observation; limited to this trial.
+217,communication,damage,none,category,explicit tribute request before affirmative reply,J217-R002 frame 117,Direct display observation; limited to this trial.
+217,communication,shields,up,category,explicit tribute request before affirmative reply,J217-R002 frame 117,Direct display observation; limited to this trial.
+217,communication,weapons,armed,category,explicit tribute request before affirmative reply,J217-R002 frame 117,Direct display observation; limited to this trial.
+217,communication,affirmative_response,1,boolean,actual choice,J217-R002 frame 118,Direct display observation; limited to this trial.
+217,communication,energy,2.4,display units,after affirmative tribute reply,J217-R002 frame 121,Direct display observation; limited to this trial.
+217,communication,cargo,3,percent,after affirmative tribute reply,J217-R002 frame 121,Direct display observation; limited to this trial.
+217,communication,damage,none,category,after affirmative tribute reply,J217-R002 frame 121,Direct display observation; limited to this trial.
+217,communication,opponent_disarmed,1,boolean,after affirmative tribute reply,J217-R002 frame 121,Direct display observation; limited to this trial.
+217,communication,energy_delta,-9,display units,tribute response interval,J217-R002 frame 121,Derived from frames 117 and 121; exact cargo material not confirmed before/after.
+217,communication,cargo_delta,-9,percentage points,tribute response interval,J217-R002 frame 121,Derived from frames 117 and 121; no universal tribute rule.
+217,communication,termination_complete,1,boolean,encounter termination,J217-R002 frame 138,Direct display observation; limited to this trial.
+217,communication,energy,2.3,display units,encounter termination,J217-R002 frame 138,Direct display observation; limited to this trial.
+217,communication,cargo,3,percent,encounter termination,J217-R002 frame 138,Direct display observation; limited to this trial.
+217,communication,damage,none,category,encounter termination,J217-R002 frame 138,Direct display observation; limited to this trial.
+217,combat,shields,down,category,own shields lowered after encounter,J217-R002 frame 181,Direct display observation; limited to this trial.
+217,combat,energy,2.1,display units,own shields lowered after encounter,J217-R002 frame 181,Direct display observation; limited to this trial.
+217,combat,damage,none,category,own shields lowered after encounter,J217-R002 frame 181,Direct display observation; limited to this trial.
+217,crew,science,10,skill points,pretraining file3,J217-R003 frame 59,Direct display observation; limited to this trial.
+217,crew,navigation,30,skill points,pretraining file3,J217-R003 frame 59,Direct display observation; limited to this trial.
+217,crew,engineering,10,skill points,pretraining file3,J217-R003 frame 59,Direct display observation; limited to this trial.
+217,crew,communications,50,skill points,pretraining file3,J217-R003 frame 59,Direct display observation; limited to this trial.
+217,crew,medicine,90,skill points,pretraining file3,J217-R003 frame 59,Direct display observation; limited to this trial.
+217,crew,learning_rate,10,display units,pretraining file3,J217-R003 frame 59,Direct display observation; limited to this trial.
+217,crew,durability,2,display units,pretraining file3,J217-R003 frame 59,Direct display observation; limited to this trial.
+217,crew,vitality,100,percent,pretraining file3,J217-R003 frame 59,Direct display observation; limited to this trial.
+217,crew,maximum_sessions,16,sessions,medical training quote,J217-R003 frame 69,Direct display observation; limited to this trial.
+217,crew,cost_per_session,300,MU,medical training quote,J217-R003 frame 69,Direct display observation; limited to this trial.
+217,crew,balance,10866,MU,medical training quote,J217-R003 frame 69,Direct display observation; limited to this trial.
+217,crew,medicine,250,skill points,actual post-training file3,J217-R003 frame 75,Direct display observation; limited to this trial.
+217,crew,science,10,skill points,actual post-training file3,J217-R003 frame 75,Direct display observation; limited to this trial.
+217,crew,navigation,30,skill points,actual post-training file3,J217-R003 frame 75,Direct display observation; limited to this trial.
+217,crew,engineering,10,skill points,actual post-training file3,J217-R003 frame 75,Direct display observation; limited to this trial.
+217,crew,communications,50,skill points,actual post-training file3,J217-R003 frame 75,Direct display observation; limited to this trial.
+217,crew,vitality,100,percent,actual post-training file3,J217-R003 frame 75,Direct display observation; limited to this trial.
+217,crew,medical_skill_delta,160,skill points,actual sixteen sessions,J217-R003 frame 75,Derived from frames 59 and 75; healing efficacy not measured.
+217,crew,training_cap_reached,1,boolean,explicit refusal,J217-R003 frame 84,Only this individual and skill observed.
+217,crew,maximum_sessions,17,sessions,navigation quote after treatment training,J217-R003 frame 91,Direct display observation; limited to this trial.
+217,crew,cost_per_session,300,MU,navigation quote after treatment training,J217-R003 frame 91,Direct display observation; limited to this trial.
+217,crew,balance,6066,MU,navigation quote after treatment training,J217-R003 frame 91,Direct display observation; limited to this trial.
+217,crew,actual_medical_training_cost,4800,MU,realized training expenditure,J217-R003 frame 91,Calculated from balances frames 69 and 91; equals 16 times 300.
+217,crew,medicine,250,skill points,independent reopen file3,J217-R005 frame 6,Direct display observation; limited to this trial.
+217,crew,science,10,skill points,independent reopen file3,J217-R005 frame 6,Direct display observation; limited to this trial.
+217,crew,navigation,30,skill points,independent reopen file3,J217-R005 frame 6,Direct display observation; limited to this trial.
+217,crew,engineering,10,skill points,independent reopen file3,J217-R005 frame 6,Direct display observation; limited to this trial.
+217,crew,communications,50,skill points,independent reopen file3,J217-R005 frame 6,Direct display observation; limited to this trial.
+217,crew,vitality,100,percent,independent reopen file3,J217-R005 frame 6,Direct display observation; limited to this trial.
+217,navigation,sector_x,125,coordinate,identical-source replay local arrival,J217-R004 frame 55,Direct display observation; limited to this trial.
+217,navigation,sector_y,100,coordinate,identical-source replay local arrival,J217-R004 frame 55,Direct display observation; limited to this trial.
+217,navigation,spectral_class,G,category,identical-source replay local arrival,J217-R004 frame 55,Direct display observation; limited to this trial.
+217,navigation,ecosphere_min,3,orbit index,identical-source replay local arrival,J217-R004 frame 55,Direct display observation; limited to this trial.
+217,navigation,ecosphere_max,5,orbit index,identical-source replay local arrival,J217-R004 frame 55,Direct display observation; limited to this trial.
+217,communication,fuel,2.1,m3,post-encounter fresh cargo manifest,J217-R002 frame 200,Direct display observation; limited to this trial.
+217,communication,titanium_volume,1.1,m3,post-encounter fresh cargo manifest,J217-R002 frame 200,Direct display observation; limited to this trial.
+217,communication,energy,2.1,display units,post-encounter fresh cargo manifest,J217-R002 frame 200,Direct display observation; limited to this trial.
+217,communication,weapons,unarmed,category,post-encounter fresh cargo manifest,J217-R002 frame 200,Direct display observation; limited to this trial.
+217,communication,shields,down,category,post-encounter fresh cargo manifest,J217-R002 frame 200,Direct display observation; limited to this trial.
+217,communication,energy,2.1,display units,independent reopen low-fuel branch,J217-R006 frame 9,Direct display observation; limited to this trial.
+217,communication,fuel,2.1,m3,independent reopen low-fuel branch,J217-R006 frame 9,Direct display observation; limited to this trial.
+217,communication,titanium_volume,1.1,m3,independent reopen low-fuel branch,J217-R006 frame 9,Direct display observation; limited to this trial.
+217,communication,cargo,3,percent,independent reopen low-fuel branch,J217-R006 frame 9,Direct display observation; limited to this trial.
+217,communication,damage,none,category,independent reopen low-fuel branch,J217-R006 frame 9,Direct display observation; limited to this trial.
+217,communication,shields,down,category,independent reopen low-fuel branch,J217-R006 frame 9,Direct display observation; limited to this trial.
+217,communication,weapons,unarmed,category,independent reopen low-fuel branch,J217-R006 frame 9,Direct display observation; limited to this trial.
+217,navigation,docking_offer,1,boolean,prior route replay after ascent,J217-R004 frame 148,Direct display observation; limited to this trial.
+217,navigation,docking_bay_closure,1,boolean,actual docking confirmation,J217-R004 frame 153,Direct display observation; limited to this trial.
+217,navigation,docked_status,1,boolean,"normal docking, standby for launch",J217-R004 frame 208,Direct display observation; limited to this trial.
+217,navigation,normal_interior_reached,1,boolean,actual disembarkation into docking bay,J217-R004 frame 223,Direct display observation; limited to this trial.
+217,trade,balance,27695,MU,normal-route depot arrival manifest,J217-R004 frame 261,Direct display observation; limited to this trial.
+217,trade,molybdenum_volume,8,m3,normal-route depot arrival manifest,J217-R004 frame 261,Direct display observation; limited to this trial.
+217,trade,molybdenum_unit_quote,160,MU/m3,normal-route depot arrival manifest,J217-R004 frame 261,Direct display observation; limited to this trial.
+217,trade,tungsten_volume,1.1,m3,normal-route depot arrival manifest,J217-R004 frame 261,Direct display observation; limited to this trial.
+217,trade,chromium_volume,7.9,m3,normal-route depot arrival manifest,J217-R004 frame 261,Direct display observation; limited to this trial.
+217,trade,promethium_volume,4.3,m3,normal-route depot arrival manifest,J217-R004 frame 261,Direct display observation; limited to this trial.
+217,trade,fuel,13.4,m3,normal-route depot arrival manifest,J217-R004 frame 261,Direct display observation; limited to this trial.
+217,trade,maximum_sale_quantity,8,m3,actual molybdenum quantity prompt,J217-R004 frame 275,Direct display observation; limited to this trial.
+217,trade,balance,28975,MU,actual molybdenum sale and remaining inventory,J217-R004 frame 279,Direct display observation; limited to this trial.
+217,trade,molybdenum_listed,0,boolean,actual molybdenum sale and remaining inventory,J217-R004 frame 279,Direct display observation; limited to this trial.
+217,trade,tungsten_volume,1.1,m3,actual molybdenum sale and remaining inventory,J217-R004 frame 279,Direct display observation; limited to this trial.
+217,trade,chromium_volume,7.9,m3,actual molybdenum sale and remaining inventory,J217-R004 frame 279,Direct display observation; limited to this trial.
+217,trade,promethium_volume,4.3,m3,actual molybdenum sale and remaining inventory,J217-R004 frame 279,Direct display observation; limited to this trial.
+217,trade,fuel,13.4,m3,actual molybdenum sale and remaining inventory,J217-R004 frame 279,Direct display observation; limited to this trial.
+217,trade,actual_sale_credit,1280,MU,ordinary full molybdenum sale,J217-R004 frame 279,Derived from balances frames 261 and 279; matches quantity times displayed quote; not lifetime net profit.
+217,trade,displayed_fuel_difference,0,m3,landed original to normal arrival and sale,J217-R004 frame 279,Same original pair as R001 f13; confirms only display precision.
+217,trade,balance,28975,MU,independently reopened actual sale,J217-R007 frame 15,Direct display observation; limited to this trial.
+217,trade,molybdenum_listed,0,boolean,independently reopened actual sale,J217-R007 frame 15,Direct display observation; limited to this trial.
+217,trade,tungsten_volume,1.1,m3,independently reopened actual sale,J217-R007 frame 15,Direct display observation; limited to this trial.
+217,trade,chromium_volume,7.9,m3,independently reopened actual sale,J217-R007 frame 15,Direct display observation; limited to this trial.
+217,trade,promethium_volume,4.3,m3,independently reopened actual sale,J217-R007 frame 15,Direct display observation; limited to this trial.
+217,trade,fuel,13.4,m3,independently reopened actual sale,J217-R007 frame 15,Direct display observation; limited to this trial.
