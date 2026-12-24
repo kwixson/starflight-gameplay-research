@@ -1,5 +1,11 @@
 # Changelog
 
+## Journal 224 — 2026-12-24
+
+- Added one archive, 8 runs, 567 matching captures, 421 attempted inputs, 158 curated observations, no digest exceptions.
+- Ran armed contact damage, diversified staffing, treatment restart and hazardous evacuation trials.
+- Normal-save checkpoints independently reopened; refer to findings for experimental limits.
+
 ## Journal 223 — 2026-12-24
 
 - Added one archive, 10 runs, 456 matching captures, 289 attempted inputs, 152 curated observations, no digest exceptions.

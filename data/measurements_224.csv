@@ -1,0 +1,159 @@
+journal,category,metric,value,unit,context,source_reference,qualification
+224,combat,sector_x,123,coordinate,Resumed equipped history,J224-R001 frame 6,Direct display observation; limited to this trial.
+224,combat,sector_y,107,coordinate,Resumed equipped history,J224-R001 frame 6,Direct display observation; limited to this trial.
+224,combat,energy,13.0,display units,Resumed equipped history,J224-R001 frame 6,Direct display observation; limited to this trial.
+224,combat,cargo,14,%,Resumed equipped history,J224-R001 frame 6,Direct display observation; limited to this trial.
+224,combat,damage,none,category,Resumed equipped history,J224-R001 frame 6,Direct display observation; limited to this trial.
+224,combat,shield,down,category,Resumed equipped history,J224-R001 frame 6,Direct display observation; limited to this trial.
+224,combat,weapon,armed,category,Resumed equipped history,J224-R001 frame 6,Direct display observation; limited to this trial.
+224,combat,energy,12.84,display units,Raised shields,J224-R001 frame 16,Direct display observation; limited to this trial.
+224,combat,shield,up,category,Raised shields,J224-R001 frame 16,Direct display observation; limited to this trial.
+224,combat,weapon,armed,category,Raised shields,J224-R001 frame 16,Direct display observation; limited to this trial.
+224,combat,motion_attempt,unchanged coordinates,outcome,Initial grouped navigation attempts,J224-R001 frame 40,Direct display observation; limited to this trial.
+224,combat,sector_x,126,coordinate,Actual relocation,J224-R001 frame 48,Direct display observation; limited to this trial.
+224,combat,sector_y,108,coordinate,Actual relocation,J224-R001 frame 48,Direct display observation; limited to this trial.
+224,combat,energy,12.54,display units,Actual relocation,J224-R001 frame 48,Direct display observation; limited to this trial.
+224,combat,damage,none,category,Actual relocation,J224-R001 frame 48,Direct display observation; limited to this trial.
+224,combat,sector_x,126,coordinate,Unidentified contact,J224-R001 frame 52,Direct display observation; limited to this trial.
+224,combat,sector_y,109,coordinate,Unidentified contact,J224-R001 frame 52,Direct display observation; limited to this trial.
+224,combat,energy,11.12,display units,Unidentified contact,J224-R001 frame 52,Direct display observation; limited to this trial.
+224,combat,shield,up,category,Unidentified contact,J224-R001 frame 52,Direct display observation; limited to this trial.
+224,combat,weapon,armed,category,Unidentified contact,J224-R001 frame 52,Direct display observation; limited to this trial.
+224,communication,contact_identity,Veloxi,category,Incoming greeting identifies faction,J224-R001 frame 56,"Partial incoming greeting; identity claim, not independently confirmed."
+224,combat,energy,11.2,display units,Incoming greeting,J224-R001 frame 56,Display timing nonmonotonic; not a calibrated fuel measurement.
+224,combat,trigger_attempt,armed attempted,outcome,Entered combat and attempted one explicit trigger,J224-R001 frame 64,No explicit outgoing hit; later attempts to exit were imperfect.
+224,combat,energy,11.1,display units,Single intended trigger frame,J224-R001 frame 64,Direct display observation; limited to this trial.
+224,combat,opponent_armament,armed,category,Opposing side armament announcement,J224-R001 frame 65,Direct display observation; limited to this trial.
+224,combat,energy,10.9,display units,Before later displayed component damage,J224-R001 frame 77,Direct display observation; limited to this trial.
+224,combat,missile_notice_class,2,class,"Repeated combat notices, attribution uncertain",J224-R001 frame 77,Direct display observation; limited to this trial.
+224,combat,slight_wounds,3,crew persons,Distinct crew injury notices,J224-R001 frame 90,Direct display observation; limited to this trial.
+224,combat,withdrawal,not confirmed,outcome,Saved while still in active encounter,J224-R001 frame 90,Direct display observation; limited to this trial.
+224,combat,hull_bar_red_fraction,0.0,% of colored bar,Image-derived red fraction of sampled damage bar,J224-R001 frame 81,Measured colors of private evidence; not numeric component efficiency; reload continued live combat.
+224,combat,engine_bar_red_fraction,25.0,% of colored bar,Image-derived red fraction of sampled damage bar,J224-R001 frame 81,Measured colors of private evidence; not numeric component efficiency; reload continued live combat.
+224,combat,sensor_bar_red_fraction,2.5,% of colored bar,Image-derived red fraction of sampled damage bar,J224-R001 frame 81,Measured colors of private evidence; not numeric component efficiency; reload continued live combat.
+224,combat,communications_bar_red_fraction,2.5,% of colored bar,Image-derived red fraction of sampled damage bar,J224-R001 frame 81,Measured colors of private evidence; not numeric component efficiency; reload continued live combat.
+224,combat,shield_bar_red_fraction,2.5,% of colored bar,Image-derived red fraction of sampled damage bar,J224-R001 frame 81,Measured colors of private evidence; not numeric component efficiency; reload continued live combat.
+224,combat,missile_bar_red_fraction,2.5,% of colored bar,Image-derived red fraction of sampled damage bar,J224-R001 frame 81,Measured colors of private evidence; not numeric component efficiency; reload continued live combat.
+224,combat,laser_bar_red_fraction,5.0,% of colored bar,Image-derived red fraction of sampled damage bar,J224-R001 frame 81,Measured colors of private evidence; not numeric component efficiency; reload continued live combat.
+224,combat,hull_bar_red_fraction,0.0,% of colored bar,Image-derived red fraction of sampled damage bar,J224-R001 frame 90,Measured colors of private evidence; not numeric component efficiency; reload continued live combat.
+224,combat,engine_bar_red_fraction,32.5,% of colored bar,Image-derived red fraction of sampled damage bar,J224-R001 frame 90,Measured colors of private evidence; not numeric component efficiency; reload continued live combat.
+224,combat,sensor_bar_red_fraction,2.5,% of colored bar,Image-derived red fraction of sampled damage bar,J224-R001 frame 90,Measured colors of private evidence; not numeric component efficiency; reload continued live combat.
+224,combat,communications_bar_red_fraction,2.5,% of colored bar,Image-derived red fraction of sampled damage bar,J224-R001 frame 90,Measured colors of private evidence; not numeric component efficiency; reload continued live combat.
+224,combat,shield_bar_red_fraction,2.5,% of colored bar,Image-derived red fraction of sampled damage bar,J224-R001 frame 90,Measured colors of private evidence; not numeric component efficiency; reload continued live combat.
+224,combat,missile_bar_red_fraction,2.5,% of colored bar,Image-derived red fraction of sampled damage bar,J224-R001 frame 90,Measured colors of private evidence; not numeric component efficiency; reload continued live combat.
+224,combat,laser_bar_red_fraction,12.5,% of colored bar,Image-derived red fraction of sampled damage bar,J224-R001 frame 90,Measured colors of private evidence; not numeric component efficiency; reload continued live combat.
+224,combat,hull_bar_red_fraction,0.0,% of colored bar,Image-derived red fraction of sampled damage bar,J224-R005 frame 15,Measured colors of private evidence; not numeric component efficiency; reload continued live combat.
+224,combat,engine_bar_red_fraction,32.5,% of colored bar,Image-derived red fraction of sampled damage bar,J224-R005 frame 15,Measured colors of private evidence; not numeric component efficiency; reload continued live combat.
+224,combat,sensor_bar_red_fraction,2.5,% of colored bar,Image-derived red fraction of sampled damage bar,J224-R005 frame 15,Measured colors of private evidence; not numeric component efficiency; reload continued live combat.
+224,combat,communications_bar_red_fraction,2.5,% of colored bar,Image-derived red fraction of sampled damage bar,J224-R005 frame 15,Measured colors of private evidence; not numeric component efficiency; reload continued live combat.
+224,combat,shield_bar_red_fraction,2.5,% of colored bar,Image-derived red fraction of sampled damage bar,J224-R005 frame 15,Measured colors of private evidence; not numeric component efficiency; reload continued live combat.
+224,combat,missile_bar_red_fraction,2.5,% of colored bar,Image-derived red fraction of sampled damage bar,J224-R005 frame 15,Measured colors of private evidence; not numeric component efficiency; reload continued live combat.
+224,combat,laser_bar_red_fraction,12.5,% of colored bar,Image-derived red fraction of sampled damage bar,J224-R005 frame 15,Measured colors of private evidence; not numeric component efficiency; reload continued live combat.
+224,combat,hull_bar_red_fraction,2.5,% of colored bar,Image-derived red fraction of sampled damage bar,J224-R005 frame 18,Measured colors of private evidence; not numeric component efficiency; reload continued live combat.
+224,combat,engine_bar_red_fraction,50.0,% of colored bar,Image-derived red fraction of sampled damage bar,J224-R005 frame 18,Measured colors of private evidence; not numeric component efficiency; reload continued live combat.
+224,combat,sensor_bar_red_fraction,5.0,% of colored bar,Image-derived red fraction of sampled damage bar,J224-R005 frame 18,Measured colors of private evidence; not numeric component efficiency; reload continued live combat.
+224,combat,communications_bar_red_fraction,10.0,% of colored bar,Image-derived red fraction of sampled damage bar,J224-R005 frame 18,Measured colors of private evidence; not numeric component efficiency; reload continued live combat.
+224,combat,shield_bar_red_fraction,12.5,% of colored bar,Image-derived red fraction of sampled damage bar,J224-R005 frame 18,Measured colors of private evidence; not numeric component efficiency; reload continued live combat.
+224,combat,missile_bar_red_fraction,5.0,% of colored bar,Image-derived red fraction of sampled damage bar,J224-R005 frame 18,Measured colors of private evidence; not numeric component efficiency; reload continued live combat.
+224,combat,laser_bar_red_fraction,30.0,% of colored bar,Image-derived red fraction of sampled damage bar,J224-R005 frame 18,Measured colors of private evidence; not numeric component efficiency; reload continued live combat.
+224,crew,engineering,250,skill points,Insectoid engineer personnel record,J224-R002 frame 20,Direct display observation; limited to this trial.
+224,crew,vitality,100,%,Insectoid engineer personnel record,J224-R002 frame 20,Direct display observation; limited to this trial.
+224,crew,durability,8,display units,Insectoid engineer personnel record,J224-R002 frame 20,Direct display observation; limited to this trial.
+224,crew,learning,6,display units,Insectoid engineer personnel record,J224-R002 frame 20,Direct display observation; limited to this trial.
+224,crew,science,250,skill points,Prior human physician personnel record,J224-R002 frame 49,Direct display observation; limited to this trial.
+224,crew,navigation,200,skill points,Prior human physician personnel record,J224-R002 frame 49,Direct display observation; limited to this trial.
+224,crew,engineering,30,skill points,Prior human physician personnel record,J224-R002 frame 49,Direct display observation; limited to this trial.
+224,crew,communications,200,skill points,Prior human physician personnel record,J224-R002 frame 49,Direct display observation; limited to this trial.
+224,crew,medicine,30,skill points,Prior human physician personnel record,J224-R002 frame 49,Direct display observation; limited to this trial.
+224,crew,vitality,79,%,Prior human physician personnel record,J224-R002 frame 49,Direct display observation; limited to this trial.
+224,crew,durability,6,display units,Prior human physician personnel record,J224-R002 frame 49,Direct display observation; limited to this trial.
+224,crew,science,150,skill points,Plant candidate record,J224-R002 frame 56,Direct display observation; limited to this trial.
+224,crew,navigation,40,skill points,Plant candidate record,J224-R002 frame 56,Direct display observation; limited to this trial.
+224,crew,engineering,10,skill points,Plant candidate record,J224-R002 frame 56,Direct display observation; limited to this trial.
+224,crew,communications,50,skill points,Plant candidate record,J224-R002 frame 56,Direct display observation; limited to this trial.
+224,crew,medicine,80,skill points,Plant candidate record,J224-R002 frame 56,Direct display observation; limited to this trial.
+224,crew,vitality,100,%,Plant candidate record,J224-R002 frame 56,Direct display observation; limited to this trial.
+224,crew,durability,2,display units,Plant candidate record,J224-R002 frame 56,Direct display observation; limited to this trial.
+224,crew,learning,10,display units,Plant candidate record,J224-R002 frame 56,Direct display observation; limited to this trial.
+224,crew,human_roles,4,count,Three-person six-role composition,J224-R002 frame 74,Direct display observation; limited to this trial.
+224,crew,insectoid_roles,1,count,Three-person six-role composition,J224-R002 frame 74,Direct display observation; limited to this trial.
+224,crew,plant_roles,1,count,Three-person six-role composition,J224-R002 frame 74,Direct display observation; limited to this trial.
+224,crew,distinct_personnel,3,count,Three-person six-role composition,J224-R002 frame 74,Direct display observation; limited to this trial.
+224,crew,doctor_species,plant,category,Three-person six-role composition,J224-R002 frame 74,Direct display observation; limited to this trial.
+224,crew,engineer_species,insectoid,category,Three-person six-role composition,J224-R002 frame 74,Direct display observation; limited to this trial.
+224,crew,human_roles,4,count,Three-person six-role composition,J224-R006 frame 14,Direct display observation; limited to this trial.
+224,crew,insectoid_roles,1,count,Three-person six-role composition,J224-R006 frame 14,Direct display observation; limited to this trial.
+224,crew,plant_roles,1,count,Three-person six-role composition,J224-R006 frame 14,Direct display observation; limited to this trial.
+224,crew,distinct_personnel,3,count,Three-person six-role composition,J224-R006 frame 14,Direct display observation; limited to this trial.
+224,crew,doctor_species,plant,category,Three-person six-role composition,J224-R006 frame 14,Direct display observation; limited to this trial.
+224,crew,engineer_species,insectoid,category,Three-person six-role composition,J224-R006 frame 14,Direct display observation; limited to this trial.
+224,crew,doctor_medicine_delta,50,skill points,80 minus prior 30,J224-R002 frame 74,"Calculated from personnel records, not measured benefit."
+224,medical,vitality,61,%,Fresh orbital exam,J224-R003 frame 27,Direct display observation; limited to this trial.
+224,medical,durability,6,display units,Fresh orbital exam,J224-R003 frame 27,Direct display observation; limited to this trial.
+224,medical,wound,moderate,category,Fresh orbital exam,J224-R003 frame 27,Direct display observation; limited to this trial.
+224,medical,treatment,active,category,Fresh orbital exam,J224-R003 frame 27,Direct display observation; limited to this trial.
+224,medical,vitality,63,%,Fresh orbital exam,J224-R003 frame 40,Direct display observation; limited to this trial.
+224,medical,durability,6,display units,Fresh orbital exam,J224-R003 frame 40,Direct display observation; limited to this trial.
+224,medical,wound,moderate,category,Fresh orbital exam,J224-R003 frame 40,Direct display observation; limited to this trial.
+224,medical,treatment,active,category,Fresh orbital exam,J224-R003 frame 40,Direct display observation; limited to this trial.
+224,medical,vitality,67,%,Fresh orbital exam,J224-R003 frame 55,Direct display observation; limited to this trial.
+224,medical,durability,6,display units,Fresh orbital exam,J224-R003 frame 55,Direct display observation; limited to this trial.
+224,medical,wound,moderate,category,Fresh orbital exam,J224-R003 frame 55,Direct display observation; limited to this trial.
+224,medical,treatment,active,category,Fresh orbital exam,J224-R003 frame 55,Direct display observation; limited to this trial.
+224,medical,vitality,67,%,Fresh orbital exam,J224-R003 frame 72,Direct display observation; limited to this trial.
+224,medical,durability,6,display units,Fresh orbital exam,J224-R003 frame 72,Direct display observation; limited to this trial.
+224,medical,wound,moderate,category,Fresh orbital exam,J224-R003 frame 72,Direct display observation; limited to this trial.
+224,medical,treatment,active,category,Fresh orbital exam,J224-R003 frame 72,Direct display observation; limited to this trial.
+224,medical,vitality_delta,6,percentage points,Fresh f55 minus f27,J224-R003 frame 55,"Calculated, uncontrolled time/action changes; not a rate."
+224,medical,treatment,ceased,outcome,Confirmed stop before selecting patient,J224-R003 frame 61,Direct display observation; limited to this trial.
+224,medical,treatment,restarted same patient,outcome,Actual restart notice,J224-R003 frame 65,Direct display observation; limited to this trial.
+224,exploration,sector_x,123,coordinate,Resumed orbit analysis,J224-R004 frame 6,Direct display observation; limited to this trial.
+224,exploration,sector_y,101,coordinate,Resumed orbit analysis,J224-R004 frame 6,Direct display observation; limited to this trial.
+224,exploration,orbit,2,number,Resumed orbit analysis,J224-R004 frame 6,Direct display observation; limited to this trial.
+224,exploration,gravity,2.5,G,Resumed orbit analysis,J224-R004 frame 6,Direct display observation; limited to this trial.
+224,exploration,surface,predominantly liquid,category,Resumed orbit analysis,J224-R004 frame 6,Direct display observation; limited to this trial.
+224,exploration,temperature,temperate to searing,category,Resumed orbit analysis,J224-R004 frame 6,Direct display observation; limited to this trial.
+224,exploration,global_weather,moderate,category,Resumed orbit analysis,J224-R004 frame 6,Direct display observation; limited to this trial.
+224,exploration,energy,12.4,display units,Initial ship status,J224-R004 frame 10,Direct display observation; limited to this trial.
+224,exploration,cargo,12,%,Initial ship status,J224-R004 frame 10,Direct display observation; limited to this trial.
+224,exploration,damage,none,category,Initial ship status,J224-R004 frame 10,Direct display observation; limited to this trial.
+224,exploration,latitude,59,degrees north,New selected site,J224-R004 frame 35,Direct display observation; limited to this trial.
+224,exploration,longitude,0,degrees,New selected site,J224-R004 frame 35,Direct display observation; limited to this trial.
+224,exploration,landing,normal successful descent,outcome,Actual landed view,J224-R004 frame 40,Direct display observation; limited to this trial.
+224,surface,energy,100,%,First rover frame,J224-R004 frame 50,Direct display observation; limited to this trial.
+224,surface,efficiency,26,%,First rover frame,J224-R004 frame 50,Direct display observation; limited to this trial.
+224,surface,cargo,0,%,First rover frame,J224-R004 frame 50,Direct display observation; limited to this trial.
+224,surface,vitality,90,%,First rover frame,J224-R004 frame 50,Direct display observation; limited to this trial.
+224,surface,energy,100,%,Storm and local survey,J224-R004 frame 55,Direct display observation; limited to this trial.
+224,surface,efficiency,13,%,Storm and local survey,J224-R004 frame 55,Direct display observation; limited to this trial.
+224,surface,vitality,85,%,Storm and local survey,J224-R004 frame 55,Direct display observation; limited to this trial.
+224,surface,gravity,2.5,G,Storm and local survey,J224-R004 frame 55,Direct display observation; limited to this trial.
+224,surface,weather,thunderstorm,category,Storm and local survey,J224-R004 frame 55,Direct display observation; limited to this trial.
+224,surface,ship_tracking,lost,category,Storm and local survey,J224-R004 frame 55,Direct display observation; limited to this trial.
+224,surface,vitality,64,%,Hazardous evacuation sample,J224-R004 frame 65,"Storm, wildlife and movement/time not independently varied."
+224,surface,vitality,53,%,Hazardous evacuation sample,J224-R004 frame 69,"Storm, wildlife and movement/time not independently varied."
+224,surface,vitality,42,%,Hazardous evacuation sample,J224-R004 frame 71,"Storm, wildlife and movement/time not independently varied."
+224,surface,wildlife_attack,explicit attack,outcome,Direct notice during field operation,J224-R004 frame 65,Direct display observation; limited to this trial.
+224,surface,energy,99,%,Return refuel and transfer,J224-R004 frame 73,Direct display observation; limited to this trial.
+224,surface,cargo,0,%,Return refuel and transfer,J224-R004 frame 73,Direct display observation; limited to this trial.
+224,surface,ship_tracking,lost,category,Return refuel and transfer,J224-R004 frame 73,Direct display observation; limited to this trial.
+224,surface,vitality,42,%,Return refuel and transfer,J224-R004 frame 73,Direct display observation; limited to this trial.
+224,surface,reboard,successful,outcome,Captain aboard after transfer,J224-R004 frame 79,Direct display observation; limited to this trial.
+224,exploration,ascent,successful,outcome,Orbital view after launch,J224-R004 frame 107,Direct display observation; limited to this trial.
+224,medical,vitality,43,%,Fresh post-ascent exam of new injury,J224-R004 frame 163,Direct display observation; limited to this trial.
+224,medical,durability,6,display units,Fresh post-ascent exam of new injury,J224-R004 frame 163,Direct display observation; limited to this trial.
+224,medical,wound,heavy,category,Fresh post-ascent exam of new injury,J224-R004 frame 163,Direct display observation; limited to this trial.
+224,medical,treatment,not active,category,Fresh post-ascent exam of new injury,J224-R004 frame 163,Direct display observation; limited to this trial.
+224,medical,treatment,started,outcome,Explicit initiation,J224-R004 frame 170,Direct display observation; limited to this trial.
+224,medical,vitality,45,%,Fresh orbital exam after treatment initiation,J224-R004 frame 180,Direct display observation; limited to this trial.
+224,medical,durability,6,display units,Fresh orbital exam after treatment initiation,J224-R004 frame 180,Direct display observation; limited to this trial.
+224,medical,wound,heavy,category,Fresh orbital exam after treatment initiation,J224-R004 frame 180,Direct display observation; limited to this trial.
+224,medical,treatment,active,category,Fresh orbital exam after treatment initiation,J224-R004 frame 180,Direct display observation; limited to this trial.
+224,medical,vitality,67,%,Fresh restored restarted care exam,J224-R007 frame 25,Direct display observation; limited to this trial.
+224,medical,durability,6,display units,Fresh restored restarted care exam,J224-R007 frame 25,Direct display observation; limited to this trial.
+224,medical,wound,moderate,category,Fresh restored restarted care exam,J224-R007 frame 25,Direct display observation; limited to this trial.
+224,medical,treatment,active,category,Fresh restored restarted care exam,J224-R007 frame 25,Direct display observation; limited to this trial.
+224,medical,vitality,45,%,Fresh restored evacuation care exam,J224-R008 frame 25,Direct display observation; limited to this trial.
+224,medical,durability,6,display units,Fresh restored evacuation care exam,J224-R008 frame 25,Direct display observation; limited to this trial.
+224,medical,wound,heavy,category,Fresh restored evacuation care exam,J224-R008 frame 25,Direct display observation; limited to this trial.
+224,medical,treatment,active,category,Fresh restored evacuation care exam,J224-R008 frame 25,Direct display observation; limited to this trial.

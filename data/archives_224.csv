@@ -1,0 +1,2 @@
+journal,archive_filename,research_title,archive_bytes,archive_sha256,zip_crc,run_logs,capture_records,hash_match,hash_mismatch,file_missing,key_attempts,first_utc,last_utc,archive_crc32
+224,Starflight_Journal_224.zip,"Armed contact damage, mixed-species staffing, treatment restart and hazardous surface evacuation",3665049,76aeba5be999c91c63d81bffe26a2246bde1e4835660c0fa26bba2e4f586d549,pass,8,567,567,0,0,421,2026-12-24T23:22:40.671669+00:00,2026-12-24T23:31:23.711938+00:00,0c1bed9c
