@@ -1,0 +1,2 @@
+journal,archive_filename,research_title,archive_bytes,archive_sha256,zip_crc,run_logs,capture_records,hash_match,hash_mismatch,file_missing,key_attempts,first_utc,last_utc,archive_crc32
+223,Starflight_Journal_223.zip,"Bounded interstellar travel, alternative armament, renewed contact and exploration",3070410,28b85245808564ca89491b3070060c431b27b0cbface8064777eff2e736091f0,pass,10,456,456,0,0,289,2026-12-24T22:25:14.996733+00:00,2026-12-24T22:34:01.979644+00:00,6efb2f48

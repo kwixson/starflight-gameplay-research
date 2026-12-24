@@ -1,5 +1,11 @@
 # Changelog
 
+## Journal 223 — 2026-12-24
+
+- Added one archive, 10 runs, 456 matching captures, 289 attempted inputs, 152 curated observations, no digest exceptions.
+- Ran bounded ore travel, alternative armament, renewed contact and exploration trials.
+- Normal-save checkpoints independently reopened; refer to findings for experimental limits.
+
 ## Journal 222 — 2026-12-24
 
 - Added one archive, 8 runs, 466 matching captures, 848 attempted inputs, 131 curated observations, no digest exceptions.

@@ -1,0 +1,153 @@
+journal,category,metric,value,unit,context,source_reference,qualification
+223,exploration,sector_x,143,coordinate,Initial resumed interstellar status,J223-R001 frame 6,Direct display observation; limited to this trial.
+223,exploration,sector_y,89,coordinate,Initial resumed interstellar status,J223-R001 frame 6,Direct display observation; limited to this trial.
+223,exploration,energy,10.6,display units,Initial resumed interstellar status,J223-R001 frame 6,Direct display observation; limited to this trial.
+223,exploration,cargo,22,%,Initial resumed interstellar status,J223-R001 frame 6,Direct display observation; limited to this trial.
+223,exploration,damage,none,category,Initial resumed interstellar status,J223-R001 frame 6,Direct display observation; limited to this trial.
+223,exploration,sector_x,141,coordinate,"First bounded NW sample, possibly stale energy",J223-R001 frame 23,Direct display observation; limited to this trial.
+223,exploration,sector_y,90,coordinate,"First bounded NW sample, possibly stale energy",J223-R001 frame 23,Direct display observation; limited to this trial.
+223,exploration,energy,10.54,display units,"First bounded NW sample, possibly stale energy",J223-R001 frame 23,Direct display observation; limited to this trial.
+223,exploration,destination_x,125,coordinate,Home chart estimate after first leg,J223-R001 frame 29,Direct display observation; limited to this trial.
+223,exploration,destination_y,100,coordinate,Home chart estimate after first leg,J223-R001 frame 29,Direct display observation; limited to this trial.
+223,exploration,distance,18,display units,Home chart estimate after first leg,J223-R001 frame 29,Direct display observation; limited to this trial.
+223,exploration,estimated_fuel,8,display units,Home chart estimate after first leg,J223-R001 frame 29,Direct display observation; limited to this trial.
+223,exploration,energy,9.8,display units,Fresh post-chart display,J223-R001 frame 33,Direct display observation; limited to this trial.
+223,exploration,additional_movement,no visible progress,outcome,Grouped directional attempts before reactivation,J223-R001 frame 38,Direct display observation; limited to this trial.
+223,exploration,sector_x,140,coordinate,Second bounded leg and low fuel warning,J223-R001 frame 43,Direct display observation; limited to this trial.
+223,exploration,sector_y,92,coordinate,Second bounded leg and low fuel warning,J223-R001 frame 43,Direct display observation; limited to this trial.
+223,exploration,energy,9.02,display units,Second bounded leg and low fuel warning,J223-R001 frame 43,Direct display observation; limited to this trial.
+223,exploration,cargo,21,%,Second bounded leg and low fuel warning,J223-R001 frame 43,Direct display observation; limited to this trial.
+223,exploration,fuel_warning,low,category,Second bounded leg and low fuel warning,J223-R001 frame 43,Direct display observation; limited to this trial.
+223,exploration,distance,17,display units,Home chart estimate second leg,J223-R001 frame 49,Direct display observation; limited to this trial.
+223,exploration,estimated_fuel,8,display units,Home chart estimate second leg,J223-R001 frame 49,Direct display observation; limited to this trial.
+223,exploration,sector_x,140,coordinate,Unintended south movement and fresh status,J223-R001 frame 62,Direct display observation; limited to this trial.
+223,exploration,sector_y,91,coordinate,Unintended south movement and fresh status,J223-R001 frame 62,Direct display observation; limited to this trial.
+223,exploration,energy,8.6,display units,Unintended south movement and fresh status,J223-R001 frame 62,Direct display observation; limited to this trial.
+223,exploration,cargo,20,%,Unintended south movement and fresh status,J223-R001 frame 62,Direct display observation; limited to this trial.
+223,mining,platinum,8.6,m3,Fresh manifest after bounded travel,J223-R001 frame 82,Direct display observation; limited to this trial.
+223,mining,gold,3.6,m3,Fresh manifest after bounded travel,J223-R001 frame 82,Direct display observation; limited to this trial.
+223,mining,fuel,8.6,m3,Fresh manifest after bounded travel,J223-R001 frame 82,Direct display observation; limited to this trial.
+223,mining,damage,none,category,Fresh manifest after bounded travel,J223-R001 frame 82,Direct display observation; limited to this trial.
+223,exploration,fuel_delta,-2.0,m3,Difference from J222-R005 f10 persisted fuel10.6,J223-R001 frame 82,"Calculated aggregate, includes inadvertent movement and idle/menu time; no exact per-distance burn."
+223,equipment,mass,139,t,Initial station weapon configuration,J223-R002 frame 6,Direct display observation; limited to this trial.
+223,equipment,acceleration,7,G displayed,Initial station weapon configuration,J223-R002 frame 6,Direct display observation; limited to this trial.
+223,equipment,fuel,13.4,m3,Initial station weapon configuration,J223-R002 frame 6,Direct display observation; limited to this trial.
+223,equipment,balance,3609,MU,Initial station weapon configuration,J223-R002 frame 6,Direct display observation; limited to this trial.
+223,equipment,pods,2,count,Initial station weapon configuration,J223-R002 frame 6,Direct display observation; limited to this trial.
+223,equipment,laser,1,class,Initial station weapon configuration,J223-R002 frame 6,Direct display observation; limited to this trial.
+223,equipment,armor,1,class,Initial station weapon configuration,J223-R002 frame 6,Direct display observation; limited to this trial.
+223,equipment,engine,2,class,Initial station weapon configuration,J223-R002 frame 6,Direct display observation; limited to this trial.
+223,equipment,shield,2,class,Initial station weapon configuration,J223-R002 frame 6,Direct display observation; limited to this trial.
+223,equipment,laser_resale_quote,7600,MU,Class1 laser,J223-R002 frame 16,Direct display observation; limited to this trial.
+223,equipment,balance,11209,MU,Actual laser sale,J223-R002 frame 20,Direct display observation; limited to this trial.
+223,equipment,mass,134,t,Actual laser sale,J223-R002 frame 20,Direct display observation; limited to this trial.
+223,equipment,acceleration,7,G displayed,Actual laser sale,J223-R002 frame 20,Direct display observation; limited to this trial.
+223,equipment,laser,none,category,Actual laser sale,J223-R002 frame 20,Direct display observation; limited to this trial.
+223,equipment,missile_purchase_quote,12000,MU,Class1 missile,J223-R002 frame 32,Direct display observation; limited to this trial.
+223,equipment,missile_purchase,insufficient funds,outcome,Actual attempt with balance11209,J223-R002 frame 36,Direct display observation; limited to this trial.
+223,equipment,pod_resale_quote_two,1000,MU,Two installed pods,J223-R002 frame 46,Direct display observation; limited to this trial.
+223,equipment,pods,1,count,Actual one-pod sale,J223-R002 frame 50,Direct display observation; limited to this trial.
+223,equipment,balance,11709,MU,Actual one-pod sale,J223-R002 frame 50,Direct display observation; limited to this trial.
+223,equipment,mass,124,t,Actual one-pod sale,J223-R002 frame 50,Direct display observation; limited to this trial.
+223,equipment,acceleration,8,G displayed,Actual one-pod sale,J223-R002 frame 50,Direct display observation; limited to this trial.
+223,equipment,remaining_pod_quote,500,MU,Actual one-pod sale,J223-R002 frame 50,Direct display observation; limited to this trial.
+223,equipment,pod_sale_credit,500,MU,Balance increase with actual one sale,J223-R002 frame 50,"Calculated; prior quote appears aggregate, only this condition tested."
+223,equipment,armor_resale_quote,1400,MU,Class1 armor,J223-R002 frame 55,Direct display observation; limited to this trial.
+223,equipment,balance,13109,MU,Actual armor sale,J223-R002 frame 59,Direct display observation; limited to this trial.
+223,equipment,mass,115,t,Actual armor sale,J223-R002 frame 59,Direct display observation; limited to this trial.
+223,equipment,acceleration,8,G displayed,Actual armor sale,J223-R002 frame 59,Direct display observation; limited to this trial.
+223,equipment,armor,none,category,Actual armor sale,J223-R002 frame 59,Direct display observation; limited to this trial.
+223,equipment,balance,1109,MU,Actual missile purchase,J223-R002 frame 73,Direct display observation; limited to this trial.
+223,equipment,mass,120,t,Actual missile purchase,J223-R002 frame 73,Direct display observation; limited to this trial.
+223,equipment,acceleration,8,G displayed,Actual missile purchase,J223-R002 frame 73,Direct display observation; limited to this trial.
+223,equipment,missile,1,class,Actual missile purchase,J223-R002 frame 73,Direct display observation; limited to this trial.
+223,equipment,pods,1,count,Actual missile purchase,J223-R002 frame 73,Direct display observation; limited to this trial.
+223,equipment,incremental_missile_mass,5,t,120 minus 115; other gear unchanged between f59 and f73,J223-R002 frame 73,Calculated; no firing efficacy measured.
+223,equipment,balance,609,MU,Actual replacement pod and final configuration,J223-R002 frame 83,Direct display observation; limited to this trial.
+223,equipment,mass,130,t,Actual replacement pod and final configuration,J223-R002 frame 83,Direct display observation; limited to this trial.
+223,equipment,acceleration,7,G displayed,Actual replacement pod and final configuration,J223-R002 frame 83,Direct display observation; limited to this trial.
+223,equipment,pods,2,count,Actual replacement pod and final configuration,J223-R002 frame 83,Direct display observation; limited to this trial.
+223,equipment,fuel,13.4,m3,Actual replacement pod and final configuration,J223-R002 frame 83,Direct display observation; limited to this trial.
+223,equipment,engine,2,class,Actual replacement pod and final configuration,J223-R002 frame 83,Direct display observation; limited to this trial.
+223,equipment,shield,2,class,Actual replacement pod and final configuration,J223-R002 frame 83,Direct display observation; limited to this trial.
+223,equipment,missile,1,class,Actual replacement pod and final configuration,J223-R002 frame 83,Direct display observation; limited to this trial.
+223,equipment,armor,none,category,Actual replacement pod and final configuration,J223-R002 frame 83,Direct display observation; limited to this trial.
+223,equipment,laser,none,category,Actual replacement pod and final configuration,J223-R002 frame 83,Direct display observation; limited to this trial.
+223,equipment,net_debit,3000,MU,3609 minus 609 across all transactions,J223-R002 frame 83,"Calculated, different weapon and armor configuration."
+223,equipment,missile_resale_quote,11400,MU,"Class1 launcher, not sold",J223-R002 frame 92,Direct display observation; limited to this trial.
+223,equipment,resale_quote_fraction,95,%,11400 / 12000,J223-R002 frame 92,Calculated quoted ratio; not a realized resale.
+223,communication,sector_x,150,coordinate,Reopened terminated contact,J223-R003 frame 6,Direct display observation; limited to this trial.
+223,communication,sector_y,98,coordinate,Reopened terminated contact,J223-R003 frame 6,Direct display observation; limited to this trial.
+223,communication,energy,15.4,display units,Reopened terminated contact,J223-R003 frame 6,Direct display observation; limited to this trial.
+223,communication,cargo,15,%,Reopened terminated contact,J223-R003 frame 6,Direct display observation; limited to this trial.
+223,communication,hail,no reachable recipient,outcome,Actual attempt from terminated checkpoint,J223-R003 frame 10,Direct display observation; limited to this trial.
+223,exploration,latitude,56,deg N,New same-latitude landing,J223-R004 frame 47,Direct display observation; limited to this trial.
+223,exploration,longitude,86,deg E,New same-latitude landing,J223-R004 frame 47,Direct display observation; limited to this trial.
+223,exploration,landing,safe,outcome,New same-latitude landing,J223-R004 frame 47,Direct display observation; limited to this trial.
+223,exploration,energy,100,%,Initial rover sample,J223-R004 frame 54,Direct display observation; limited to this trial.
+223,exploration,efficiency,14,%,Initial rover sample,J223-R004 frame 54,Direct display observation; limited to this trial.
+223,exploration,cargo,0,%,Initial rover sample,J223-R004 frame 54,Direct display observation; limited to this trial.
+223,exploration,vitality,100,%,Initial rover sample,J223-R004 frame 54,Direct display observation; limited to this trial.
+223,exploration,ship_range,1,km,Initial rover sample,J223-R004 frame 54,Direct display observation; limited to this trial.
+223,exploration,temperature,temperate,category,Fresh sampled environment,J223-R004 frame 58,Direct display observation; limited to this trial.
+223,exploration,gravity,1.07,G,Fresh sampled environment,J223-R004 frame 58,Direct display observation; limited to this trial.
+223,exploration,atmosphere,nitrogen/oxygen,category,Fresh sampled environment,J223-R004 frame 58,Direct display observation; limited to this trial.
+223,exploration,hydrosphere,methanol/ethanol,category,Fresh sampled environment,J223-R004 frame 58,Direct display observation; limited to this trial.
+223,exploration,terrain,reddish coarse sand,category,Fresh sampled environment,J223-R004 frame 58,Direct display observation; limited to this trial.
+223,exploration,sky,hazy,category,Fresh sampled environment,J223-R004 frame 58,Direct display observation; limited to this trial.
+223,exploration,latitude,57,deg N,One actual north step,J223-R004 frame 89,Direct display observation; limited to this trial.
+223,exploration,longitude,86,deg E,One actual north step,J223-R004 frame 89,Direct display observation; limited to this trial.
+223,exploration,ship_range,0,km,One actual north step,J223-R004 frame 89,Direct display observation; limited to this trial.
+223,exploration,energy,99,%,One actual north step,J223-R004 frame 89,Direct display observation; limited to this trial.
+223,exploration,efficiency,14,%,One actual north step,J223-R004 frame 89,Direct display observation; limited to this trial.
+223,exploration,vitality,100,%,One actual north step,J223-R004 frame 89,Direct display observation; limited to this trial.
+223,exploration,cargo,0,%,One actual north step,J223-R004 frame 89,Direct display observation; limited to this trial.
+223,communication,sector_x,150,coordinate,Initial recognized active contact,J223-R005 frame 6,Direct display observation; limited to this trial.
+223,communication,sector_y,98,coordinate,Initial recognized active contact,J223-R005 frame 6,Direct display observation; limited to this trial.
+223,communication,energy,15.4,display units,Initial recognized active contact,J223-R005 frame 6,Direct display observation; limited to this trial.
+223,communication,cargo,15,%,Initial recognized active contact,J223-R005 frame 6,Direct display observation; limited to this trial.
+223,communication,damage,none,category,Initial recognized active contact,J223-R005 frame 6,Direct display observation; limited to this trial.
+223,communication,deferential_statement_response,2,substantive assertions,Two recognition and data assistance assertions,J223-R005 frame 20,"Direct displayed response, paraphrased; not verified history or fulfilled aid."
+223,communication,friendly_statement_response,2,substantive assertions,Same themes after changed posture,J223-R005 frame 37,Sequential not independent controls; no causal posture inference.
+223,communication,immediate_rehail,posture selection reached,outcome,After actual communication termination,J223-R005 frame 51,Direct display observation; limited to this trial.
+223,communication,rehail_result,encounter ended during greeting,outcome,No new incoming response confirmed,J223-R005 frame 58,Direct display observation; limited to this trial.
+223,communication,energy,15.4,display units,Final status after re-hail,J223-R005 frame 58,Direct display observation; limited to this trial.
+223,communication,cargo,15,%,Final status after re-hail,J223-R005 frame 58,Direct display observation; limited to this trial.
+223,communication,damage,none,category,Final status after re-hail,J223-R005 frame 58,Direct display observation; limited to this trial.
+223,mining,platinum,8.6,m3,Fresh cargo after independent reopened ore checkpoint,J223-R006 frame 10,Direct display observation; limited to this trial.
+223,mining,gold,3.6,m3,Fresh cargo after independent reopened ore checkpoint,J223-R006 frame 10,Direct display observation; limited to this trial.
+223,mining,fuel,8.6,m3,Fresh cargo after independent reopened ore checkpoint,J223-R006 frame 10,Direct display observation; limited to this trial.
+223,mining,sector_x,140,coordinate,Fresh cargo after independent reopened ore checkpoint,J223-R006 frame 10,Direct display observation; limited to this trial.
+223,mining,sector_y,91,coordinate,Fresh cargo after independent reopened ore checkpoint,J223-R006 frame 10,Direct display observation; limited to this trial.
+223,mining,energy,8.6,display units,Fresh cargo after independent reopened ore checkpoint,J223-R006 frame 10,Direct display observation; limited to this trial.
+223,exploration,fuel,17.4,m3,Fresh ship cargo after second landing and rover loop,J223-R004 frame 102,Direct display observation; limited to this trial.
+223,exploration,nonfuel_manifest,none,category,Fresh ship cargo after second landing and rover loop,J223-R004 frame 102,Direct display observation; limited to this trial.
+223,exploration,aggregate_fuel_delta,-0.4,m3,17.4 from J220 prior fresh 17.8,J223-R004 frame 102,"Calculated across launch, descent, and rover loop; no per-phase attribution."
+223,equipment,missile,1,class,Independent reopened state before surplus bootstrap action,J223-R007 frame 3,Direct display observation; limited to this trial.
+223,equipment,pods,2,count,Independent reopened state before surplus bootstrap action,J223-R007 frame 3,Direct display observation; limited to this trial.
+223,equipment,balance,609,MU,Independent reopened state before surplus bootstrap action,J223-R007 frame 3,Direct display observation; limited to this trial.
+223,equipment,mass,130,t,Independent reopened state before surplus bootstrap action,J223-R007 frame 3,Direct display observation; limited to this trial.
+223,equipment,acceleration,7,G displayed,Independent reopened state before surplus bootstrap action,J223-R007 frame 3,Direct display observation; limited to this trial.
+223,equipment,fuel,13.4,m3,Independent reopened state before surplus bootstrap action,J223-R007 frame 3,Direct display observation; limited to this trial.
+223,equipment,missile,none,category,Accidental but actual missile sale in expendable reopen fork,J223-R007 frame 6,"Direct display; surplus bootstrap input caused sale in copy, not in preserved save pair."
+223,equipment,balance,12009,MU,Accidental but actual missile sale in expendable reopen fork,J223-R007 frame 6,"Direct display; surplus bootstrap input caused sale in copy, not in preserved save pair."
+223,equipment,mass,125,t,Accidental but actual missile sale in expendable reopen fork,J223-R007 frame 6,"Direct display; surplus bootstrap input caused sale in copy, not in preserved save pair."
+223,equipment,acceleration,8,G displayed,Accidental but actual missile sale in expendable reopen fork,J223-R007 frame 6,"Direct display; surplus bootstrap input caused sale in copy, not in preserved save pair."
+223,equipment,pods,2,count,Accidental but actual missile sale in expendable reopen fork,J223-R007 frame 6,"Direct display; surplus bootstrap input caused sale in copy, not in preserved save pair."
+223,equipment,fuel,13.4,m3,Accidental but actual missile sale in expendable reopen fork,J223-R007 frame 6,"Direct display; surplus bootstrap input caused sale in copy, not in preserved save pair."
+223,equipment,missile_realized_resale_credit,11400,MU,12009 minus 609 in R007 disposable verification,J223-R007 frame 6,Calculated and matches prior quote; no save of this modified fork.
+223,equipment,missile_round_trip_cost,600,MU,12000 purchase minus 11400 realized sale in verification fork,J223-R007 frame 6,"Calculated; separate normal-save-derived verifier, not main saved end state."
+223,communication,energy,15.4,display units,Reopened after no successful re-hail,J223-R009 frame 6,Direct display observation; limited to this trial.
+223,communication,cargo,15,%,Reopened after no successful re-hail,J223-R009 frame 6,Direct display observation; limited to this trial.
+223,communication,damage,none,category,Reopened after no successful re-hail,J223-R009 frame 6,Direct display observation; limited to this trial.
+223,exploration,latitude,56,deg N,Independent reopened landed manifest,J223-R008 frame 10,Direct display observation; limited to this trial.
+223,exploration,longitude,86,deg E,Independent reopened landed manifest,J223-R008 frame 10,Direct display observation; limited to this trial.
+223,exploration,fuel,17.4,m3,Independent reopened landed manifest,J223-R008 frame 10,Direct display observation; limited to this trial.
+223,equipment,missile,1,class,Clean independent reopened missile configuration,J223-R010 frame 11,Direct display observation; limited to this trial.
+223,equipment,pods,2,count,Clean independent reopened missile configuration,J223-R010 frame 11,Direct display observation; limited to this trial.
+223,equipment,balance,609,MU,Clean independent reopened missile configuration,J223-R010 frame 11,Direct display observation; limited to this trial.
+223,equipment,mass,130,t,Clean independent reopened missile configuration,J223-R010 frame 11,Direct display observation; limited to this trial.
+223,equipment,acceleration,7,G displayed,Clean independent reopened missile configuration,J223-R010 frame 11,Direct display observation; limited to this trial.
+223,equipment,fuel,13.4,m3,Clean independent reopened missile configuration,J223-R010 frame 11,Direct display observation; limited to this trial.
+223,equipment,armor,none,category,Clean independent reopened missile configuration,J223-R010 frame 11,Direct display observation; limited to this trial.
+223,equipment,laser,none,category,Clean independent reopened missile configuration,J223-R010 frame 11,Direct display observation; limited to this trial.
