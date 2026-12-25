@@ -1,0 +1,127 @@
+journal,category,metric,value,unit,context,source_reference,qualification
+245,trade,cobalt_volume,0,volume,initial cobalt buy listing,J245-R001 frame 44,Direct display observation; applies only to this trial.
+245,trade,buy_unit_quote,160,MU/volume,initial cobalt buy listing,J245-R001 frame 44,Direct display observation; applies only to this trial.
+245,trade,balance,1645,MU,initial cobalt buy listing,J245-R001 frame 44,Direct display observation; applies only to this trial.
+245,trade,fuel,16.4,volume,initial cobalt buy listing,J245-R001 frame 44,Direct display observation; applies only to this trial.
+245,trade,cobalt_volume,1.5,volume,purchase completed,J245-R001 frame 53,Direct display observation; applies only to this trial.
+245,trade,balance,1405,MU,purchase completed,J245-R001 frame 53,Direct display observation; applies only to this trial.
+245,trade,fuel,16.4,volume,purchase completed,J245-R001 frame 53,Direct display observation; applies only to this trial.
+245,trade,actual_purchase_debit,240,MU,1.5 cobalt bought,J245-R001 frame 53,"Derived from frame 44 and 53 balances; actual debit, not quote."
+245,trade,cobalt_volume,1.5,volume,sell listing,J245-R001 frame 59,Direct display observation; applies only to this trial.
+245,trade,sell_unit_quote,80,MU/volume,sell listing,J245-R001 frame 59,Direct display observation; applies only to this trial.
+245,trade,balance,1405,MU,sell listing,J245-R001 frame 59,Direct display observation; applies only to this trial.
+245,trade,cobalt_volume,1,volume,first fractional sale,J245-R001 frame 67,Direct display observation; applies only to this trial.
+245,trade,balance,1445,MU,first fractional sale,J245-R001 frame 67,Direct display observation; applies only to this trial.
+245,trade,actual_sale_credit,40,MU,0.5 cobalt sold,J245-R001 frame 67,Derived from frame 59 and 67 balances.
+245,trade,balance,1525,MU,second sale complete,J245-R001 frame 74,Direct display observation; applies only to this trial.
+245,trade,fuel,16.4,volume,second sale complete,J245-R001 frame 74,Direct display observation; applies only to this trial.
+245,trade,actual_sale_credit,80,MU,remaining 1.0 cobalt sold,J245-R001 frame 74,Derived from frame 67 and 74 balances.
+245,trade,round_trip_net,-120,MU,purchase and two sales,J245-R001 frame 74,Derived from frame 44 and 74 balances; specific commodity and station.
+245,trade,cobalt_volume,0,volume,fresh depot after clean reopen,J245-R005 frame 40,Direct display observation; applies only to this trial.
+245,trade,balance,1525,MU,fresh depot after clean reopen,J245-R005 frame 40,Direct display observation; applies only to this trial.
+245,trade,fuel,16.4,volume,fresh depot after clean reopen,J245-R005 frame 40,Direct display observation; applies only to this trial.
+245,crew,science,203,skill points,existing human roster file,J245-R002 frame 154,Direct display observation; applies only to this trial.
+245,crew,navigation,30,skill points,existing human roster file,J245-R002 frame 154,Direct display observation; applies only to this trial.
+245,crew,engineering,30,skill points,existing human roster file,J245-R002 frame 154,Direct display observation; applies only to this trial.
+245,crew,communications,48,skill points,existing human roster file,J245-R002 frame 154,Direct display observation; applies only to this trial.
+245,crew,medicine,30,skill points,existing human roster file,J245-R002 frame 154,Direct display observation; applies only to this trial.
+245,crew,vitality,100,%,existing human roster file,J245-R002 frame 154,Direct display observation; applies only to this trial.
+245,crew,durability,6,display points,existing human roster file,J245-R002 frame 154,Direct display observation; applies only to this trial.
+245,crew,learning_rate,9,display points,existing human roster file,J245-R002 frame 154,Direct display observation; applies only to this trial.
+245,crew,science,50,skill points,uncommitted human preview,J245-R002 frame 165,Preview not a recruited crew member.
+245,crew,navigation,30,skill points,uncommitted human preview,J245-R002 frame 165,Preview not a recruited crew member.
+245,crew,engineering,30,skill points,uncommitted human preview,J245-R002 frame 165,Preview not a recruited crew member.
+245,crew,communications,30,skill points,uncommitted human preview,J245-R002 frame 165,Preview not a recruited crew member.
+245,crew,medicine,30,skill points,uncommitted human preview,J245-R002 frame 165,Preview not a recruited crew member.
+245,crew,durability,6,display points,uncommitted human preview,J245-R002 frame 165,Preview not a recruited crew member.
+245,crew,learning_rate,9,display points,uncommitted human preview,J245-R002 frame 165,Preview not a recruited crew member.
+245,crew,science,30,skill points,uncommitted insectoid preview,J245-R002 frame 168,Preview only.
+245,crew,navigation,50,skill points,uncommitted insectoid preview,J245-R002 frame 168,Preview only.
+245,crew,engineering,50,skill points,uncommitted insectoid preview,J245-R002 frame 168,Preview only.
+245,crew,communications,0,skill points,uncommitted insectoid preview,J245-R002 frame 168,Preview only.
+245,crew,medicine,0,skill points,uncommitted insectoid preview,J245-R002 frame 168,Preview only.
+245,crew,durability,8,display points,uncommitted insectoid preview,J245-R002 frame 168,Preview only.
+245,crew,learning_rate,6,display points,uncommitted insectoid preview,J245-R002 frame 168,Preview only.
+245,crew,science,30,skill points,uncommitted reptilian preview,J245-R002 frame 171,Preview only.
+245,crew,navigation,30,skill points,uncommitted reptilian preview,J245-R002 frame 171,Preview only.
+245,crew,engineering,30,skill points,uncommitted reptilian preview,J245-R002 frame 171,Preview only.
+245,crew,communications,50,skill points,uncommitted reptilian preview,J245-R002 frame 171,Preview only.
+245,crew,medicine,0,skill points,uncommitted reptilian preview,J245-R002 frame 171,Preview only.
+245,crew,durability,6,display points,uncommitted reptilian preview,J245-R002 frame 171,Preview only.
+245,crew,learning_rate,7,display points,uncommitted reptilian preview,J245-R002 frame 171,Preview only.
+245,crew,science,10,skill points,created plant-species specialist file,J245-R002 frame 182,Actual created named file; not treatment efficacy or cost.
+245,crew,navigation,30,skill points,created plant-species specialist file,J245-R002 frame 182,Actual created named file; not treatment efficacy or cost.
+245,crew,engineering,10,skill points,created plant-species specialist file,J245-R002 frame 182,Actual created named file; not treatment efficacy or cost.
+245,crew,communications,50,skill points,created plant-species specialist file,J245-R002 frame 182,Actual created named file; not treatment efficacy or cost.
+245,crew,medicine,50,skill points,created plant-species specialist file,J245-R002 frame 182,Actual created named file; not treatment efficacy or cost.
+245,crew,vitality,100,%,created plant-species specialist file,J245-R002 frame 182,Actual created named file; not treatment efficacy or cost.
+245,crew,durability,2,display points,created plant-species specialist file,J245-R002 frame 182,Actual created named file; not treatment efficacy or cost.
+245,crew,learning_rate,10,display points,created plant-species specialist file,J245-R002 frame 182,Actual created named file; not treatment efficacy or cost.
+245,crew,distinct_assigned_officers,1,people,initial assignment,J245-R002 frame 211,Direct display observation; applies only to this trial.
+245,crew,distinct_assigned_officers,2,people,new doctor assigned,J245-R002 frame 229,Direct display observation; applies only to this trial.
+245,crew,doctor_medicine,50,skill points,new doctor assigned,J245-R002 frame 229,Roster and selected file agree; no actual treatment.
+245,travel,sector_x,145,sector,initial terminated contact checkpoint,J245-R003 frame 30,Direct display observation; applies only to this trial.
+245,travel,sector_y,107,sector,initial terminated contact checkpoint,J245-R003 frame 30,Direct display observation; applies only to this trial.
+245,travel,energy,26.2,display units,initial terminated contact checkpoint,J245-R003 frame 30,Direct display observation; applies only to this trial.
+245,travel,cargo,26,%,initial terminated contact checkpoint,J245-R003 frame 30,Direct display observation; applies only to this trial.
+245,travel,sector_x,154,sector,east/northeast progress,J245-R003 frame 108,Direct display observation; applies only to this trial.
+245,travel,sector_y,113,sector,east/northeast progress,J245-R003 frame 108,Direct display observation; applies only to this trial.
+245,travel,energy,21.7,display units,east/northeast progress,J245-R003 frame 108,Direct display observation; applies only to this trial.
+245,travel,cargo,21,%,east/northeast progress,J245-R003 frame 108,Direct display observation; applies only to this trial.
+245,travel,sector_x,155,sector,chart waypoint reached,J245-R003 frame 117,Direct display observation; applies only to this trial.
+245,travel,sector_y,114,sector,chart waypoint reached,J245-R003 frame 117,Direct display observation; applies only to this trial.
+245,travel,energy,21.1,display units,chart waypoint reached,J245-R003 frame 117,Direct display observation; applies only to this trial.
+245,travel,sector_x,155,sector,chart at waypoint,J245-R003 frame 125,Prior destination remains selected; not new planned destination.
+245,travel,sector_y,114,sector,chart at waypoint,J245-R003 frame 125,Prior destination remains selected; not new planned destination.
+245,travel,fuel_rounded,20,chart units,chart at waypoint,J245-R003 frame 125,Prior destination remains selected; not new planned destination.
+245,travel,sector_x,162,sector,near new system,J245-R003 frame 186,Direct display observation; applies only to this trial.
+245,travel,sector_y,118,sector,near new system,J245-R003 frame 186,Direct display observation; applies only to this trial.
+245,travel,energy,18.24,display units,near new system,J245-R003 frame 186,Direct display observation; applies only to this trial.
+245,travel,sector_x,163,sector,last hyperspace status,J245-R003 frame 190,Direct display observation; applies only to this trial.
+245,travel,sector_y,118,sector,last hyperspace status,J245-R003 frame 190,Direct display observation; applies only to this trial.
+245,travel,energy,17.64,display units,last hyperspace status,J245-R003 frame 190,Direct display observation; applies only to this trial.
+245,travel,cargo,17,%,last hyperspace status,J245-R003 frame 190,Direct display observation; applies only to this trial.
+245,exploration,sector_x,163,sector,actual new system,J245-R003 frame 200,Direct display observation; applies only to this trial.
+245,exploration,sector_y,119,sector,actual new system,J245-R003 frame 200,Direct display observation; applies only to this trial.
+245,exploration,ecosphere_lower,3,orbit index,actual new system,J245-R003 frame 200,Direct display observation; applies only to this trial.
+245,exploration,ecosphere_upper,5,orbit index,actual new system,J245-R003 frame 200,Direct display observation; applies only to this trial.
+245,exploration,sector_x,163,sector,new system reopened,J245-R007 frame 30,Direct display observation; applies only to this trial.
+245,exploration,sector_y,119,sector,new system reopened,J245-R007 frame 30,Direct display observation; applies only to this trial.
+245,exploration,ecosphere_lower,3,orbit index,new system reopened,J245-R007 frame 30,Direct display observation; applies only to this trial.
+245,exploration,ecosphere_upper,5,orbit index,new system reopened,J245-R007 frame 30,Direct display observation; applies only to this trial.
+245,exploration,sector_x,156,sector,initial orbit source,J245-R004 frame 30,Direct display observation; applies only to this trial.
+245,exploration,sector_y,94,sector,initial orbit source,J245-R004 frame 30,Direct display observation; applies only to this trial.
+245,exploration,energy,18,display units,initial orbit source,J245-R004 frame 30,Direct display observation; applies only to this trial.
+245,exploration,cargo,18,%,initial orbit source,J245-R004 frame 30,Direct display observation; applies only to this trial.
+245,surface,latitude,44,degrees N,actual chosen landing,J245-R004 frame 129,Direct display observation; applies only to this trial.
+245,surface,longitude,22,degrees E,actual chosen landing,J245-R004 frame 129,Direct display observation; applies only to this trial.
+245,surface,rover_energy,100,%,initial disembark,J245-R004 frame 155,Direct display observation; applies only to this trial.
+245,surface,efficiency,14,%,initial disembark,J245-R004 frame 155,Direct display observation; applies only to this trial.
+245,surface,rover_cargo,0,%,initial disembark,J245-R004 frame 155,Direct display observation; applies only to this trial.
+245,surface,ship_range,1,km,initial disembark,J245-R004 frame 155,Direct display observation; applies only to this trial.
+245,surface,crew_vitality,100,%,initial disembark,J245-R004 frame 155,Direct display observation; applies only to this trial.
+245,surface,gravity,1.07,G,fresh map at landing,J245-R004 frame 161,Direct display observation; applies only to this trial.
+245,mining,local_collectable_listing_count,0,visible entries,local surface cargo screen,J245-R004 frame 205,Only surface and vehicle headings; not absence of resources everywhere.
+245,surface,latitude,45,degrees N,northeast excursion,J245-R004 frame 215,Direct display observation; applies only to this trial.
+245,surface,longitude,23,degrees E,northeast excursion,J245-R004 frame 215,Direct display observation; applies only to this trial.
+245,surface,rover_energy,96,%,northeast excursion,J245-R004 frame 215,Direct display observation; applies only to this trial.
+245,surface,efficiency,14,%,northeast excursion,J245-R004 frame 215,Direct display observation; applies only to this trial.
+245,surface,rover_cargo,0,%,northeast excursion,J245-R004 frame 215,Direct display observation; applies only to this trial.
+245,surface,ship_range,7,km,northeast excursion,J245-R004 frame 215,Direct display observation; applies only to this trial.
+245,surface,crew_vitality,100,%,northeast excursion,J245-R004 frame 215,Direct display observation; applies only to this trial.
+245,mining,local_collectable_listing_count,0,visible entries,fresh cargo after movement,J245-R004 frame 225,No ore listed; bounded negative sample.
+245,surface,latitude,44,degrees N,returned to ship,J245-R004 frame 241,Direct display observation; applies only to this trial.
+245,surface,longitude,22,degrees E,returned to ship,J245-R004 frame 241,Direct display observation; applies only to this trial.
+245,surface,rover_energy,92,%,returned to ship,J245-R004 frame 241,Direct display observation; applies only to this trial.
+245,surface,efficiency,14,%,returned to ship,J245-R004 frame 241,Direct display observation; applies only to this trial.
+245,surface,rover_cargo,0,%,returned to ship,J245-R004 frame 241,Direct display observation; applies only to this trial.
+245,surface,ship_range,0,km,returned to ship,J245-R004 frame 241,Direct display observation; applies only to this trial.
+245,surface,crew_vitality,100,%,returned to ship,J245-R004 frame 241,Direct display observation; applies only to this trial.
+245,surface,rover_energy_net_change,-8,percentage points,short outward and return traversal,J245-R004 frame 241,"Derived from f155 and f241, not isolated travel rate."
+245,crew,distinct_assigned_officers,2,people,fresh reopened role assignment,J245-R006 frame 35,Direct display observation; applies only to this trial.
+245,crew,medicine,50,skill points,fresh reopened doctor file,J245-R006 frame 38,Direct display observation; applies only to this trial.
+245,crew,vitality,100,%,fresh reopened doctor file,J245-R006 frame 38,Direct display observation; applies only to this trial.
+245,crew,durability,2,display points,fresh reopened doctor file,J245-R006 frame 38,Direct display observation; applies only to this trial.
+245,crew,learning_rate,10,display points,fresh reopened doctor file,J245-R006 frame 38,Direct display observation; applies only to this trial.
+245,surface,latitude,44,degrees N,independent reopened landed state,J245-R008 frame 30,Direct display observation; applies only to this trial.
+245,surface,longitude,22,degrees E,independent reopened landed state,J245-R008 frame 30,Direct display observation; applies only to this trial.

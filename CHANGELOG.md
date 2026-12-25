@@ -1,5 +1,10 @@
 # Changelog
 
+## Journal 245 — 2026-12-25
+
+- Added one archive, 9 runs, 999 capture records, 997 recorded SHA-256 matches, 520 attempted inputs, 126 curated observations; no missing captures; 2 retained hash mismatches in aborted verification R009.
+- Controlled fractional cobalt transaction, crew exploration, new travel and higher-latitude survey; independently reopened normal saves. See findings for unsuccessful trials.
+
 ## Journal 244 — 2026-12-25
 
 - Added one archive, 10 runs, 882 capture records, all recorded SHA-256 matches, 1595 attempted inputs, 107 curated observations; no new missing captures or digest mismatches.

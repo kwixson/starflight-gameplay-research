@@ -1,0 +1,2 @@
+journal,archive_filename,research_title,archive_bytes,archive_sha256,zip_crc,run_logs,capture_records,hash_match,hash_mismatch,file_missing,key_attempts,first_utc,last_utc,archive_crc32
+245,Starflight_Journal_245.zip,"Fractional cobalt round trip, crew recruitment, actual new system arrival and higher-latitude surface survey",5395191,ef611d2e0bc8ee56089716c1d36d26715c8059c68a4cd5a0546cdf411f2658c2,pass,9,999,997,2,0,520,2026-12-25T20:27:47.973628+00:00,2026-12-25T20:39:20.786573+00:00,03e450a2
