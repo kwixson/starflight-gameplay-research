@@ -1,0 +1,2 @@
+journal,archive_filename,research_title,archive_bytes,archive_sha256,zip_crc,run_logs,capture_records,hash_match,hash_mismatch,file_missing,key_attempts,first_utc,last_utc,archive_crc32
+239,Starflight_Journal_239.zip,"Charted system arrival, contact during transit, docked care, high-gravity survey and ore-funded training",3939786,f62331b4938b55598fbeb7ab36d446993dc67b3945a7070b3b3bd502ae8b37a3,pass,8,705,705,0,0,544,2026-12-25T14:27:50.631879+00:00,2026-12-25T14:37:50.523649+00:00,3356aa32

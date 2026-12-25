@@ -1,5 +1,10 @@
 # Changelog
 
+## Journal 239 — 2026-12-25
+
+- Added one archive, 8 runs, 705 capture records, all recorded SHA-256 matches, 544 attempted inputs, 127 curated observations; no new missing captures or digest mismatches.
+- Actual chart-target arrival independently reopened; sample-bearing transit interrupted by unsolicited contact with unintended affirmative responses; bounded docked treatment non-result; safe 2.50 G landing and negative local surface samples; realized ore sales of 2,570 MU funded three medicine sessions for 900 MU, improved skill and remaining balance verified after reopening. Three independent save reopenings.
+
 ## Journal 238 — 2026-12-25
 
 - Added one archive, 9 runs, 704 capture records, 701 digest matches, 355 attempted inputs, 100 curated observations and three retained digest mismatches from a failed capture-writer collision; no missing paths.

@@ -1,0 +1,128 @@
+journal,category,metric,value,unit,context,source_reference,qualification
+239,navigation,sector_x,144,coordinate,Initial post-contact checkpoint,J239-R001 frame 30,Direct display observation; applies only to this trial.
+239,navigation,sector_y,107,coordinate,Initial post-contact checkpoint,J239-R001 frame 30,Direct display observation; applies only to this trial.
+239,navigation,energy,24.1,display units,Initial post-contact checkpoint,J239-R001 frame 30,Direct display observation; applies only to this trial.
+239,navigation,cargo,24,%,Initial post-contact checkpoint,J239-R001 frame 30,Direct display observation; applies only to this trial.
+239,navigation,damage_displayed,0,boolean,Initial post-contact checkpoint,J239-R001 frame 30,Direct display observation; applies only to this trial.
+239,navigation,sector_x,141,coordinate,Chart forecast from closer position,J239-R001 frame 68,"Estimated chart values, not realized expenditure."
+239,navigation,sector_y,111,coordinate,Chart forecast from closer position,J239-R001 frame 68,"Estimated chart values, not realized expenditure."
+239,navigation,destination_x,143,coordinate,Chart forecast from closer position,J239-R001 frame 68,"Estimated chart values, not realized expenditure."
+239,navigation,destination_y,115,coordinate,Chart forecast from closer position,J239-R001 frame 68,"Estimated chart values, not realized expenditure."
+239,navigation,chart_distance,4,display units,Chart forecast from closer position,J239-R001 frame 68,"Estimated chart values, not realized expenditure."
+239,navigation,chart_fuel,1,display units,Chart forecast from closer position,J239-R001 frame 68,"Estimated chart values, not realized expenditure."
+239,navigation,sector_x,144,coordinate,Last measured reserve before entry,J239-R001 frame 81,Direct display observation; applies only to this trial.
+239,navigation,sector_y,114,coordinate,Last measured reserve before entry,J239-R001 frame 81,Direct display observation; applies only to this trial.
+239,navigation,energy,21.12,display units,Last measured reserve before entry,J239-R001 frame 81,Direct display observation; applies only to this trial.
+239,navigation,cargo,21,%,Last measured reserve before entry,J239-R001 frame 81,Direct display observation; applies only to this trial.
+239,navigation,damage_displayed,0,boolean,Last measured reserve before entry,J239-R001 frame 81,Direct display observation; applies only to this trial.
+239,navigation,energy_change,-2.98,display units,f30 to f81 before actual stellar entry,J239-R001 frame 81,Derived difference over entire sampled interval; not a calibrated per-distance cost.
+239,exploration,sector_x,143,coordinate,Actual chart-target stellar system entered,J239-R001 frame 89,"Class G, slightly unstable; tracks are not a verified planet count."
+239,exploration,sector_y,115,coordinate,Actual chart-target stellar system entered,J239-R001 frame 89,"Class G, slightly unstable; tracks are not a verified planet count."
+239,exploration,ecosphere_low,3,orbit index,Actual chart-target stellar system entered,J239-R001 frame 89,"Class G, slightly unstable; tracks are not a verified planet count."
+239,exploration,ecosphere_high,5,orbit index,Actual chart-target stellar system entered,J239-R001 frame 89,"Class G, slightly unstable; tracks are not a verified planet count."
+239,exploration,visible_orbit_tracks,2,count,Actual chart-target stellar system entered,J239-R001 frame 89,"Class G, slightly unstable; tracks are not a verified planet count."
+239,exploration,target_reached,1,boolean,Actual chart-target stellar system entered,J239-R001 frame 89,"Class G, slightly unstable; tracks are not a verified planet count."
+239,navigation,chart_available,0,boolean,Chart attempt after system entry,J239-R001 frame 96,Explicitly unavailable in system.
+239,exploration,sector_x,143,coordinate,Independently reopened system,J239-R006 frame 30,Direct display observation; applies only to this trial.
+239,exploration,sector_y,115,coordinate,Independently reopened system,J239-R006 frame 30,Direct display observation; applies only to this trial.
+239,exploration,target_reached,1,boolean,Independently reopened system,J239-R006 frame 30,Direct display observation; applies only to this trial.
+239,navigation,sector_x,118,coordinate,Extended departure trial from biological sample source,J239-R002 frame 44,Direct display observation; applies only to this trial.
+239,navigation,sector_y,146,coordinate,Extended departure trial from biological sample source,J239-R002 frame 44,Direct display observation; applies only to this trial.
+239,navigation,orbit_departed,1,boolean,Extended departure trial from biological sample source,J239-R002 frame 44,Direct display observation; applies only to this trial.
+239,navigation,interstellar_departure_confirmed,0,boolean,Repeated spaced southward movements plus long active and passive windows,J239-R002 frame 92,Bounded failed transit; system remained visible; no delivery.
+239,communications,incoming_self_identification,1,boolean,Unsolicited contact during attempted departure,J239-R002 frame 93,Faction self-reported; markers not independently identified as separate vessels.
+239,communications,visible_green_markers,3,count,Unsolicited contact during attempted departure,J239-R002 frame 93,Faction self-reported; markers not independently identified as separate vessels.
+239,communications,deferential_transmission,1,boolean,Selected deferential posture and transmitted,J239-R002 frame 135,Direct display observation; applies only to this trial.
+239,communications,tribute_requested,3,fuel units,Incoming demand during dialogue,J239-R002 frame 136,"Request, not confirmed transfer."
+239,communications,affirmative_transmission,1,boolean,First incoming yes/no prompt,J239-R002 frame 137,Unintended affirmative after asynchronous prompt replaced menu. No verified payment.
+239,communications,historical_membership_question,1,boolean,Follow-up question about connection with historical empire,J239-R002 frame 139,"Question only, not a factual confirmation."
+239,communications,affirmative_transmission,1,boolean,Second incoming prompt,J239-R002 frame 146,Attempt to select negative response resulted in affirmative; do not treat as a controlled posture comparison.
+239,communications,religious_allegiance_question,1,boolean,Subsequent incoming question,J239-R002 frame 146,Question only; no conclusion about actual affiliation or story state.
+239,medical,vitality,79,%,Initial docked examination,J239-R003 frame 30,Direct display observation; applies only to this trial.
+239,medical,durability,6,display units,Initial docked examination,J239-R003 frame 30,Direct display observation; applies only to this trial.
+239,medical,treatment_active,1,boolean,Initial docked examination,J239-R003 frame 30,Direct display observation; applies only to this trial.
+239,medical,vitality,79,%,Refreshed exam after 105 s nominal passive windows,J239-R003 frame 39,Direct display observation; applies only to this trial.
+239,medical,durability,6,display units,Refreshed exam after 105 s nominal passive windows,J239-R003 frame 39,Direct display observation; applies only to this trial.
+239,medical,treatment_active,1,boolean,Refreshed exam after 105 s nominal passive windows,J239-R003 frame 39,Direct display observation; applies only to this trial.
+239,medical,vitality,79,%,Second refreshed exam after further 90 s nominal passive windows,J239-R003 frame 77,Direct display observation; applies only to this trial.
+239,medical,durability,6,display units,Second refreshed exam after further 90 s nominal passive windows,J239-R003 frame 77,Direct display observation; applies only to this trial.
+239,medical,treatment_active,1,boolean,Second refreshed exam after further 90 s nominal passive windows,J239-R003 frame 77,Direct display observation; applies only to this trial.
+239,medical,nominal_passive_wait,105,seconds,Three 35 s passive capture delays,J239-R003 frame 33,"Requested unpaused delay, not game clock; timestamp interval 113.49 s."
+239,medical,nominal_passive_wait,90,seconds,Two 45 s passive capture delays,J239-R003 frame 59,"Requested unpaused delay, not game clock; f57–59 timestamp interval 103.89 s."
+239,medical,nominal_total_passive_wait,195,seconds,Two intervals in docked gameplay,J239-R003 frame 77,No change across refreshed examinations; not proof recovery is impossible.
+239,medical,vitality_change,0,percentage points,f30 to fresh f77 exam,J239-R003 frame 77,Bounded negative result.
+239,medical,energy,2.0,display units,Refreshed status before or after second wait,J239-R003 frame 56,Direct display observation; applies only to this trial.
+239,medical,cargo,4,%,Refreshed status before or after second wait,J239-R003 frame 56,Direct display observation; applies only to this trial.
+239,medical,damage_displayed,0,boolean,Refreshed status before or after second wait,J239-R003 frame 56,Direct display observation; applies only to this trial.
+239,medical,energy,2.0,display units,Refreshed status before or after second wait,J239-R003 frame 62,Direct display observation; applies only to this trial.
+239,medical,cargo,4,%,Refreshed status before or after second wait,J239-R003 frame 62,Direct display observation; applies only to this trial.
+239,medical,damage_displayed,0,boolean,Refreshed status before or after second wait,J239-R003 frame 62,Direct display observation; applies only to this trial.
+239,medical,game_date_changed,0,boolean,Displayed date f56 and f62 identical,J239-R003 frame 62,Coarse displayed date only.
+239,exploration,sector_x,123,coordinate,Prior orbital reading of sampled world,J239-R004 frame 30,"Reported sensor/analysis values; liquid predominant, moderate density/weather."
+239,exploration,sector_y,101,coordinate,Prior orbital reading of sampled world,J239-R004 frame 30,"Reported sensor/analysis values; liquid predominant, moderate density/weather."
+239,exploration,orbit,2,index,Prior orbital reading of sampled world,J239-R004 frame 30,"Reported sensor/analysis values; liquid predominant, moderate density/weather."
+239,exploration,gravity,2.5,G,Prior orbital reading of sampled world,J239-R004 frame 30,"Reported sensor/analysis values; liquid predominant, moderate density/weather."
+239,exploration,bio_index,34,display units,Prior orbital reading of sampled world,J239-R004 frame 30,"Reported sensor/analysis values; liquid predominant, moderate density/weather."
+239,exploration,mineral_index,20,display units,Prior orbital reading of sampled world,J239-R004 frame 30,"Reported sensor/analysis values; liquid predominant, moderate density/weather."
+239,exploration,mass,1e+22,tons,Prior orbital reading of sampled world,J239-R004 frame 30,"Reported sensor/analysis values; liquid predominant, moderate density/weather."
+239,exploration,latitude,66,degrees N,Safe high-latitude landed site,J239-R004 frame 70,"One site, not general gravity threshold."
+239,exploration,longitude,54,degrees E,Safe high-latitude landed site,J239-R004 frame 70,"One site, not general gravity threshold."
+239,exploration,landing_success,1,boolean,Safe high-latitude landed site,J239-R004 frame 70,"One site, not general gravity threshold."
+239,rover,latitude,66,degrees N,High-latitude ground sampling,J239-R004 frame 78,Initial hazy conditions.
+239,rover,longitude,54,degrees E,High-latitude ground sampling,J239-R004 frame 78,Initial hazy conditions.
+239,rover,energy,100,%,High-latitude ground sampling,J239-R004 frame 78,Initial hazy conditions.
+239,rover,efficiency,15,%,High-latitude ground sampling,J239-R004 frame 78,Initial hazy conditions.
+239,rover,ship_range,1,km,High-latitude ground sampling,J239-R004 frame 78,Initial hazy conditions.
+239,rover,cargo,0,%,High-latitude ground sampling,J239-R004 frame 78,Initial hazy conditions.
+239,rover,vitality,100,%,High-latitude ground sampling,J239-R004 frame 78,Initial hazy conditions.
+239,rover,latitude,65,degrees N,High-latitude ground sampling,J239-R004 frame 107,"At sampled tile, ship northwest."
+239,rover,longitude,54,degrees E,High-latitude ground sampling,J239-R004 frame 107,"At sampled tile, ship northwest."
+239,rover,energy,96,%,High-latitude ground sampling,J239-R004 frame 107,"At sampled tile, ship northwest."
+239,rover,efficiency,16,%,High-latitude ground sampling,J239-R004 frame 107,"At sampled tile, ship northwest."
+239,rover,ship_range,7,km,High-latitude ground sampling,J239-R004 frame 107,"At sampled tile, ship northwest."
+239,rover,cargo,0,%,High-latitude ground sampling,J239-R004 frame 107,"At sampled tile, ship northwest."
+239,rover,vitality,100,%,High-latitude ground sampling,J239-R004 frame 107,"At sampled tile, ship northwest."
+239,rover,latitude,66,degrees N,High-latitude ground sampling,J239-R004 frame 128,Rain; return to ship.
+239,rover,longitude,54,degrees E,High-latitude ground sampling,J239-R004 frame 128,Rain; return to ship.
+239,rover,energy,91,%,High-latitude ground sampling,J239-R004 frame 128,Rain; return to ship.
+239,rover,efficiency,11,%,High-latitude ground sampling,J239-R004 frame 128,Rain; return to ship.
+239,rover,ship_range,0,km,High-latitude ground sampling,J239-R004 frame 128,Rain; return to ship.
+239,rover,cargo,0,%,High-latitude ground sampling,J239-R004 frame 128,Rain; return to ship.
+239,rover,vitality,100,%,High-latitude ground sampling,J239-R004 frame 128,Rain; return to ship.
+239,mining,surface_items_listed,0,count,Local surface list at sampled position,J239-R004 frame 85,Bounded negative result; not absence of planetary minerals.
+239,mining,surface_items_listed,0,count,Local surface list at sampled position,J239-R004 frame 107,Bounded negative result; not absence of planetary minerals.
+239,rover,energy_change,-9,percentage points,f78 to f128 including movements and menu actions,J239-R004 frame 128,Derived difference; not isolated movement cost.
+239,rover,boarding_success,1,boolean,At ship after return,J239-R004 frame 134,Direct display observation; applies only to this trial.
+239,exploration,latitude,66,degrees N,Independent reopening landed checkpoint,J239-R007 frame 30,Direct display observation; applies only to this trial.
+239,exploration,longitude,54,degrees E,Independent reopening landed checkpoint,J239-R007 frame 30,Direct display observation; applies only to this trial.
+239,exploration,landed_ship,1,boolean,Independent reopening landed checkpoint,J239-R007 frame 30,Direct display observation; applies only to this trial.
+239,trade,balance,13,MU,Before actual molybdenum sale,J239-R005 frame 48,Direct display observation; applies only to this trial.
+239,trade,molybdenum_volume,8,cubic m,Before actual molybdenum sale,J239-R005 frame 48,Direct display observation; applies only to this trial.
+239,trade,molybdenum_unit_value,160,MU per cubic m,Before actual molybdenum sale,J239-R005 frame 48,Direct display observation; applies only to this trial.
+239,trade,fuel_volume,43.6,cubic m,Before actual molybdenum sale,J239-R005 frame 48,Direct display observation; applies only to this trial.
+239,trade,balance,1293,MU,After actual molybdenum sale,J239-R005 frame 53,Direct display observation; applies only to this trial.
+239,trade,fuel_volume,43.6,cubic m,After actual molybdenum sale,J239-R005 frame 53,Direct display observation; applies only to this trial.
+239,trade,realized_proceeds,1280,MU,Molybdenum sale; f53 minus f48 balance,J239-R005 frame 53,Derived actual cash change.
+239,trade,balance,1293,MU,Before actual promethium sale,J239-R005 frame 58,Direct display observation; applies only to this trial.
+239,trade,promethium_volume,4.3,cubic m,Before actual promethium sale,J239-R005 frame 58,Direct display observation; applies only to this trial.
+239,trade,promethium_unit_value,300,MU per cubic m,Before actual promethium sale,J239-R005 frame 58,Direct display observation; applies only to this trial.
+239,trade,balance,2583,MU,After actual promethium sale,J239-R005 frame 63,Direct display observation; applies only to this trial.
+239,trade,fuel_volume,43.6,cubic m,After actual promethium sale,J239-R005 frame 63,Direct display observation; applies only to this trial.
+239,trade,realized_proceeds,1290,MU,Promethium sale; f63 minus f58 balance,J239-R005 frame 63,Derived actual cash change.
+239,crew,medicine,30,skill points,Training quote after sales,J239-R005 frame 103,Direct display observation; applies only to this trial.
+239,crew,learning_rate,9,display units,Training quote after sales,J239-R005 frame 103,Direct display observation; applies only to this trial.
+239,crew,balance,2583,MU,Training quote after sales,J239-R005 frame 103,Direct display observation; applies only to this trial.
+239,crew,training_unit_price,300,MU/session,Training quote after sales,J239-R005 frame 103,Direct display observation; applies only to this trial.
+239,crew,maximum_affordable_sessions,8,sessions,Training quote after sales,J239-R005 frame 103,Direct display observation; applies only to this trial.
+239,crew,medicine,57,skill points,Actual medicine training result,J239-R005 frame 107,Direct display observation; applies only to this trial.
+239,crew,science,203,skill points,Actual medicine training result,J239-R005 frame 107,Direct display observation; applies only to this trial.
+239,crew,navigation,30,skill points,Actual medicine training result,J239-R005 frame 107,Direct display observation; applies only to this trial.
+239,crew,engineering,30,skill points,Actual medicine training result,J239-R005 frame 107,Direct display observation; applies only to this trial.
+239,crew,communications,30,skill points,Actual medicine training result,J239-R005 frame 107,Direct display observation; applies only to this trial.
+239,crew,training_sessions,3,sessions,Actual confirmed order,J239-R005 frame 107,Direct display observation; applies only to this trial.
+239,crew,medicine_gain,27,skill points,f107 minus f103,J239-R005 frame 107,Derived change; consistent with 9 per session in this trial only.
+239,crew,medicine,57,skill points,Reopened trained record and fresh price quote,J239-R008 frame 38,No additional purchase.
+239,crew,balance,1683,MU,Reopened trained record and fresh price quote,J239-R008 frame 38,No additional purchase.
+239,crew,training_unit_price,300,MU/session,Reopened trained record and fresh price quote,J239-R008 frame 38,No additional purchase.
+239,crew,maximum_affordable_sessions,5,sessions,Reopened trained record and fresh price quote,J239-R008 frame 38,No additional purchase.
+239,crew,realized_training_debit,900,MU,f103 initial balance minus independently reopened f38 balance,J239-R008 frame 38,Derived cash difference; consistent with three sessions.
