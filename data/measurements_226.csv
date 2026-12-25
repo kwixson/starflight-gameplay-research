@@ -1,0 +1,73 @@
+journal,category,metric,value,unit,context,source_reference,qualification
+226,mining,magnesium_volume,2.5,m3,Orbital cargo after actual ascent,J226-R001 frame 47,Direct display observation; limited to this trial.
+226,mining,magnesium_display_value,200,MU/m3,Orbital cargo after actual ascent,J226-R001 frame 47,Direct display observation; limited to this trial.
+226,mining,tungsten_volume,1.1,m3,Orbital cargo after actual ascent,J226-R001 frame 47,Direct display observation; limited to this trial.
+226,mining,chromium_volume,7.9,m3,Orbital cargo after actual ascent,J226-R001 frame 47,Direct display observation; limited to this trial.
+226,mining,promethium_volume,4.3,m3,Orbital cargo after actual ascent,J226-R001 frame 47,Direct display observation; limited to this trial.
+226,mining,magnesium_nominal_value,500,MU,2.5 times displayed 200; no sale,J226-R001 frame 47,"Calculated gross nominal value, not realized income."
+226,navigation,sector_x,125,sector,Home system reached after actual ascent,J226-R001 frame 67,Direct display observation; limited to this trial.
+226,navigation,sector_y,100,sector,Home system reached after actual ascent,J226-R001 frame 67,Direct display observation; limited to this trial.
+226,navigation,ecosphere_inner,3,orbit,Home system reached after actual ascent,J226-R001 frame 67,Direct display observation; limited to this trial.
+226,navigation,ecosphere_outer,5,orbit,Home system reached after actual ascent,J226-R001 frame 67,Direct display observation; limited to this trial.
+226,navigation,docking_offer_confirmed,0,boolean,Replayed prior route to end boundary,J226-R001 frame 160,"Failed replication: orbital-range failure message, no docking offer."
+226,navigation,docking_offer_confirmed,0,boolean,After bounded correction,J226-R001 frame 174,No confirmed docking offer in this trial; final fuel not freshly sampled.
+226,communication,sector_x,150,sector,Recognized encounter before inquiry,J226-R002 frame 18,Direct display observation; limited to this trial.
+226,communication,sector_y,98,sector,Recognized encounter before inquiry,J226-R002 frame 18,Direct display observation; limited to this trial.
+226,communication,energy,15.4,display units,Recognized encounter before inquiry,J226-R002 frame 18,Direct display observation; limited to this trial.
+226,communication,cargo,15,%,Recognized encounter before inquiry,J226-R002 frame 18,Direct display observation; limited to this trial.
+226,communication,damage_display_none,1,boolean,Recognized encounter before inquiry,J226-R002 frame 18,Direct display observation; limited to this trial.
+226,communication,shields_raised,0,boolean,Recognized encounter before inquiry,J226-R002 frame 18,Direct display observation; limited to this trial.
+226,communication,weapons_armed,0,boolean,Recognized encounter before inquiry,J226-R002 frame 18,Direct display observation; limited to this trial.
+226,communication,claimed_departure_year,3479,in-game year,First own-history inquiry response,J226-R002 frame 35,Paraphrased in-game assertion; not independently corroborated.
+226,communication,claimed_patrol_radius,8,sectors,Second own-history inquiry response,J226-R002 frame 49,Paraphrased in-game assertion; not measured travel distance.
+226,communication,distinct_responses,3,responses,Three sequential same-topic inquiries,J226-R002 frame 63,Three distinct observed answers in sampled encounter; selection mechanism unknown.
+226,communication,sector_x,150,sector,After explicit termination,J226-R002 frame 70,Direct display observation; limited to this trial.
+226,communication,sector_y,98,sector,After explicit termination,J226-R002 frame 70,Direct display observation; limited to this trial.
+226,communication,energy,15.4,display units,After explicit termination,J226-R002 frame 70,Direct display observation; limited to this trial.
+226,communication,cargo,15,%,After explicit termination,J226-R002 frame 70,Direct display observation; limited to this trial.
+226,communication,damage_display_none,1,boolean,After explicit termination,J226-R002 frame 70,Direct display observation; limited to this trial.
+226,communication,shields_raised,0,boolean,After explicit termination,J226-R002 frame 70,Direct display observation; limited to this trial.
+226,communication,weapons_armed,0,boolean,After explicit termination,J226-R002 frame 70,Direct display observation; limited to this trial.
+226,exploration,sector_x,163,sector,Initial local-system state,J226-R003 frame 18,Direct display observation; limited to this trial.
+226,exploration,sector_y,119,sector,Initial local-system state,J226-R003 frame 18,Direct display observation; limited to this trial.
+226,exploration,ecosphere_inner,3,orbit,Initial local-system state,J226-R003 frame 18,Direct display observation; limited to this trial.
+226,exploration,ecosphere_outer,5,orbit,Initial local-system state,J226-R003 frame 18,Direct display observation; limited to this trial.
+226,exploration,orbit_confirmed,0,boolean,Bounded local maneuver trial,J226-R003 frame 37,No orbit confirmation; not evidence system lacks planets.
+226,exploration,orbit_confirmed,0,boolean,Bounded local maneuver trial,J226-R003 frame 48,No orbit confirmation; not evidence system lacks planets.
+226,exploration,orbit_confirmed,0,boolean,Bounded local maneuver trial,J226-R003 frame 64,No orbit confirmation; not evidence system lacks planets.
+226,exploration,orbit_confirmed,0,boolean,Bounded local maneuver trial,J226-R003 frame 78,No orbit confirmation; not evidence system lacks planets.
+226,exploration,sector_x,163,sector,Final local-system display,J226-R003 frame 78,Direct display observation; limited to this trial.
+226,exploration,sector_y,119,sector,Final local-system display,J226-R003 frame 78,Direct display observation; limited to this trial.
+226,exploration,ecosphere_inner,3,orbit,Final local-system display,J226-R003 frame 78,Direct display observation; limited to this trial.
+226,exploration,ecosphere_outer,5,orbit,Final local-system display,J226-R003 frame 78,Direct display observation; limited to this trial.
+226,crew,stop_prompt_present,1,boolean,Selecting treatment while active,J226-R004 frame 20,Direct display observation; limited to this trial.
+226,crew,human_treatment_active,1,boolean,Declined stop confirmation,J226-R004 frame 22,Direct display observation; limited to this trial.
+226,crew,human_treatment_active,0,boolean,Accepted stop confirmation,J226-R004 frame 25,Direct display observation; limited to this trial.
+226,crew,human_treatment_active,1,boolean,Selected treatment after cessation,J226-R004 frame 30,Direct display observation; limited to this trial.
+226,crew,vitality,100,%,Fresh healthy insectoid examination,J226-R004 frame 36,Direct display observation; limited to this trial.
+226,crew,durability,8,display units,Fresh healthy insectoid examination,J226-R004 frame 36,Direct display observation; limited to this trial.
+226,crew,wounded,0,boolean,Fresh healthy insectoid examination,J226-R004 frame 36,Direct display observation; limited to this trial.
+226,crew,human_treatment_active,0,boolean,Second accepted stop after healthy exam,J226-R004 frame 39,Direct display observation; limited to this trial.
+226,crew,human_treatment_active,1,boolean,Treatment restarted on human after healthy examination,J226-R004 frame 43,"Observed selection, not a generalized prioritization rule."
+226,crew,vitality,79,%,Fresh treated human examination,J226-R004 frame 48,Direct display observation; limited to this trial.
+226,crew,durability,6,display units,Fresh treated human examination,J226-R004 frame 48,Direct display observation; limited to this trial.
+226,crew,treatment_active,1,boolean,Fresh treated human examination,J226-R004 frame 48,Direct display observation; limited to this trial.
+226,crew,wounded,1,boolean,Fresh treated human examination,J226-R004 frame 48,Direct display observation; limited to this trial.
+226,crew,ship_energy,2,display units,Fresh treated human examination,J226-R004 frame 48,Direct display observation; limited to this trial.
+226,crew,cargo,4,%,Fresh treated human examination,J226-R004 frame 48,Direct display observation; limited to this trial.
+226,navigation,sector_x,125,sector,Reopened delivery attempt; displayed local state,J226-R005 frame 18,"Independent reopen; retained display, not fresh fuel or cargo read."
+226,navigation,sector_y,100,sector,Reopened delivery attempt; displayed local state,J226-R005 frame 18,"Independent reopen; retained display, not fresh fuel or cargo read."
+226,navigation,docking_offer_confirmed,0,boolean,Reopened delivery attempt; displayed local state,J226-R005 frame 18,"Independent reopen; retained display, not fresh fuel or cargo read."
+226,communication,sector_x,150,sector,Reopened post-termination status,J226-R006 frame 18,Independent normal-save reopen; displayed state.
+226,communication,sector_y,98,sector,Reopened post-termination status,J226-R006 frame 18,Independent normal-save reopen; displayed state.
+226,communication,energy,15.4,display units,Reopened post-termination status,J226-R006 frame 18,Independent normal-save reopen; displayed state.
+226,communication,cargo,15,%,Reopened post-termination status,J226-R006 frame 18,Independent normal-save reopen; displayed state.
+226,communication,damage_display_none,1,boolean,Reopened post-termination status,J226-R006 frame 18,Independent normal-save reopen; displayed state.
+226,exploration,sector_x,163,sector,Reopened local-system state,J226-R007 frame 18,Independent normal-save reopen; displayed state.
+226,exploration,sector_y,119,sector,Reopened local-system state,J226-R007 frame 18,Independent normal-save reopen; displayed state.
+226,exploration,ecosphere_inner,3,orbit,Reopened local-system state,J226-R007 frame 18,Independent normal-save reopen; displayed state.
+226,exploration,ecosphere_outer,5,orbit,Reopened local-system state,J226-R007 frame 18,Independent normal-save reopen; displayed state.
+226,crew,vitality,79,%,Reopened fresh human examination,J226-R008 frame 24,Fresh examination after independent normal-save reopen.
+226,crew,durability,6,display units,Reopened fresh human examination,J226-R008 frame 24,Fresh examination after independent normal-save reopen.
+226,crew,treatment_active,1,boolean,Reopened fresh human examination,J226-R008 frame 24,Fresh examination after independent normal-save reopen.
+226,crew,wounded,1,boolean,Reopened fresh human examination,J226-R008 frame 24,Fresh examination after independent normal-save reopen.
