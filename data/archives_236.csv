@@ -1,0 +1,2 @@
+journal,archive_filename,research_title,archive_bytes,archive_sha256,zip_crc,run_logs,capture_records,hash_match,hash_mismatch,file_missing,key_attempts,first_utc,last_utc,archive_crc32
+236,Starflight_Journal_236.zip,"Specimen persistence, local storm and mining survey, treatment and communications repair",3362483,7f40c8d60a029ef1949f676b50a83ccf663d083870f35dc3cee87a5043b0de6b,pass,8,622,622,0,0,222,2026-12-25T11:22:27.752573+00:00,2026-12-25T11:28:55.541934+00:00,e6970acd

@@ -1,0 +1,107 @@
+journal,category,metric,value,unit,context,source_reference,qualification
+236,navigation,latitude,31,degrees N,Restored landed checkpoint,J236-R001 frame 30,Direct display observation; applies only to this trial.
+236,navigation,longitude,42,degrees W,Restored landed checkpoint,J236-R001 frame 30,Direct display observation; applies only to this trial.
+236,navigation,orbit_reached,1,boolean,Launch from specimen-bearing surface checkpoint,J236-R001 frame 49,Direct display observation; applies only to this trial.
+236,navigation,hyperspace_map_available,0,boolean,Map operation refused while in orbit,J236-R001 frame 74,Failed trial; no route estimate obtained or sale attempted.
+236,cargo,fuel_volume,12.3,display volume,Ship cargo after ascent,J236-R001 frame 86,Direct display observation; applies only to this trial.
+236,cargo,bio_data_volume,0.0,display volume,Ship cargo after ascent,J236-R001 frame 86,Direct display observation; applies only to this trial.
+236,cargo,bio_data_value,127,display value,Ship cargo after ascent,J236-R001 frame 86,Direct display observation; applies only to this trial.
+236,cargo,specimen_volume,16.3,display volume,Specimen after ascent,J236-R001 frame 91,"Displayed valuation, not realized proceeds; prior specimen collected in J235."
+236,cargo,specimen_value,1017,display value,Specimen after ascent,J236-R001 frame 91,"Displayed valuation, not realized proceeds; prior specimen collected in J235."
+236,cargo,fuel_volume_change,-0.2,display volume,J235 R001 f143 12.5 to J236 R001 f86 12.3,J236-R001 frame 86,Derived interval difference including reload and ascent; not an isolated launch cost.
+236,cargo,fuel_volume,12.3,display volume,Independent reopen after ascent,J236-R006 frame 34,"Independent checkpoint revalidation, not new collection or sale."
+236,cargo,bio_data_volume,0.0,display volume,Independent reopen after ascent,J236-R006 frame 34,"Independent checkpoint revalidation, not new collection or sale."
+236,cargo,bio_data_value,127,display value,Independent reopen after ascent,J236-R006 frame 34,"Independent checkpoint revalidation, not new collection or sale."
+236,cargo,specimen_volume,16.3,display volume,Independent reopened specimen,J236-R006 frame 39,Independent checkpoint revalidation; not sale proceeds.
+236,cargo,specimen_value,1017,display value,Independent reopened specimen,J236-R006 frame 39,Independent checkpoint revalidation; not sale proceeds.
+236,crew,vitality,47,points,First post-reload medical exam,J236-R002 frame 57,Direct display observation; applies only to this trial.
+236,crew,durability,6,points,First post-reload medical exam,J236-R002 frame 57,Direct display observation; applies only to this trial.
+236,crew,treatment_active,1,boolean,First post-reload medical exam,J236-R002 frame 57,Direct display observation; applies only to this trial.
+236,crew,energy,5.1,display units,First post-reload medical exam,J236-R002 frame 57,Direct display observation; applies only to this trial.
+236,crew,cargo,21,%,First post-reload medical exam,J236-R002 frame 57,Direct display observation; applies only to this trial.
+236,communications,incoming_demand_displayed,1,boolean,Unsolicited incoming identification demand during medical work,J236-R002 frame 70,No reply or tribute attempted; identity not independently verified.
+236,crew,vitality,49,points,Second medical exam after passive time and encounter,J236-R002 frame 75,Direct display observation; applies only to this trial.
+236,crew,durability,6,points,Second medical exam after passive time and encounter,J236-R002 frame 75,Direct display observation; applies only to this trial.
+236,crew,treatment_active,1,boolean,Second medical exam after passive time and encounter,J236-R002 frame 75,Direct display observation; applies only to this trial.
+236,crew,energy,5.1,display units,Second medical exam after passive time and encounter,J236-R002 frame 75,Direct display observation; applies only to this trial.
+236,crew,cargo,21,%,Second medical exam after passive time and encounter,J236-R002 frame 75,Direct display observation; applies only to this trial.
+236,crew,vitality_change,2,points,Same branch f57 to f75,J236-R002 frame 75,"Derived interval difference; treatment active, but no control for passage of time or other effects."
+236,crew,vitality_change_since_treatment_start,6,points,J235 R003 f155 43 to J236 R002 f75 49,J236-R002 frame 75,Derived cross-checkpoint difference; non-isolated treatment effect.
+236,crew,vitality,49,points,Independent reopened medical checkpoint,J236-R007 frame 30,"Independent checkpoint verification, not another treatment."
+236,crew,durability,6,points,Independent reopened medical checkpoint,J236-R007 frame 30,"Independent checkpoint verification, not another treatment."
+236,crew,treatment_active,1,boolean,Independent reopened medical checkpoint,J236-R007 frame 30,"Independent checkpoint verification, not another treatment."
+236,crew,energy,5.1,display units,Independent reopened medical checkpoint,J236-R007 frame 30,"Independent checkpoint verification, not another treatment."
+236,crew,cargo,21,%,Independent reopened medical checkpoint,J236-R007 frame 30,"Independent checkpoint verification, not another treatment."
+236,exploration,sector_x,156,coordinate,Restored rocky planet orbit,J236-R003 frame 30,Prior J83 R orbit7 analysis reported mineral index 26 and global calm weather; this trial only reconfirms visible constituents.
+236,exploration,sector_y,94,coordinate,Restored rocky planet orbit,J236-R003 frame 30,Prior J83 R orbit7 analysis reported mineral index 26 and global calm weather; this trial only reconfirms visible constituents.
+236,exploration,energy,18.0,display units,Restored rocky planet orbit,J236-R003 frame 30,Prior J83 R orbit7 analysis reported mineral index 26 and global calm weather; this trial only reconfirms visible constituents.
+236,exploration,cargo,18,%,Restored rocky planet orbit,J236-R003 frame 30,Prior J83 R orbit7 analysis reported mineral index 26 and global calm weather; this trial only reconfirms visible constituents.
+236,exploration,distinct_reported_lithosphere_elements,2,count,Restored rocky planet orbit,J236-R003 frame 30,Prior J83 R orbit7 analysis reported mineral index 26 and global calm weather; this trial only reconfirms visible constituents.
+236,exploration,latitude,46,degrees N,Contrasting landing site with successful descent,J236-R003 frame 61,Direct display observation; applies only to this trial.
+236,exploration,longitude,35,degrees E,Contrasting landing site with successful descent,J236-R003 frame 61,Direct display observation; applies only to this trial.
+236,exploration,safe_landing,1,boolean,Contrasting landing site with successful descent,J236-R003 frame 61,Direct display observation; applies only to this trial.
+236,rover,energy,100,%,"First disembark, hazy",J236-R003 frame 69,Direct display observation; applies only to this trial.
+236,rover,efficiency,14,%,"First disembark, hazy",J236-R003 frame 69,Direct display observation; applies only to this trial.
+236,rover,cargo,0,%,"First disembark, hazy",J236-R003 frame 69,Direct display observation; applies only to this trial.
+236,rover,crew_vitality,100,%,"First disembark, hazy",J236-R003 frame 69,Direct display observation; applies only to this trial.
+236,rover,ship_range,1,km,"First disembark, hazy",J236-R003 frame 69,Direct display observation; applies only to this trial.
+236,rover,latitude,46,degrees N,"First disembark, hazy",J236-R003 frame 69,Direct display observation; applies only to this trial.
+236,rover,longitude,35,degrees E,"First disembark, hazy",J236-R003 frame 69,Direct display observation; applies only to this trial.
+236,rover,energy,98,%,Short route in overcast weather,J236-R003 frame 98,Direct display observation; applies only to this trial.
+236,rover,efficiency,14,%,Short route in overcast weather,J236-R003 frame 98,Direct display observation; applies only to this trial.
+236,rover,cargo,0,%,Short route in overcast weather,J236-R003 frame 98,Direct display observation; applies only to this trial.
+236,rover,crew_vitality,100,%,Short route in overcast weather,J236-R003 frame 98,Direct display observation; applies only to this trial.
+236,rover,ship_range,3,km,Short route in overcast weather,J236-R003 frame 98,Direct display observation; applies only to this trial.
+236,rover,latitude,45,degrees N,Short route in overcast weather,J236-R003 frame 98,Direct display observation; applies only to this trial.
+236,rover,longitude,35,degrees E,Short route in overcast weather,J236-R003 frame 98,Direct display observation; applies only to this trial.
+236,mining,surface_items_listed,0,count,"At sampled local site, cargo/planet surface panel",J236-R003 frame 105,Bounded failed extraction opportunity; no listed item to extract; not proof of globally absent minerals.
+236,mining,mineral_volume_collected,0,display volume,Local cargo remains empty,J236-R003 frame 105,"No extraction performed, no mineable target listed."
+236,rover,energy,96,%,Return to ship range zero,J236-R003 frame 126,Direct display observation; applies only to this trial.
+236,rover,efficiency,14,%,Return to ship range zero,J236-R003 frame 126,Direct display observation; applies only to this trial.
+236,rover,cargo,0,%,Return to ship range zero,J236-R003 frame 126,Direct display observation; applies only to this trial.
+236,rover,crew_vitality,100,%,Return to ship range zero,J236-R003 frame 126,Direct display observation; applies only to this trial.
+236,rover,ship_range,0,km,Return to ship range zero,J236-R003 frame 126,Direct display observation; applies only to this trial.
+236,rover,latitude,46,degrees N,Return to ship range zero,J236-R003 frame 126,Direct display observation; applies only to this trial.
+236,rover,longitude,35,degrees E,Return to ship range zero,J236-R003 frame 126,Direct display observation; applies only to this trial.
+236,navigation,boarding_completed,1,boolean,First local survey return,J236-R003 frame 132,Direct display observation; applies only to this trial.
+236,rover,energy,100,%,"Second disembark, injury and range lost",J236-R003 frame 141,Direct display observation; applies only to this trial.
+236,rover,efficiency,7,%,"Second disembark, injury and range lost",J236-R003 frame 141,Direct display observation; applies only to this trial.
+236,rover,cargo,0,%,"Second disembark, injury and range lost",J236-R003 frame 141,Direct display observation; applies only to this trial.
+236,rover,crew_vitality,91,%,"Second disembark, injury and range lost",J236-R003 frame 141,Direct display observation; applies only to this trial.
+236,rover,ship_range_visible,0,boolean,Second disembark during sudden weather event,J236-R003 frame 141,Direct display observation; applies only to this trial.
+236,crew,vitality_change,-9,percentage points,First sortie f126 100 to second disembark f141 91,J236-R003 frame 141,Observed injury notification and storm; direct causal mechanism not isolated.
+236,exploration,gravity,1.07,G,Local weather and terrain readout during storm,J236-R003 frame 148,Local condition differs from prior J83 orbit-level calm weather characterization.
+236,exploration,thunderstorm_displayed,1,boolean,Local weather and terrain readout during storm,J236-R003 frame 148,Local condition differs from prior J83 orbit-level calm weather characterization.
+236,exploration,temperate_temperature_displayed,1,boolean,Local weather and terrain readout during storm,J236-R003 frame 148,Local condition differs from prior J83 orbit-level calm weather characterization.
+236,exploration,coarse_sand_displayed,1,boolean,Local weather and terrain readout during storm,J236-R003 frame 148,Local condition differs from prior J83 orbit-level calm weather characterization.
+236,exploration,ship_range_visible,0,boolean,Local weather and terrain readout during storm,J236-R003 frame 148,Local condition differs from prior J83 orbit-level calm weather characterization.
+236,rover,energy,100,%,"Final limited storm-state capture, stopped unsaved",J236-R003 frame 160,Direct display observation; applies only to this trial.
+236,rover,efficiency,7,%,"Final limited storm-state capture, stopped unsaved",J236-R003 frame 160,Direct display observation; applies only to this trial.
+236,rover,cargo,0,%,"Final limited storm-state capture, stopped unsaved",J236-R003 frame 160,Direct display observation; applies only to this trial.
+236,rover,crew_vitality,91,%,"Final limited storm-state capture, stopped unsaved",J236-R003 frame 160,Direct display observation; applies only to this trial.
+236,combat,shield_raised,0,boolean,Unfitted vessel at restored liquid planet orbit,J236-R004 frame 48,"Explicit no fitted shields refusal; simple equipment-negative control, no combat."
+236,combat,energy,12.9,display units,Unfitted vessel at restored liquid planet orbit,J236-R004 frame 48,"Explicit no fitted shields refusal; simple equipment-negative control, no combat."
+236,combat,cargo,13,%,Unfitted vessel at restored liquid planet orbit,J236-R004 frame 48,"Explicit no fitted shields refusal; simple equipment-negative control, no combat."
+236,combat,weapon_armed,0,boolean,Unfitted vessel arm attempt,J236-R004 frame 54,Explicit no fitted weapon refusal; no combat.
+236,cargo,artifact_volume,0.3,display volume,Artifact cargo display in independent vessel,J236-R004 frame 66,"Existing artifact not new collection, no sale."
+236,cargo,artifact_value,15000,display value,Artifact cargo display in independent vessel,J236-R004 frame 66,"Existing artifact not new collection, no sale."
+236,cargo,fuel_volume,12.9,display volume,Artifact cargo display in independent vessel,J236-R004 frame 66,"Existing artifact not new collection, no sale."
+236,exploration,recommendation_prompt_reached,1,boolean,"Liquid surface, 2.50G planet",J236-R004 frame 73,Prompt only; no recommendation or evaluation result confirmed; stopped unsaved.
+236,repair,sector_x,116,coordinate,First communication repair status recheck,J236-R005 frame 39,Direct display observation; applies only to this trial.
+236,repair,sector_y,145,coordinate,First communication repair status recheck,J236-R005 frame 39,Direct display observation; applies only to this trial.
+236,repair,communications_efficiency,44,%,First communication repair status recheck,J236-R005 frame 39,Direct display observation; applies only to this trial.
+236,repair,communications_operative,0,boolean,First communication repair status recheck,J236-R005 frame 39,Direct display observation; applies only to this trial.
+236,repair,communications_active_repair,1,boolean,First communication repair status recheck,J236-R005 frame 39,Direct display observation; applies only to this trial.
+236,repair,communications_repair_days_estimate,3,days,First communication repair status recheck,J236-R005 frame 39,Direct display observation; applies only to this trial.
+236,communications,incoming_message_displayed,1,boolean,Unsolicited alien message followed by encounter departure notice,J236-R005 frame 52,No outgoing response attempted; no independent identity validation.
+236,repair,sector_x,116,coordinate,After bounded passive interval and encounter departure,J236-R005 frame 62,Direct display observation; applies only to this trial.
+236,repair,sector_y,144,coordinate,After bounded passive interval and encounter departure,J236-R005 frame 62,Direct display observation; applies only to this trial.
+236,repair,communications_efficiency,45,%,After bounded passive interval and encounter departure,J236-R005 frame 62,Direct display observation; applies only to this trial.
+236,repair,communications_operative,0,boolean,After bounded passive interval and encounter departure,J236-R005 frame 62,Direct display observation; applies only to this trial.
+236,repair,communications_active_repair,1,boolean,After bounded passive interval and encounter departure,J236-R005 frame 62,Direct display observation; applies only to this trial.
+236,repair,communications_repair_days_estimate,3,days,After bounded passive interval and encounter departure,J236-R005 frame 62,Direct display observation; applies only to this trial.
+236,repair,efficiency_change,1,percentage point,R005 f39 to f62,J236-R005 frame 62,Derived interval difference; no exact repair rate or operability threshold established.
+236,repair,communications_efficiency,45,%,Independent reopen after interval,J236-R008 frame 30,Independent checkpoint verification; not new treatment.
+236,repair,communications_operative,0,boolean,Independent reopen after interval,J236-R008 frame 30,Independent checkpoint verification; not new treatment.
+236,repair,communications_active_repair,1,boolean,Independent reopen after interval,J236-R008 frame 30,Independent checkpoint verification; not new treatment.
+236,repair,communications_repair_days_estimate,3,days,Independent reopen after interval,J236-R008 frame 30,Independent checkpoint verification; not new treatment.

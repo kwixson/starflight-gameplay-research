@@ -1,5 +1,11 @@
 # Changelog
 
+## Journal 236 — 2026-12-25
+
+- Added one archive, 8 runs, 622 matching captures, 222 attempted inputs, 106 curated observations, no digest exceptions.
+- Verified biological cargo persistence through ascent; followed active treatment and communications repair; contrasted a local mineral survey and unexpected storm injury with an earlier equatorial sample.
+- Three normal-save checkpoints independently reopened. Displayed cargo values are not realized sale proceeds; no repair threshold, exact recovery rate, or isolated loss mechanism was measured.
+
 ## Journal 235 — 2026-12-25
 
 - Added one archive, 7 runs, 849 matching captures, 527 attempted inputs, 127 curated observations, no digest exceptions.
