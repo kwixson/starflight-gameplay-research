@@ -1,5 +1,11 @@
 # Changelog
 
+## Journal 229 — 2026-12-24
+
+- Added one archive, 8 runs, 601 matching captures, 1027 attempted inputs, 132 curated observations, no digest exceptions.
+- Ran fractional mineral sale, cross-discipline crew training, alternate contact and cargo delivery trials.
+- Normal-save checkpoints independently reopened; refer to findings for experimental limits.
+
 ## Journal 228 — 2026-12-24
 
 - Added one archive, 10 runs, 581 matching captures, 228 attempted inputs, 121 curated observations, no digest exceptions.

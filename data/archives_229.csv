@@ -1,0 +1,2 @@
+journal,archive_filename,research_title,archive_bytes,archive_sha256,zip_crc,run_logs,capture_records,hash_match,hash_mismatch,file_missing,key_attempts,first_utc,last_utc,archive_crc32
+229,Starflight_Journal_229.zip,"Fractional mineral sale, cross-discipline crew training, alternate contact and cargo delivery trial",3745881,bfb95e506a9a172dad6cd76d4706b38d8accc1e17b750e446bbe37aa6e4481a8,pass,8,601,601,0,0,1027,2026-12-25T04:24:00.397757+00:00,2026-12-25T04:32:07.896372+00:00,8d16ccd5

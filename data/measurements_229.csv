@@ -1,0 +1,133 @@
+journal,category,metric,value,unit,context,source_reference,qualification
+229,trade,balance,9011,MU,"Fresh sell manifest, before or after partial sale",J229-R001 frame 27,Direct display observation; limited to this trial.
+229,trade,promethium_volume,4.3,displayed volume,"Fresh sell manifest, before or after partial sale",J229-R001 frame 27,Direct display observation; limited to this trial.
+229,trade,promethium_quote,300,MU per displayed volume,"Fresh sell manifest, before or after partial sale",J229-R001 frame 27,Direct display observation; limited to this trial.
+229,trade,tungsten_volume,1.1,displayed volume,"Fresh sell manifest, before or after partial sale",J229-R001 frame 27,Direct display observation; limited to this trial.
+229,trade,chromium_volume,5.8,displayed volume,"Fresh sell manifest, before or after partial sale",J229-R001 frame 27,Direct display observation; limited to this trial.
+229,trade,fuel_volume,13.4,displayed volume,"Fresh sell manifest, before or after partial sale",J229-R001 frame 27,Direct display observation; limited to this trial.
+229,trade,artifact_volume,0.2,displayed volume,"Fresh sell manifest, before or after partial sale",J229-R001 frame 27,Direct display observation; limited to this trial.
+229,trade,artifact_quote,3000,MU,"Fresh sell manifest, before or after partial sale",J229-R001 frame 27,Direct display observation; limited to this trial.
+229,trade,balance,9641,MU,"Fresh sell manifest, before or after partial sale",J229-R001 frame 51,Direct display observation; limited to this trial.
+229,trade,promethium_volume,2.2,displayed volume,"Fresh sell manifest, before or after partial sale",J229-R001 frame 51,Direct display observation; limited to this trial.
+229,trade,promethium_quote,300,MU per displayed volume,"Fresh sell manifest, before or after partial sale",J229-R001 frame 51,Direct display observation; limited to this trial.
+229,trade,tungsten_volume,1.1,displayed volume,"Fresh sell manifest, before or after partial sale",J229-R001 frame 51,Direct display observation; limited to this trial.
+229,trade,chromium_volume,5.8,displayed volume,"Fresh sell manifest, before or after partial sale",J229-R001 frame 51,Direct display observation; limited to this trial.
+229,trade,fuel_volume,13.4,displayed volume,"Fresh sell manifest, before or after partial sale",J229-R001 frame 51,Direct display observation; limited to this trial.
+229,trade,artifact_volume,0.2,displayed volume,"Fresh sell manifest, before or after partial sale",J229-R001 frame 51,Direct display observation; limited to this trial.
+229,trade,artifact_quote,3000,MU,"Fresh sell manifest, before or after partial sale",J229-R001 frame 51,Direct display observation; limited to this trial.
+229,trade,sale_ceiling,4.3,displayed volume,Quantity prompt,J229-R001 frame 40,Direct display observation; limited to this trial.
+229,trade,promethium_volume,2.2,displayed volume,Partial promethium sale,J229-R001 frame 45,"Derived sold volume and credit from f27/45; actual confirmed transaction on previously docked reserve, not J228 newly collected lot."
+229,trade,balance,9641,MU,Partial promethium sale,J229-R001 frame 45,"Derived sold volume and credit from f27/45; actual confirmed transaction on previously docked reserve, not J228 newly collected lot."
+229,trade,sold_volume,2.1,displayed volume,Partial promethium sale,J229-R001 frame 45,"Derived sold volume and credit from f27/45; actual confirmed transaction on previously docked reserve, not J228 newly collected lot."
+229,trade,realized_credit,630,MU,Partial promethium sale,J229-R001 frame 45,"Derived sold volume and credit from f27/45; actual confirmed transaction on previously docked reserve, not J228 newly collected lot."
+229,crew,communications,0,skill points,"Insectoid personnel record, distinct skill training",J229-R002 frame 18,Direct display observation; limited to this trial.
+229,crew,engineering,250,skill points,"Insectoid personnel record, distinct skill training",J229-R002 frame 18,Direct display observation; limited to this trial.
+229,crew,science,30,skill points,"Insectoid personnel record, distinct skill training",J229-R002 frame 18,Direct display observation; limited to this trial.
+229,crew,navigation,50,skill points,"Insectoid personnel record, distinct skill training",J229-R002 frame 18,Direct display observation; limited to this trial.
+229,crew,medicine,0,skill points,"Insectoid personnel record, distinct skill training",J229-R002 frame 18,Direct display observation; limited to this trial.
+229,crew,learning_rate,6,display units,"Insectoid personnel record, distinct skill training",J229-R002 frame 18,Direct display observation; limited to this trial.
+229,crew,durability,8,display units,"Insectoid personnel record, distinct skill training",J229-R002 frame 18,Direct display observation; limited to this trial.
+229,crew,vitality,100,percent,"Insectoid personnel record, distinct skill training",J229-R002 frame 18,Direct display observation; limited to this trial.
+229,crew,communications,30,skill points,"Insectoid personnel record, distinct skill training",J229-R002 frame 33,Direct display observation; limited to this trial.
+229,crew,engineering,250,skill points,"Insectoid personnel record, distinct skill training",J229-R002 frame 33,Direct display observation; limited to this trial.
+229,crew,science,30,skill points,"Insectoid personnel record, distinct skill training",J229-R002 frame 33,Direct display observation; limited to this trial.
+229,crew,navigation,50,skill points,"Insectoid personnel record, distinct skill training",J229-R002 frame 33,Direct display observation; limited to this trial.
+229,crew,medicine,0,skill points,"Insectoid personnel record, distinct skill training",J229-R002 frame 33,Direct display observation; limited to this trial.
+229,crew,learning_rate,6,display units,"Insectoid personnel record, distinct skill training",J229-R002 frame 33,Direct display observation; limited to this trial.
+229,crew,durability,8,display units,"Insectoid personnel record, distinct skill training",J229-R002 frame 33,Direct display observation; limited to this trial.
+229,crew,vitality,100,percent,"Insectoid personnel record, distinct skill training",J229-R002 frame 33,Direct display observation; limited to this trial.
+229,crew,communications,100,skill points,"Insectoid personnel record, distinct skill training",J229-R002 frame 46,Direct display observation; limited to this trial.
+229,crew,engineering,250,skill points,"Insectoid personnel record, distinct skill training",J229-R002 frame 46,Direct display observation; limited to this trial.
+229,crew,science,30,skill points,"Insectoid personnel record, distinct skill training",J229-R002 frame 46,Direct display observation; limited to this trial.
+229,crew,navigation,50,skill points,"Insectoid personnel record, distinct skill training",J229-R002 frame 46,Direct display observation; limited to this trial.
+229,crew,medicine,0,skill points,"Insectoid personnel record, distinct skill training",J229-R002 frame 46,Direct display observation; limited to this trial.
+229,crew,learning_rate,6,display units,"Insectoid personnel record, distinct skill training",J229-R002 frame 46,Direct display observation; limited to this trial.
+229,crew,durability,8,display units,"Insectoid personnel record, distinct skill training",J229-R002 frame 46,Direct display observation; limited to this trial.
+229,crew,vitality,100,percent,"Insectoid personnel record, distinct skill training",J229-R002 frame 46,Direct display observation; limited to this trial.
+229,crew,balance,10422,MU,Communications training quote,J229-R002 frame 28,Direct display observation; limited to this trial.
+229,crew,session_price,300,MU/session,Communications training quote,J229-R002 frame 28,Direct display observation; limited to this trial.
+229,crew,session_ceiling,17,sessions,Communications training quote,J229-R002 frame 28,Direct display observation; limited to this trial.
+229,crew,balance,8922,MU,Communications training quote,J229-R002 frame 41,Direct display observation; limited to this trial.
+229,crew,session_price,300,MU/session,Communications training quote,J229-R002 frame 41,Direct display observation; limited to this trial.
+229,crew,session_ceiling,12,sessions,Communications training quote,J229-R002 frame 41,Direct display observation; limited to this trial.
+229,crew,balance,5322,MU,Final other-skill quote canceled,J229-R002 frame 62,Direct display observation; limited to this trial.
+229,crew,session_price,300,MU/session,Final other-skill quote canceled,J229-R002 frame 62,Direct display observation; limited to this trial.
+229,crew,sessions_total,17,sessions,Communications training outcome,J229-R002 frame 46,"Computed from f18,33,46,62; two batches 5 and 12, final cap tested at f54. Not a measure of field performance."
+229,crew,skill_gain,100,skill points,Communications training outcome,J229-R002 frame 46,"Computed from f18,33,46,62; two batches 5 and 12, final cap tested at f54. Not a measure of field performance."
+229,crew,realized_debit,5100,MU,Communications training outcome,J229-R002 frame 46,"Computed from f18,33,46,62; two batches 5 and 12, final cap tested at f54. Not a measure of field performance."
+229,crew,second_batch_gain,70,skill points,Communications training outcome,J229-R002 frame 46,"Computed from f18,33,46,62; two batches 5 and 12, final cap tested at f54. Not a measure of field performance."
+229,crew,cap_reselection,maximum reached,outcome,Communications skill at 100,J229-R002 frame 54,Direct display observation; limited to this trial.
+229,communication,x,116,display coordinate,"Alternate contact before, reply, and after termination",J229-R003 frame 18,Direct display observation; limited to this trial.
+229,communication,y,146,display coordinate,"Alternate contact before, reply, and after termination",J229-R003 frame 18,Direct display observation; limited to this trial.
+229,communication,energy,11.2,display units,"Alternate contact before, reply, and after termination",J229-R003 frame 18,Direct display observation; limited to this trial.
+229,communication,cargo,27,percent,"Alternate contact before, reply, and after termination",J229-R003 frame 18,Direct display observation; limited to this trial.
+229,communication,damage_indicated,0,boolean,"Alternate contact before, reply, and after termination",J229-R003 frame 18,Direct display observation; limited to this trial.
+229,communication,shields_raised,0,boolean,"Alternate contact before, reply, and after termination",J229-R003 frame 18,Direct display observation; limited to this trial.
+229,communication,weapons_armed,0,boolean,"Alternate contact before, reply, and after termination",J229-R003 frame 18,Direct display observation; limited to this trial.
+229,communication,x,116,display coordinate,"Alternate contact before, reply, and after termination",J229-R003 frame 56,Direct display observation; limited to this trial.
+229,communication,y,146,display coordinate,"Alternate contact before, reply, and after termination",J229-R003 frame 56,Direct display observation; limited to this trial.
+229,communication,energy,11.2,display units,"Alternate contact before, reply, and after termination",J229-R003 frame 56,Direct display observation; limited to this trial.
+229,communication,cargo,27,percent,"Alternate contact before, reply, and after termination",J229-R003 frame 56,Direct display observation; limited to this trial.
+229,communication,damage_indicated,0,boolean,"Alternate contact before, reply, and after termination",J229-R003 frame 56,Direct display observation; limited to this trial.
+229,communication,shields_raised,0,boolean,"Alternate contact before, reply, and after termination",J229-R003 frame 56,Direct display observation; limited to this trial.
+229,communication,weapons_armed,0,boolean,"Alternate contact before, reply, and after termination",J229-R003 frame 56,Direct display observation; limited to this trial.
+229,communication,x,116,display coordinate,"Alternate contact before, reply, and after termination",J229-R003 frame 65,Direct display observation; limited to this trial.
+229,communication,y,146,display coordinate,"Alternate contact before, reply, and after termination",J229-R003 frame 65,Direct display observation; limited to this trial.
+229,communication,energy,11.2,display units,"Alternate contact before, reply, and after termination",J229-R003 frame 65,Direct display observation; limited to this trial.
+229,communication,cargo,27,percent,"Alternate contact before, reply, and after termination",J229-R003 frame 65,Direct display observation; limited to this trial.
+229,communication,damage_indicated,0,boolean,"Alternate contact before, reply, and after termination",J229-R003 frame 65,Direct display observation; limited to this trial.
+229,communication,shields_raised,0,boolean,"Alternate contact before, reply, and after termination",J229-R003 frame 65,Direct display observation; limited to this trial.
+229,communication,weapons_armed,0,boolean,"Alternate contact before, reply, and after termination",J229-R003 frame 65,Direct display observation; limited to this trial.
+229,communication,other_party_armed_notice,1,boolean,After negative answer to interlocutor prompt,J229-R003 frame 38,Chronology only; answer choice was not independently varied.
+229,communication,general_information_transmitted,1,count,Outgoing general-information query,J229-R003 frame 52,Direct display observation; limited to this trial.
+229,communication,threatening_reply,1,count,"General-information response, no usable location lead",J229-R003 frame 56,"Observed reply paraphrased; no causal inference about faction, posture or answer."
+229,communication,termination_observed,1,boolean,Conversation terminated but contacts remained,J229-R003 frame 65,Direct display observation; limited to this trial.
+229,navigation,magnesium_volume,2.5,displayed volume,Orbital cargo after normal ascent,J229-R004 frame 43,Direct display observation; limited to this trial.
+229,navigation,tungsten_volume,1.1,displayed volume,Orbital cargo after normal ascent,J229-R004 frame 43,Direct display observation; limited to this trial.
+229,navigation,chromium_volume,7.9,displayed volume,Orbital cargo after normal ascent,J229-R004 frame 43,Direct display observation; limited to this trial.
+229,navigation,promethium_volume,13.0,displayed volume,Orbital cargo after normal ascent,J229-R004 frame 43,Direct display observation; limited to this trial.
+229,navigation,fuel_volume,13.4,displayed volume,Orbital cargo after normal ascent,J229-R004 frame 43,Direct display observation; limited to this trial.
+229,navigation,x,125,display coordinate,Actual local system after maneuver,J229-R004 frame 63,Direct display observation; limited to this trial.
+229,navigation,y,100,display coordinate,Actual local system after maneuver,J229-R004 frame 63,Direct display observation; limited to this trial.
+229,navigation,orbital_range_failure,1,boolean,"Earlier approach, outside range",J229-R004 frame 116,Direct display observation; limited to this trial.
+229,navigation,docking_offer,1,boolean,Fresh docking offer,J229-R004 frame 154,Direct display observation; limited to this trial.
+229,navigation,docking_acceptance,1,boolean,Closing docking bay doors,J229-R004 frame 155,Direct display observation; limited to this trial.
+229,trade,balance,9641,MU,Fresh independently reopened sell manifest,J229-R005 frame 27,Direct display observation; limited to this trial.
+229,trade,promethium_volume,2.2,displayed volume,Fresh independently reopened sell manifest,J229-R005 frame 27,Direct display observation; limited to this trial.
+229,trade,artifact_volume,0.2,displayed volume,Fresh independently reopened sell manifest,J229-R005 frame 27,Direct display observation; limited to this trial.
+229,trade,fuel_volume,13.4,displayed volume,Fresh independently reopened sell manifest,J229-R005 frame 27,Direct display observation; limited to this trial.
+229,crew,balance,5322,MU,Independent reopened personnel and quote,J229-R006 frame 24,Direct display observation; limited to this trial.
+229,crew,communications,100,skill points,Independent reopened personnel and quote,J229-R006 frame 24,Direct display observation; limited to this trial.
+229,crew,engineering,250,skill points,Independent reopened personnel and quote,J229-R006 frame 24,Direct display observation; limited to this trial.
+229,crew,vitality,100,percent,Independent reopened personnel and quote,J229-R006 frame 24,Direct display observation; limited to this trial.
+229,communication,x,116,display coordinate,Independent reopened terminated contact,J229-R007 frame 18,Direct display observation; limited to this trial.
+229,communication,y,146,display coordinate,Independent reopened terminated contact,J229-R007 frame 18,Direct display observation; limited to this trial.
+229,communication,energy,11.2,display units,Independent reopened terminated contact,J229-R007 frame 18,Direct display observation; limited to this trial.
+229,communication,cargo,27,percent,Independent reopened terminated contact,J229-R007 frame 18,Direct display observation; limited to this trial.
+229,communication,damage_indicated,0,boolean,Independent reopened terminated contact,J229-R007 frame 18,Direct display observation; limited to this trial.
+229,trade,balance,27695,MU,Delivered cargo fresh sell manifest,J229-R004 frame 222,Direct display observation; limited to this trial.
+229,trade,promethium_volume,13.0,displayed volume,Delivered cargo fresh sell manifest,J229-R004 frame 222,Direct display observation; limited to this trial.
+229,trade,promethium_quote,300,MU per displayed volume,Delivered cargo fresh sell manifest,J229-R004 frame 222,Direct display observation; limited to this trial.
+229,trade,magnesium_volume,2.5,displayed volume,Delivered cargo fresh sell manifest,J229-R004 frame 222,Direct display observation; limited to this trial.
+229,trade,tungsten_volume,1.1,displayed volume,Delivered cargo fresh sell manifest,J229-R004 frame 222,Direct display observation; limited to this trial.
+229,trade,chromium_volume,7.9,displayed volume,Delivered cargo fresh sell manifest,J229-R004 frame 222,Direct display observation; limited to this trial.
+229,trade,fuel_volume,13.4,displayed volume,Delivered cargo fresh sell manifest,J229-R004 frame 222,Direct display observation; limited to this trial.
+229,trade,balance,30305,MU,Delivered cargo fresh sell manifest,J229-R004 frame 241,Direct display observation; limited to this trial.
+229,trade,promethium_volume,4.3,displayed volume,Delivered cargo fresh sell manifest,J229-R004 frame 241,Direct display observation; limited to this trial.
+229,trade,promethium_quote,300,MU per displayed volume,Delivered cargo fresh sell manifest,J229-R004 frame 241,Direct display observation; limited to this trial.
+229,trade,magnesium_volume,2.5,displayed volume,Delivered cargo fresh sell manifest,J229-R004 frame 241,Direct display observation; limited to this trial.
+229,trade,tungsten_volume,1.1,displayed volume,Delivered cargo fresh sell manifest,J229-R004 frame 241,Direct display observation; limited to this trial.
+229,trade,chromium_volume,7.9,displayed volume,Delivered cargo fresh sell manifest,J229-R004 frame 241,Direct display observation; limited to this trial.
+229,trade,fuel_volume,13.4,displayed volume,Delivered cargo fresh sell manifest,J229-R004 frame 241,Direct display observation; limited to this trial.
+229,trade,sale_ceiling,13.0,displayed volume,Actual post-delivery quantity prompt,J229-R004 frame 230,Direct display observation; limited to this trial.
+229,trade,promethium_volume,4.3,displayed volume,Delivered cargo sale,J229-R004 frame 235,Computed from f222 and f235; commingled cargo; not lifetime profit.
+229,trade,balance,30305,MU,Delivered cargo sale,J229-R004 frame 235,Computed from f222 and f235; commingled cargo; not lifetime profit.
+229,trade,sold_volume,8.7,displayed volume,Delivered cargo sale,J229-R004 frame 235,Computed from f222 and f235; commingled cargo; not lifetime profit.
+229,trade,realized_credit,2610,MU,Delivered cargo sale,J229-R004 frame 235,Computed from f222 and f235; commingled cargo; not lifetime profit.
+229,navigation,disembarkation,1,boolean,Normal docking and arrival at station,J229-R004 frame 184,Direct display observation; limited to this trial.
+229,trade,balance,30305,MU,Independently reopened delivered cargo,J229-R008 frame 27,Direct display observation; limited to this trial.
+229,trade,promethium_volume,4.3,displayed volume,Independently reopened delivered cargo,J229-R008 frame 27,Direct display observation; limited to this trial.
+229,trade,magnesium_volume,2.5,displayed volume,Independently reopened delivered cargo,J229-R008 frame 27,Direct display observation; limited to this trial.
+229,trade,tungsten_volume,1.1,displayed volume,Independently reopened delivered cargo,J229-R008 frame 27,Direct display observation; limited to this trial.
+229,trade,chromium_volume,7.9,displayed volume,Independently reopened delivered cargo,J229-R008 frame 27,Direct display observation; limited to this trial.
+229,trade,fuel_volume,13.4,displayed volume,Independently reopened delivered cargo,J229-R008 frame 27,Direct display observation; limited to this trial.
