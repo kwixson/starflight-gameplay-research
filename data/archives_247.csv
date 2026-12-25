@@ -1,0 +1,2 @@
+journal,archive_filename,research_title,archive_bytes,archive_sha256,zip_crc,run_logs,capture_records,hash_match,hash_mismatch,file_missing,key_attempts,first_utc,last_utc,archive_crc32
+247,Starflight_Journal_247.zip,"Healthy doctor comparison, whole-lot trade, off-orbit limitation, alternate landing hazard, southbound scouting",2864971,f58f57cf2442941d6451cf38163dd27eb2d8a02034b87265597822fb57dd2712,pass,7,549,549,0,0,253,2026-12-25T22:30:16.472408+00:00,2026-12-25T22:38:02.720762+00:00,265e0d42

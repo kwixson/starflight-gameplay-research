@@ -1,5 +1,10 @@
 # Changelog
 
+## Journal 247 — 2026-12-25
+
+- Added one archive, 7 runs, 549 capture records, 549 recorded SHA-256 matches, 253 attempted inputs, 64 curated observations; no new missing captures or digest mismatches.
+- Crew assessment, depot sale, new landing and story prospect, distinct contact; see findings for bounded unsuccessful trials.
+
 ## Journal 246 — 2026-12-25
 
 - Added one archive, 8 runs, 750 capture records, 750 recorded SHA-256 matches, 396 attempted inputs, 105 curated observations; no new missing captures or digest mismatches.

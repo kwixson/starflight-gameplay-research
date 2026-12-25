@@ -1,0 +1,65 @@
+journal,category,metric,value,unit,context,source_reference,qualification
+247,crew,vitality,100,%,healthy human examination,J247-R001 frame 65,Direct display observation; applies only to this trial.
+247,crew,durability,6,display units,healthy human examination,J247-R001 frame 65,Direct display observation; applies only to this trial.
+247,crew,wounded,0,boolean,healthy human examination,J247-R001 frame 65,Direct display observation; applies only to this trial.
+247,crew,vitality,100,%,healthy plant doctor examination,J247-R001 frame 72,Direct display observation; applies only to this trial.
+247,crew,durability,2,display units,healthy plant doctor examination,J247-R001 frame 72,Direct display observation; applies only to this trial.
+247,crew,wounded,0,boolean,healthy plant doctor examination,J247-R001 frame 72,Direct display observation; applies only to this trial.
+247,crew,treatment accepted,0,boolean,healthy plant doctor,J247-R001 frame 81,Direct display observation; applies only to this trial.
+247,crew,vitality,100,%,independently reopened fresh plant exam,J247-R006 frame 38,Direct display observation; applies only to this trial.
+247,crew,durability,2,display units,independently reopened fresh plant exam,J247-R006 frame 38,Direct display observation; applies only to this trial.
+247,crew,wounded,0,boolean,independently reopened fresh plant exam,J247-R006 frame 38,Direct display observation; applies only to this trial.
+247,trade,tungsten,0.9,volume,starting sell manifest,J247-R002 frame 59,Direct display observation; applies only to this trial.
+247,trade,chromium,7.9,volume,starting sell manifest,J247-R002 frame 59,Direct display observation; applies only to this trial.
+247,trade,fuel,43.6,volume,starting sell manifest,J247-R002 frame 59,Direct display observation; applies only to this trial.
+247,trade,bank,683,MU,starting sell manifest,J247-R002 frame 59,Direct display observation; applies only to this trial.
+247,trade,tungsten unit quote,340,MU/volume,starting sell manifest,J247-R002 frame 59,Direct display observation; applies only to this trial.
+247,trade,chromium unit quote,260,MU/volume,starting sell manifest,J247-R002 frame 59,Direct display observation; applies only to this trial.
+247,trade,fuel unit quote,1000,MU/volume,starting sell manifest,J247-R002 frame 59,Direct display observation; applies only to this trial.
+247,trade,tungsten,0,volume,full lot sold,J247-R002 frame 78,Direct display observation; applies only to this trial.
+247,trade,chromium,7.9,volume,full lot sold,J247-R002 frame 78,Direct display observation; applies only to this trial.
+247,trade,fuel,43.6,volume,full lot sold,J247-R002 frame 78,Direct display observation; applies only to this trial.
+247,trade,bank,989,MU,full lot sold,J247-R002 frame 78,Direct display observation; applies only to this trial.
+247,trade,sale proceeds,306,MU,whole-lot tungsten sale,J247-R002 frame 78,Derived from frames 59 and 78 account difference.
+247,trade,fuel,44.5,volume,fuel bought,J247-R002 frame 95,Direct display observation; applies only to this trial.
+247,trade,bank,89,MU,fuel bought,J247-R002 frame 95,Direct display observation; applies only to this trial.
+247,trade,purchase cost,900,MU,0.9 fuel,J247-R002 frame 95,Derived from frames 78 and 95 account difference.
+247,trade,net expenditure,594,MU,whole exchange,J247-R002 frame 95,Derived from frames 59 and 95.
+247,survey,biology index,90,index,"last sensor report, not new scan",J247-R003 frame 30,Stale prior report.
+247,survey,mineral index,21,index,"last sensor report, not new scan",J247-R003 frame 30,Stale prior report.
+247,survey,gravity,0.55,G,"last sensor report, not new scan",J247-R003 frame 30,Stale prior report.
+247,survey,orbit number,5,number,"last sensor report, not new scan",J247-R003 frame 30,Stale prior report.
+247,survey,confirmed descent,0,boolean,off-orbit selection attempt,J247-R003 frame 62,Failed bounded trial.
+247,exploration,latitude,22,degrees N,first surface observation,J247-R004 frame 64,Direct display observation; applies only to this trial.
+247,exploration,longitude,82,degrees W,first surface observation,J247-R004 frame 64,Direct display observation; applies only to this trial.
+247,exploration,ship range,1,km,first surface observation,J247-R004 frame 64,Direct display observation; applies only to this trial.
+247,exploration,vitality,80,%,first surface observation,J247-R004 frame 64,Direct display observation; applies only to this trial.
+247,exploration,rover energy,100,%,first surface observation,J247-R004 frame 64,Direct display observation; applies only to this trial.
+247,exploration,efficiency,59,%,first surface observation,J247-R004 frame 64,Direct display observation; applies only to this trial.
+247,exploration,rover cargo,0,%,first surface observation,J247-R004 frame 64,Direct display observation; applies only to this trial.
+247,exploration,ship range,0,km,return to ship location,J247-R004 frame 70,Direct display observation; applies only to this trial.
+247,exploration,vitality,73,%,return to ship location,J247-R004 frame 70,Direct display observation; applies only to this trial.
+247,exploration,rover energy,99,%,return to ship location,J247-R004 frame 70,Direct display observation; applies only to this trial.
+247,exploration,efficiency,59,%,return to ship location,J247-R004 frame 70,Direct display observation; applies only to this trial.
+247,exploration,vitality decrease,7,percentage points,attack exposure during return,J247-R004 frame 70,Derived from frames 64 and 70; prior injury cannot be attributed.
+247,scouting,sector x,144,coordinate,southbound scouting,J247-R005 frame 30,Direct display observation; applies only to this trial.
+247,scouting,sector y,106,coordinate,southbound scouting,J247-R005 frame 30,Direct display observation; applies only to this trial.
+247,scouting,energy,24.8,display units,southbound scouting,J247-R005 frame 30,Direct display observation; applies only to this trial.
+247,scouting,sector x,144,coordinate,southbound scouting,J247-R005 frame 44,Direct display observation; applies only to this trial.
+247,scouting,sector y,105,coordinate,southbound scouting,J247-R005 frame 44,Direct display observation; applies only to this trial.
+247,scouting,energy,24.74,display units,southbound scouting,J247-R005 frame 44,Direct display observation; applies only to this trial.
+247,scouting,sector x,144,coordinate,southbound scouting,J247-R005 frame 50,Direct display observation; applies only to this trial.
+247,scouting,sector y,104,coordinate,southbound scouting,J247-R005 frame 50,Direct display observation; applies only to this trial.
+247,scouting,energy,24.44,display units,southbound scouting,J247-R005 frame 50,Direct display observation; applies only to this trial.
+247,scouting,sector x,144,coordinate,southbound scouting,J247-R005 frame 54,Direct display observation; applies only to this trial.
+247,scouting,sector y,101,coordinate,southbound scouting,J247-R005 frame 54,Direct display observation; applies only to this trial.
+247,scouting,energy,24.44,display units,southbound scouting,J247-R005 frame 54,Direct display observation; applies only to this trial.
+247,scouting,sector x,144,coordinate,southbound scouting,J247-R005 frame 59,Direct display observation; applies only to this trial.
+247,scouting,sector y,101,coordinate,southbound scouting,J247-R005 frame 59,Direct display observation; applies only to this trial.
+247,scouting,energy,22.4,display units,southbound scouting,J247-R005 frame 59,Direct display observation; applies only to this trial.
+247,scouting,new identified contact,0,boolean,bounded southbound trial,J247-R005 frame 59,No newly identified communication; stale text excluded.
+247,trade,tungsten,0,volume,fresh normal reload sell manifest,J247-R007 frame 37,Direct display observation; applies only to this trial.
+247,trade,chromium,7.9,volume,fresh normal reload sell manifest,J247-R007 frame 37,Direct display observation; applies only to this trial.
+247,trade,fuel,44.5,volume,fresh normal reload sell manifest,J247-R007 frame 37,Direct display observation; applies only to this trial.
+247,trade,bank,89,MU,fresh normal reload sell manifest,J247-R007 frame 37,Direct display observation; applies only to this trial.
+247,trade,summed elemental volume,52.4,volume,final manifest,J247-R007 frame 37,Derived from visible listed volumes; equals earlier manifest sum at R002 frame 59.
