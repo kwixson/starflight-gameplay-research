@@ -1,0 +1,106 @@
+journal,category,metric,value,unit,context,source_reference,qualification
+246,crew,science,10,skill,Plant specialist before purchase,J246-R001 frame 81,Direct display observation; applies only to this trial.
+246,crew,navigation,30,skill,Plant specialist before purchase,J246-R001 frame 81,Direct display observation; applies only to this trial.
+246,crew,engineering,10,skill,Plant specialist before purchase,J246-R001 frame 81,Direct display observation; applies only to this trial.
+246,crew,communications,50,skill,Plant specialist before purchase,J246-R001 frame 81,Direct display observation; applies only to this trial.
+246,crew,medicine,50,skill,Plant specialist before purchase,J246-R001 frame 81,Direct display observation; applies only to this trial.
+246,crew,vitality,100,%,Plant specialist before purchase,J246-R001 frame 81,Direct display observation; applies only to this trial.
+246,crew,durability,2,index,Plant specialist before purchase,J246-R001 frame 81,Direct display observation; applies only to this trial.
+246,crew,learning rate,10,index,Plant specialist before purchase,J246-R001 frame 81,Direct display observation; applies only to this trial.
+246,crew,bank balance,1645,MU,Initial medicine training quote,J246-R001 frame 88,Direct display observation; applies only to this trial.
+246,crew,cost per session,300,MU,Initial medicine training quote,J246-R001 frame 88,Direct display observation; applies only to this trial.
+246,crew,affordable maximum,5,sessions,Initial medicine training quote,J246-R001 frame 88,Direct display observation; applies only to this trial.
+246,crew,medicine,60,skill,After one medicine session,J246-R001 frame 92,"Actual paid session; skill difference from f81, no treatment outcome."
+246,crew,sessions purchased,1,session,After one medicine session,J246-R001 frame 92,"Actual paid session; skill difference from f81, no treatment outcome."
+246,crew,medicine increase,10,skill,After one medicine session,J246-R001 frame 92,"Actual paid session; skill difference from f81, no treatment outcome."
+246,crew,vitality,100,%,After one medicine session,J246-R001 frame 92,"Actual paid session; skill difference from f81, no treatment outcome."
+246,crew,science,10,skill,After one medicine session,J246-R001 frame 92,"Actual paid session; skill difference from f81, no treatment outcome."
+246,crew,navigation,30,skill,After one medicine session,J246-R001 frame 92,"Actual paid session; skill difference from f81, no treatment outcome."
+246,crew,engineering,10,skill,After one medicine session,J246-R001 frame 92,"Actual paid session; skill difference from f81, no treatment outcome."
+246,crew,communications,50,skill,After one medicine session,J246-R001 frame 92,"Actual paid session; skill difference from f81, no treatment outcome."
+246,crew,bank balance,1345,MU,Fresh quote after purchase,J246-R001 frame 99,Displayed quote and derived differences from f88 and f92; one session only.
+246,crew,bank change,-300,MU,Fresh quote after purchase,J246-R001 frame 99,Displayed quote and derived differences from f88 and f92; one session only.
+246,crew,affordable maximum,4,sessions,Fresh quote after purchase,J246-R001 frame 99,Displayed quote and derived differences from f88 and f92; one session only.
+246,crew,cost per session,300,MU,Fresh quote after purchase,J246-R001 frame 99,Displayed quote and derived differences from f88 and f92; one session only.
+246,crew,cost per medicine point,30,MU/point,Fresh quote after purchase,J246-R001 frame 99,Displayed quote and derived differences from f88 and f92; one session only.
+246,crew,medicine,60,skill,Independent reload with renewed quote,J246-R006 frame 46,Direct display observation; applies only to this trial.
+246,crew,vitality,100,%,Independent reload with renewed quote,J246-R006 frame 46,Direct display observation; applies only to this trial.
+246,crew,bank balance,1345,MU,Independent reload with renewed quote,J246-R006 frame 46,Direct display observation; applies only to this trial.
+246,crew,cost per session,300,MU,Independent reload with renewed quote,J246-R006 frame 46,Direct display observation; applies only to this trial.
+246,crew,affordable maximum,4,sessions,Independent reload with renewed quote,J246-R006 frame 46,Direct display observation; applies only to this trial.
+246,mining,iron,2.5,volume,Initial ship manifest,J246-R002 frame 81,Direct display observation; applies only to this trial.
+246,mining,platinum,8.6,volume,Initial ship manifest,J246-R002 frame 81,Direct display observation; applies only to this trial.
+246,mining,gold,3.6,volume,Initial ship manifest,J246-R002 frame 81,Direct display observation; applies only to this trial.
+246,mining,fuel,13.8,volume,Initial ship manifest,J246-R002 frame 81,Direct display observation; applies only to this trial.
+246,mining,latitude,0,deg N,Rover outset,J246-R002 frame 96,Direct display observation; applies only to this trial.
+246,mining,longitude,110,deg W,Rover outset,J246-R002 frame 96,Direct display observation; applies only to this trial.
+246,mining,energy,100,%,Rover outset,J246-R002 frame 96,Direct display observation; applies only to this trial.
+246,mining,efficiency,20,%,Rover outset,J246-R002 frame 96,Direct display observation; applies only to this trial.
+246,mining,cargo fill,0,%,Rover outset,J246-R002 frame 96,Direct display observation; applies only to this trial.
+246,mining,vitality,100,%,Rover outset,J246-R002 frame 96,Direct display observation; applies only to this trial.
+246,mining,ship range,1,km,Rover outset,J246-R002 frame 96,Direct display observation; applies only to this trial.
+246,mining,latitude,1,deg N,Previously mined site revisit,J246-R002 frame 115,Matched displayed coordinates and range to J242 R004 f104; no internal tile ID or regeneration interval established.
+246,mining,longitude,109,deg W,Previously mined site revisit,J246-R002 frame 115,Matched displayed coordinates and range to J242 R004 f104; no internal tile ID or regeneration interval established.
+246,mining,energy,97,%,Previously mined site revisit,J246-R002 frame 115,Matched displayed coordinates and range to J242 R004 f104; no internal tile ID or regeneration interval established.
+246,mining,efficiency,18,%,Previously mined site revisit,J246-R002 frame 115,Matched displayed coordinates and range to J242 R004 f104; no internal tile ID or regeneration interval established.
+246,mining,cargo fill,0,%,Previously mined site revisit,J246-R002 frame 115,Matched displayed coordinates and range to J242 R004 f104; no internal tile ID or regeneration interval established.
+246,mining,vitality,100,%,Previously mined site revisit,J246-R002 frame 115,Matched displayed coordinates and range to J242 R004 f104; no internal tile ID or regeneration interval established.
+246,mining,ship range,7,km,Previously mined site revisit,J246-R002 frame 115,Matched displayed coordinates and range to J242 R004 f104; no internal tile ID or regeneration interval established.
+246,mining,listed recoverable items,0,items,Previously mined site revisit,J246-R002 frame 115,Matched displayed coordinates and range to J242 R004 f104; no internal tile ID or regeneration interval established.
+246,mining,latitude,2,deg N,Second nearby negative sample,J246-R002 frame 138,Direct display observation; applies only to this trial.
+246,mining,longitude,108,deg W,Second nearby negative sample,J246-R002 frame 138,Direct display observation; applies only to this trial.
+246,mining,energy,95,%,Second nearby negative sample,J246-R002 frame 138,Direct display observation; applies only to this trial.
+246,mining,efficiency,21,%,Second nearby negative sample,J246-R002 frame 138,Direct display observation; applies only to this trial.
+246,mining,cargo fill,0,%,Second nearby negative sample,J246-R002 frame 138,Direct display observation; applies only to this trial.
+246,mining,vitality,100,%,Second nearby negative sample,J246-R002 frame 138,Direct display observation; applies only to this trial.
+246,mining,ship range,13,km,Second nearby negative sample,J246-R002 frame 138,Direct display observation; applies only to this trial.
+246,mining,listed recoverable items,0,items,Second nearby negative sample,J246-R002 frame 138,Direct display observation; applies only to this trial.
+246,mining,latitude,0,deg N,Return near ship,J246-R002 frame 147,Direct display observation; applies only to this trial.
+246,mining,longitude,110,deg W,Return near ship,J246-R002 frame 147,Direct display observation; applies only to this trial.
+246,mining,energy,91,%,Return near ship,J246-R002 frame 147,Direct display observation; applies only to this trial.
+246,mining,efficiency,20,%,Return near ship,J246-R002 frame 147,Direct display observation; applies only to this trial.
+246,mining,cargo fill,0,%,Return near ship,J246-R002 frame 147,Direct display observation; applies only to this trial.
+246,mining,vitality,100,%,Return near ship,J246-R002 frame 147,Direct display observation; applies only to this trial.
+246,mining,ship range,1,km,Return near ship,J246-R002 frame 147,Direct display observation; applies only to this trial.
+246,mining,iron,2.5,volume,Reboarded manifest,J246-R002 frame 162,Direct display observation; applies only to this trial.
+246,mining,platinum,8.6,volume,Reboarded manifest,J246-R002 frame 162,Direct display observation; applies only to this trial.
+246,mining,gold,3.6,volume,Reboarded manifest,J246-R002 frame 162,Direct display observation; applies only to this trial.
+246,mining,fuel,13.8,volume,Reboarded manifest,J246-R002 frame 162,Direct display observation; applies only to this trial.
+246,mining,iron,2.5,volume,Independent reload manifest,J246-R007 frame 33,Direct display observation; applies only to this trial.
+246,mining,platinum,8.6,volume,Independent reload manifest,J246-R007 frame 33,Direct display observation; applies only to this trial.
+246,mining,gold,3.6,volume,Independent reload manifest,J246-R007 frame 33,Direct display observation; applies only to this trial.
+246,mining,fuel,13.8,volume,Independent reload manifest,J246-R007 frame 33,Direct display observation; applies only to this trial.
+246,exploration,sector x,163,coordinate,Alternative approach starting system,J246-R003 frame 30,Direct display observation; applies only to this trial.
+246,exploration,sector y,119,coordinate,Alternative approach starting system,J246-R003 frame 30,Direct display observation; applies only to this trial.
+246,exploration,ecosphere lower,3,orbit,Alternative approach starting system,J246-R003 frame 30,Direct display observation; applies only to this trial.
+246,exploration,ecosphere upper,5,orbit,Alternative approach starting system,J246-R003 frame 30,Direct display observation; applies only to this trial.
+246,exploration,sector x,163,coordinate,End of bounded local maneuver trial,J246-R003 frame 116,Failed bounded trial; no fresh fuel reading.
+246,exploration,sector y,119,coordinate,End of bounded local maneuver trial,J246-R003 frame 116,Failed bounded trial; no fresh fuel reading.
+246,exploration,full displayed installed system bars,4,bars,End of bounded local maneuver trial,J246-R003 frame 116,Failed bounded trial; no fresh fuel reading.
+246,exploration,confirmed new orbit,0,events,End of bounded local maneuver trial,J246-R003 frame 116,Failed bounded trial; no fresh fuel reading.
+246,story,visible original player note lines,0,lines,Initial log opened,J246-R004 frame 36,Direct display observation; applies only to this trial.
+246,story,visible original player note lines,1,line,Intentional original note in editing field,J246-R004 frame 42,Direct display observation; applies only to this trial.
+246,story,visible original player note lines,1,line,Immediate reopen,J246-R004 frame 52,Direct display observation; applies only to this trial.
+246,story,visible original player note lines,1,line,Independent normal-save reload,J246-R008 frame 33,Original player text only; no new recovered message or narrative.
+246,contact,sector x,139,coordinate,Initial travel state,J246-R005 frame 30,Direct display observation; applies only to this trial.
+246,contact,sector y,115,coordinate,Initial travel state,J246-R005 frame 30,Direct display observation; applies only to this trial.
+246,contact,energy,18.4,display units,Initial travel state,J246-R005 frame 30,Direct display observation; applies only to this trial.
+246,contact,cargo fill,18,%,Initial travel state,J246-R005 frame 30,Direct display observation; applies only to this trial.
+246,contact,damage displayed,0,boolean,Initial travel state,J246-R005 frame 30,Direct display observation; applies only to this trial.
+246,contact,sector x,137,coordinate,Westward travel,J246-R005 frame 62,Direct display observation; applies only to this trial.
+246,contact,sector y,115,coordinate,Westward travel,J246-R005 frame 62,Direct display observation; applies only to this trial.
+246,contact,energy,17.74,display units,Westward travel,J246-R005 frame 62,Direct display observation; applies only to this trial.
+246,contact,requested fuel units,3,display units,Explicit tribute demand before refusal,J246-R005 frame 104,Direct display observation; applies only to this trial.
+246,contact,energy,17.7,display units,Explicit tribute demand before refusal,J246-R005 frame 104,Direct display observation; applies only to this trial.
+246,contact,negative choice highlighted,1,boolean,Explicit selection before transmission,J246-R005 frame 107,Direct display observation; applies only to this trial.
+246,contact,energy,17.7,display units,Negative response sent and communication ended,J246-R005 frame 112,"Direct display and f104 comparison; distinct from J242 accidental affirmative, not matched timing."
+246,contact,immediate energy change,0,display units,Negative response sent and communication ended,J246-R005 frame 112,"Direct display and f104 comparison; distinct from J242 accidental affirmative, not matched timing."
+246,contact,communication terminated,1,boolean,Negative response sent and communication ended,J246-R005 frame 112,"Direct display and f104 comparison; distinct from J242 accidental affirmative, not matched timing."
+246,contact,opponent armed report,1,boolean,"Opponent armed, own status before retreat attempt",J246-R005 frame 122,Direct display observation; applies only to this trial.
+246,contact,damage displayed,0,boolean,"Opponent armed, own status before retreat attempt",J246-R005 frame 122,Direct display observation; applies only to this trial.
+246,contact,energy,17.7,display units,"Opponent armed, own status before retreat attempt",J246-R005 frame 122,Direct display observation; applies only to this trial.
+246,contact,sector x,137,coordinate,Incoming missile report and wound status,J246-R005 frame 127,"No player firing; retreat unsuccessful on this observation, unsaved branch."
+246,contact,sector y,115,coordinate,Incoming missile report and wound status,J246-R005 frame 127,"No player firing; retreat unsuccessful on this observation, unsaved branch."
+246,contact,missile class report,2,class,Incoming missile report and wound status,J246-R005 frame 127,"No player firing; retreat unsuccessful on this observation, unsaved branch."
+246,contact,slight wounds report,1,boolean,Incoming missile report and wound status,J246-R005 frame 127,"No player firing; retreat unsuccessful on this observation, unsaved branch."
+246,contact,retreat sector change,0,sectors,Incoming missile report and wound status,J246-R005 frame 127,"No player firing; retreat unsuccessful on this observation, unsaved branch."

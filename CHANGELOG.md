@@ -1,5 +1,10 @@
 # Changelog
 
+## Journal 246 — 2026-12-25
+
+- Added one archive, 8 runs, 750 capture records, 750 recorded SHA-256 matches, 396 attempted inputs, 105 curated observations; no new missing captures or digest mismatches.
+- Specialist training, controlled depleted-tile revisit, actual system exploration, player log and contact; see findings for bounded unsuccessful trials.
+
 ## Journal 245 — 2026-12-25
 
 - Added one archive, 9 runs, 999 capture records, 997 recorded SHA-256 matches, 520 attempted inputs, 126 curated observations; no missing captures; 2 retained hash mismatches in aborted verification R009.

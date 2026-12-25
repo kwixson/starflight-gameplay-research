@@ -1,0 +1,2 @@
+journal,archive_filename,research_title,archive_bytes,archive_sha256,zip_crc,run_logs,capture_records,hash_match,hash_mismatch,file_missing,key_attempts,first_utc,last_utc,archive_crc32
+246,Starflight_Journal_246.zip,"Specialist training, depleted deposit revisit, bounded system survey, player log, controlled contact refusal",4250233,ebb96ad1e3192ec721007f166122ec25d6cf4bd26d6f85d0cbe25583f6ce3af4,pass,8,750,750,0,0,396,2026-12-25T21:28:36.231055+00:00,2026-12-25T21:34:12.081538+00:00,7ea3b1d1
