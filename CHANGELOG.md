@@ -1,5 +1,11 @@
 # Changelog
 
+## Journal 225 — 2026-12-24
+
+- Added one archive, 8 runs, 511 matching captures, 499 attempted inputs, 132 curated observations, no digest exceptions.
+- Ran maximum fuel purchase, magnesium retrieval, mixed-species docked care and colony recommendation persistence trials.
+- Normal-save checkpoints independently reopened; refer to findings for experimental limits.
+
 ## Journal 224 — 2026-12-24
 
 - Added one archive, 8 runs, 567 matching captures, 421 attempted inputs, 158 curated observations, no digest exceptions.

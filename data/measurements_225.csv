@@ -1,0 +1,133 @@
+journal,category,metric,value,unit,context,source_reference,qualification
+225,trade,fuel_volume,18.1,m³,Fuel purchase and independent manifests,J225-R001 frame 24,Direct display observation; limited to this trial.
+225,trade,balance,24275,MU,Fuel purchase and independent manifests,J225-R001 frame 24,Direct display observation; limited to this trial.
+225,trade,fuel_quote,1000,MU/m³,Fuel purchase and independent manifests,J225-R001 frame 24,Direct display observation; limited to this trial.
+225,trade,fuel_volume,42.3,m³,Fuel purchase and independent manifests,J225-R001 frame 46,Direct display observation; limited to this trial.
+225,trade,balance,75,MU,Fuel purchase and independent manifests,J225-R001 frame 46,Direct display observation; limited to this trial.
+225,trade,fuel_quote,1000,MU/m³,Fuel purchase and independent manifests,J225-R001 frame 46,Direct display observation; limited to this trial.
+225,trade,fuel_volume,42.3,m³,Fuel purchase and independent manifests,J225-R001 frame 49,Direct display observation; limited to this trial.
+225,trade,balance,75,MU,Fuel purchase and independent manifests,J225-R001 frame 49,Direct display observation; limited to this trial.
+225,trade,fuel_quote,1000,MU/m³,Fuel purchase and independent manifests,J225-R001 frame 49,Direct display observation; limited to this trial.
+225,trade,fuel_volume,42.3,m³,Fuel purchase and independent manifests,J225-R001 frame 54,Direct display observation; limited to this trial.
+225,trade,balance,75,MU,Fuel purchase and independent manifests,J225-R001 frame 54,Direct display observation; limited to this trial.
+225,trade,fuel_quote,1000,MU/m³,Fuel purchase and independent manifests,J225-R001 frame 54,Direct display observation; limited to this trial.
+225,trade,fuel_volume,42.3,m³,Fuel purchase and independent manifests,J225-R005 frame 25,Direct display observation; limited to this trial.
+225,trade,balance,75,MU,Fuel purchase and independent manifests,J225-R005 frame 25,Direct display observation; limited to this trial.
+225,trade,fuel_quote,1000,MU/m³,Fuel purchase and independent manifests,J225-R005 frame 25,Direct display observation; limited to this trial.
+225,trade,maximum_entry,24.2,m³,Displayed upper bound,J225-R001 frame 42,Direct display observation; limited to this trial.
+225,trade,actual_purchase,24.2,m³,Entered maximum and actual increase,J225-R001 frame 46,Direct display observation; limited to this trial.
+225,trade,actual_debit,24200,MU,Balance difference f24–46,J225-R001 frame 46,Calculated from displayed balances.
+225,trade,purchase_denial,insufficient funds,outcome,Fresh buy attempt after maximum purchase,J225-R001 frame 49,Direct display observation; limited to this trial.
+225,surface,energy,100,%,Rover deployment,J225-R002 frame 22,Direct display observation; limited to this trial.
+225,surface,vitality,100,%,Rover deployment,J225-R002 frame 22,Direct display observation; limited to this trial.
+225,surface,efficiency,18,%,Rover deployment,J225-R002 frame 22,Direct display observation; limited to this trial.
+225,surface,cargo,0,%,Rover deployment,J225-R002 frame 22,Direct display observation; limited to this trial.
+225,surface,ship_distance,1,km,Rover deployment,J225-R002 frame 22,Direct display observation; limited to this trial.
+225,surface,latitude,1,degrees north,Rover circuit sample,J225-R002 frame 52,Direct display observation; limited to this trial.
+225,surface,longitude,19,degrees east,Rover circuit sample,J225-R002 frame 52,Direct display observation; limited to this trial.
+225,surface,energy,97,%,Rover circuit sample,J225-R002 frame 52,Direct display observation; limited to this trial.
+225,surface,ship_distance,6,km,Rover circuit sample,J225-R002 frame 52,Direct display observation; limited to this trial.
+225,surface,vitality,100,%,Rover circuit sample,J225-R002 frame 52,Direct display observation; limited to this trial.
+225,surface,latitude,3,degrees north,Rover circuit sample,J225-R002 frame 56,Direct display observation; limited to this trial.
+225,surface,longitude,20,degrees east,Rover circuit sample,J225-R002 frame 56,Direct display observation; limited to this trial.
+225,surface,energy,93,%,Rover circuit sample,J225-R002 frame 56,Direct display observation; limited to this trial.
+225,surface,ship_distance,20,km,Rover circuit sample,J225-R002 frame 56,Direct display observation; limited to this trial.
+225,surface,vitality,100,%,Rover circuit sample,J225-R002 frame 56,Direct display observation; limited to this trial.
+225,surface,latitude,3,degrees north,Rover circuit sample,J225-R002 frame 68,Direct display observation; limited to this trial.
+225,surface,longitude,19,degrees east,Rover circuit sample,J225-R002 frame 68,Direct display observation; limited to this trial.
+225,surface,energy,90,%,Rover circuit sample,J225-R002 frame 68,Direct display observation; limited to this trial.
+225,surface,ship_distance,16,km,Rover circuit sample,J225-R002 frame 68,Direct display observation; limited to this trial.
+225,surface,vitality,100,%,Rover circuit sample,J225-R002 frame 68,Direct display observation; limited to this trial.
+225,surface,latitude,1,degrees north,Rover circuit sample,J225-R002 frame 83,Direct display observation; limited to this trial.
+225,surface,longitude,21,degrees east,Rover circuit sample,J225-R002 frame 83,Direct display observation; limited to this trial.
+225,surface,energy,85,%,Rover circuit sample,J225-R002 frame 83,Direct display observation; limited to this trial.
+225,surface,ship_distance,17,km,Rover circuit sample,J225-R002 frame 83,Direct display observation; limited to this trial.
+225,surface,vitality,100,%,Rover circuit sample,J225-R002 frame 83,Direct display observation; limited to this trial.
+225,surface,latitude,1,degrees north,Rover circuit sample,J225-R002 frame 85,Direct display observation; limited to this trial.
+225,surface,longitude,19,degrees east,Rover circuit sample,J225-R002 frame 85,Direct display observation; limited to this trial.
+225,surface,energy,82,%,Rover circuit sample,J225-R002 frame 85,Direct display observation; limited to this trial.
+225,surface,ship_distance,10,km,Rover circuit sample,J225-R002 frame 85,Direct display observation; limited to this trial.
+225,surface,vitality,100,%,Rover circuit sample,J225-R002 frame 85,Direct display observation; limited to this trial.
+225,surface,latitude,0,degrees north,Rover circuit sample,J225-R002 frame 87,Direct display observation; limited to this trial.
+225,surface,longitude,18,degrees east,Rover circuit sample,J225-R002 frame 87,Direct display observation; limited to this trial.
+225,surface,energy,79,%,Rover circuit sample,J225-R002 frame 87,Direct display observation; limited to this trial.
+225,surface,ship_distance,2,km,Rover circuit sample,J225-R002 frame 87,Direct display observation; limited to this trial.
+225,surface,vitality,100,%,Rover circuit sample,J225-R002 frame 87,Direct display observation; limited to this trial.
+225,surface,latitude,0,degrees north,Rover circuit sample,J225-R002 frame 89,Direct display observation; limited to this trial.
+225,surface,longitude,18,degrees east,Rover circuit sample,J225-R002 frame 89,Direct display observation; limited to this trial.
+225,surface,energy,78,%,Rover circuit sample,J225-R002 frame 89,Direct display observation; limited to this trial.
+225,surface,ship_distance,0,km,Rover circuit sample,J225-R002 frame 89,Direct display observation; limited to this trial.
+225,surface,vitality,100,%,Rover circuit sample,J225-R002 frame 89,Direct display observation; limited to this trial.
+225,mining,magnesium,2.5,m³,New ground mineral identified,J225-R002 frame 68,Direct display observation; limited to this trial.
+225,mining,magnesium_quote,200,MU/m³,New ground mineral identified,J225-R002 frame 68,Direct display observation; limited to this trial.
+225,mining,magnesium,2.5,m³,Actual full pickup,J225-R002 frame 77,Direct display observation; limited to this trial.
+225,mining,rover_cargo,5,%,Actual full pickup,J225-R002 frame 77,Direct display observation; limited to this trial.
+225,mining,vitality,100,%,Actual full pickup,J225-R002 frame 77,Direct display observation; limited to this trial.
+225,mining,energy,90,%,Actual full pickup,J225-R002 frame 77,Direct display observation; limited to this trial.
+225,mining,partial_pickup,not demonstrated,outcome,Pickup transferred all displayed deposit without observed amount prompt,J225-R002 frame 77,Direct display observation; limited to this trial.
+225,mining,gross_quote,500,MU,2.5 times 200,J225-R002 frame 77,"Calculated, not a sale."
+225,surface,energy_delta,-22,percentage points,Return minus deployment,J225-R002 frame 89,Route error and time not independently varied.
+225,surface,reboard,successful,outcome,Landed ship interior,J225-R002 frame 95,Direct display observation; limited to this trial.
+225,mining,magnesium,2.5,m³,Fresh ship cargo after return,J225-R002 frame 100,Direct display observation; limited to this trial.
+225,mining,tungsten,1.1,m³,Fresh ship cargo after return,J225-R002 frame 100,Direct display observation; limited to this trial.
+225,mining,chromium,7.9,m³,Fresh ship cargo after return,J225-R002 frame 100,Direct display observation; limited to this trial.
+225,mining,promethium,4.3,m³,Fresh ship cargo after return,J225-R002 frame 100,Direct display observation; limited to this trial.
+225,mining,fuel,13.4,m³,Fresh postreturn inventory,J225-R002 frame 105,Direct display observation; limited to this trial.
+225,crew,engineering,250,skill points,Engineer candidate record,J225-R003 frame 33,Direct display observation; limited to this trial.
+225,crew,vitality,100,%,Engineer candidate record,J225-R003 frame 33,Direct display observation; limited to this trial.
+225,crew,durability,8,display units,Engineer candidate record,J225-R003 frame 33,Direct display observation; limited to this trial.
+225,crew,medicine,80,skill points,Plant doctor record and unchanged role composition,J225-R003 frame 38,Direct display observation; limited to this trial.
+225,crew,human_roles,4,count,Plant doctor record and unchanged role composition,J225-R003 frame 38,Direct display observation; limited to this trial.
+225,crew,insectoid_roles,1,count,Plant doctor record and unchanged role composition,J225-R003 frame 38,Direct display observation; limited to this trial.
+225,crew,plant_roles,1,count,Plant doctor record and unchanged role composition,J225-R003 frame 38,Direct display observation; limited to this trial.
+225,crew,distinct_personnel,3,count,Plant doctor record and unchanged role composition,J225-R003 frame 38,Direct display observation; limited to this trial.
+225,crew,energy,2.0,display units,Actually boarded docked ship,J225-R003 frame 65,Direct display observation; limited to this trial.
+225,crew,cargo,4,%,Actually boarded docked ship,J225-R003 frame 65,Direct display observation; limited to this trial.
+225,crew,damage,none,category,Actually boarded docked ship,J225-R003 frame 65,Direct display observation; limited to this trial.
+225,crew,launch,not attempted,outcome,Actually boarded docked ship,J225-R003 frame 65,Direct display observation; limited to this trial.
+225,medical,vitality,79,%,Fresh docked examination: human,J225-R003 frame 81,Direct display observation; limited to this trial.
+225,medical,durability,6,display units,Fresh docked examination: human,J225-R003 frame 81,Direct display observation; limited to this trial.
+225,medical,wound,moderate,category,Fresh docked examination: human,J225-R003 frame 81,Direct display observation; limited to this trial.
+225,medical,vitality,100,%,Fresh docked examination: insectoid,J225-R003 frame 99,Direct display observation; limited to this trial.
+225,medical,durability,8,display units,Fresh docked examination: insectoid,J225-R003 frame 99,Direct display observation; limited to this trial.
+225,medical,wound,unwounded,category,Fresh docked examination: insectoid,J225-R003 frame 99,Direct display observation; limited to this trial.
+225,medical,vitality,100,%,Fresh docked examination: plant,J225-R003 frame 108,Direct display observation; limited to this trial.
+225,medical,durability,2,display units,Fresh docked examination: plant,J225-R003 frame 108,Direct display observation; limited to this trial.
+225,medical,wound,unwounded,category,Fresh docked examination: plant,J225-R003 frame 108,Direct display observation; limited to this trial.
+225,medical,vitality,79,%,Fresh docked examination: human,J225-R003 frame 115,Direct display observation; limited to this trial.
+225,medical,durability,6,display units,Fresh docked examination: human,J225-R003 frame 115,Direct display observation; limited to this trial.
+225,medical,wound,moderate,category,Fresh docked examination: human,J225-R003 frame 115,Direct display observation; limited to this trial.
+225,medical,treatment,started by plant physician,outcome,Actual treatment initiation,J225-R003 frame 90,Direct display observation; limited to this trial.
+225,medical,distinct_patient_cycle,insectoid after human,outcome,One downward selection after human,J225-R003 frame 95,Direct display observation; limited to this trial.
+225,medical,treatment,active,outcome,Fresh human exam,J225-R003 frame 115,Direct display observation; limited to this trial.
+225,medical,vitality_delta,0,percentage points,Fresh exam after initiation vs earlier exam,J225-R003 frame 115,Same displayed in-world date; not calibrated time or proof of no healing.
+225,exploration,specimen_volume,5.4,m³,Initial orbital cargo,J225-R004 frame 25,Direct display observation; limited to this trial.
+225,exploration,specimen_value,144,display units,Initial orbital cargo,J225-R004 frame 25,Direct display observation; limited to this trial.
+225,exploration,artifact_volume,0.3,m³,Initial orbital cargo,J225-R004 frame 25,Direct display observation; limited to this trial.
+225,exploration,artifact_value,15000,display units,Initial orbital cargo,J225-R004 frame 25,Direct display observation; limited to this trial.
+225,exploration,recommendation,logged,outcome,Actual new recommendation confirmed,J225-R004 frame 43,Not evidence of suitability or reward.
+225,exploration,recommendation,duplicate declined,outcome,Actual immediate repeat,J225-R004 frame 51,Direct display observation; limited to this trial.
+225,exploration,mass,1e+22,displayed tons,Fresh orbital sensor,J225-R004 frame 64,Direct display observation; limited to this trial.
+225,exploration,biological_index,34,index,Fresh orbital sensor,J225-R004 frame 64,Direct display observation; limited to this trial.
+225,exploration,mineral_index,20,index,Fresh orbital sensor,J225-R004 frame 64,Direct display observation; limited to this trial.
+225,exploration,orbit,2,number,Fresh planetary analysis,J225-R004 frame 68,Direct display observation; limited to this trial.
+225,exploration,gravity,2.5,G,Fresh planetary analysis,J225-R004 frame 68,Direct display observation; limited to this trial.
+225,exploration,surface,liquid predominant,category,Fresh planetary analysis,J225-R004 frame 68,Direct display observation; limited to this trial.
+225,exploration,atmosphere,moderate,category,Fresh planetary analysis,J225-R004 frame 68,Direct display observation; limited to this trial.
+225,exploration,global_weather,moderate,category,Fresh planetary analysis,J225-R004 frame 68,Direct display observation; limited to this trial.
+225,exploration,temperature,temperate to searing,category,Fresh planetary analysis,J225-R004 frame 68,Direct display observation; limited to this trial.
+225,exploration,recommendation,duplicate declined,outcome,Actual repeat after independent reopen,J225-R008 frame 22,Direct display observation; limited to this trial.
+225,exploration,specimen_volume,5.4,m³,Restored fresh cargo,J225-R008 frame 31,Direct display observation; limited to this trial.
+225,exploration,specimen_value,144,display units,Restored fresh cargo,J225-R008 frame 31,Direct display observation; limited to this trial.
+225,exploration,artifact_volume,0.3,m³,Restored fresh cargo,J225-R008 frame 31,Direct display observation; limited to this trial.
+225,exploration,artifact_value,15000,display units,Restored fresh cargo,J225-R008 frame 31,Direct display observation; limited to this trial.
+225,mining,magnesium,2.5,m³,Restored fresh landed cargo,J225-R006 frame 21,Direct display observation; limited to this trial.
+225,mining,tungsten,1.1,m³,Restored fresh landed cargo,J225-R006 frame 21,Direct display observation; limited to this trial.
+225,mining,chromium,7.9,m³,Restored fresh landed cargo,J225-R006 frame 21,Direct display observation; limited to this trial.
+225,mining,promethium,4.3,m³,Restored fresh landed cargo,J225-R006 frame 21,Direct display observation; limited to this trial.
+225,mining,fuel,13.4,m³,Restored fresh landed cargo,J225-R006 frame 26,Direct display observation; limited to this trial.
+225,exploration,fuel,11.7,m³,Restored fresh orbital cargo,J225-R008 frame 26,Direct display observation; limited to this trial.
+225,medical,vitality,79,%,Fresh restored docked human exam,J225-R007 frame 24,Direct display observation; limited to this trial.
+225,medical,durability,6,display units,Fresh restored docked human exam,J225-R007 frame 24,Direct display observation; limited to this trial.
+225,medical,wound,moderate,category,Fresh restored docked human exam,J225-R007 frame 24,Direct display observation; limited to this trial.
+225,medical,treatment,active,outcome,Fresh restored docked human exam,J225-R007 frame 24,Direct display observation; limited to this trial.

@@ -1,0 +1,2 @@
+journal,archive_filename,research_title,archive_bytes,archive_sha256,zip_crc,run_logs,capture_records,hash_match,hash_mismatch,file_missing,key_attempts,first_utc,last_utc,archive_crc32
+225,Starflight_Journal_225.zip,"Maximum fuel purchase, magnesium retrieval, mixed-species docked care and colony recommendation persistence",3312162,0f03427f946bd9152872c93d8a97ddf40cd20f87ab80721eb4e50ef8e86ad93e,pass,8,511,511,0,0,499,2026-12-25T00:26:43.988338+00:00,2026-12-25T00:35:43.877215+00:00,12a02381
