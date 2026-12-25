@@ -1,0 +1,128 @@
+journal,category,metric,value,unit,context,source_reference,qualification
+235,rover,energy,98,%,Restored surface state,J235-R001 frame 30,Direct display observation; applies only to this trial.
+235,rover,efficiency,33,%,Restored surface state,J235-R001 frame 30,Direct display observation; applies only to this trial.
+235,rover,cargo,0,%,Restored surface state,J235-R001 frame 30,Direct display observation; applies only to this trial.
+235,rover,crew_vitality,100,%,Restored surface state,J235-R001 frame 30,Direct display observation; applies only to this trial.
+235,rover,ship_range,3,km,Restored surface state,J235-R001 frame 30,Direct display observation; applies only to this trial.
+235,rover,latitude,31,degrees N,Restored surface state,J235-R001 frame 30,Direct display observation; applies only to this trial.
+235,rover,longitude,41,degrees W,Restored surface state,J235-R001 frame 30,Direct display observation; applies only to this trial.
+235,rover,energy,97,%,First return to ship range,J235-R001 frame 43,Direct display observation; applies only to this trial.
+235,rover,efficiency,75,%,First return to ship range,J235-R001 frame 43,Direct display observation; applies only to this trial.
+235,rover,cargo,0,%,First return to ship range,J235-R001 frame 43,Direct display observation; applies only to this trial.
+235,rover,crew_vitality,100,%,First return to ship range,J235-R001 frame 43,Direct display observation; applies only to this trial.
+235,rover,ship_range,0,km,First return to ship range,J235-R001 frame 43,Direct display observation; applies only to this trial.
+235,rover,latitude,31,degrees N,First return to ship range,J235-R001 frame 43,Direct display observation; applies only to this trial.
+235,rover,longitude,42,degrees W,First return to ship range,J235-R001 frame 43,Direct display observation; applies only to this trial.
+235,rover,energy,95,%,Fungoid present on surface before collection,J235-R001 frame 79,Direct display observation; applies only to this trial.
+235,rover,efficiency,39,%,Fungoid present on surface before collection,J235-R001 frame 79,Direct display observation; applies only to this trial.
+235,rover,cargo,0,%,Fungoid present on surface before collection,J235-R001 frame 79,Direct display observation; applies only to this trial.
+235,rover,crew_vitality,100,%,Fungoid present on surface before collection,J235-R001 frame 79,Direct display observation; applies only to this trial.
+235,rover,ship_range,12,km,Fungoid present on surface before collection,J235-R001 frame 79,Direct display observation; applies only to this trial.
+235,rover,latitude,29,degrees N,Fungoid present on surface before collection,J235-R001 frame 79,Direct display observation; applies only to this trial.
+235,rover,longitude,42,degrees W,Fungoid present on surface before collection,J235-R001 frame 79,Direct display observation; applies only to this trial.
+235,ecology,bio_data_volume,0.0,display volume,After data recording at same site,J235-R001 frame 91,Observed before physical capture; no actual sale.
+235,ecology,bio_data_value,127,display value,After data recording at same site,J235-R001 frame 91,Observed before physical capture; no actual sale.
+235,ecology,cargo,0,%,After data recording at same site,J235-R001 frame 91,Observed before physical capture; no actual sale.
+235,ecology,surface_specimen_listed,1,boolean,After data recording at same site,J235-R001 frame 91,Observed before physical capture; no actual sale.
+235,ecology,specimen_volume,16.3,display volume,After specimen capture at same site,J235-R001 frame 118,Direct display; neither value is realized trade revenue.
+235,ecology,specimen_value,1017,display value,After specimen capture at same site,J235-R001 frame 118,Direct display; neither value is realized trade revenue.
+235,ecology,bio_data_volume,0.0,display volume,After specimen capture at same site,J235-R001 frame 118,Direct display; neither value is realized trade revenue.
+235,ecology,bio_data_value,127,display value,After specimen capture at same site,J235-R001 frame 118,Direct display; neither value is realized trade revenue.
+235,ecology,cargo,32,%,After specimen capture at same site,J235-R001 frame 118,Direct display; neither value is realized trade revenue.
+235,ecology,surface_specimen_listed,0,boolean,After specimen capture at same site,J235-R001 frame 118,Direct display; neither value is realized trade revenue.
+235,ecology,crew_vitality,100,%,After specimen capture at same site,J235-R001 frame 118,Direct display; neither value is realized trade revenue.
+235,rover,energy,93,%,Return to ship before cargo transfer,J235-R001 frame 129,Direct display observation; applies only to this trial.
+235,rover,efficiency,75,%,Return to ship before cargo transfer,J235-R001 frame 129,Direct display observation; applies only to this trial.
+235,rover,cargo,32,%,Return to ship before cargo transfer,J235-R001 frame 129,Direct display observation; applies only to this trial.
+235,rover,crew_vitality,100,%,Return to ship before cargo transfer,J235-R001 frame 129,Direct display observation; applies only to this trial.
+235,rover,ship_range,0,km,Return to ship before cargo transfer,J235-R001 frame 129,Direct display observation; applies only to this trial.
+235,rover,latitude,31,degrees N,Return to ship before cargo transfer,J235-R001 frame 129,Direct display observation; applies only to this trial.
+235,rover,longitude,42,degrees W,Return to ship before cargo transfer,J235-R001 frame 129,Direct display observation; applies only to this trial.
+235,ecology,cargo_transfer_message,1,boolean,Boarding from rover,J235-R001 frame 131,Direct display observation; applies only to this trial.
+235,cargo,fuel_volume,12.5,display volume,Ship cargo following transfer,J235-R001 frame 143,Direct display observation; applies only to this trial.
+235,cargo,bio_data_volume,0.0,display volume,Ship cargo following transfer,J235-R001 frame 143,Direct display observation; applies only to this trial.
+235,cargo,bio_data_value,127,display value,Ship cargo following transfer,J235-R001 frame 143,Direct display observation; applies only to this trial.
+235,cargo,specimen_volume,16.3,display volume,Ship specimen following transfer,J235-R001 frame 148,Direct display observation; applies only to this trial.
+235,cargo,specimen_value,1017,display value,Ship specimen following transfer,J235-R001 frame 148,Direct display observation; applies only to this trial.
+235,repair,sensor_efficiency,62,%,Restored sensor repair,J235-R002 frame 30,Direct display observation; applies only to this trial.
+235,repair,sensor_operative,1,boolean,Restored sensor repair,J235-R002 frame 30,Direct display observation; applies only to this trial.
+235,repair,sensor_repair_days_estimate,2,days,Restored sensor repair,J235-R002 frame 30,Direct display observation; applies only to this trial.
+235,repair,sensor_active_repair,1,boolean,Restored sensor repair,J235-R002 frame 30,Direct display observation; applies only to this trial.
+235,repair,contact_markers,3,count,Restored sensor repair,J235-R002 frame 30,Direct display observation; applies only to this trial.
+235,communications,incoming_greeting_displayed,1,boolean,"Damaged encounter, incoming self-identified Veloxi",J235-R002 frame 41,Receipt/display observed; no inference that outgoing communication works.
+235,communications,response_completed,0,boolean,Actual response attempt refused as inoperative,J235-R002 frame 67,Failed trial; no answer transmitted.
+235,repair,engine_efficiency,78,%,Engine readout during damaged encounter,J235-R002 frame 77,Direct display observation; applies only to this trial.
+235,repair,engine_operative,1,boolean,Engine readout during damaged encounter,J235-R002 frame 77,Direct display observation; applies only to this trial.
+235,repair,engine_repair_days_estimate,1,days,Engine readout during damaged encounter,J235-R002 frame 77,Direct display observation; applies only to this trial.
+235,repair,communications_efficiency,42,%,Communications readout after response failure,J235-R002 frame 83,Direct display observation; applies only to this trial.
+235,repair,communications_operative,0,boolean,Communications readout after response failure,J235-R002 frame 83,Direct display observation; applies only to this trial.
+235,repair,communications_repair_days_estimate,3,days,Communications readout after response failure,J235-R002 frame 83,Direct display observation; applies only to this trial.
+235,repair,communications_active_repair,1,boolean,After redirecting repair priority,J235-R002 frame 99,Direct display observation; applies only to this trial.
+235,repair,communications_active_repair,1,boolean,Engine switch declined; existing repair continues,J235-R002 frame 110,Direct display observation; applies only to this trial.
+235,navigation,sector_x,116,coordinate,Restored sector before outward trip,J235-R003 frame 30,Direct display observation; applies only to this trial.
+235,navigation,sector_y,145,coordinate,Restored sector before outward trip,J235-R003 frame 30,Direct display observation; applies only to this trial.
+235,navigation,energy,11.2,display units,Restored sector before outward trip,J235-R003 frame 30,Direct display observation; applies only to this trial.
+235,navigation,cargo,27,%,Restored sector before outward trip,J235-R003 frame 30,Direct display observation; applies only to this trial.
+235,navigation,sector_x,111,coordinate,Position before map,J235-R003 frame 58,Direct display observation; applies only to this trial.
+235,navigation,sector_y,142,coordinate,Position before map,J235-R003 frame 58,Direct display observation; applies only to this trial.
+235,navigation,energy,9.04,display units,Position before map,J235-R003 frame 58,Direct display observation; applies only to this trial.
+235,navigation,destination_x,123,coordinate,Map cursor route estimate; not committed,J235-R003 frame 63,Cursor-selected estimate only; no route committed.
+235,navigation,destination_y,107,coordinate,Map cursor route estimate; not committed,J235-R003 frame 63,Cursor-selected estimate only; no route committed.
+235,navigation,distance,35,display distance,Map cursor route estimate; not committed,J235-R003 frame 63,Cursor-selected estimate only; no route committed.
+235,navigation,fuel_estimate,16,display fuel units,Map cursor route estimate; not committed,J235-R003 frame 63,Cursor-selected estimate only; no route committed.
+235,navigation,sector_x,113,coordinate,Before new contact,J235-R003 frame 87,Direct display observation; applies only to this trial.
+235,navigation,sector_y,140,coordinate,Before new contact,J235-R003 frame 87,Direct display observation; applies only to this trial.
+235,navigation,energy,8.22,display units,Before new contact,J235-R003 frame 87,Direct display observation; applies only to this trial.
+235,navigation,cargo,24,%,Before new contact,J235-R003 frame 87,Direct display observation; applies only to this trial.
+235,contact,energy,8.04,display units,New unidentified marker,J235-R003 frame 97,Direct display observation; applies only to this trial.
+235,contact,contact_markers,1,count,New unidentified marker,J235-R003 frame 97,Direct display observation; applies only to this trial.
+235,contact,sensor_mass,300,tons,Positive targeted vessel reading,J235-R003 frame 131,Instrument readout only; no actual mass or material sampling.
+235,contact,bio_index,100,index,Positive targeted vessel reading,J235-R003 frame 131,Instrument readout only; no actual mass or material sampling.
+235,contact,energy_index,100,index,Positive targeted vessel reading,J235-R003 frame 131,Instrument readout only; no actual mass or material sampling.
+235,contact,reported_constituents,3,count,Positive targeted vessel reading,J235-R003 frame 131,Instrument readout only; no actual mass or material sampling.
+235,contact,reported_relative_size,2,times own ship,Analysis of targeted reading,J235-R003 frame 136,Direct display observation; applies only to this trial.
+235,contact,type_resolved,0,boolean,Analysis of targeted reading,J235-R003 frame 136,Direct display observation; applies only to this trial.
+235,contact,shield_status_resolved,0,boolean,Analysis of targeted reading,J235-R003 frame 136,Direct display observation; applies only to this trial.
+235,contact,weapon_status_resolved,0,boolean,Analysis of targeted reading,J235-R003 frame 136,Direct display observation; applies only to this trial.
+235,crew,vitality,43,points,Wounded exam during new encounter,J235-R003 frame 155,Direct display observation; applies only to this trial.
+235,crew,durability,6,points,Wounded exam during new encounter,J235-R003 frame 155,Direct display observation; applies only to this trial.
+235,crew,treatment_started,1,boolean,Wounded crew treatment,J235-R003 frame 162,Explicit treatment start; recovery not yet established.
+235,communications,incoming_greeting_displayed,1,boolean,New encounter self-identified Veloxi,J235-R003 frame 169,Self-report not a definitive link to sensor target.
+235,navigation,sector_x,175,coordinate,Frontier orbit restored,J235-R004 frame 30,Direct display observation; applies only to this trial.
+235,navigation,sector_y,94,coordinate,Frontier orbit restored,J235-R004 frame 30,Direct display observation; applies only to this trial.
+235,navigation,orbit,8,index,Frontier orbit restored,J235-R004 frame 30,Direct display observation; applies only to this trial.
+235,navigation,energy,15.2,display units,Frontier orbit restored,J235-R004 frame 30,Direct display observation; applies only to this trial.
+235,navigation,cargo,15,%,Frontier orbit restored,J235-R004 frame 30,Direct display observation; applies only to this trial.
+235,navigation,orbit_range_reached,0,boolean,Attempted departure/re-approach outside range,J235-R004 frame 73,"Failed/limited maneuver, not evidence of impossibility."
+235,exploration,positive_sensor_result,0,boolean,First targeted scan returned empty,J235-R004 frame 118,"Failed target acquisition, not evidence no object exists."
+235,exploration,positive_sensor_result,0,boolean,Second targeted scan returned empty,J235-R004 frame 136,"Failed target acquisition, not evidence no object exists."
+235,navigation,sector_x,175,coordinate,Status after bounded frontier tests,J235-R004 frame 141,Direct display observation; applies only to this trial.
+235,navigation,sector_y,94,coordinate,Status after bounded frontier tests,J235-R004 frame 141,Direct display observation; applies only to this trial.
+235,navigation,energy,15.2,display units,Status after bounded frontier tests,J235-R004 frame 141,Direct display observation; applies only to this trial.
+235,navigation,cargo,15,%,Status after bounded frontier tests,J235-R004 frame 141,Direct display observation; applies only to this trial.
+235,crew,vitality,100,points,Independent healthy crew exam,J235-R004 frame 166,Direct display observation; applies only to this trial.
+235,crew,durability,6,points,Independent healthy crew exam,J235-R004 frame 166,Direct display observation; applies only to this trial.
+235,crew,treatment_started,0,boolean,Healthy crew treatment rejected as unnecessary,J235-R004 frame 171,Actual attempted treatment; no claim about recovery rates.
+235,cargo,specimen_volume,16.3,display volume,Independent reopened specimen entry,J235-R005 frame 35,"Independent checkpoint validation, not a new collection."
+235,cargo,specimen_value,1017,display value,Independent reopened specimen entry,J235-R005 frame 35,"Independent checkpoint validation, not a new collection."
+235,cargo,bio_data_volume,0.0,display volume,Independent reopened bio-data entry,J235-R005 frame 39,"Independent checkpoint validation, not a new collection."
+235,cargo,bio_data_value,127,display value,Independent reopened bio-data entry,J235-R005 frame 39,"Independent checkpoint validation, not a new collection."
+235,cargo,fuel_volume,12.5,display volume,Independent reopened bio-data entry,J235-R005 frame 39,"Independent checkpoint validation, not a new collection."
+235,repair,communications_active_repair,1,boolean,Independent reopen of redirected repair,J235-R006 frame 30,"Independent checkpoint validation, not a separate new repair treatment."
+235,communications,friendly_response_transmitted,1,boolean,New encounter actual outgoing introduction,J235-R003 frame 190,Direct display observation; applies only to this trial.
+235,communications,tribute_requested,3,display units,Friendly response followed by tribute demand,J235-R003 frame 197,"Requested, not yet measured transaction debit."
+235,communications,tribute_agreed,1,boolean,Affirmative response transmitted and alien replied,J235-R003 frame 205,Direct display observation; applies only to this trial.
+235,communications,encounter_terminated,1,boolean,After agreed tribute and communications termination,J235-R003 frame 225,Direct display observation; applies only to this trial.
+235,navigation,energy,8.1,display units,"Before dialogue, last displayed status",J235-R003 frame 106,Direct display observation; applies only to this trial.
+235,navigation,cargo,24,%,"Before dialogue, last displayed status",J235-R003 frame 106,Direct display observation; applies only to this trial.
+235,navigation,sector_x,114,coordinate,After encounter departure,J235-R003 frame 225,Direct display observation; applies only to this trial.
+235,navigation,sector_y,140,coordinate,After encounter departure,J235-R003 frame 225,Direct display observation; applies only to this trial.
+235,navigation,energy,5.1,display units,After encounter departure,J235-R003 frame 225,Direct display observation; applies only to this trial.
+235,navigation,cargo,21,%,After encounter departure,J235-R003 frame 225,Direct display observation; applies only to this trial.
+235,cargo,fuel_volume,5.1,display volume,Captain cargo after encounter,J235-R003 frame 247,Direct display observation; applies only to this trial.
+235,communications,energy_change,-3.0,display units,Status change f106 to f225 after agreeing tribute,J235-R003 frame 225,"Derived interval difference, consistent with tribute debit but includes time and encounter departure; not isolated cost."
+235,communications,cargo_change,-3,percentage points,Status change f106 to f225,J235-R003 frame 225,Derived interval change; not isolated tribute effect.
+235,navigation,sector_x,114,coordinate,Independent reopened post-tribute status,J235-R007 frame 30,"Independent checkpoint validation, not a new encounter or transaction."
+235,navigation,sector_y,140,coordinate,Independent reopened post-tribute status,J235-R007 frame 30,"Independent checkpoint validation, not a new encounter or transaction."
+235,navigation,energy,5.1,display units,Independent reopened post-tribute status,J235-R007 frame 30,"Independent checkpoint validation, not a new encounter or transaction."
+235,navigation,cargo,21,%,Independent reopened post-tribute status,J235-R007 frame 30,"Independent checkpoint validation, not a new encounter or transaction."

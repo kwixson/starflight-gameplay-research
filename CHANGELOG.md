@@ -1,5 +1,11 @@
 # Changelog
 
+## Journal 235 — 2026-12-25
+
+- Added one archive, 7 runs, 849 matching captures, 527 attempted inputs, 127 curated observations, no digest exceptions.
+- Compared biological data recording and specimen capture, verified cargo transfer, tested incoming versus outbound communications, observed a new encounter and treated wounded crew.
+- Three normal-save checkpoints independently reopened. Displayed values are not realized sale proceeds; tribute interval change is not an isolated debit.
+
 ## Journal 234 — 2026-12-25
 
 - Added one archive, 7 runs, 594 matching captures, 509 attempted inputs, 139 curated observations, no digest exceptions.

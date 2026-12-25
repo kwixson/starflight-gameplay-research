@@ -1,0 +1,2 @@
+journal,archive_filename,research_title,archive_bytes,archive_sha256,zip_crc,run_logs,capture_records,hash_match,hash_mismatch,file_missing,key_attempts,first_utc,last_utc,archive_crc32
+235,Starflight_Journal_235.zip,"Biological data and specimen transfer, communications repair, encounter and medical treatment",4269156,ce366e4e3d67beeea14cdeeffb4ac268d3af4ccfbf9252dd88911c337e9d2b1b,pass,7,849,849,0,0,527,2026-12-25T10:20:42.054380+00:00,2026-12-25T10:32:47.792565+00:00,1c1b6fed
