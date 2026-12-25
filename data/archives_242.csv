@@ -1,0 +1,2 @@
+journal,archive_filename,research_title,archive_bytes,archive_sha256,zip_crc,run_logs,capture_records,hash_match,hash_mismatch,file_missing,key_attempts,first_utc,last_utc,archive_crc32
+242,Starflight_Journal_242.zip,"Contact aftermath, positive mineral transfer, offset story-site approach, and communications training",5188611,69fc65d189a5d52005b6f2a35a4794a35ba657f20de24a61bacd0b44294f1c3b,pass,9,944,944,0,0,454,2026-12-25T17:21:47.057461+00:00,2026-12-25T17:34:39.919936+00:00,350a9a6e

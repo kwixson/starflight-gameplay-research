@@ -1,0 +1,126 @@
+journal,category,metric,value,unit,context,source_reference,qualification
+242,travel,sector_x,139,sector,departure source,J242-R001 frame 30,Direct display observation; applies only to this trial.
+242,travel,sector_y,115,sector,departure source,J242-R001 frame 30,Direct display observation; applies only to this trial.
+242,travel,ship_energy,18.4,display units,departure source,J242-R001 frame 30,Direct display observation; applies only to this trial.
+242,travel,cargo_occupancy,18,%,departure source,J242-R001 frame 30,Direct display observation; applies only to this trial.
+242,travel,sector_x,138,sector,actual west travel,J242-R001 frame 48,Direct display observation; applies only to this trial.
+242,travel,sector_y,115,sector,actual west travel,J242-R001 frame 48,Direct display observation; applies only to this trial.
+242,travel,ship_energy,18.34,display units,actual west travel,J242-R001 frame 48,Direct display observation; applies only to this trial.
+242,travel,sector_x,136,sector,actual west travel,J242-R001 frame 54,Direct display observation; applies only to this trial.
+242,travel,sector_y,115,sector,actual west travel,J242-R001 frame 54,Direct display observation; applies only to this trial.
+242,travel,ship_energy,17.92,display units,actual west travel,J242-R001 frame 54,Direct display observation; applies only to this trial.
+242,communication,sector_x,136,sector,unsolicited self-identified contact,J242-R001 frame 60,Direct display observation; applies only to this trial.
+242,communication,sector_y,115,sector,unsolicited self-identified contact,J242-R001 frame 60,Direct display observation; applies only to this trial.
+242,communication,ship_energy,17.2,display units,unsolicited self-identified contact,J242-R001 frame 60,Direct display observation; applies only to this trial.
+242,communication,cargo_occupancy,17,%,unsolicited self-identified contact,J242-R001 frame 60,Direct display observation; applies only to this trial.
+242,communication,requested_fuel,3,display units,affirmative to tribute demand; input timing uncontrolled,J242-R001 frame 84,"Observed demand, outgoing affirmative and concurrent display change. Not controlled proof of a general transaction rule."
+242,communication,ship_energy,14.2,display units,affirmative to tribute demand; input timing uncontrolled,J242-R001 frame 84,"Observed demand, outgoing affirmative and concurrent display change. Not controlled proof of a general transaction rule."
+242,communication,cargo_occupancy,14,%,affirmative to tribute demand; input timing uncontrolled,J242-R001 frame 84,"Observed demand, outgoing affirmative and concurrent display change. Not controlled proof of a general transaction rule."
+242,communication,energy_difference_from_f60,-3.0,display units,affirmative to tribute demand; input timing uncontrolled,J242-R001 frame 84,"Observed demand, outgoing affirmative and concurrent display change. Not controlled proof of a general transaction rule."
+242,combat,incoming_missile_class,2,class,after explicitly ending exchange,J242-R001 frame 115,"Displayed incoming-missile report; earlier exchange also varied, not isolated causation."
+242,combat,sector_x,136,sector,failed retreat with indicated engine malfunction,J242-R001 frame 127,Failed trial; actual destination not reached. Prior normal save preserved.
+242,combat,sector_y,115,sector,failed retreat with indicated engine malfunction,J242-R001 frame 127,Failed trial; actual destination not reached. Prior normal save preserved.
+242,combat,maneuver_success,0,boolean,failed retreat with indicated engine malfunction,J242-R001 frame 127,Failed trial; actual destination not reached. Prior normal save preserved.
+242,sensors,mass,500,tons,positive target scan,J242-R002 frame 50,Direct reported values; affiliation unestablished.
+242,sensors,biology,100,display units,positive target scan,J242-R002 frame 50,Direct reported values; affiliation unestablished.
+242,sensors,energy,100,display units,positive target scan,J242-R002 frame 50,Direct reported values; affiliation unestablished.
+242,sensors,reported_size_ratio,4,ratio,positive vessel analysis,J242-R002 frame 54,Report relative to own ship; shield and weapon unknown.
+242,sensors,current_target_scan_success,0,boolean,repeat scan after encounter departed,J242-R002 frame 70,Failed scan in empty view; no claim of sensor malfunction.
+242,surface,latitude,22,deg N,offset landing rover,J242-R003 frame 94,Direct display observation; applies only to this trial.
+242,surface,longitude,99,deg W,offset landing rover,J242-R003 frame 94,Direct display observation; applies only to this trial.
+242,surface,rover_energy,100,%,offset landing rover,J242-R003 frame 94,Direct display observation; applies only to this trial.
+242,surface,display_efficiency,69,%,offset landing rover,J242-R003 frame 94,Direct display observation; applies only to this trial.
+242,surface,rover_cargo,0,%,offset landing rover,J242-R003 frame 94,Direct display observation; applies only to this trial.
+242,surface,vitality,100,%,offset landing rover,J242-R003 frame 94,Direct display observation; applies only to this trial.
+242,surface,ship_range,1,km,offset landing rover,J242-R003 frame 94,Direct display observation; applies only to this trial.
+242,surface,gravity,1.8,G,offset landing rover,J242-R003 frame 94,Direct display observation; applies only to this trial.
+242,surface,latitude,22,deg N,eastward approach to known story site,J242-R003 frame 119,"Positive observation along a different landing approach, not complete site survey."
+242,surface,longitude,97,deg W,eastward approach to known story site,J242-R003 frame 119,"Positive observation along a different landing approach, not complete site survey."
+242,surface,rover_energy,99,%,eastward approach to known story site,J242-R003 frame 119,"Positive observation along a different landing approach, not complete site survey."
+242,surface,display_efficiency,52,%,eastward approach to known story site,J242-R003 frame 119,"Positive observation along a different landing approach, not complete site survey."
+242,surface,rover_cargo,0,%,eastward approach to known story site,J242-R003 frame 119,"Positive observation along a different landing approach, not complete site survey."
+242,surface,vitality,100,%,eastward approach to known story site,J242-R003 frame 119,"Positive observation along a different landing approach, not complete site survey."
+242,surface,ship_range,8,km,eastward approach to known story site,J242-R003 frame 119,"Positive observation along a different landing approach, not complete site survey."
+242,surface,local_message_count,1,displayed item,eastward approach to known story site,J242-R003 frame 119,"Positive observation along a different landing approach, not complete site survey."
+242,mining,platinum_volume,8.6,display volume,initial ship manifest,J242-R004 frame 33,Direct display observation; applies only to this trial.
+242,mining,gold_volume,3.6,display volume,initial ship manifest,J242-R004 frame 33,Direct display observation; applies only to this trial.
+242,mining,fuel_volume,13.8,display volume,initial ship manifest,J242-R004 frame 33,Direct display observation; applies only to this trial.
+242,mining,iron_present,0,boolean,initial ship manifest,J242-R004 frame 33,Direct display observation; applies only to this trial.
+242,mining,latitude,0,deg,initial rover,J242-R004 frame 40,Direct display observation; applies only to this trial.
+242,mining,longitude,110,deg W,initial rover,J242-R004 frame 40,Direct display observation; applies only to this trial.
+242,mining,rover_energy,100,%,initial rover,J242-R004 frame 40,Direct display observation; applies only to this trial.
+242,mining,display_efficiency,20,%,initial rover,J242-R004 frame 40,Direct display observation; applies only to this trial.
+242,mining,rover_cargo,0,%,initial rover,J242-R004 frame 40,Direct display observation; applies only to this trial.
+242,mining,vitality,100,%,initial rover,J242-R004 frame 40,Direct display observation; applies only to this trial.
+242,mining,ship_range,1,km,initial rover,J242-R004 frame 40,Direct display observation; applies only to this trial.
+242,mining,latitude,1,deg N,new local iron listing,J242-R004 frame 104,Local listing; value column is not a realized sale.
+242,mining,longitude,109,deg W,new local iron listing,J242-R004 frame 104,Local listing; value column is not a realized sale.
+242,mining,rover_energy,97,%,new local iron listing,J242-R004 frame 104,Local listing; value column is not a realized sale.
+242,mining,display_efficiency,18,%,new local iron listing,J242-R004 frame 104,Local listing; value column is not a realized sale.
+242,mining,ship_range,7,km,new local iron listing,J242-R004 frame 104,Local listing; value column is not a realized sale.
+242,mining,iron_volume,2.5,display volume,new local iron listing,J242-R004 frame 104,Local listing; value column is not a realized sale.
+242,mining,iron_value_column,60,display units,new local iron listing,J242-R004 frame 104,Local listing; value column is not a realized sale.
+242,mining,iron_volume,2.5,display volume,post-pickup rover manifest,J242-R004 frame 115,Direct display observation; applies only to this trial.
+242,mining,rover_cargo,5,%,post-pickup rover manifest,J242-R004 frame 115,Direct display observation; applies only to this trial.
+242,mining,rover_energy,97,%,post-pickup rover manifest,J242-R004 frame 115,Direct display observation; applies only to this trial.
+242,mining,vitality,100,%,post-pickup rover manifest,J242-R004 frame 115,Direct display observation; applies only to this trial.
+242,mining,rover_energy,95,%,return to ship,J242-R004 frame 124,Direct display observation; applies only to this trial.
+242,mining,display_efficiency,20,%,return to ship,J242-R004 frame 124,Direct display observation; applies only to this trial.
+242,mining,rover_cargo,5,%,return to ship,J242-R004 frame 124,Direct display observation; applies only to this trial.
+242,mining,vitality,100,%,return to ship,J242-R004 frame 124,Direct display observation; applies only to this trial.
+242,mining,ship_range,1,km,return to ship,J242-R004 frame 124,Direct display observation; applies only to this trial.
+242,mining,iron_volume,2.5,display volume,fresh ship manifest after boarding,J242-R004 frame 137,Direct display observation; applies only to this trial.
+242,mining,platinum_volume,8.6,display volume,fresh ship manifest after boarding,J242-R004 frame 137,Direct display observation; applies only to this trial.
+242,mining,gold_volume,3.6,display volume,fresh ship manifest after boarding,J242-R004 frame 137,Direct display observation; applies only to this trial.
+242,mining,fuel_volume,13.8,display volume,fresh ship manifest after boarding,J242-R004 frame 137,Direct display observation; applies only to this trial.
+242,crew,communications_skill,30,points,before communications training,J242-R005 frame 141,Direct display observation; applies only to this trial.
+242,crew,learning_rate,9,display units,before communications training,J242-R005 frame 141,Direct display observation; applies only to this trial.
+242,crew,vitality,100,%,before communications training,J242-R005 frame 141,Direct display observation; applies only to this trial.
+242,crew,durability,6,display units,before communications training,J242-R005 frame 141,Direct display observation; applies only to this trial.
+242,crew,balance,4845,MU,training quote,J242-R005 frame 155,Direct display observation; applies only to this trial.
+242,crew,session_cost,300,MU/session,training quote,J242-R005 frame 155,Direct display observation; applies only to this trial.
+242,crew,maximum_sessions_offered,16,sessions,training quote,J242-R005 frame 155,Direct display observation; applies only to this trial.
+242,crew,communications_skill,48,points,after two sessions,J242-R005 frame 161,Direct display observation; applies only to this trial.
+242,crew,skill_gain,18,points,after two sessions,J242-R005 frame 161,Direct display observation; applies only to this trial.
+242,crew,sessions_purchased,2,sessions,after two sessions,J242-R005 frame 161,Direct display observation; applies only to this trial.
+242,crew,vitality,100,%,after two sessions,J242-R005 frame 161,Direct display observation; applies only to this trial.
+242,story,rover_message_count,1,displayed item,message recorded to rover,J242-R003 frame 187,Message transferred into rover listing; no volume inference.
+242,story,surface_message_count,0,displayed item,message recorded to rover,J242-R003 frame 187,Message transferred into rover listing; no volume inference.
+242,story,rover_cargo,0,%,message recorded to rover,J242-R003 frame 187,Message transferred into rover listing; no volume inference.
+242,surface,latitude,22,deg N,return from message site,J242-R003 frame 196,Direct display observation; applies only to this trial.
+242,surface,longitude,99,deg W,return from message site,J242-R003 frame 196,Direct display observation; applies only to this trial.
+242,surface,rover_energy,98,%,return from message site,J242-R003 frame 196,Direct display observation; applies only to this trial.
+242,surface,display_efficiency,69,%,return from message site,J242-R003 frame 196,Direct display observation; applies only to this trial.
+242,surface,ship_range,1,km,return from message site,J242-R003 frame 196,Direct display observation; applies only to this trial.
+242,surface,vitality,100,%,return from message site,J242-R003 frame 196,Direct display observation; applies only to this trial.
+242,crew,balance,4245,MU,fresh quote after purchase,J242-R005 frame 172,Observed actual balance decrease equals two quoted sessions. Not a general cost/skill formula.
+242,crew,balance_difference,-600,MU,fresh quote after purchase,J242-R005 frame 172,Observed actual balance decrease equals two quoted sessions. Not a general cost/skill formula.
+242,crew,session_cost,300,MU/session,fresh quote after purchase,J242-R005 frame 172,Observed actual balance decrease equals two quoted sessions. Not a general cost/skill formula.
+242,crew,maximum_sessions_offered,14,sessions,fresh quote after purchase,J242-R005 frame 172,Observed actual balance decrease equals two quoted sessions. Not a general cost/skill formula.
+242,crew,communications_skill,48,points,fresh quote after purchase,J242-R005 frame 172,Observed actual balance decrease equals two quoted sessions. Not a general cost/skill formula.
+242,story,stated_initial_funding,12000,MU,"mission notice, not current balance",J242-R005 frame 77,"Fictional notice claim, not current account measurement."
+242,mining,iron_volume,2.5,display volume,independent reopening and fresh ship manifest,J242-R007 frame 33,Direct display observation; applies only to this trial.
+242,mining,platinum_volume,8.6,display volume,independent reopening and fresh ship manifest,J242-R007 frame 33,Direct display observation; applies only to this trial.
+242,mining,gold_volume,3.6,display volume,independent reopening and fresh ship manifest,J242-R007 frame 33,Direct display observation; applies only to this trial.
+242,mining,fuel_volume,13.8,display volume,independent reopening and fresh ship manifest,J242-R007 frame 33,Direct display observation; applies only to this trial.
+242,sensors,sector_x,116,sector,negative repeat status,J242-R002 frame 58,Direct display observation; applies only to this trial.
+242,sensors,sector_y,144,sector,negative repeat status,J242-R002 frame 58,Direct display observation; applies only to this trial.
+242,sensors,ship_energy,11.2,display units,negative repeat status,J242-R002 frame 58,Direct display observation; applies only to this trial.
+242,sensors,cargo_occupancy,27,%,negative repeat status,J242-R002 frame 58,Direct display observation; applies only to this trial.
+242,story,ship_message_count,1,displayed item,fresh ship manifest after message transfer,J242-R003 frame 209,Direct display observation; applies only to this trial.
+242,story,fuel_volume,10.8,display volume,fresh ship manifest after message transfer,J242-R003 frame 209,Direct display observation; applies only to this trial.
+242,crew,cargo_pods,1,count,initial starport configuration context,J242-R005 frame 33,Direct display observation; applies only to this trial.
+242,crew,engine_class,3,class,initial starport configuration context,J242-R005 frame 33,Direct display observation; applies only to this trial.
+242,crew,armor_class,3,class,initial starport configuration context,J242-R005 frame 33,Direct display observation; applies only to this trial.
+242,crew,mass,191,tons,initial starport configuration context,J242-R005 frame 33,Direct display observation; applies only to this trial.
+242,crew,stated_acceleration,7,G,initial starport configuration context,J242-R005 frame 33,Direct display observation; applies only to this trial.
+242,crew,fuel_volume,13.4,display volume,initial starport configuration context,J242-R005 frame 33,Direct display observation; applies only to this trial.
+242,crew,balance,4845,MU,initial starport configuration context,J242-R005 frame 33,Direct display observation; applies only to this trial.
+242,story,ship_message_count,1,displayed item,independent reopening with fresh manifest,J242-R008 frame 33,Direct display observation; applies only to this trial.
+242,story,fuel_volume,10.8,display volume,independent reopening with fresh manifest,J242-R008 frame 33,Direct display observation; applies only to this trial.
+242,crew,communications_skill,48,points,independent reopening of trained record,J242-R009 frame 34,Direct display observation; applies only to this trial.
+242,crew,vitality,100,%,independent reopening of trained record,J242-R009 frame 34,Direct display observation; applies only to this trial.
+242,crew,learning_rate,9,display units,independent reopening of trained record,J242-R009 frame 34,Direct display observation; applies only to this trial.
+242,crew,balance,4245,MU,independent reopening fresh quote,J242-R009 frame 47,Direct display observation; applies only to this trial.
+242,crew,communications_skill,48,points,independent reopening fresh quote,J242-R009 frame 47,Direct display observation; applies only to this trial.
+242,crew,session_cost,300,MU/session,independent reopening fresh quote,J242-R009 frame 47,Direct display observation; applies only to this trial.

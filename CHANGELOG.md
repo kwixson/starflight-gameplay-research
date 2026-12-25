@@ -1,5 +1,10 @@
 # Changelog
 
+## Journal 242 — 2026-12-25
+
+- Added one archive, 9 runs, 944 capture records, all recorded SHA-256 matches, 454 attempted inputs, 125 curated observations; no new missing captures or digest mismatches.
+- Actual self-identified contact and failed engine retreat after attack, reported warship scan, 2.5 iron transfer, recording a message from an offset landing approach, and two paid communications-training sessions (30 to 48 points). Independently reopened normal saves.
+
 ## Journal 241 — 2026-12-25
 
 - Added one archive, 10 runs, 779 capture records, all recorded SHA-256 matches, 701 attempted inputs, 115 curated observations; no new missing captures or digest mismatches.
