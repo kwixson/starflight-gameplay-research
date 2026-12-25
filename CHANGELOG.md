@@ -1,5 +1,10 @@
 # Changelog
 
+## Journal 248 — 2026-12-25
+
+- Added one archive, 8 runs, 641 capture records, 641 recorded SHA-256 matches, 297 attempted inputs, 77 curated observations; no new missing captures or digest mismatches.
+- Cargo capacity and sale, medical role change, station notices, partial material disposal and local ecology; see findings for bounded unsuccessful trials.
+
 ## Journal 247 — 2026-12-25
 
 - Added one archive, 7 runs, 549 capture records, 549 recorded SHA-256 matches, 253 attempted inputs, 64 curated observations; no new missing captures or digest mismatches.

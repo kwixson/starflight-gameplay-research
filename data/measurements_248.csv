@@ -1,0 +1,78 @@
+journal,category,metric,value,unit,context,source_reference,qualification
+248,trade,cargo pods,3,count,pod sale series,J248-R001 frame 57,Direct display observation; applies only to this trial.
+248,trade,mass,130,tons,pod sale series,J248-R001 frame 57,Direct display observation; applies only to this trial.
+248,trade,displayed acceleration,3,G,pod sale series,J248-R001 frame 57,Direct display observation; applies only to this trial.
+248,trade,bank balance,89,MU,pod sale series,J248-R001 frame 57,Direct display observation; applies only to this trial.
+248,trade,fuel,44.5,volume,pod sale series,J248-R001 frame 57,Direct display observation; applies only to this trial.
+248,trade,cargo pods,2,count,pod sale series,J248-R001 frame 61,Direct display observation; applies only to this trial.
+248,trade,mass,120,tons,pod sale series,J248-R001 frame 61,Direct display observation; applies only to this trial.
+248,trade,displayed acceleration,4,G,pod sale series,J248-R001 frame 61,Direct display observation; applies only to this trial.
+248,trade,bank balance,589,MU,pod sale series,J248-R001 frame 61,Direct display observation; applies only to this trial.
+248,trade,fuel,44.5,volume,pod sale series,J248-R001 frame 61,Direct display observation; applies only to this trial.
+248,trade,cargo pods,1,count,pod sale series,J248-R001 frame 69,Direct display observation; applies only to this trial.
+248,trade,mass,110,tons,pod sale series,J248-R001 frame 69,Direct display observation; applies only to this trial.
+248,trade,displayed acceleration,4,G,pod sale series,J248-R001 frame 69,Direct display observation; applies only to this trial.
+248,trade,bank balance,1089,MU,pod sale series,J248-R001 frame 69,Direct display observation; applies only to this trial.
+248,trade,fuel,44.5,volume,pod sale series,J248-R001 frame 69,Direct display observation; applies only to this trial.
+248,trade,cargo pods,1,count,pod sale series,J248-R001 frame 77,Direct display observation; applies only to this trial.
+248,trade,mass,110,tons,pod sale series,J248-R001 frame 77,Direct display observation; applies only to this trial.
+248,trade,displayed acceleration,4,G,pod sale series,J248-R001 frame 77,Direct display observation; applies only to this trial.
+248,trade,bank balance,1089,MU,pod sale series,J248-R001 frame 77,Direct display observation; applies only to this trial.
+248,trade,fuel,44.5,volume,pod sale series,J248-R001 frame 77,Direct display observation; applies only to this trial.
+248,trade,realized sale per pod,500,MU,two actual sales,J248-R001 frame 69,"Derived from balances at f57,61,69."
+248,trade,final pod sale accepted,0,boolean,last loaded pod,J248-R001 frame 74,Explicit refusal.
+248,trade,chromium,7.9,volume,boarded cargo state,J248-R001 frame 122,Direct display observation; applies only to this trial.
+248,trade,fuel,44.5,volume,boarded cargo state,J248-R001 frame 122,Direct display observation; applies only to this trial.
+248,trade,cargo occupancy,52,%,boarded cargo state,J248-R001 frame 122,Direct display observation; applies only to this trial.
+248,trade,summed elemental volume,52.4,display volume,fresh manifest,J248-R001 frame 122,Derived from displayed quantities; not a capacity.
+248,crew,vitality,79,%,human patient prior to handoff,J248-R002 frame 33,Direct display observation; applies only to this trial.
+248,crew,durability,6,display units,human patient prior to handoff,J248-R002 frame 33,Direct display observation; applies only to this trial.
+248,crew,active treatment,1,boolean,human patient prior to handoff,J248-R002 frame 33,Direct display observation; applies only to this trial.
+248,crew,original physician medicine,30,skill points,assignment file1,J248-R002 frame 52,Direct display observation; applies only to this trial.
+248,crew,medicine,80,skill points,new physician before assignment,J248-R002 frame 68,Direct display observation; applies only to this trial.
+248,crew,vitality,100,%,new physician before assignment,J248-R002 frame 68,Direct display observation; applies only to this trial.
+248,crew,durability,2,display units,new physician before assignment,J248-R002 frame 68,Direct display observation; applies only to this trial.
+248,crew,other assigned roles retained,5,count,new physician assigned,J248-R002 frame 70,Compared visible assignment rows f52 and f70.
+248,crew,vitality,79,%,fresh exam after physician handoff,J248-R002 frame 100,Direct display observation; applies only to this trial.
+248,crew,durability,6,display units,fresh exam after physician handoff,J248-R002 frame 100,Direct display observation; applies only to this trial.
+248,crew,active treatment,1,boolean,fresh exam after physician handoff,J248-R002 frame 100,Direct display observation; applies only to this trial.
+248,crew,vitality,79,%,fresh exam after physician handoff,J248-R007 frame 37,Direct display observation; applies only to this trial.
+248,crew,durability,6,display units,fresh exam after physician handoff,J248-R007 frame 37,Direct display observation; applies only to this trial.
+248,crew,active treatment,1,boolean,fresh exam after physician handoff,J248-R007 frame 37,Direct display observation; applies only to this trial.
+248,story,new recommendations reported,0,count,station evaluation negative control,J248-R003 frame 54,Direct display observation; applies only to this trial.
+248,story,distinct dated notices observed,3,count,bounded operations notice sequence,J248-R003 frame 109,"Derived from visible dates in f59,88,93; narrative claims not verified."
+248,cargo,iron,2.5,volume,partial iron disposal manifest,J248-R004 frame 34,Direct display observation; applies only to this trial.
+248,cargo,platinum,8.6,volume,partial iron disposal manifest,J248-R004 frame 34,Direct display observation; applies only to this trial.
+248,cargo,gold,3.6,volume,partial iron disposal manifest,J248-R004 frame 34,Direct display observation; applies only to this trial.
+248,cargo,fuel,13.7,volume,partial iron disposal manifest,J248-R004 frame 34,Direct display observation; applies only to this trial.
+248,cargo,iron,2.0,volume,partial iron disposal manifest,J248-R004 frame 47,Direct display observation; applies only to this trial.
+248,cargo,platinum,8.6,volume,partial iron disposal manifest,J248-R004 frame 47,Direct display observation; applies only to this trial.
+248,cargo,gold,3.6,volume,partial iron disposal manifest,J248-R004 frame 47,Direct display observation; applies only to this trial.
+248,cargo,fuel,13.7,volume,partial iron disposal manifest,J248-R004 frame 47,Direct display observation; applies only to this trial.
+248,cargo,iron,2.0,volume,partial iron disposal manifest,J248-R008 frame 34,Direct display observation; applies only to this trial.
+248,cargo,platinum,8.6,volume,partial iron disposal manifest,J248-R008 frame 34,Direct display observation; applies only to this trial.
+248,cargo,gold,3.6,volume,partial iron disposal manifest,J248-R008 frame 34,Direct display observation; applies only to this trial.
+248,cargo,fuel,13.7,volume,partial iron disposal manifest,J248-R008 frame 34,Direct display observation; applies only to this trial.
+248,cargo,iron volume decrease,0.5,volume,actual partial jettison,J248-R004 frame 47,Derived f34 to f47; not a sale.
+248,exploration,latitude,19,degrees N,confirmed safe landing,J248-R005 frame 55,Direct display observation; applies only to this trial.
+248,exploration,longitude,179,degrees E,confirmed safe landing,J248-R005 frame 55,Direct display observation; applies only to this trial.
+248,exploration,safe descent,1,boolean,confirmed safe landing,J248-R005 frame 55,Direct display observation; applies only to this trial.
+248,exploration,vitality,81,%,hazardous rover observation,J248-R005 frame 63,Direct display observation; applies only to this trial.
+248,exploration,rover energy,100,%,hazardous rover observation,J248-R005 frame 63,Direct display observation; applies only to this trial.
+248,exploration,efficiency,14,%,hazardous rover observation,J248-R005 frame 63,Direct display observation; applies only to this trial.
+248,exploration,rover cargo,0,%,hazardous rover observation,J248-R005 frame 63,Direct display observation; applies only to this trial.
+248,exploration,ship range available,0,boolean,hazardous rover observation,J248-R005 frame 63,Direct display observation; applies only to this trial.
+248,exploration,vitality,63,%,hazardous rover observation,J248-R005 frame 69,Direct display observation; applies only to this trial.
+248,exploration,rover energy,99,%,hazardous rover observation,J248-R005 frame 69,Direct display observation; applies only to this trial.
+248,exploration,efficiency,14,%,hazardous rover observation,J248-R005 frame 69,Direct display observation; applies only to this trial.
+248,exploration,rover cargo,0,%,hazardous rover observation,J248-R005 frame 69,Direct display observation; applies only to this trial.
+248,exploration,ship range available,0,boolean,hazardous rover observation,J248-R005 frame 69,Direct display observation; applies only to this trial.
+248,exploration,vitality decrease,18,percentage points,attack/storm interval,J248-R005 frame 69,Derived f63 to f69; attribution not isolated.
+248,trade,chromium,7.9,volume,independent reopened manifest,J248-R006 frame 34,Direct display observation; applies only to this trial.
+248,trade,fuel,44.5,volume,independent reopened manifest,J248-R006 frame 34,Direct display observation; applies only to this trial.
+248,trade,cargo occupancy,52,%,independent reopened manifest,J248-R006 frame 34,Direct display observation; applies only to this trial.
+248,trade,cargo pods,1,count,independent reopened configuration,J248-R006 frame 51,Direct display observation; applies only to this trial.
+248,trade,mass,110,tons,independent reopened configuration,J248-R006 frame 51,Direct display observation; applies only to this trial.
+248,trade,displayed acceleration,4,G,independent reopened configuration,J248-R006 frame 51,Direct display observation; applies only to this trial.
+248,trade,bank balance,1089,MU,independent reopened configuration,J248-R006 frame 51,Direct display observation; applies only to this trial.
+248,trade,fuel,44.5,volume,independent reopened configuration,J248-R006 frame 51,Direct display observation; applies only to this trial.

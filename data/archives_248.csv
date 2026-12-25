@@ -1,0 +1,2 @@
+journal,archive_filename,research_title,archive_bytes,archive_sha256,zip_crc,run_logs,capture_records,hash_match,hash_mismatch,file_missing,key_attempts,first_utc,last_utc,archive_crc32
+248,Starflight_Journal_248.zip,"Cargo capacity and sale, medical role change, operations notices, partial material disposal, local ecology",3659015,c3b5e63a3884bcca064ef9094700562e057642b5bfb8e14bec106c5b153a78ac,pass,8,641,641,0,0,297,2026-12-25T23:28:34.757685+00:00,2026-12-25T23:36:01.310669+00:00,2c937316
