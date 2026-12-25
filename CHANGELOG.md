@@ -1,5 +1,10 @@
 # Changelog
 
+## Journal 238 — 2026-12-25
+
+- Added one archive, 9 runs, 704 capture records, 701 digest matches, 355 attempted inputs, 100 curated observations and three retained digest mismatches from a failed capture-writer collision; no missing paths.
+- Selective biological specimen disposal preserved zero-volume data; actual same-item artifact sale and repurchase cost 3,000 MU net; two distinct inquiries refused after two-way contact; healthy treatment request refused while injured treatment initiated and persisted. No biological delivery, destination arrival, or measured recovery. Four independently reopened normal-save checkpoints.
+
 ## Journal 237 — 2026-12-25
 
 - Added one archive, 7 runs, 614 matching captures, 288 attempted inputs, 95 curated observations, no digest exceptions.

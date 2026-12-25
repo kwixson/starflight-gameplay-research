@@ -1,0 +1,101 @@
+journal,category,metric,value,unit,context,source_reference,qualification
+238,survey,sector_x,118,coordinate,Local stellar display after leaving orbit,J238-R001 frame 45,Display only; no arrival at another sector.
+238,survey,sector_y,146,coordinate,Local stellar display after leaving orbit,J238-R001 frame 45,Display only; no arrival at another sector.
+238,survey,ecosphere_min,4,orbit index,Local stellar display after leaving orbit,J238-R001 frame 45,Display only; no arrival at another sector.
+238,survey,ecosphere_max,6,orbit index,Local stellar display after leaving orbit,J238-R001 frame 45,Display only; no arrival at another sector.
+238,cargo,fuel,12.3,volume,Pre-disposal cargo data and fuel,J238-R001 frame 84,Direct display observation; applies only to this trial.
+238,cargo,biological_data_volume,0,volume,Pre-disposal cargo data and fuel,J238-R001 frame 84,Direct display observation; applies only to this trial.
+238,cargo,biological_data_value,127,MU,Pre-disposal cargo data and fuel,J238-R001 frame 84,Direct display observation; applies only to this trial.
+238,cargo,specimen_volume,16.3,volume,Pre-disposal physical biological specimen,J238-R001 frame 91,Direct display observation; applies only to this trial.
+238,cargo,specimen_value,1017,MU,Pre-disposal physical biological specimen,J238-R001 frame 91,Direct display observation; applies only to this trial.
+238,cargo,physical_specimen_jettisoned,1,boolean,"Deliberate selective disposal, disposable branch",J238-R001 frame 100,Full refreshed cargo list lacks specimen; biological data remains; prior sample-bearing checkpoint preserved.
+238,cargo,specimen_entries,0,count,Post-disposal complete cargo list,J238-R001 frame 100,Direct display observation; applies only to this trial.
+238,cargo,biological_data_entries,1,count,Post-disposal complete cargo list,J238-R001 frame 100,Direct display observation; applies only to this trial.
+238,cargo,biological_data_volume,0,volume,Post-disposal complete cargo list,J238-R001 frame 100,Direct display observation; applies only to this trial.
+238,cargo,biological_data_value,127,MU,Post-disposal complete cargo list,J238-R001 frame 100,Direct display observation; applies only to this trial.
+238,cargo,fuel,12.3,volume,Post-disposal complete cargo list,J238-R001 frame 100,Direct display observation; applies only to this trial.
+238,cargo,specimen_entries,0,count,Independent normal-save reopening and fresh cargo list,J238-R006 frame 34,Direct display observation; applies only to this trial.
+238,cargo,biological_data_entries,1,count,Independent normal-save reopening and fresh cargo list,J238-R006 frame 34,Direct display observation; applies only to this trial.
+238,cargo,biological_data_volume,0,volume,Independent normal-save reopening and fresh cargo list,J238-R006 frame 34,Direct display observation; applies only to this trial.
+238,cargo,biological_data_value,127,MU,Independent normal-save reopening and fresh cargo list,J238-R006 frame 34,Direct display observation; applies only to this trial.
+238,cargo,fuel,12.3,volume,Independent normal-save reopening and fresh cargo list,J238-R006 frame 34,Direct display observation; applies only to this trial.
+238,exploration,home_delivery_completed,0,boolean,Local survey did not reach home station,J238-R001 frame 100,No sale of biological data or specimen; value display only.
+238,trade,balance,9641,MU,Initial artifact sale manifest,J238-R002 frame 78,Direct display observation; applies only to this trial.
+238,trade,artifact_volume,0.2,volume,Initial artifact sale manifest,J238-R002 frame 78,Direct display observation; applies only to this trial.
+238,trade,artifact_sale_quote,3000,MU,Initial artifact sale manifest,J238-R002 frame 78,Direct display observation; applies only to this trial.
+238,trade,tungsten,1.1,volume,Initial artifact sale manifest,J238-R002 frame 78,Direct display observation; applies only to this trial.
+238,trade,chromium,5.8,volume,Initial artifact sale manifest,J238-R002 frame 78,Direct display observation; applies only to this trial.
+238,trade,promethium,2.2,volume,Initial artifact sale manifest,J238-R002 frame 78,Direct display observation; applies only to this trial.
+238,trade,fuel,13.4,volume,Initial artifact sale manifest,J238-R002 frame 78,Direct display observation; applies only to this trial.
+238,trade,balance,12641,MU,"Actual whole artifact sale, refreshed manifest",J238-R002 frame 96,Proceeds derived from observed balances; no partial quantity.
+238,trade,artifact_entries,0,count,"Actual whole artifact sale, refreshed manifest",J238-R002 frame 96,Proceeds derived from observed balances; no partial quantity.
+238,trade,sale_proceeds,3000,MU,"Actual whole artifact sale, refreshed manifest",J238-R002 frame 96,Proceeds derived from observed balances; no partial quantity.
+238,trade,artifact_volume,0.2,volume,Same item offered by depot,J238-R002 frame 113,Direct display observation; applies only to this trial.
+238,trade,purchase_quote,6000,MU,Same item offered by depot,J238-R002 frame 113,Direct display observation; applies only to this trial.
+238,trade,balance,6641,MU,Actual repurchase,J238-R002 frame 117,Debit derived from observed balances; item no longer in buy list.
+238,trade,purchase_debit,6000,MU,Actual repurchase,J238-R002 frame 117,Debit derived from observed balances; item no longer in buy list.
+238,trade,balance,6641,MU,Refreshed sell manifest after repurchase,J238-R002 frame 123,Net derived from f78 and f123; one completed round trip; no market-wide inference.
+238,trade,artifact_volume,0.2,volume,Refreshed sell manifest after repurchase,J238-R002 frame 123,Net derived from f78 and f123; one completed round trip; no market-wide inference.
+238,trade,artifact_sale_quote,3000,MU,Refreshed sell manifest after repurchase,J238-R002 frame 123,Net derived from f78 and f123; one completed round trip; no market-wide inference.
+238,trade,tungsten,1.1,volume,Refreshed sell manifest after repurchase,J238-R002 frame 123,Net derived from f78 and f123; one completed round trip; no market-wide inference.
+238,trade,chromium,5.8,volume,Refreshed sell manifest after repurchase,J238-R002 frame 123,Net derived from f78 and f123; one completed round trip; no market-wide inference.
+238,trade,promethium,2.2,volume,Refreshed sell manifest after repurchase,J238-R002 frame 123,Net derived from f78 and f123; one completed round trip; no market-wide inference.
+238,trade,fuel,13.4,volume,Refreshed sell manifest after repurchase,J238-R002 frame 123,Net derived from f78 and f123; one completed round trip; no market-wide inference.
+238,trade,round_trip_net,-3000,MU,Refreshed sell manifest after repurchase,J238-R002 frame 123,Net derived from f78 and f123; one completed round trip; no market-wide inference.
+238,trade,balance,6641,MU,"Independent normal-save reopening, fresh sell manifest",J238-R007 frame 34,Direct display observation; applies only to this trial.
+238,trade,artifact_volume,0.2,volume,"Independent normal-save reopening, fresh sell manifest",J238-R007 frame 34,Direct display observation; applies only to this trial.
+238,trade,artifact_sale_quote,3000,MU,"Independent normal-save reopening, fresh sell manifest",J238-R007 frame 34,Direct display observation; applies only to this trial.
+238,navigation,sector_x,144,coordinate,Initial scout checkpoint,J238-R003 frame 30,Direct display observation; applies only to this trial.
+238,navigation,sector_y,106,coordinate,Initial scout checkpoint,J238-R003 frame 30,Direct display observation; applies only to this trial.
+238,navigation,energy,24.8,display units,Initial scout checkpoint,J238-R003 frame 30,Direct display observation; applies only to this trial.
+238,navigation,cargo,24,%,Initial scout checkpoint,J238-R003 frame 30,Direct display observation; applies only to this trial.
+238,survey,sector_x,145,coordinate,Entered neighboring star system,J238-R003 frame 44,"System display, spectral F and slight instability; no confirmed planet orbit."
+238,survey,sector_y,107,coordinate,Entered neighboring star system,J238-R003 frame 44,"System display, spectral F and slight instability; no confirmed planet orbit."
+238,survey,ecosphere_min,4,orbit index,Entered neighboring star system,J238-R003 frame 44,"System display, spectral F and slight instability; no confirmed planet orbit."
+238,survey,ecosphere_max,6,orbit index,Entered neighboring star system,J238-R003 frame 44,"System display, spectral F and slight instability; no confirmed planet orbit."
+238,navigation,sector_x,144,coordinate,After three observed entry/exit episodes,J238-R003 frame 81,Direct display observation; applies only to this trial.
+238,navigation,sector_y,106,coordinate,After three observed entry/exit episodes,J238-R003 frame 81,Direct display observation; applies only to this trial.
+238,navigation,energy,24.1,display units,After three observed entry/exit episodes,J238-R003 frame 81,Direct display observation; applies only to this trial.
+238,navigation,planet_orbits_established,0,count,After three observed entry/exit episodes,J238-R003 frame 81,Direct display observation; applies only to this trial.
+238,navigation,destination_x,143,coordinate,First chart cursor reading,J238-R003 frame 88,Direct display observation; applies only to this trial.
+238,navigation,destination_y,110,coordinate,First chart cursor reading,J238-R003 frame 88,Direct display observation; applies only to this trial.
+238,navigation,distance_estimate,3,display units,First chart cursor reading,J238-R003 frame 88,Direct display observation; applies only to this trial.
+238,navigation,fuel_estimate,1,display units,First chart cursor reading,J238-R003 frame 88,Direct display observation; applies only to this trial.
+238,navigation,destination_x,143,coordinate,Second chart cursor reading,J238-R003 frame 95,Cursor near a visible star marker; estimates only; actual arrival not demonstrated.
+238,navigation,destination_y,115,coordinate,Second chart cursor reading,J238-R003 frame 95,Cursor near a visible star marker; estimates only; actual arrival not demonstrated.
+238,navigation,distance_estimate,8,display units,Second chart cursor reading,J238-R003 frame 95,Cursor near a visible star marker; estimates only; actual arrival not demonstrated.
+238,navigation,fuel_estimate,3,display units,Second chart cursor reading,J238-R003 frame 95,Cursor near a visible star marker; estimates only; actual arrival not demonstrated.
+238,communications,incoming_self_identification,1,boolean,Unsolicited self-identification and three visible contact markers,J238-R003 frame 105,No independent confirmation of identity or vessel count; contact interrupts travel.
+238,communications,contact_markers,3,count,Unsolicited self-identification and three visible contact markers,J238-R003 frame 105,No independent confirmation of identity or vessel count; contact interrupts travel.
+238,communications,scan_notification,1,boolean,Before responding,J238-R003 frame 122,Direct display observation; applies only to this trial.
+238,communications,friendly_reply_two_way,1,boolean,Friendly response with incoming reply,J238-R003 frame 140,Contact indicated timing discrepancy; statement paraphrased; not independent story verification.
+238,communications,general_question_refused,1,boolean,General-information inquiry,J238-R003 frame 159,Direct display observation; applies only to this trial.
+238,communications,self_identity_question_refused,1,boolean,Inquiry about contact itself,J238-R003 frame 173,Same encounter; second distinct topic also explicitly refused; not proof all questions fail.
+238,communications,terminated,1,boolean,Normal encounter termination,J238-R003 frame 183,Returned to travel display; not at selected chart destination; no combat or independently confirmed story fact.
+238,communications,sector_x,144,coordinate,Normal encounter termination,J238-R003 frame 183,Returned to travel display; not at selected chart destination; no combat or independently confirmed story fact.
+238,communications,sector_y,107,coordinate,Normal encounter termination,J238-R003 frame 183,Returned to travel display; not at selected chart destination; no combat or independently confirmed story fact.
+238,communications,energy,24.1,display units,Normal encounter termination,J238-R003 frame 183,Returned to travel display; not at selected chart destination; no combat or independently confirmed story fact.
+238,communications,damage,0,display indication,Normal encounter termination,J238-R003 frame 183,Returned to travel display; not at selected chart destination; no combat or independently confirmed story fact.
+238,communications,destination_reached,0,boolean,Normal encounter termination,J238-R003 frame 183,Returned to travel display; not at selected chart destination; no combat or independently confirmed story fact.
+238,crew,vitality,79,display units,Injured human initial examination,J238-R004 frame 47,Direct display observation; applies only to this trial.
+238,crew,durability,6,display units,Injured human initial examination,J238-R004 frame 47,Direct display observation; applies only to this trial.
+238,crew,vitality,100,display units,Healthy insectoid initial examination,J238-R004 frame 54,Direct display observation; applies only to this trial.
+238,crew,durability,8,display units,Healthy insectoid initial examination,J238-R004 frame 54,Direct display observation; applies only to this trial.
+238,crew,treatment_refused_healthy,1,boolean,Actual treatment request on healthy insectoid,J238-R004 frame 63,Direct display observation; applies only to this trial.
+238,crew,treatment_started_injured,1,boolean,Actual treatment request on injured human,J238-R004 frame 72,Direct display observation; applies only to this trial.
+238,crew,vitality,79,display units,Fresh examination during active treatment,J238-R004 frame 79,Direct display observation; applies only to this trial.
+238,crew,treatment_active,1,boolean,Fresh examination during active treatment,J238-R004 frame 79,Direct display observation; applies only to this trial.
+238,crew,vitality,100,display units,Interleaved healthy insectoid exam,J238-R004 frame 86,Direct display observation; applies only to this trial.
+238,crew,durability,8,display units,Interleaved healthy insectoid exam,J238-R004 frame 86,Direct display observation; applies only to this trial.
+238,crew,vitality,79,display units,Human re-examination after healthy exam,J238-R004 frame 92,No measured recovery across this short interval; examining another crew member did not visibly cancel active treatment.
+238,crew,durability,6,display units,Human re-examination after healthy exam,J238-R004 frame 92,No measured recovery across this short interval; examining another crew member did not visibly cancel active treatment.
+238,crew,treatment_active,1,boolean,Human re-examination after healthy exam,J238-R004 frame 92,No measured recovery across this short interval; examining another crew member did not visibly cancel active treatment.
+238,crew,vitality,79,display units,Independent reopening visible medical status,J238-R005 frame 30,Persisted visible status; no measured increase.
+238,crew,durability,6,display units,Independent reopening visible medical status,J238-R005 frame 30,Persisted visible status; no measured increase.
+238,crew,treatment_active,1,boolean,Independent reopening visible medical status,J238-R005 frame 30,Persisted visible status; no measured increase.
+238,communications,sector_x,144,coordinate,Independent reopening of post-contact normal save,J238-R009 frame 30,Direct display observation; applies only to this trial.
+238,communications,sector_y,107,coordinate,Independent reopening of post-contact normal save,J238-R009 frame 30,Direct display observation; applies only to this trial.
+238,communications,energy,24.1,display units,Independent reopening of post-contact normal save,J238-R009 frame 30,Direct display observation; applies only to this trial.
+238,communications,cargo,24,%,Independent reopening of post-contact normal save,J238-R009 frame 30,Direct display observation; applies only to this trial.
+238,communications,damage,0,display indication,Independent reopening of post-contact normal save,J238-R009 frame 30,Direct display observation; applies only to this trial.
+238,communications,terminated,1,boolean,Independent reopening of post-contact normal save,J238-R009 frame 30,Direct display observation; applies only to this trial.
