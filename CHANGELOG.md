@@ -1,5 +1,11 @@
 # Changelog
 
+## Journal 227 — 2026-12-24
+
+- Added one archive, 8 runs, 412 matching captures, 239 attempted inputs, 91 curated observations, no digest exceptions.
+- Ran artifact liquidation, protected withdrawal, reserve chart travel and outer-world survey trials.
+- Normal-save checkpoints independently reopened; refer to findings for experimental limits.
+
 ## Journal 226 — 2026-12-24
 
 - Added one archive, 8 runs, 527 matching captures, 860 attempted inputs, 72 curated observations, no digest exceptions.

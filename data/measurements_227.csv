@@ -1,0 +1,92 @@
+journal,category,metric,value,unit,context,source_reference,qualification
+227,trade,account_balance,11,MU,Before artifact disposal,J227-R001 frame 27,Direct display observation; limited to this trial.
+227,trade,artifact_volume,0.3,cargo volume,Before artifact disposal,J227-R001 frame 27,Direct display observation; limited to this trial.
+227,trade,artifact_sell_quote,15000,MU,Before artifact disposal,J227-R001 frame 27,Direct display observation; limited to this trial.
+227,trade,tungsten_volume,1.1,cargo volume,Before artifact disposal,J227-R001 frame 27,Direct display observation; limited to this trial.
+227,trade,chromium_volume,5.8,cargo volume,Before artifact disposal,J227-R001 frame 27,Direct display observation; limited to this trial.
+227,trade,promethium_volume,4.3,cargo volume,Before artifact disposal,J227-R001 frame 27,Direct display observation; limited to this trial.
+227,trade,fuel_volume,13.4,cargo volume,Before artifact disposal,J227-R001 frame 27,Direct display observation; limited to this trial.
+227,trade,account_balance,15011,MU,After one confirmed sale; artifact absent from remaining list,J227-R001 frame 49,"Delta computed from frames 27 and 49; actual sale, not volume multiplication."
+227,trade,realized_sale_delta,15000,MU,After one confirmed sale; artifact absent from remaining list,J227-R001 frame 49,"Delta computed from frames 27 and 49; actual sale, not volume multiplication."
+227,trade,artifact_volume,0.3,cargo volume,Post-sale buy inventory,J227-R001 frame 61,Direct display observation; limited to this trial.
+227,trade,artifact_buy_quote,30000,MU,Post-sale buy inventory,J227-R001 frame 61,Direct display observation; limited to this trial.
+227,trade,account_balance,15011,MU,Post-sale buy inventory,J227-R001 frame 61,Direct display observation; limited to this trial.
+227,trade,repurchase_success,0,boolean,Repurchase attempt denied for insufficient funds,J227-R001 frame 73,Shortfall and ratio calculated from displayed values; one trial.
+227,trade,account_balance,15011,MU,Repurchase attempt denied for insufficient funds,J227-R001 frame 73,Shortfall and ratio calculated from displayed values; one trial.
+227,trade,funds_shortfall,14989,MU,Repurchase attempt denied for insufficient funds,J227-R001 frame 73,Shortfall and ratio calculated from displayed values; one trial.
+227,trade,sale_to_buy_price_ratio,0.5,ratio,Repurchase attempt denied for insufficient funds,J227-R001 frame 73,Shortfall and ratio calculated from displayed values; one trial.
+227,combat,sector_x,126,sector,Active encounter; existing and continuing injuries,J227-R002 frame 20,Direct display observation; limited to this trial.
+227,combat,sector_y,109,sector,Active encounter; existing and continuing injuries,J227-R002 frame 20,Direct display observation; limited to this trial.
+227,combat,slight_wound_reports,3,crew,Active encounter; existing and continuing injuries,J227-R002 frame 20,Direct display observation; limited to this trial.
+227,combat,missile_class_report,2,display class,Active encounter; existing and continuing injuries,J227-R002 frame 20,Direct display observation; limited to this trial.
+227,combat,energy,10.8,display units,Status before withdrawal attempt,J227-R002 frame 32,Direct display observation; limited to this trial.
+227,combat,cargo,12,%,Status before withdrawal attempt,J227-R002 frame 32,Direct display observation; limited to this trial.
+227,combat,shields_up,1,boolean,Status before withdrawal attempt,J227-R002 frame 32,Direct display observation; limited to this trial.
+227,combat,weapons_armed,1,boolean,Status before withdrawal attempt,J227-R002 frame 32,Direct display observation; limited to this trial.
+227,combat,sector_x,126,sector,Protective maneuver attempt with existing engine damage,J227-R002 frame 36,No sector movement or confirmed withdrawal in this bounded attempt; not a general engine threshold.
+227,combat,sector_y,109,sector,Protective maneuver attempt with existing engine damage,J227-R002 frame 36,No sector movement or confirmed withdrawal in this bounded attempt; not a general engine threshold.
+227,combat,engine_malfunction,1,boolean,Protective maneuver attempt with existing engine damage,J227-R002 frame 36,No sector movement or confirmed withdrawal in this bounded attempt; not a general engine threshold.
+227,combat,withdrawal_confirmed,0,boolean,Protective maneuver attempt with existing engine damage,J227-R002 frame 36,No sector movement or confirmed withdrawal in this bounded attempt; not a general engine threshold.
+227,crew,vitality,91,display points,Direct examination of wounded first crew member,J227-R002 frame 55,Direct display observation; limited to this trial.
+227,crew,durability,6,display points,Direct examination of wounded first crew member,J227-R002 frame 55,Direct display observation; limited to this trial.
+227,crew,patient_selection_changed,1,boolean,Treatment candidate changed from first crew member to doctor,J227-R002 frame 61,Compare frame 59; cursor change directly observed.
+227,crew,treatment_started,1,boolean,Treatment initiation explicitly confirmed for alternate wounded crew member,J227-R002 frame 62,No demonstrated healing or recovery.
+227,combat,missile_class_report,2,display class,Continued missile reports during medical work,J227-R002 frame 65,No intentional firing; not a controlled timing or damage model.
+227,navigation,sector_x,145,sector,Distant chart cursor only,J227-R003 frame 24,Direct display observation; limited to this trial.
+227,navigation,sector_y,107,sector,Distant chart cursor only,J227-R003 frame 24,Direct display observation; limited to this trial.
+227,navigation,cursor_x,198,sector,Distant chart cursor only,J227-R003 frame 24,Direct display observation; limited to this trial.
+227,navigation,cursor_y,107,sector,Distant chart cursor only,J227-R003 frame 24,Direct display observation; limited to this trial.
+227,navigation,chart_distance,53,display units,Distant chart cursor only,J227-R003 frame 24,Direct display observation; limited to this trial.
+227,navigation,chart_fuel_estimate,25,display units,Distant chart cursor only,J227-R003 frame 24,Direct display observation; limited to this trial.
+227,navigation,sector_x,145,sector,Near chart cursor only,J227-R003 frame 42,Direct display observation; limited to this trial.
+227,navigation,sector_y,107,sector,Near chart cursor only,J227-R003 frame 42,Direct display observation; limited to this trial.
+227,navigation,cursor_x,143,sector,Near chart cursor only,J227-R003 frame 42,Direct display observation; limited to this trial.
+227,navigation,cursor_y,110,sector,Near chart cursor only,J227-R003 frame 42,Direct display observation; limited to this trial.
+227,navigation,chart_distance,3,display units,Near chart cursor only,J227-R003 frame 42,Direct display observation; limited to this trial.
+227,navigation,chart_fuel_estimate,1,display units,Near chart cursor only,J227-R003 frame 42,Direct display observation; limited to this trial.
+227,navigation,energy,26.2,display units,Exit map before movement,J227-R003 frame 45,Direct display observation; limited to this trial.
+227,navigation,cargo,26,%,Exit map before movement,J227-R003 frame 45,Direct display observation; limited to this trial.
+227,navigation,sector_x,144,sector,After bounded initial maneuver with motion detected,J227-R003 frame 49,Direct display observation; limited to this trial.
+227,navigation,sector_y,107,sector,After bounded initial maneuver with motion detected,J227-R003 frame 49,Direct display observation; limited to this trial.
+227,navigation,energy,26.14,display units,After bounded initial maneuver with motion detected,J227-R003 frame 49,Direct display observation; limited to this trial.
+227,navigation,cargo,26,%,After bounded initial maneuver with motion detected,J227-R003 frame 49,Direct display observation; limited to this trial.
+227,navigation,sector_x,144,sector,At later maneuver and contact trial endpoint,J227-R003 frame 70,"Energy delta across multiple elapsed and maneuver actions, not attributable to one step. Motion reports do not establish identity or dialogue."
+227,navigation,sector_y,106,sector,At later maneuver and contact trial endpoint,J227-R003 frame 70,"Energy delta across multiple elapsed and maneuver actions, not attributable to one step. Motion reports do not establish identity or dialogue."
+227,navigation,energy,24.94,display units,At later maneuver and contact trial endpoint,J227-R003 frame 70,"Energy delta across multiple elapsed and maneuver actions, not attributable to one step. Motion reports do not establish identity or dialogue."
+227,navigation,cargo,25,%,At later maneuver and contact trial endpoint,J227-R003 frame 70,"Energy delta across multiple elapsed and maneuver actions, not attributable to one step. Motion reports do not establish identity or dialogue."
+227,navigation,destination_reached,0,boolean,At later maneuver and contact trial endpoint,J227-R003 frame 70,"Energy delta across multiple elapsed and maneuver actions, not attributable to one step. Motion reports do not establish identity or dialogue."
+227,navigation,energy_delta_from_chart_exit,-1.26,display units,At later maneuver and contact trial endpoint,J227-R003 frame 70,"Energy delta across multiple elapsed and maneuver actions, not attributable to one step. Motion reports do not establish identity or dialogue."
+227,exploration,sector_x,175,sector,Outer frozen planet before descent,J227-R004 frame 33,Direct display observation; limited to this trial.
+227,exploration,sector_y,94,sector,Outer frozen planet before descent,J227-R004 frame 33,Direct display observation; limited to this trial.
+227,exploration,orbit_index,8,orbit,Outer frozen planet before descent,J227-R004 frame 33,Direct display observation; limited to this trial.
+227,exploration,gravity,0.4,G,Outer frozen planet before descent,J227-R004 frame 33,Direct display observation; limited to this trial.
+227,exploration,latitude,-32,degrees,New landing site safely reached,J227-R004 frame 49,Direct display observation; limited to this trial.
+227,exploration,longitude,-180,degrees,New landing site safely reached,J227-R004 frame 49,Direct display observation; limited to this trial.
+227,exploration,safe_landing,1,boolean,New landing site safely reached,J227-R004 frame 49,Direct display observation; limited to this trial.
+227,surface,energy,100,%,Rover initial deployment; hazy local conditions,J227-R004 frame 60,Single visible crew row; no inference about other crew.
+227,surface,efficiency,14,%,Rover initial deployment; hazy local conditions,J227-R004 frame 60,Single visible crew row; no inference about other crew.
+227,surface,cargo,0,%,Rover initial deployment; hazy local conditions,J227-R004 frame 60,Single visible crew row; no inference about other crew.
+227,surface,ship_distance,1,km,Rover initial deployment; hazy local conditions,J227-R004 frame 60,Single visible crew row; no inference about other crew.
+227,surface,displayed_crew_vitality,100,%,Rover initial deployment; hazy local conditions,J227-R004 frame 60,Single visible crew row; no inference about other crew.
+227,surface,energy,99,%,Rover returned to ship location,J227-R004 frame 67,No harvested resource in this short circuit; not a systematic absence survey.
+227,surface,efficiency,14,%,Rover returned to ship location,J227-R004 frame 67,No harvested resource in this short circuit; not a systematic absence survey.
+227,surface,cargo,0,%,Rover returned to ship location,J227-R004 frame 67,No harvested resource in this short circuit; not a systematic absence survey.
+227,surface,ship_distance,0,km,Rover returned to ship location,J227-R004 frame 67,No harvested resource in this short circuit; not a systematic absence survey.
+227,surface,displayed_crew_vitality,100,%,Rover returned to ship location,J227-R004 frame 67,No harvested resource in this short circuit; not a systematic absence survey.
+227,surface,boarded_ship,1,boolean,Return to captain landed menu,J227-R004 frame 71,Direct display observation; limited to this trial.
+227,trade,account_balance,15011,MU,Independent reopened sale checkpoint,J227-R005 frame 27,Direct display observation; limited to this trial.
+227,trade,artifact_in_sell_manifest,0,boolean,Independent reopened sale checkpoint,J227-R005 frame 27,Direct display observation; limited to this trial.
+227,trade,tungsten_volume,1.1,cargo volume,Independent reopened sale checkpoint,J227-R005 frame 27,Direct display observation; limited to this trial.
+227,trade,chromium_volume,5.8,cargo volume,Independent reopened sale checkpoint,J227-R005 frame 27,Direct display observation; limited to this trial.
+227,trade,promethium_volume,4.3,cargo volume,Independent reopened sale checkpoint,J227-R005 frame 27,Direct display observation; limited to this trial.
+227,trade,fuel_volume,13.4,cargo volume,Independent reopened sale checkpoint,J227-R005 frame 27,Direct display observation; limited to this trial.
+227,combat,sector_x,126,sector,Independent damaged checkpoint reopen,J227-R006 frame 18,Damage panel and doctor menu reproduced; treatment persistence not checked.
+227,combat,sector_y,109,sector,Independent damaged checkpoint reopen,J227-R006 frame 18,Damage panel and doctor menu reproduced; treatment persistence not checked.
+227,combat,missile_class_report,2,display class,Independent damaged checkpoint reopen,J227-R006 frame 18,Damage panel and doctor menu reproduced; treatment persistence not checked.
+227,navigation,sector_x,144,sector,Independent local-motion checkpoint reopen,J227-R007 frame 18,"Date advanced; ordinary visible coordinates, energy, and cargo matched."
+227,navigation,sector_y,106,sector,Independent local-motion checkpoint reopen,J227-R007 frame 18,"Date advanced; ordinary visible coordinates, energy, and cargo matched."
+227,navigation,energy,24.94,display units,Independent local-motion checkpoint reopen,J227-R007 frame 18,"Date advanced; ordinary visible coordinates, energy, and cargo matched."
+227,navigation,cargo,25,%,Independent local-motion checkpoint reopen,J227-R007 frame 18,"Date advanced; ordinary visible coordinates, energy, and cargo matched."
+227,exploration,latitude,-32,degrees,Independent landed checkpoint reopen,J227-R008 frame 18,Direct display observation; limited to this trial.
+227,exploration,longitude,-180,degrees,Independent landed checkpoint reopen,J227-R008 frame 18,Direct display observation; limited to this trial.
+227,exploration,landed,1,boolean,Independent landed checkpoint reopen,J227-R008 frame 18,Direct display observation; limited to this trial.

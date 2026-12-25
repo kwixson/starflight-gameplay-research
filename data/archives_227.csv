@@ -1,0 +1,2 @@
+journal,archive_filename,research_title,archive_bytes,archive_sha256,zip_crc,run_logs,capture_records,hash_match,hash_mismatch,file_missing,key_attempts,first_utc,last_utc,archive_crc32
+227,Starflight_Journal_227.zip,"Artifact liquidation, protected withdrawal, reserve chart travel and outer-world survey",2664542,65d7dd1559a3d932c3ec4492f139cacff4e7886a80df5863ba4bb0c253baefb8,pass,8,412,412,0,0,239,2026-12-25T02:27:12.076077+00:00,2026-12-25T02:33:21.217846+00:00,babde893
