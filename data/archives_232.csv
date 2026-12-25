@@ -1,0 +1,2 @@
+journal,archive_filename,research_title,archive_bytes,archive_sha256,zip_crc,run_logs,capture_records,hash_match,hash_mismatch,file_missing,key_attempts,first_utc,last_utc,archive_crc32
+232,Starflight_Journal_232.zip,"Surface sampling, damaged sensor contact, depot and crew",4056060,d57fd2e437ff68be8c058d2cfa34a0818fd3fdf4b9d226f85ea83324e29a20a0,pass,8,740,740,0,0,647,2026-12-25T07:21:19.756015+00:00,2026-12-25T07:30:48.274273+00:00,b19fe9d2

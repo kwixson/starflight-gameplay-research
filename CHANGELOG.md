@@ -1,5 +1,11 @@
 # Changelog
 
+## Journal 232 — 2026-12-25
+
+- Added one archive, 8 runs, 740 matching captures, 647 attempted inputs, 114 curated observations, no digest exceptions.
+- Tested surface sampling, damaged sensor contact, depot and crew.
+- Normal-save checkpoints independently reopened; refer to findings for experimental limits.
+
 ## Journal 231 — 2026-12-25
 
 - Added one archive, 8 runs, 748 matching captures, 496 attempted inputs, 104 curated observations, no digest exceptions.

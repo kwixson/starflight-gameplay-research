@@ -1,0 +1,115 @@
+journal,category,metric,value,unit,context,source_reference,qualification
+232,mining,molybdenum_volume,8.0,display volume,Fresh initial ship inventory,J232-R001 frame 33,Direct display observation; limited to this trial.
+232,mining,tungsten_volume,1.1,display volume,Fresh initial ship inventory,J232-R001 frame 33,Direct display observation; limited to this trial.
+232,mining,chromium_volume,7.9,display volume,Fresh initial ship inventory,J232-R001 frame 33,Direct display observation; limited to this trial.
+232,mining,promethium_volume,4.3,display volume,Fresh initial ship inventory,J232-R001 frame 33,Direct display observation; limited to this trial.
+232,surface,latitude,0,degrees,Rover start at equatorial site,J232-R001 frame 41,Direct display observation; limited to this trial.
+232,surface,longitude,18,degrees east,Rover start at equatorial site,J232-R001 frame 41,Direct display observation; limited to this trial.
+232,surface,energy,100,percent,Rover start at equatorial site,J232-R001 frame 41,Direct display observation; limited to this trial.
+232,surface,efficiency,18,percent,Rover start at equatorial site,J232-R001 frame 41,Direct display observation; limited to this trial.
+232,surface,cargo,0,percent,Rover start at equatorial site,J232-R001 frame 41,Direct display observation; limited to this trial.
+232,surface,vitality,100,percent,Rover start at equatorial site,J232-R001 frame 41,Direct display observation; limited to this trial.
+232,surface,ship_distance,1,display km,Rover start at equatorial site,J232-R001 frame 41,Direct display observation; limited to this trial.
+232,surface,loose_material_listed,0,boolean,Negative eastward cargo sample,J232-R001 frame 60,Direct display observation; limited to this trial.
+232,surface,energy,94,percent,Negative eastward cargo sample,J232-R001 frame 60,Direct display observation; limited to this trial.
+232,surface,ship_distance,13,display km,Negative eastward cargo sample,J232-R001 frame 60,Direct display observation; limited to this trial.
+232,mining,latitude,3,degrees north,"First positive visible deposit, independent history",J232-R001 frame 81,Direct display observation; limited to this trial.
+232,mining,longitude,19,degrees east,"First positive visible deposit, independent history",J232-R001 frame 81,Direct display observation; limited to this trial.
+232,mining,magnesium_volume,2.5,display volume,"First positive visible deposit, independent history",J232-R001 frame 81,Direct display observation; limited to this trial.
+232,mining,magnesium_quote,200,MU per unit,"First positive visible deposit, independent history",J232-R001 frame 81,Direct display observation; limited to this trial.
+232,mining,energy,77,percent,"First positive visible deposit, independent history",J232-R001 frame 81,Direct display observation; limited to this trial.
+232,mining,ship_distance,17,display km,"First positive visible deposit, independent history",J232-R001 frame 81,Direct display observation; limited to this trial.
+232,mining,magnesium_volume,2.5,display volume,Actual rover magnesium pickup,J232-R001 frame 94,Direct display observation; limited to this trial.
+232,mining,cargo,5,percent,Actual rover magnesium pickup,J232-R001 frame 94,Direct display observation; limited to this trial.
+232,mining,vitality,100,percent,Actual rover magnesium pickup,J232-R001 frame 94,Direct display observation; limited to this trial.
+232,mining,latitude,3,degrees north,Second distinct positive deposit,J232-R001 frame 105,Direct display observation; limited to this trial.
+232,mining,longitude,20,degrees east,Second distinct positive deposit,J232-R001 frame 105,Direct display observation; limited to this trial.
+232,mining,chromium_volume,7.5,display volume,Second distinct positive deposit,J232-R001 frame 105,Direct display observation; limited to this trial.
+232,mining,chromium_quote,260,MU per unit,Second distinct positive deposit,J232-R001 frame 105,Direct display observation; limited to this trial.
+232,mining,energy,76,percent,Second distinct positive deposit,J232-R001 frame 105,Direct display observation; limited to this trial.
+232,mining,ship_distance,19,display km,Second distinct positive deposit,J232-R001 frame 105,Direct display observation; limited to this trial.
+232,mining,chromium_volume,7.5,display volume,Actual combined rover holdings,J232-R001 frame 135,Direct display observation; limited to this trial.
+232,mining,magnesium_volume,2.5,display volume,Actual combined rover holdings,J232-R001 frame 135,Direct display observation; limited to this trial.
+232,mining,cargo,20,percent,Actual combined rover holdings,J232-R001 frame 135,Direct display observation; limited to this trial.
+232,mining,vitality,100,percent,Actual combined rover holdings,J232-R001 frame 135,Direct display observation; limited to this trial.
+232,surface,energy,69,percent,Return at exact range zero,J232-R001 frame 145,Direct display observation; limited to this trial.
+232,surface,vitality,100,percent,Return at exact range zero,J232-R001 frame 145,Direct display observation; limited to this trial.
+232,surface,ship_distance,0,display km,Return at exact range zero,J232-R001 frame 145,Direct display observation; limited to this trial.
+232,surface,cargo,20,percent,Return at exact range zero,J232-R001 frame 145,Direct display observation; limited to this trial.
+232,mining,magnesium_volume,2.5,display volume,Fresh onboard after actual boarding,J232-R001 frame 160,Direct display observation; limited to this trial.
+232,mining,molybdenum_volume,8,display volume,Fresh onboard after actual boarding,J232-R001 frame 160,Direct display observation; limited to this trial.
+232,mining,tungsten_volume,1.1,display volume,Fresh onboard after actual boarding,J232-R001 frame 160,Direct display observation; limited to this trial.
+232,mining,chromium_volume,15.4,display volume,Fresh onboard after actual boarding,J232-R001 frame 160,Direct display observation; limited to this trial.
+232,mining,fuel_volume,13.4,display volume,Fresh onboard cargo,J232-R001 frame 168,Direct display observation; limited to this trial.
+232,mining,total_new_volume,10,display volume,Actual two successful pickups,J232-R001 frame 135,"Calculated sum, not new displayed total."
+232,mining,gross_quote,2450,MU,Combined magnesium and chromium nominal quotes,J232-R001 frame 135,Calculated advertised value only; not sale.
+232,surface,energy_change,-31,percentage points,Start f41 to return f145,J232-R001 frame 145,"Calculated, includes detour and nonmovement activity."
+232,repair,sensor_efficiency,62,percent,Restored sensor repair display,J232-R002 frame 28,Direct display observation; limited to this trial.
+232,repair,sensor_operative,1,boolean,Restored sensor repair display,J232-R002 frame 28,Direct display observation; limited to this trial.
+232,repair,sensor_under_repair,1,boolean,Restored sensor repair display,J232-R002 frame 28,Direct display observation; limited to this trial.
+232,repair,repair_estimate,2,display days,Restored sensor repair display,J232-R002 frame 28,Direct display observation; limited to this trial.
+232,repair,visible_contact_markers,3,count,Restored sensor repair display,J232-R002 frame 28,Direct display observation; limited to this trial.
+232,repair,sensor_repair_continued,1,boolean,Declined alternative repair,J232-R002 frame 53,Direct display observation; limited to this trial.
+232,science,sensor_malfunction,1,boolean,Actual activation with visible contacts,J232-R002 frame 64,Direct display observation; limited to this trial.
+232,science,sensor_inoperative_warning,1,boolean,Actual sensor attempt failed,J232-R002 frame 80,Direct display observation; limited to this trial.
+232,communication,incoming_greeting_received,1,boolean,Unsolicited received contact,J232-R002 frame 111,"Paraphrased content, sender claim not independently verified."
+232,communication,sender_self_identification,1,boolean,Unsolicited received contact,J232-R002 frame 111,"Paraphrased content, sender claim not independently verified."
+232,communication,identification_requested,1,boolean,Unsolicited received contact,J232-R002 frame 111,"Paraphrased content, sender claim not independently verified."
+232,communication,response_blocked,1,boolean,Explicit inoperative communications warning with greeting still visible,J232-R002 frame 124,Direct display observation; limited to this trial.
+232,repair,sensor_efficiency,64,percent,Fresh sensor report after malfunction,J232-R002 frame 142,Direct display observation; limited to this trial.
+232,repair,sensor_operative,0,boolean,Fresh sensor report after malfunction,J232-R002 frame 142,Direct display observation; limited to this trial.
+232,repair,sensor_under_repair,1,boolean,Fresh sensor report after malfunction,J232-R002 frame 142,Direct display observation; limited to this trial.
+232,repair,repair_estimate,2,display days,Fresh sensor report after malfunction,J232-R002 frame 142,Direct display observation; limited to this trial.
+232,repair,communications_efficiency,42,percent,Fresh communications report,J232-R002 frame 146,Direct display observation; limited to this trial.
+232,repair,communications_operative,0,boolean,Fresh communications report,J232-R002 frame 146,Direct display observation; limited to this trial.
+232,repair,communications_under_repair,0,boolean,Fresh communications report,J232-R002 frame 146,Direct display observation; limited to this trial.
+232,repair,repair_estimate,3,display days,Fresh communications report,J232-R002 frame 146,Direct display observation; limited to this trial.
+232,trade,balance,30305,MU,Fresh sale inventory before transactions,J232-R003 frame 91,Direct display observation; limited to this trial.
+232,trade,magnesium_volume,2.5,display volume,Fresh sale inventory before transactions,J232-R003 frame 91,Direct display observation; limited to this trial.
+232,trade,tungsten_volume,1.1,display volume,Fresh sale inventory before transactions,J232-R003 frame 91,Direct display observation; limited to this trial.
+232,trade,tungsten_quote,340,MU per unit,Fresh sale inventory before transactions,J232-R003 frame 91,Direct display observation; limited to this trial.
+232,trade,chromium_volume,7.9,display volume,Fresh sale inventory before transactions,J232-R003 frame 91,Direct display observation; limited to this trial.
+232,trade,chromium_quote,260,MU per unit,Fresh sale inventory before transactions,J232-R003 frame 91,Direct display observation; limited to this trial.
+232,trade,promethium_volume,4.3,display volume,Fresh sale inventory before transactions,J232-R003 frame 91,Direct display observation; limited to this trial.
+232,trade,fuel_volume,13.4,display volume,Fresh sale inventory before transactions,J232-R003 frame 91,Direct display observation; limited to this trial.
+232,trade,tungsten_sale_displayed_maximum,1.1,display volume,Quantity prompt upper bound,J232-R003 frame 103,Direct display observation; limited to this trial.
+232,trade,tungsten_sale_attempted_quantity,2.0,display volume,Attempted overholding quantity via logged input batch,J232-R003 frame 104,"Attempted entry, intermediate screen not captured; not verified parsed value."
+232,trade,balance,30679,MU,Actual balance and bounded sale result,J232-R003 frame 108,Credit/volume change calculated from initial and final list/balance; fresh manifest readback below.
+232,trade,tungsten_sold,1.1,display volume,Actual balance and bounded sale result,J232-R003 frame 108,Credit/volume change calculated from initial and final list/balance; fresh manifest readback below.
+232,trade,tungsten_sale_credit,374,MU,Actual balance and bounded sale result,J232-R003 frame 108,Credit/volume change calculated from initial and final list/balance; fresh manifest readback below.
+232,trade,chromium_sale_displayed_maximum,7.9,display volume,Quantity prompt upper bound,J232-R003 frame 112,Direct display observation; limited to this trial.
+232,trade,chromium_remaining,7.6,display volume,Actual separate fractional transfer,J232-R003 frame 117,Direct display observation; limited to this trial.
+232,trade,balance,30757,MU,Actual separate fractional transfer,J232-R003 frame 117,Direct display observation; limited to this trial.
+232,trade,promethium_volume,4.3,display volume,Actual separate fractional transfer,J232-R003 frame 117,Direct display observation; limited to this trial.
+232,trade,fuel_volume,13.4,display volume,Actual separate fractional transfer,J232-R003 frame 117,Direct display observation; limited to this trial.
+232,trade,chromium_sale_credit,78,MU,Balance difference from f108,J232-R003 frame 117,Calculated from fresh readings.
+232,trade,combined_sale_credit,452,MU,Balance difference from f91,J232-R003 frame 117,Calculated from fresh readings.
+232,communication,dock_hail_no_recipient,1,boolean,Actual hail by dual-role insectoid,J232-R004 frame 33,Direct display observation; limited to this trial.
+232,repair,hull_efficiency,100,percent,Fresh undamaged hull report by same officer,J232-R004 frame 47,Direct display observation; limited to this trial.
+232,repair,hull_repair_not_needed,1,boolean,Actual repair selection,J232-R004 frame 51,Direct display observation; limited to this trial.
+232,medical,vitality,79,percent,Doctor examined self before treatment,J232-R004 frame 68,Direct display observation; limited to this trial.
+232,medical,durability,6,display rating,Doctor examined self before treatment,J232-R004 frame 68,Direct display observation; limited to this trial.
+232,medical,wounded,1,boolean,Doctor examined self before treatment,J232-R004 frame 68,Direct display observation; limited to this trial.
+232,medical,vitality,100,percent,Exam of dual-role officer,J232-R004 frame 76,Direct display observation; limited to this trial.
+232,medical,durability,8,display rating,Exam of dual-role officer,J232-R004 frame 76,Direct display observation; limited to this trial.
+232,medical,wounded,0,boolean,Exam of dual-role officer,J232-R004 frame 76,Direct display observation; limited to this trial.
+232,medical,self_treatment_started,1,boolean,Actual medical action by wounded physician on self,J232-R004 frame 86,Direct display observation; limited to this trial.
+232,medical,vitality,79,percent,Fresh exam after self-care started,J232-R004 frame 94,Direct display observation; limited to this trial.
+232,medical,durability,6,display rating,Fresh exam after self-care started,J232-R004 frame 94,Direct display observation; limited to this trial.
+232,medical,under_treatment,1,boolean,Fresh exam after self-care started,J232-R004 frame 94,Direct display observation; limited to this trial.
+232,medical,vitality,79,percent,Independent fresh reopened self-examination,J232-R008 frame 37,Direct display observation; limited to this trial.
+232,medical,durability,6,display rating,Independent fresh reopened self-examination,J232-R008 frame 37,Direct display observation; limited to this trial.
+232,medical,under_treatment,1,boolean,Independent fresh reopened self-examination,J232-R008 frame 37,Direct display observation; limited to this trial.
+232,mining,magnesium_volume,2.5,display volume,Independently reopened landed ship cargo,J232-R005 frame 36,Direct display observation; limited to this trial.
+232,mining,molybdenum_volume,8.0,display volume,Independently reopened landed ship cargo,J232-R005 frame 36,Direct display observation; limited to this trial.
+232,mining,tungsten_volume,1.1,display volume,Independently reopened landed ship cargo,J232-R005 frame 36,Direct display observation; limited to this trial.
+232,mining,chromium_volume,15.4,display volume,Independently reopened landed ship cargo,J232-R005 frame 36,Direct display observation; limited to this trial.
+232,repair,sensor_efficiency,64,percent,"Independently reopened saved sensor display, not a fresh query",J232-R006 frame 30,Direct display observation; limited to this trial.
+232,repair,sensor_operative,0,boolean,"Independently reopened saved sensor display, not a fresh query",J232-R006 frame 30,Direct display observation; limited to this trial.
+232,repair,sensor_under_repair,1,boolean,"Independently reopened saved sensor display, not a fresh query",J232-R006 frame 30,Direct display observation; limited to this trial.
+232,trade,balance,30757,MU,Independent reopened fresh sell manifest,J232-R007 frame 41,Direct display observation; limited to this trial.
+232,trade,tungsten_present,0,boolean,Independent reopened fresh sell manifest,J232-R007 frame 41,Direct display observation; limited to this trial.
+232,trade,chromium_volume,7.6,display volume,Independent reopened fresh sell manifest,J232-R007 frame 41,Direct display observation; limited to this trial.
+232,trade,magnesium_volume,2.5,display volume,Independent reopened fresh sell manifest,J232-R007 frame 41,Direct display observation; limited to this trial.
+232,trade,promethium_volume,4.3,display volume,Independent reopened fresh sell manifest,J232-R007 frame 41,Direct display observation; limited to this trial.
+232,trade,fuel_volume,13.4,display volume,Independent reopened fresh sell manifest,J232-R007 frame 41,Direct display observation; limited to this trial.
