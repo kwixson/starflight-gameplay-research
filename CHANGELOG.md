@@ -1,5 +1,11 @@
 # Changelog
 
+## Journal 233 — 2026-12-25
+
+- Added one archive, 8 runs, 844 matching captures, 1392 attempted inputs, 141 curated observations, no digest exceptions.
+- Tested mineral delivery, contact, crew and surface exploration.
+- Normal-save checkpoints independently reopened; refer to findings for experimental limits.
+
 ## Journal 232 — 2026-12-25
 
 - Added one archive, 8 runs, 740 matching captures, 647 attempted inputs, 114 curated observations, no digest exceptions.

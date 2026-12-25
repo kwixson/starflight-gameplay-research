@@ -1,0 +1,142 @@
+journal,category,metric,value,unit,context,source_reference,qualification
+233,navigation,latitude,0,degrees,landed start,J233-R001 frame 30,Direct displayed observation; limited to this trial.
+233,navigation,longitude,18,degrees E,landed start,J233-R001 frame 30,Direct displayed observation; limited to this trial.
+233,mining,magnesium,2.5,m3,post-ascent cargo,J233-R001 frame 75,Direct displayed observation; limited to this trial.
+233,mining,molybdenum,8,m3,post-ascent cargo,J233-R001 frame 75,Direct displayed observation; limited to this trial.
+233,mining,tungsten,1.1,m3,post-ascent cargo,J233-R001 frame 75,Direct displayed observation; limited to this trial.
+233,mining,chromium,15.4,m3,post-ascent cargo,J233-R001 frame 75,Direct displayed observation; limited to this trial.
+233,navigation,sector_x,125,display units,local home system reached,J233-R001 frame 94,Direct displayed observation; limited to this trial.
+233,navigation,sector_y,100,display units,local home system reached,J233-R001 frame 94,Direct displayed observation; limited to this trial.
+233,navigation,maneuver replay divergence,1,observed,initial extra invocation toggled maneuver off,J233-R001 frame 103,Failed replay; manual correction required.
+233,navigation,range failure,1,observed,first attempted approach failed,J233-R001 frame 176,Direct failure message; not a proof of impossibility.
+233,navigation,range failure,1,observed,subsequent approach failed,J233-R001 frame 200,Direct failure message; not a proof of impossibility.
+233,navigation,docking offer,1,observed,new offer after short steering step,J233-R001 frame 201,Direct displayed observation; limited to this trial.
+233,navigation,docking closure,1,observed,accepted new offer,J233-R001 frame 210,Direct displayed observation; limited to this trial.
+233,navigation,ordinary disembarkation,1,observed,interior reached without retrieval,J233-R001 frame 242,Direct displayed observation; limited to this trial.
+233,trade,balance,27695,MU,fresh delivered merchant manifest,J233-R001 frame 280,Direct displayed observation; limited to this trial.
+233,trade,magnesium,2.5,m3,fresh delivered merchant manifest,J233-R001 frame 280,Direct displayed observation; limited to this trial.
+233,trade,molybdenum,8,m3,fresh delivered merchant manifest,J233-R001 frame 280,Direct displayed observation; limited to this trial.
+233,trade,tungsten,1.1,m3,fresh delivered merchant manifest,J233-R001 frame 280,Direct displayed observation; limited to this trial.
+233,trade,chromium,15.4,m3,fresh delivered merchant manifest,J233-R001 frame 280,Direct displayed observation; limited to this trial.
+233,trade,promethium,4.3,m3,fresh delivered merchant manifest,J233-R001 frame 280,Direct displayed observation; limited to this trial.
+233,trade,fuel,13.4,m3,fresh delivered merchant manifest,J233-R001 frame 280,Direct displayed observation; limited to this trial.
+233,trade,magnesium quote,200,MU/m3,fresh delivered merchant manifest,J233-R001 frame 280,Direct displayed observation; limited to this trial.
+233,trade,chromium quote,260,MU/m3,fresh delivered merchant manifest,J233-R001 frame 280,Direct displayed observation; limited to this trial.
+233,trade,quantity upper bound,2.5,m3,magnesium sale prompt,J233-R001 frame 284,Direct displayed observation; limited to this trial.
+233,trade,balance,28195,MU,post magnesium sale,J233-R001 frame 289,Direct displayed observation; limited to this trial.
+233,trade,magnesium remaining,0,m3,post magnesium sale,J233-R001 frame 289,Direct displayed observation; limited to this trial.
+233,trade,realized magnesium credit,500,MU,balance difference,J233-R001 frame 289,Computed from f280 and f289.
+233,trade,quantity upper bound,15.4,m3,chromium sale prompt,J233-R001 frame 294,Direct displayed observation; limited to this trial.
+233,trade,balance,30145,MU,post chromium sale,J233-R001 frame 299,Direct displayed observation; limited to this trial.
+233,trade,chromium remaining,7.9,m3,post chromium sale,J233-R001 frame 299,Direct displayed observation; limited to this trial.
+233,trade,chromium sold,7.5,m3,incremental volume and receipts,J233-R001 frame 299,Computed from f280 f289 f299; provenance of commingled chromium not established.
+233,trade,chromium credit,1950,MU,incremental volume and receipts,J233-R001 frame 299,Computed from f280 f289 f299; provenance of commingled chromium not established.
+233,trade,total volume sold,10,m3,incremental volume and receipts,J233-R001 frame 299,Computed from f280 f289 f299; provenance of commingled chromium not established.
+233,trade,total credit,2450,MU,incremental volume and receipts,J233-R001 frame 299,Computed from f280 f289 f299; provenance of commingled chromium not established.
+233,trade,balance,30145,MU,fresh post-sale manifest,J233-R001 frame 305,Direct displayed observation; limited to this trial.
+233,trade,molybdenum,8,m3,fresh post-sale manifest,J233-R001 frame 305,Direct displayed observation; limited to this trial.
+233,trade,tungsten,1.1,m3,fresh post-sale manifest,J233-R001 frame 305,Direct displayed observation; limited to this trial.
+233,trade,chromium,7.9,m3,fresh post-sale manifest,J233-R001 frame 305,Direct displayed observation; limited to this trial.
+233,trade,promethium,4.3,m3,fresh post-sale manifest,J233-R001 frame 305,Direct displayed observation; limited to this trial.
+233,trade,fuel,13.4,m3,fresh post-sale manifest,J233-R001 frame 305,Direct displayed observation; limited to this trial.
+233,communication,sector_x,116,display units,incoming contact,J233-R002 frame 30,Direct displayed observation; limited to this trial.
+233,communication,sector_y,146,display units,incoming contact,J233-R002 frame 30,Direct displayed observation; limited to this trial.
+233,communication,energy,11.2,display units,incoming contact,J233-R002 frame 30,Direct displayed observation; limited to this trial.
+233,communication,cargo,27,%,incoming contact,J233-R002 frame 30,Direct displayed observation; limited to this trial.
+233,communication,damage,0,displayed damage,incoming contact,J233-R002 frame 30,Direct displayed observation; limited to this trial.
+233,communication,shields raised,0,boolean,incoming contact,J233-R002 frame 30,Direct displayed observation; limited to this trial.
+233,communication,weapons armed,0,boolean,incoming contact,J233-R002 frame 30,Direct displayed observation; limited to this trial.
+233,communication,posture selection,1,observed,deferential greeting,J233-R002 frame 41,Direct displayed observation; limited to this trial.
+233,communication,other-races inquiry,1,observed,outgoing request,J233-R002 frame 54,Direct displayed observation; limited to this trial.
+233,communication,substantive other-races information,0,observed,dismissive response,J233-R002 frame 62,Observed response paraphrase; no corroborated story claim.
+233,communication,ancient-history inquiry,1,observed,outgoing request,J233-R002 frame 77,Direct displayed observation; limited to this trial.
+233,communication,substantive ancient-history information,0,observed,refusal; conditional nonviolence assurance,J233-R002 frame 85,"Speaker claim, not proof of safety."
+233,communication,sector_x,116,display units,after termination,J233-R002 frame 93,Direct displayed observation; limited to this trial.
+233,communication,sector_y,145,display units,after termination,J233-R002 frame 93,Direct displayed observation; limited to this trial.
+233,communication,energy,11.2,display units,after termination,J233-R002 frame 93,Direct displayed observation; limited to this trial.
+233,communication,cargo,27,%,after termination,J233-R002 frame 93,Direct displayed observation; limited to this trial.
+233,communication,damage,0,displayed damage,after termination,J233-R002 frame 93,Direct displayed observation; limited to this trial.
+233,crew,science,203,skill points,human first personnel reading,J233-R003 frame 66,Direct displayed observation; limited to this trial.
+233,crew,navigation,30,skill points,human first personnel reading,J233-R003 frame 66,Direct displayed observation; limited to this trial.
+233,crew,engineering,30,skill points,human first personnel reading,J233-R003 frame 66,Direct displayed observation; limited to this trial.
+233,crew,communication,30,skill points,human first personnel reading,J233-R003 frame 66,Direct displayed observation; limited to this trial.
+233,crew,medicine,30,skill points,human first personnel reading,J233-R003 frame 66,Direct displayed observation; limited to this trial.
+233,crew,learning rating,9,display units,human first personnel reading,J233-R003 frame 66,Direct displayed observation; limited to this trial.
+233,crew,vitality,100,%,human first personnel reading,J233-R003 frame 66,Direct displayed observation; limited to this trial.
+233,crew,durability,6,display units,human first personnel reading,J233-R003 frame 66,Direct displayed observation; limited to this trial.
+233,crew,balance,30757,MU,initial science quote,J233-R003 frame 75,Direct displayed observation; limited to this trial.
+233,crew,unit training fee,300,MU/session,initial science quote,J233-R003 frame 75,Direct displayed observation; limited to this trial.
+233,crew,science session maximum,6,sessions,initial science quote,J233-R003 frame 75,Direct displayed observation; limited to this trial.
+233,crew,science,248,skill points,five actual sessions,J233-R003 frame 81,Direct displayed observation; limited to this trial.
+233,crew,balance,29257,MU,second science quote,J233-R003 frame 85,Direct displayed observation; limited to this trial.
+233,crew,science session maximum,1,sessions,second science quote,J233-R003 frame 85,Direct displayed observation; limited to this trial.
+233,crew,science,250,skill points,one actual additional session,J233-R003 frame 91,Direct displayed observation; limited to this trial.
+233,crew,science training refusal,1,observed,after reaching 250,J233-R003 frame 95,Direct displayed observation; limited to this trial.
+233,crew,balance,28957,MU,navigation quote,J233-R003 frame 105,Direct displayed observation; limited to this trial.
+233,crew,navigation session maximum,19,sessions,navigation quote,J233-R003 frame 105,Direct displayed observation; limited to this trial.
+233,crew,unit training fee,300,MU/session,navigation quote,J233-R003 frame 105,Direct displayed observation; limited to this trial.
+233,crew,navigation,200,skill points,completed navigation sessions,J233-R003 frame 111,Direct displayed observation; limited to this trial.
+233,crew,science,250,skill points,completed navigation sessions,J233-R003 frame 111,Direct displayed observation; limited to this trial.
+233,crew,navigation training refusal,1,observed,after reaching 200,J233-R003 frame 117,Direct displayed observation; limited to this trial.
+233,crew,balance,23257,MU,different-skill quote after training,J233-R003 frame 124,Direct displayed observation; limited to this trial.
+233,crew,science,250,skill points,different-skill quote after training,J233-R003 frame 124,Direct displayed observation; limited to this trial.
+233,crew,navigation,200,skill points,different-skill quote after training,J233-R003 frame 124,Direct displayed observation; limited to this trial.
+233,crew,vitality,100,%,different-skill quote after training,J233-R003 frame 124,Direct displayed observation; limited to this trial.
+233,crew,durability,6,display units,different-skill quote after training,J233-R003 frame 124,Direct displayed observation; limited to this trial.
+233,crew,sessions purchased,25,sessions,realized aggregate training,J233-R003 frame 124,Calculated from f66 f75 f81 f91 f105 f111 f124; not field performance.
+233,crew,actual debit,7500,MU,realized aggregate training,J233-R003 frame 124,Calculated from f66 f75 f81 f91 f105 f111 f124; not field performance.
+233,crew,science gain,47,skill points,realized aggregate training,J233-R003 frame 124,Calculated from f66 f75 f81 f91 f105 f111 f124; not field performance.
+233,crew,navigation gain,170,skill points,realized aggregate training,J233-R003 frame 124,Calculated from f66 f75 f81 f91 f105 f111 f124; not field performance.
+233,crew,last science gain,2,skill points,realized aggregate training,J233-R003 frame 124,Calculated from f66 f75 f81 f91 f105 f111 f124; not field performance.
+233,exploration,latitude,25,degrees N,fresh offset deployment,J233-R004 frame 36,Direct displayed observation; limited to this trial.
+233,exploration,longitude,100,degrees W,fresh offset deployment,J233-R004 frame 36,Direct displayed observation; limited to this trial.
+233,exploration,energy,100,%,fresh offset deployment,J233-R004 frame 36,Direct displayed observation; limited to this trial.
+233,exploration,efficiency,75,%,fresh offset deployment,J233-R004 frame 36,Direct displayed observation; limited to this trial.
+233,exploration,cargo,0,%,fresh offset deployment,J233-R004 frame 36,Direct displayed observation; limited to this trial.
+233,exploration,vitality,100,%,fresh offset deployment,J233-R004 frame 36,Direct displayed observation; limited to this trial.
+233,exploration,range to ship,1,km,fresh offset deployment,J233-R004 frame 36,Direct displayed observation; limited to this trial.
+233,exploration,energy,99,%,after southeastern move,J233-R004 frame 43,Direct displayed observation; limited to this trial.
+233,exploration,range to ship,5,km,after southeastern move,J233-R004 frame 43,Direct displayed observation; limited to this trial.
+233,exploration,latitude,22,degrees N,near earlier reported coordinates,J233-R004 frame 56,Direct displayed observation; limited to this trial.
+233,exploration,longitude,98,degrees W,near earlier reported coordinates,J233-R004 frame 56,Direct displayed observation; limited to this trial.
+233,exploration,energy,97,%,near earlier reported coordinates,J233-R004 frame 56,Direct displayed observation; limited to this trial.
+233,exploration,range to ship,21,km,near earlier reported coordinates,J233-R004 frame 56,Direct displayed observation; limited to this trial.
+233,exploration,latitude,22,degrees N,"matching rounded coordinates, no loose item",J233-R004 frame 66,"Sampled rounding, no identical fine-scale cell proof."
+233,exploration,longitude,97,degrees W,"matching rounded coordinates, no loose item",J233-R004 frame 66,"Sampled rounding, no identical fine-scale cell proof."
+233,exploration,range to ship,25,km,"matching rounded coordinates, no loose item",J233-R004 frame 66,"Sampled rounding, no identical fine-scale cell proof."
+233,exploration,energy,96,%,"matching rounded coordinates, no loose item",J233-R004 frame 66,"Sampled rounding, no identical fine-scale cell proof."
+233,exploration,efficiency,59,%,"matching rounded coordinates, no loose item",J233-R004 frame 66,"Sampled rounding, no identical fine-scale cell proof."
+233,exploration,vitality,100,%,"matching rounded coordinates, no loose item",J233-R004 frame 66,"Sampled rounding, no identical fine-scale cell proof."
+233,exploration,cargo,0,%,"matching rounded coordinates, no loose item",J233-R004 frame 66,"Sampled rounding, no identical fine-scale cell proof."
+233,exploration,loose items observed,0,count,"matching rounded coordinates, no loose item",J233-R004 frame 66,"Sampled rounding, no identical fine-scale cell proof."
+233,exploration,scan vehicle identification,1,observed,"self-target scan, not a ruin detection",J233-R004 frame 77,Direct displayed observation; limited to this trial.
+233,exploration,range to ship,2,km,return overshoot,J233-R004 frame 103,Direct displayed observation; limited to this trial.
+233,exploration,energy,93,%,return overshoot,J233-R004 frame 103,Direct displayed observation; limited to this trial.
+233,exploration,range to ship,0,km,at ship after correction,J233-R004 frame 108,Direct displayed observation; limited to this trial.
+233,exploration,energy,92,%,at ship after correction,J233-R004 frame 108,Direct displayed observation; limited to this trial.
+233,exploration,cargo,0,%,at ship after correction,J233-R004 frame 108,Direct displayed observation; limited to this trial.
+233,exploration,vitality,100,%,at ship after correction,J233-R004 frame 108,Direct displayed observation; limited to this trial.
+233,exploration,efficiency,67,%,at ship after correction,J233-R004 frame 108,Direct displayed observation; limited to this trial.
+233,exploration,rover energy decline,8,percentage points,whole traverse including detour and menus,J233-R004 frame 108,"Calculated from f36 and f108, not a per-distance rate."
+233,exploration,fuel,11.6,m3,fresh ship cargo after boarding,J233-R004 frame 120,Direct displayed observation; limited to this trial.
+233,exploration,new cargo items,0,count,fresh ship cargo after boarding,J233-R004 frame 120,Direct displayed observation; limited to this trial.
+233,communication,sector_x,116,display units,independent reopened status,J233-R006 frame 30,"Saved status, no new contact treatment."
+233,communication,sector_y,145,display units,independent reopened status,J233-R006 frame 30,"Saved status, no new contact treatment."
+233,communication,energy,11.2,display units,independent reopened status,J233-R006 frame 30,"Saved status, no new contact treatment."
+233,communication,cargo,27,%,independent reopened status,J233-R006 frame 30,"Saved status, no new contact treatment."
+233,communication,damage,0,displayed damage,independent reopened status,J233-R006 frame 30,"Saved status, no new contact treatment."
+233,crew,science,250,skill points,independently reopened personnel and quote,J233-R007 frame 37,Direct displayed observation; limited to this trial.
+233,crew,navigation,200,skill points,independently reopened personnel and quote,J233-R007 frame 37,Direct displayed observation; limited to this trial.
+233,crew,balance,23257,MU,independently reopened personnel and quote,J233-R007 frame 37,Direct displayed observation; limited to this trial.
+233,crew,vitality,100,%,independently reopened personnel and quote,J233-R007 frame 37,Direct displayed observation; limited to this trial.
+233,crew,durability,6,display units,independently reopened personnel and quote,J233-R007 frame 37,Direct displayed observation; limited to this trial.
+233,exploration,latitude,25,degrees N,independently reopened ship and fresh manifest,J233-R008 frame 34,Direct displayed observation; limited to this trial.
+233,exploration,longitude,100,degrees W,independently reopened ship and fresh manifest,J233-R008 frame 34,Direct displayed observation; limited to this trial.
+233,exploration,fuel,11.6,m3,independently reopened ship and fresh manifest,J233-R008 frame 34,Direct displayed observation; limited to this trial.
+233,trade,balance,30145,MU,independently reopened fresh depot manifest,J233-R005 frame 34,Direct displayed observation; limited to this trial.
+233,trade,magnesium,0,m3,independently reopened fresh depot manifest,J233-R005 frame 34,Direct displayed observation; limited to this trial.
+233,trade,chromium,7.9,m3,independently reopened fresh depot manifest,J233-R005 frame 34,Direct displayed observation; limited to this trial.
+233,trade,molybdenum,8,m3,independently reopened fresh depot manifest,J233-R005 frame 34,Direct displayed observation; limited to this trial.
+233,trade,tungsten,1.1,m3,independently reopened fresh depot manifest,J233-R005 frame 34,Direct displayed observation; limited to this trial.
+233,trade,promethium,4.3,m3,independently reopened fresh depot manifest,J233-R005 frame 34,Direct displayed observation; limited to this trial.
+233,trade,fuel,13.4,m3,independently reopened fresh depot manifest,J233-R005 frame 34,Direct displayed observation; limited to this trial.

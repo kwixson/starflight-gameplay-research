@@ -1,0 +1,2 @@
+journal,archive_filename,research_title,archive_bytes,archive_sha256,zip_crc,run_logs,capture_records,hash_match,hash_mismatch,file_missing,key_attempts,first_utc,last_utc,archive_crc32
+233,Starflight_Journal_233.zip,"Mineral delivery, contact, crew and surface exploration",4871222,c0594d9c3dfdfc25eb0b11f47fd4496c8b9e5df9abdc58329f24888b50b189dc,pass,8,844,844,0,0,1392,2026-12-25T08:23:22.602642+00:00,2026-12-25T08:33:11.943948+00:00,e64055e2
