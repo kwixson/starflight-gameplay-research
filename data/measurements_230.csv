@@ -1,0 +1,105 @@
+journal,category,metric,value,unit,context,source_reference,qualification
+230,trade,balance,30305,MU,Bank ledger after actual delivered mineral sale,J230-R001 frame 45,Direct display observation; limited to this trial.
+230,trade,latest_depot_credit,2610,MU,Bank ledger after actual delivered mineral sale,J230-R001 frame 45,Direct display observation; limited to this trial.
+230,trade,displayed_interest_rate,12,percent,Bank ledger after actual delivered mineral sale,J230-R001 frame 45,Direct display observation; limited to this trial.
+230,trade,prior_interest_credit_1,4,MU,Bank ledger after actual delivered mineral sale,J230-R001 frame 45,Direct display observation; limited to this trial.
+230,trade,prior_interest_credit_2,9,MU,Bank ledger after actual delivered mineral sale,J230-R001 frame 45,Direct display observation; limited to this trial.
+230,trade,prior_interest_credit_3,22,MU,Bank ledger after actual delivered mineral sale,J230-R001 frame 45,Direct display observation; limited to this trial.
+230,trade,balance,30305,MU,Bank ledger after actual delivered mineral sale,J230-R006 frame 23,Direct display observation; limited to this trial.
+230,trade,latest_depot_credit,2610,MU,Bank ledger after actual delivered mineral sale,J230-R006 frame 23,Direct display observation; limited to this trial.
+230,trade,displayed_interest_rate,12,percent,Bank ledger after actual delivered mineral sale,J230-R006 frame 23,Direct display observation; limited to this trial.
+230,trade,prior_interest_credit_1,4,MU,Bank ledger after actual delivered mineral sale,J230-R006 frame 23,Direct display observation; limited to this trial.
+230,trade,prior_interest_credit_2,9,MU,Bank ledger after actual delivered mineral sale,J230-R006 frame 23,Direct display observation; limited to this trial.
+230,trade,prior_interest_credit_3,22,MU,Bank ledger after actual delivered mineral sale,J230-R006 frame 23,Direct display observation; limited to this trial.
+230,crew,engineering,250,skill points,Trained insectoid record,J230-R002 frame 18,Direct display observation; limited to this trial.
+230,crew,communications,100,skill points,Trained insectoid record,J230-R002 frame 18,Direct display observation; limited to this trial.
+230,crew,vitality,100,percent,Trained insectoid record,J230-R002 frame 18,Direct display observation; limited to this trial.
+230,crew,durability,8,display units,Trained insectoid record,J230-R002 frame 18,Direct display observation; limited to this trial.
+230,crew,engineering,250,skill points,Trained insectoid record,J230-R002 frame 40,Direct display observation; limited to this trial.
+230,crew,communications,100,skill points,Trained insectoid record,J230-R002 frame 40,Direct display observation; limited to this trial.
+230,crew,vitality,100,percent,Trained insectoid record,J230-R002 frame 40,Direct display observation; limited to this trial.
+230,crew,durability,8,display units,Trained insectoid record,J230-R002 frame 40,Direct display observation; limited to this trial.
+230,crew,engineering,250,skill points,Trained insectoid record,J230-R002 frame 48,Direct display observation; limited to this trial.
+230,crew,communications,100,skill points,Trained insectoid record,J230-R002 frame 48,Direct display observation; limited to this trial.
+230,crew,vitality,100,percent,Trained insectoid record,J230-R002 frame 48,Direct display observation; limited to this trial.
+230,crew,durability,8,display units,Trained insectoid record,J230-R002 frame 48,Direct display observation; limited to this trial.
+230,crew,communications,200,skill points,Prior human communications officer,J230-R002 frame 45,Direct display observation; limited to this trial.
+230,crew,engineering,30,skill points,Prior human communications officer,J230-R002 frame 45,Direct display observation; limited to this trial.
+230,crew,vitality,79,percent,Prior human communications officer,J230-R002 frame 45,Direct display observation; limited to this trial.
+230,crew,durability,6,display units,Prior human communications officer,J230-R002 frame 45,Direct display observation; limited to this trial.
+230,crew,insectoid_slots,2,count,Final role roster,J230-R002 frame 55,Direct display observation; limited to this trial.
+230,crew,human_slots,4,count,Final role roster,J230-R002 frame 55,Direct display observation; limited to this trial.
+230,crew,unique_assigned_people,2,count,Final role roster,J230-R002 frame 55,Direct display observation; limited to this trial.
+230,crew,energy,2.0,display units,Boarded prior to launch,J230-R002 frame 95,Direct display observation; limited to this trial.
+230,crew,cargo,4,percent,Boarded prior to launch,J230-R002 frame 95,Direct display observation; limited to this trial.
+230,crew,damage_indicated,0,boolean,Boarded prior to launch,J230-R002 frame 95,Direct display observation; limited to this trial.
+230,crew,shields_raised,0,boolean,Boarded prior to launch,J230-R002 frame 95,Direct display observation; limited to this trial.
+230,crew,weapons_armed,0,boolean,Boarded prior to launch,J230-R002 frame 95,Direct display observation; limited to this trial.
+230,crew,insectoid_engineer_panel,1,boolean,Operational panel identity after staffing,J230-R002 frame 102,Direct display observation; limited to this trial.
+230,crew,insectoid_communications_panel,1,boolean,Operational panel identity after staffing,J230-R002 frame 114,Direct display observation; limited to this trial.
+230,exploration,recommendation_logged,1,boolean,New low gravity candidate recorded,J230-R003 frame 41,Direct display observation; limited to this trial.
+230,exploration,mass,2e+21,tons,Orbital science scan,J230-R003 frame 90,Direct display observation; limited to this trial.
+230,exploration,biological_index,0,display index,Orbital science scan,J230-R003 frame 90,Direct display observation; limited to this trial.
+230,exploration,mineral_index,47,display index,Orbital science scan,J230-R003 frame 90,Direct display observation; limited to this trial.
+230,exploration,orbit,8,number,Orbital analysis,J230-R003 frame 95,Direct display observation; limited to this trial.
+230,exploration,gravity,0.4,G,Orbital analysis,J230-R003 frame 95,Direct display observation; limited to this trial.
+230,exploration,surface,frozen,display class,Orbital analysis,J230-R003 frame 95,Direct display observation; limited to this trial.
+230,exploration,atmospheric_density,very thin,display class,Orbital analysis,J230-R003 frame 95,Direct display observation; limited to this trial.
+230,exploration,temperature,sub-arctic,display class,Orbital analysis,J230-R003 frame 95,Direct display observation; limited to this trial.
+230,exploration,global_weather,none,display class,Orbital analysis,J230-R003 frame 95,Direct display observation; limited to this trial.
+230,navigation,emergency_retrieval_complete,1,boolean,Isolated costly evaluation branch,J230-R003 frame 133,Direct display observation; limited to this trial.
+230,navigation,x,125,display coordinate,Station after rescue,J230-R003 frame 133,Direct display observation; limited to this trial.
+230,navigation,y,100,display coordinate,Station after rescue,J230-R003 frame 133,Direct display observation; limited to this trial.
+230,trade,towing_fine,96000,MU,Actual supplemental evaluation,J230-R003 frame 162,Direct display observation; limited to this trial.
+230,exploration,x,175,display coordinate,"Actual candidate verdict, not merely logging",J230-R003 frame 170,Direct display observation; limited to this trial.
+230,exploration,y,94,display coordinate,"Actual candidate verdict, not merely logging",J230-R003 frame 170,Direct display observation; limited to this trial.
+230,exploration,orbit,8,number,"Actual candidate verdict, not merely logging",J230-R003 frame 170,Direct display observation; limited to this trial.
+230,exploration,recommendation_number,2,number,"Actual candidate verdict, not merely logging",J230-R003 frame 170,Direct display observation; limited to this trial.
+230,exploration,accepted,0,boolean,"Actual candidate verdict, not merely logging",J230-R003 frame 170,Direct display observation; limited to this trial.
+230,exploration,warning_fine,100,MU,"Actual candidate verdict, not merely logging",J230-R003 frame 170,Direct display observation; limited to this trial.
+230,exploration,cold_cited,1,boolean,"Actual candidate verdict, not merely logging",J230-R003 frame 170,Direct display observation; limited to this trial.
+230,exploration,oxygen_absence_cited,1,boolean,"Actual candidate verdict, not merely logging",J230-R003 frame 170,Direct display observation; limited to this trial.
+230,exploration,water_absence_cited,1,boolean,"Actual candidate verdict, not merely logging",J230-R003 frame 170,Direct display observation; limited to this trial.
+230,communication,reachable_recipient,0,boolean,Hail from terminated encounter; bounded failure,J230-R004 frame 22,Direct display observation; limited to this trial.
+230,communication,x,150,display coordinate,Sampled contact state,J230-R004 frame 18,Direct display observation; limited to this trial.
+230,communication,y,98,display coordinate,Sampled contact state,J230-R004 frame 18,Direct display observation; limited to this trial.
+230,communication,energy,15.4,display units,Sampled contact state,J230-R004 frame 18,Direct display observation; limited to this trial.
+230,communication,cargo,15,percent,Sampled contact state,J230-R004 frame 18,Direct display observation; limited to this trial.
+230,communication,damage_indicated,0,boolean,Sampled contact state,J230-R004 frame 18,Direct display observation; limited to this trial.
+230,communication,shields_raised,0,boolean,Sampled contact state,J230-R004 frame 18,Direct display observation; limited to this trial.
+230,communication,weapons_armed,0,boolean,Sampled contact state,J230-R004 frame 18,Direct display observation; limited to this trial.
+230,communication,x,150,display coordinate,Sampled contact state,J230-R005 frame 18,Direct display observation; limited to this trial.
+230,communication,y,98,display coordinate,Sampled contact state,J230-R005 frame 18,Direct display observation; limited to this trial.
+230,communication,energy,15.4,display units,Sampled contact state,J230-R005 frame 18,Direct display observation; limited to this trial.
+230,communication,cargo,15,percent,Sampled contact state,J230-R005 frame 18,Direct display observation; limited to this trial.
+230,communication,damage_indicated,0,boolean,Sampled contact state,J230-R005 frame 18,Direct display observation; limited to this trial.
+230,communication,shields_raised,0,boolean,Sampled contact state,J230-R005 frame 18,Direct display observation; limited to this trial.
+230,communication,weapons_armed,0,boolean,Sampled contact state,J230-R005 frame 18,Direct display observation; limited to this trial.
+230,communication,x,150,display coordinate,Sampled contact state,J230-R005 frame 65,Direct display observation; limited to this trial.
+230,communication,y,98,display coordinate,Sampled contact state,J230-R005 frame 65,Direct display observation; limited to this trial.
+230,communication,energy,15.4,display units,Sampled contact state,J230-R005 frame 65,Direct display observation; limited to this trial.
+230,communication,cargo,15,percent,Sampled contact state,J230-R005 frame 65,Direct display observation; limited to this trial.
+230,communication,damage_indicated,0,boolean,Sampled contact state,J230-R005 frame 65,Direct display observation; limited to this trial.
+230,communication,shields_raised,0,boolean,Sampled contact state,J230-R005 frame 65,Direct display observation; limited to this trial.
+230,communication,weapons_armed,0,boolean,Sampled contact state,J230-R005 frame 65,Direct display observation; limited to this trial.
+230,communication,x,150,display coordinate,Sampled contact state,J230-R009 frame 18,Direct display observation; limited to this trial.
+230,communication,y,98,display coordinate,Sampled contact state,J230-R009 frame 18,Direct display observation; limited to this trial.
+230,communication,energy,15.4,display units,Sampled contact state,J230-R009 frame 18,Direct display observation; limited to this trial.
+230,communication,cargo,15,percent,Sampled contact state,J230-R009 frame 18,Direct display observation; limited to this trial.
+230,communication,damage_indicated,0,boolean,Sampled contact state,J230-R009 frame 18,Direct display observation; limited to this trial.
+230,communication,shields_raised,0,boolean,Sampled contact state,J230-R009 frame 18,Direct display observation; limited to this trial.
+230,communication,weapons_armed,0,boolean,Sampled contact state,J230-R009 frame 18,Direct display observation; limited to this trial.
+230,communication,old_empire_question_transmitted,1,count,Repeated same-topic question,J230-R005 frame 32,Direct display observation; limited to this trial.
+230,communication,old_empire_question_transmitted,1,count,Repeated same-topic question,J230-R005 frame 50,Direct display observation; limited to this trial.
+230,communication,substantive_response,1,count,"Distinct replies; claims uncorroborated, first overlaps prior thematic claim",J230-R005 frame 37,Direct display observation; limited to this trial.
+230,communication,substantive_response,1,count,"Distinct replies; claims uncorroborated, first overlaps prior thematic claim",J230-R005 frame 57,Direct display observation; limited to this trial.
+230,communication,termination_observed,1,boolean,Conversation terminated,J230-R005 frame 65,Direct display observation; limited to this trial.
+230,trade,balance,-96072,MU,Separate bank postings following recovery and rejected recommendation,J230-R003 frame 196,Combined debit calculated; other values directly displayed.
+230,trade,towing_debit,96000,MU,Separate bank postings following recovery and rejected recommendation,J230-R003 frame 196,Combined debit calculated; other values directly displayed.
+230,trade,colony_warning_debit,100,MU,Separate bank postings following recovery and rejected recommendation,J230-R003 frame 196,Combined debit calculated; other values directly displayed.
+230,trade,combined_debit,96100,MU,Separate bank postings following recovery and rejected recommendation,J230-R003 frame 196,Combined debit calculated; other values directly displayed.
+230,crew,insectoid_communications_panel,1,boolean,"Independent reopening, docked",J230-R007 frame 18,Direct display observation; limited to this trial.
+230,crew,insectoid_engineer_panel,1,boolean,"Independent reopening, docked",J230-R007 frame 27,Direct display observation; limited to this trial.
+230,trade,balance,-96072,MU,Independent reopening verified separate postings,J230-R008 frame 23,Direct display observation; limited to this trial.
+230,trade,towing_debit,96000,MU,Independent reopening verified separate postings,J230-R008 frame 23,Direct display observation; limited to this trial.
+230,trade,colony_warning_debit,100,MU,Independent reopening verified separate postings,J230-R008 frame 23,Direct display observation; limited to this trial.

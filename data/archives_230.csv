@@ -1,0 +1,2 @@
+journal,archive_filename,research_title,archive_bytes,archive_sha256,zip_crc,run_logs,capture_records,hash_match,hash_mismatch,file_missing,key_attempts,first_utc,last_utc,archive_crc32
+230,Starflight_Journal_230.zip,"Actual sale bank audit, crew role reassignment, colony evaluation and alternate contact inquiry",3926474,33097542536cd1108ae139da080e200cac7751c2505b7669bdc54744755ac8e9,pass,9,609,609,0,0,744,2026-12-25T05:20:56.580759+00:00,2026-12-25T05:29:45.048032+00:00,fa3ae988

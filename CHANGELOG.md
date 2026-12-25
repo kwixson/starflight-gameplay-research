@@ -1,5 +1,11 @@
 # Changelog
 
+## Journal 230 — 2026-12-25
+
+- Added one archive, 9 runs, 609 matching captures, 744 attempted inputs, 104 curated observations, no digest exceptions.
+- Ran bank audit, crew role reassignment, colony evaluation and alternate contact inquiries.
+- Normal-save checkpoints independently reopened; refer to findings for experimental limits.
+
 ## Journal 229 — 2026-12-24
 
 - Added one archive, 8 runs, 601 matching captures, 1027 attempted inputs, 132 curated observations, no digest exceptions.
