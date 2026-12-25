@@ -1,0 +1,105 @@
+journal,category,metric,value,unit,context,source_reference,qualification
+231,trade,balance,9641,MU,Fresh depot sale manifest,J231-R001 frame 38,Direct display observation; limited to this trial.
+231,trade,fuel_volume,13.4,display volume,Fresh depot sale manifest,J231-R001 frame 38,Direct display observation; limited to this trial.
+231,trade,tungsten_volume,1.1,display volume,Fresh depot sale manifest,J231-R001 frame 38,Direct display observation; limited to this trial.
+231,trade,chromium_volume,5.8,display volume,Fresh depot sale manifest,J231-R001 frame 38,Direct display observation; limited to this trial.
+231,trade,promethium_volume,2.2,display volume,Fresh depot sale manifest,J231-R001 frame 38,Direct display observation; limited to this trial.
+231,trade,owned_artifact_volume,0.2,display volume,Fresh depot sale manifest,J231-R001 frame 38,Direct display observation; limited to this trial.
+231,trade,owned_artifact_quote,3000,MU,Fresh depot sale manifest,J231-R001 frame 38,Direct display observation; limited to this trial.
+231,trade,listed_artifacts,2,count,"Fresh assessment listing, not proof of ownership",J231-R001 frame 53,Direct display observation; limited to this trial.
+231,trade,second_artifact_volume,0.3,display volume,"Fresh assessment listing, not proof of ownership",J231-R001 frame 53,Direct display observation; limited to this trial.
+231,trade,second_artifact_quote,15000,MU,"Fresh assessment listing, not proof of ownership",J231-R001 frame 53,Direct display observation; limited to this trial.
+231,navigation,energy,13.4,display units,"Actual boarding, remained docked",J231-R001 frame 106,Direct display observation; limited to this trial.
+231,navigation,cargo,22,percent,"Actual boarding, remained docked",J231-R001 frame 106,Direct display observation; limited to this trial.
+231,navigation,damage_indicated,0,boolean,"Actual boarding, remained docked",J231-R001 frame 106,Direct display observation; limited to this trial.
+231,trade,artifact_volume,0.2,display volume,Onboard owned artifact shown,J231-R001 frame 131,Direct display observation; limited to this trial.
+231,trade,artifact_quote,3000,MU,Onboard owned artifact shown,J231-R001 frame 131,Direct display observation; limited to this trial.
+231,exploration,description_option,1,boolean,"Visible selected artifact actions, no activation tested",J231-R001 frame 136,Direct display observation; limited to this trial.
+231,exploration,disposal_option,1,boolean,"Visible selected artifact actions, no activation tested",J231-R001 frame 136,Direct display observation; limited to this trial.
+231,exploration,activation_option_in_sampled_menu,0,boolean,"Visible selected artifact actions, no activation tested",J231-R001 frame 136,Direct display observation; limited to this trial.
+231,story,uncertain_communications_function_claim,1,boolean,Onboard description corroborates prior market appraisal; no effect confirmed,J231-R001 frame 142,Direct display observation; limited to this trial.
+231,exploration,x,175,display coordinate,Initial orbital state,J231-R002 frame 18,Direct display observation; limited to this trial.
+231,exploration,y,94,display coordinate,Initial orbital state,J231-R002 frame 18,Direct display observation; limited to this trial.
+231,exploration,orbit,3,number,Initial orbital state,J231-R002 frame 18,Direct display observation; limited to this trial.
+231,exploration,energy,12,display units,Initial orbital state,J231-R002 frame 18,Direct display observation; limited to this trial.
+231,exploration,gravity,1.8,G,Initial orbital state,J231-R002 frame 18,Direct display observation; limited to this trial.
+231,exploration,damage_indicated,0,boolean,Initial orbital state,J231-R002 frame 18,Direct display observation; limited to this trial.
+231,exploration,latitude,25,degrees north,Actual safe offset landing,J231-R002 frame 59,Direct display observation; limited to this trial.
+231,exploration,longitude,100,degrees west,Actual safe offset landing,J231-R002 frame 59,Direct display observation; limited to this trial.
+231,exploration,landing_confirmed,1,boolean,Actual safe offset landing,J231-R002 frame 59,Direct display observation; limited to this trial.
+231,surface,energy,100,percent,Rover immediately after disembarking,J231-R002 frame 68,Direct display observation; limited to this trial.
+231,surface,efficiency,37,percent,Rover immediately after disembarking,J231-R002 frame 68,Direct display observation; limited to this trial.
+231,surface,cargo,0,percent,Rover immediately after disembarking,J231-R002 frame 68,Direct display observation; limited to this trial.
+231,surface,vitality,98,percent,Rover immediately after disembarking,J231-R002 frame 68,Direct display observation; limited to this trial.
+231,surface,lost_ship_indicator,1,boolean,Rover immediately after disembarking,J231-R002 frame 68,Direct display observation; limited to this trial.
+231,surface,hail_reported,1,boolean,Fresh local environment report,J231-R002 frame 73,Direct display observation; limited to this trial.
+231,surface,gravity,1.8,G,Fresh local environment report,J231-R002 frame 73,Direct display observation; limited to this trial.
+231,surface,water_reported,1,boolean,Fresh local environment report,J231-R002 frame 73,Direct display observation; limited to this trial.
+231,surface,biological_cover_reported,1,boolean,Fresh local environment report,J231-R002 frame 73,Direct display observation; limited to this trial.
+231,surface,local_message_displayed,0,boolean,Local cargo inspected; only headings displayed,J231-R002 frame 111,Direct display observation; limited to this trial.
+231,surface,loose_mineral_displayed,0,boolean,Local cargo inspected; only headings displayed,J231-R002 frame 111,Direct display observation; limited to this trial.
+231,surface,energy,99,percent,Return and transfer despite lost indication,J231-R002 frame 122,Direct display observation; limited to this trial.
+231,surface,efficiency,33,percent,Return and transfer despite lost indication,J231-R002 frame 122,Direct display observation; limited to this trial.
+231,surface,cargo,0,percent,Return and transfer despite lost indication,J231-R002 frame 122,Direct display observation; limited to this trial.
+231,surface,vitality,98,percent,Return and transfer despite lost indication,J231-R002 frame 122,Direct display observation; limited to this trial.
+231,surface,lost_ship_indicator,1,boolean,Return and transfer despite lost indication,J231-R002 frame 122,Direct display observation; limited to this trial.
+231,surface,transfer_reported,1,boolean,Return and transfer despite lost indication,J231-R002 frame 122,Direct display observation; limited to this trial.
+231,surface,fuel_volume,11.6,display volume,Fresh onboard cargo after return,J231-R002 frame 135,Direct display observation; limited to this trial.
+231,surface,new_record_listed,0,boolean,Fresh onboard cargo after return,J231-R002 frame 135,Direct display observation; limited to this trial.
+231,repair,communications_efficiency,42,percent,Communications initial state,J231-R003 frame 18,Direct display observation; limited to this trial.
+231,repair,communications_operative,0,boolean,Communications initial state,J231-R003 frame 18,Direct display observation; limited to this trial.
+231,repair,repair_estimate,3,display days,Communications initial state,J231-R003 frame 18,Direct display observation; limited to this trial.
+231,repair,communications_under_repair,1,boolean,Communications initial state,J231-R003 frame 18,Direct display observation; limited to this trial.
+231,repair,communication_repair_ceased,1,boolean,Actual selected repair switch,J231-R003 frame 25,Direct display observation; limited to this trial.
+231,repair,sensor_repair_started,1,boolean,Actual selected repair switch,J231-R003 frame 25,Direct display observation; limited to this trial.
+231,repair,communications_efficiency,42,percent,Communications after switch,J231-R003 frame 34,Direct display observation; limited to this trial.
+231,repair,communications_operative,0,boolean,Communications after switch,J231-R003 frame 34,Direct display observation; limited to this trial.
+231,repair,communications_under_repair,0,boolean,Communications after switch,J231-R003 frame 34,Direct display observation; limited to this trial.
+231,repair,sensor_efficiency,60,percent,Fresh sensor damage report,J231-R003 frame 37,Direct display observation; limited to this trial.
+231,repair,sensor_operative,1,boolean,Fresh sensor damage report,J231-R003 frame 37,Direct display observation; limited to this trial.
+231,repair,repair_estimate,2,display days,Fresh sensor damage report,J231-R003 frame 37,Direct display observation; limited to this trial.
+231,repair,sensor_under_repair,1,boolean,Fresh sensor damage report,J231-R003 frame 37,Direct display observation; limited to this trial.
+231,repair,duplicate_active_selection_detected,1,boolean,Explicit already-repairing indication,J231-R003 frame 42,Direct display observation; limited to this trial.
+231,repair,sensor_repair_continued,1,boolean,Declined switch to engines,J231-R003 frame 50,Direct display observation; limited to this trial.
+231,science,target_identified,0,boolean,"Actual sensor aim, no detection in sampled attempt",J231-R003 frame 88,Direct display observation; limited to this trial.
+231,navigation,x,116,display coordinate,Fresh status before later contact,J231-R003 frame 96,Direct display observation; limited to this trial.
+231,navigation,y,145,display coordinate,Fresh status before later contact,J231-R003 frame 96,Direct display observation; limited to this trial.
+231,navigation,energy,11.2,display units,Fresh status before later contact,J231-R003 frame 96,Direct display observation; limited to this trial.
+231,navigation,cargo,27,percent,Fresh status before later contact,J231-R003 frame 96,Direct display observation; limited to this trial.
+231,navigation,shields_raised,0,boolean,Fresh status before later contact,J231-R003 frame 96,Direct display observation; limited to this trial.
+231,navigation,weapons_armed,0,boolean,Fresh status before later contact,J231-R003 frame 96,Direct display observation; limited to this trial.
+231,communication,unidentified_object_alert,1,boolean,"Three green markers visible, identity unconfirmed",J231-R003 frame 108,Direct display observation; limited to this trial.
+231,repair,sensor_efficiency,62,percent,Fresh sensor damage report after other game actions,J231-R003 frame 147,Direct display observation; limited to this trial.
+231,repair,sensor_operative,1,boolean,Fresh sensor damage report after other game actions,J231-R003 frame 147,Direct display observation; limited to this trial.
+231,repair,repair_estimate,2,display days,Fresh sensor damage report after other game actions,J231-R003 frame 147,Direct display observation; limited to this trial.
+231,repair,sensor_under_repair,1,boolean,Fresh sensor damage report after other game actions,J231-R003 frame 147,Direct display observation; limited to this trial.
+231,repair,sensor_efficiency_change,2,percentage points,Difference of f37 and f147. Not calibrated rate,J231-R003 frame 147,"Calculated from two display readings, confounded by intervening actions."
+231,navigation,x,123,display coordinate,Local stellar map after departure from earlier orbit,J231-R004 frame 34,Direct display observation; limited to this trial.
+231,navigation,y,101,display coordinate,Local stellar map after departure from earlier orbit,J231-R004 frame 34,Direct display observation; limited to this trial.
+231,navigation,ecospheric_inner_orbit,2,number,Local stellar map after departure from earlier orbit,J231-R004 frame 34,Direct display observation; limited to this trial.
+231,navigation,ecospheric_outer_orbit,4,number,Local stellar map after departure from earlier orbit,J231-R004 frame 34,Direct display observation; limited to this trial.
+231,navigation,orbit_established,0,boolean,Bounded steering trial; outside range,J231-R004 frame 80,Direct display observation; limited to this trial.
+231,trade,fuel_volume,12.9,display volume,Fresh orbital-approach cargo manifest,J231-R004 frame 127,Direct display observation; limited to this trial.
+231,trade,owned_artifact_volume,0.3,display volume,Fresh orbital-approach cargo manifest,J231-R004 frame 127,Direct display observation; limited to this trial.
+231,trade,owned_artifact_quote,15000,MU,Fresh orbital-approach cargo manifest,J231-R004 frame 127,Direct display observation; limited to this trial.
+231,navigation,energy,12.9,display units,Fresh sampled final status,J231-R004 frame 144,Direct display observation; limited to this trial.
+231,navigation,cargo,13,percent,Fresh sampled final status,J231-R004 frame 144,Direct display observation; limited to this trial.
+231,navigation,damage_indicated,0,boolean,Fresh sampled final status,J231-R004 frame 144,Direct display observation; limited to this trial.
+231,navigation,shields_raised,0,boolean,Fresh sampled final status,J231-R004 frame 144,Direct display observation; limited to this trial.
+231,navigation,weapons_armed,0,boolean,Fresh sampled final status,J231-R004 frame 144,Direct display observation; limited to this trial.
+231,navigation,x,123,display coordinate,Independent reopened status,J231-R008 frame 18,Direct display observation; limited to this trial.
+231,navigation,y,101,display coordinate,Independent reopened status,J231-R008 frame 18,Direct display observation; limited to this trial.
+231,navigation,energy,12.9,display units,Independent reopened status,J231-R008 frame 18,Direct display observation; limited to this trial.
+231,navigation,cargo,13,percent,Independent reopened status,J231-R008 frame 18,Direct display observation; limited to this trial.
+231,trade,artifact_volume,0.2,display volume,Independent reopened owned artifact,J231-R005 frame 35,Direct display observation; limited to this trial.
+231,trade,artifact_quote,3000,MU,Independent reopened owned artifact,J231-R005 frame 35,Direct display observation; limited to this trial.
+231,trade,cargo,22,percent,Independent reopened owned artifact,J231-R005 frame 35,Direct display observation; limited to this trial.
+231,trade,energy,13.4,display units,Independent reopened owned artifact,J231-R005 frame 35,Direct display observation; limited to this trial.
+231,surface,latitude,25,degrees north,Independent reopening of landed ship and fresh cargo,J231-R006 frame 23,Direct display observation; limited to this trial.
+231,surface,longitude,100,degrees west,Independent reopening of landed ship and fresh cargo,J231-R006 frame 23,Direct display observation; limited to this trial.
+231,surface,fuel_volume,11.6,display volume,Independent reopening of landed ship and fresh cargo,J231-R006 frame 23,Direct display observation; limited to this trial.
+231,surface,new_record_listed,0,boolean,Independent reopening of landed ship and fresh cargo,J231-R006 frame 23,Direct display observation; limited to this trial.
+231,repair,sensor_efficiency,62,percent,Independent reopened sensor status,J231-R007 frame 18,Direct display observation; limited to this trial.
+231,repair,sensor_operative,1,boolean,Independent reopened sensor status,J231-R007 frame 18,Direct display observation; limited to this trial.
+231,repair,repair_estimate,2,display days,Independent reopened sensor status,J231-R007 frame 18,Direct display observation; limited to this trial.
+231,repair,sensor_under_repair,1,boolean,Independent reopened sensor status,J231-R007 frame 18,Direct display observation; limited to this trial.

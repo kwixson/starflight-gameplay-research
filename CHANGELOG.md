@@ -1,5 +1,11 @@
 # Changelog
 
+## Journal 231 — 2026-12-25
+
+- Added one archive, 8 runs, 748 matching captures, 496 attempted inputs, 104 curated observations, no digest exceptions.
+- Tested artifact cargo controls, site locality, repair and surface prospect.
+- Normal-save checkpoints independently reopened; refer to findings for experimental limits.
+
 ## Journal 230 — 2026-12-25
 
 - Added one archive, 9 runs, 609 matching captures, 744 attempted inputs, 104 curated observations, no digest exceptions.

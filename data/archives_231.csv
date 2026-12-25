@@ -1,0 +1,2 @@
+journal,archive_filename,research_title,archive_bytes,archive_sha256,zip_crc,run_logs,capture_records,hash_match,hash_mismatch,file_missing,key_attempts,first_utc,last_utc,archive_crc32
+231,Starflight_Journal_231.zip,"Artifact cargo controls, site locality, repair and surface prospect",4290988,2a203a1fe6c20d2f0b5fe568ac6c02945cb540c8121e6ea73846d981fa46c390,pass,8,748,748,0,0,496,2026-12-25T06:25:08.639549+00:00,2026-12-25T06:34:27.068766+00:00,1f5fa97b
