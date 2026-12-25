@@ -1,5 +1,11 @@
 # Changelog
 
+## Journal 234 — 2026-12-25
+
+- Added one archive, 7 runs, 594 matching captures, 509 attempted inputs, 139 curated observations, no digest exceptions.
+- Tested armor, engine replacement, a mixed equipment budget, and a new local ecology sample; logged unsuccessful launch.
+- Three normal-save checkpoints independently reopened. Configuration readouts are not in-flight performance measurements.
+
 ## Journal 233 — 2026-12-25
 
 - Added one archive, 8 runs, 844 matching captures, 1392 attempted inputs, 141 curated observations, no digest exceptions.

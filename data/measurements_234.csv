@@ -1,0 +1,140 @@
+journal,category,metric,value,unit,context,source_reference,qualification
+234,bank,balance,30145,MU,Reserve before purchases,J234-R001 frame 51,Ledger readout; interest not experimentally measured.
+234,bank,advertised_interest,12,%,Reserve before purchases,J234-R001 frame 51,Ledger readout; interest not experimentally measured.
+234,configuration,balance,30145,MU,Before armor purchase,J234-R001 frame 65,Configuration readout; class 0 means absent; acceleration not independently measured in motion.
+234,configuration,mass,110,tons,Before armor purchase,J234-R001 frame 65,Configuration readout; class 0 means absent; acceleration not independently measured in motion.
+234,configuration,displayed_acceleration,4,G,Before armor purchase,J234-R001 frame 65,Configuration readout; class 0 means absent; acceleration not independently measured in motion.
+234,configuration,engine_class,1,class,Before armor purchase,J234-R001 frame 65,Configuration readout; class 0 means absent; acceleration not independently measured in motion.
+234,configuration,shield_class,0,class,Before armor purchase,J234-R001 frame 65,Configuration readout; class 0 means absent; acceleration not independently measured in motion.
+234,configuration,armor_class,0,class,Before armor purchase,J234-R001 frame 65,Configuration readout; class 0 means absent; acceleration not independently measured in motion.
+234,configuration,laser_class,0,class,Before armor purchase,J234-R001 frame 65,Configuration readout; class 0 means absent; acceleration not independently measured in motion.
+234,configuration,fuel,13.4,display units,Before armor purchase,J234-R001 frame 65,Configuration readout; class 0 means absent; acceleration not independently measured in motion.
+234,configuration,balance,23945,MU,After class 3 armor,J234-R001 frame 79,Configuration readout; class 0 means absent; acceleration not independently measured in motion.
+234,configuration,mass,191,tons,After class 3 armor,J234-R001 frame 79,Configuration readout; class 0 means absent; acceleration not independently measured in motion.
+234,configuration,displayed_acceleration,2,G,After class 3 armor,J234-R001 frame 79,Configuration readout; class 0 means absent; acceleration not independently measured in motion.
+234,configuration,engine_class,1,class,After class 3 armor,J234-R001 frame 79,Configuration readout; class 0 means absent; acceleration not independently measured in motion.
+234,configuration,shield_class,0,class,After class 3 armor,J234-R001 frame 79,Configuration readout; class 0 means absent; acceleration not independently measured in motion.
+234,configuration,armor_class,3,class,After class 3 armor,J234-R001 frame 79,Configuration readout; class 0 means absent; acceleration not independently measured in motion.
+234,configuration,laser_class,0,class,After class 3 armor,J234-R001 frame 79,Configuration readout; class 0 means absent; acceleration not independently measured in motion.
+234,configuration,fuel,13.4,display units,After class 3 armor,J234-R001 frame 79,Configuration readout; class 0 means absent; acceleration not independently measured in motion.
+234,trade,armor_cost,6200,MU,Actual class 3 armor debit,J234-R001 frame 79,"Difference from f65; 30,145 minus 23,945."
+234,trade,replacement_attempt_success,0,boolean,Purchase while engine installed refused,J234-R001 frame 86,"Failed trial; explicit refusal, unchanged balance."
+234,configuration,balance,24845,MU,After original engine sold,J234-R001 frame 101,Configuration readout; class 0 means absent; acceleration not independently measured in motion.
+234,configuration,mass,141,tons,After original engine sold,J234-R001 frame 101,Configuration readout; class 0 means absent; acceleration not independently measured in motion.
+234,configuration,displayed_acceleration,0,G,After original engine sold,J234-R001 frame 101,Configuration readout; class 0 means absent; acceleration not independently measured in motion.
+234,configuration,engine_class,0,class,After original engine sold,J234-R001 frame 101,Configuration readout; class 0 means absent; acceleration not independently measured in motion.
+234,configuration,shield_class,0,class,After original engine sold,J234-R001 frame 101,Configuration readout; class 0 means absent; acceleration not independently measured in motion.
+234,configuration,armor_class,3,class,After original engine sold,J234-R001 frame 101,Configuration readout; class 0 means absent; acceleration not independently measured in motion.
+234,configuration,laser_class,0,class,After original engine sold,J234-R001 frame 101,Configuration readout; class 0 means absent; acceleration not independently measured in motion.
+234,configuration,fuel,13.4,display units,After original engine sold,J234-R001 frame 101,Configuration readout; class 0 means absent; acceleration not independently measured in motion.
+234,trade,engine_sale_proceeds,900,MU,Actual sale of class 1 engine,J234-R001 frame 101,Balance difference from f86.
+234,configuration,balance,4845,MU,After class 3 engine purchased,J234-R001 frame 115,Configuration readout; class 0 means absent; acceleration not independently measured in motion.
+234,configuration,mass,191,tons,After class 3 engine purchased,J234-R001 frame 115,Configuration readout; class 0 means absent; acceleration not independently measured in motion.
+234,configuration,displayed_acceleration,7,G,After class 3 engine purchased,J234-R001 frame 115,Configuration readout; class 0 means absent; acceleration not independently measured in motion.
+234,configuration,engine_class,3,class,After class 3 engine purchased,J234-R001 frame 115,Configuration readout; class 0 means absent; acceleration not independently measured in motion.
+234,configuration,shield_class,0,class,After class 3 engine purchased,J234-R001 frame 115,Configuration readout; class 0 means absent; acceleration not independently measured in motion.
+234,configuration,armor_class,3,class,After class 3 engine purchased,J234-R001 frame 115,Configuration readout; class 0 means absent; acceleration not independently measured in motion.
+234,configuration,laser_class,0,class,After class 3 engine purchased,J234-R001 frame 115,Configuration readout; class 0 means absent; acceleration not independently measured in motion.
+234,configuration,fuel,13.4,display units,After class 3 engine purchased,J234-R001 frame 115,Configuration readout; class 0 means absent; acceleration not independently measured in motion.
+234,trade,engine_cost,20000,MU,Actual class 3 engine debit,J234-R001 frame 115,Difference from f101.
+234,trade,net_expenditure,25300,MU,Armor and engine transactions,J234-R001 frame 115,Derived from starting and ending balances.
+234,crew,science_skill,250,points,Assigned human before equipment purchase,J234-R002 frame 44,Direct display observation; applies only to this trial.
+234,crew,navigation_skill,200,points,Assigned human before equipment purchase,J234-R002 frame 44,Direct display observation; applies only to this trial.
+234,crew,engineering_skill,30,points,Assigned human before equipment purchase,J234-R002 frame 44,Direct display observation; applies only to this trial.
+234,crew,communication_skill,30,points,Assigned human before equipment purchase,J234-R002 frame 44,Direct display observation; applies only to this trial.
+234,crew,medicine_skill,30,points,Assigned human before equipment purchase,J234-R002 frame 44,Direct display observation; applies only to this trial.
+234,crew,vitality,100,%,Assigned human before equipment purchase,J234-R002 frame 44,Direct display observation; applies only to this trial.
+234,crew,roles_assigned_to_same_human,6,roles,Assigned human before equipment purchase,J234-R002 frame 44,Direct display observation; applies only to this trial.
+234,configuration,balance,23257,MU,"Before shield, laser and armor",J234-R002 frame 72,Configuration readout; class 0 means absent; acceleration not independently measured in motion.
+234,configuration,mass,110,tons,"Before shield, laser and armor",J234-R002 frame 72,Configuration readout; class 0 means absent; acceleration not independently measured in motion.
+234,configuration,displayed_acceleration,4,G,"Before shield, laser and armor",J234-R002 frame 72,Configuration readout; class 0 means absent; acceleration not independently measured in motion.
+234,configuration,engine_class,1,class,"Before shield, laser and armor",J234-R002 frame 72,Configuration readout; class 0 means absent; acceleration not independently measured in motion.
+234,configuration,shield_class,0,class,"Before shield, laser and armor",J234-R002 frame 72,Configuration readout; class 0 means absent; acceleration not independently measured in motion.
+234,configuration,armor_class,0,class,"Before shield, laser and armor",J234-R002 frame 72,Configuration readout; class 0 means absent; acceleration not independently measured in motion.
+234,configuration,laser_class,0,class,"Before shield, laser and armor",J234-R002 frame 72,Configuration readout; class 0 means absent; acceleration not independently measured in motion.
+234,configuration,fuel,13.4,display units,"Before shield, laser and armor",J234-R002 frame 72,Configuration readout; class 0 means absent; acceleration not independently measured in motion.
+234,configuration,balance,11257,MU,After shield class 2,J234-R002 frame 89,Configuration readout; class 0 means absent; acceleration not independently measured in motion.
+234,configuration,mass,115,tons,After shield class 2,J234-R002 frame 89,Configuration readout; class 0 means absent; acceleration not independently measured in motion.
+234,configuration,displayed_acceleration,4,G,After shield class 2,J234-R002 frame 89,Configuration readout; class 0 means absent; acceleration not independently measured in motion.
+234,configuration,engine_class,1,class,After shield class 2,J234-R002 frame 89,Configuration readout; class 0 means absent; acceleration not independently measured in motion.
+234,configuration,shield_class,2,class,After shield class 2,J234-R002 frame 89,Configuration readout; class 0 means absent; acceleration not independently measured in motion.
+234,configuration,armor_class,0,class,After shield class 2,J234-R002 frame 89,Configuration readout; class 0 means absent; acceleration not independently measured in motion.
+234,configuration,laser_class,0,class,After shield class 2,J234-R002 frame 89,Configuration readout; class 0 means absent; acceleration not independently measured in motion.
+234,configuration,fuel,13.4,display units,After shield class 2,J234-R002 frame 89,Configuration readout; class 0 means absent; acceleration not independently measured in motion.
+234,trade,shield_cost,12000,MU,Actual shield debit,J234-R002 frame 89,Balance difference from f72.
+234,configuration,balance,3257,MU,After laser class 1,J234-R002 frame 100,Configuration readout; class 0 means absent; acceleration not independently measured in motion.
+234,configuration,mass,120,tons,After laser class 1,J234-R002 frame 100,Configuration readout; class 0 means absent; acceleration not independently measured in motion.
+234,configuration,displayed_acceleration,4,G,After laser class 1,J234-R002 frame 100,Configuration readout; class 0 means absent; acceleration not independently measured in motion.
+234,configuration,engine_class,1,class,After laser class 1,J234-R002 frame 100,Configuration readout; class 0 means absent; acceleration not independently measured in motion.
+234,configuration,shield_class,2,class,After laser class 1,J234-R002 frame 100,Configuration readout; class 0 means absent; acceleration not independently measured in motion.
+234,configuration,armor_class,0,class,After laser class 1,J234-R002 frame 100,Configuration readout; class 0 means absent; acceleration not independently measured in motion.
+234,configuration,laser_class,1,class,After laser class 1,J234-R002 frame 100,Configuration readout; class 0 means absent; acceleration not independently measured in motion.
+234,configuration,fuel,13.4,display units,After laser class 1,J234-R002 frame 100,Configuration readout; class 0 means absent; acceleration not independently measured in motion.
+234,trade,laser_cost,8000,MU,Actual laser debit,J234-R002 frame 100,Balance difference from f89.
+234,configuration,balance,1757,MU,After armor class 1,J234-R002 frame 110,Configuration readout; class 0 means absent; acceleration not independently measured in motion.
+234,configuration,mass,129,tons,After armor class 1,J234-R002 frame 110,Configuration readout; class 0 means absent; acceleration not independently measured in motion.
+234,configuration,displayed_acceleration,3,G,After armor class 1,J234-R002 frame 110,Configuration readout; class 0 means absent; acceleration not independently measured in motion.
+234,configuration,engine_class,1,class,After armor class 1,J234-R002 frame 110,Configuration readout; class 0 means absent; acceleration not independently measured in motion.
+234,configuration,shield_class,2,class,After armor class 1,J234-R002 frame 110,Configuration readout; class 0 means absent; acceleration not independently measured in motion.
+234,configuration,armor_class,1,class,After armor class 1,J234-R002 frame 110,Configuration readout; class 0 means absent; acceleration not independently measured in motion.
+234,configuration,laser_class,1,class,After armor class 1,J234-R002 frame 110,Configuration readout; class 0 means absent; acceleration not independently measured in motion.
+234,configuration,fuel,13.4,display units,After armor class 1,J234-R002 frame 110,Configuration readout; class 0 means absent; acceleration not independently measured in motion.
+234,trade,armor_cost,1500,MU,Actual class 1 armor debit,J234-R002 frame 110,Balance difference from f100.
+234,trade,net_expenditure,21500,MU,"Shield, laser and armor",J234-R002 frame 110,Derived from starting and ending balances.
+234,launch,cargo,22,%,Artifact aboard docked state,J234-R003 frame 30,Direct display observation; applies only to this trial.
+234,launch,energy,13.4,display units,Artifact aboard docked state,J234-R003 frame 30,Direct display observation; applies only to this trial.
+234,launch,launch_completed,0,boolean,"Launch challenge unresolved, no answer entered",J234-R003 frame 51,"Failed trial, no attempt to circumvent prompt; no artifact or crew efficacy measured."
+234,exploration,sector_x,118,coordinate,Restored orbit,J234-R004 frame 30,Direct display observation; applies only to this trial.
+234,exploration,sector_y,146,coordinate,Restored orbit,J234-R004 frame 30,Direct display observation; applies only to this trial.
+234,exploration,orbit,5,index,Restored orbit,J234-R004 frame 30,Direct display observation; applies only to this trial.
+234,exploration,energy,12.7,display units,Restored orbit,J234-R004 frame 30,Direct display observation; applies only to this trial.
+234,exploration,mass,6e+21,tons,Fresh sensor reading,J234-R004 frame 36,"Orbital instrument readout, not local abundance."
+234,exploration,biological_index,25,index,Fresh sensor reading,J234-R004 frame 36,"Orbital instrument readout, not local abundance."
+234,exploration,mineral_index,20,index,Fresh sensor reading,J234-R004 frame 36,"Orbital instrument readout, not local abundance."
+234,exploration,reported_lithospheric_elements,3,count,Fresh sensor reading,J234-R004 frame 36,"Orbital instrument readout, not local abundance."
+234,exploration,gravity,1.05,G,Orbital analysis,J234-R004 frame 41,Direct display observation; applies only to this trial.
+234,exploration,latitude,31,degrees N,Landing selected,J234-R004 frame 66,Direct display observation; applies only to this trial.
+234,exploration,longitude,42,degrees W,Landing selected,J234-R004 frame 66,Direct display observation; applies only to this trial.
+234,exploration,safe_descent,1,boolean,Confirmed landing,J234-R004 frame 78,Direct display observation; applies only to this trial.
+234,rover,energy,100,%,Initial surface state,J234-R004 frame 83,Direct display observation; applies only to this trial.
+234,rover,efficiency,75,%,Initial surface state,J234-R004 frame 83,Direct display observation; applies only to this trial.
+234,rover,cargo,0,%,Initial surface state,J234-R004 frame 83,Direct display observation; applies only to this trial.
+234,rover,crew_vitality,100,%,Initial surface state,J234-R004 frame 83,Direct display observation; applies only to this trial.
+234,rover,ship_range,1,km,Initial surface state,J234-R004 frame 83,Direct display observation; applies only to this trial.
+234,exploration,gravity,1.05,G,Local terrain readout,J234-R004 frame 91,Direct display observation; applies only to this trial.
+234,rover,energy,98,%,Following eastward movement,J234-R004 frame 106,Direct display observation; applies only to this trial.
+234,rover,efficiency,29,%,Following eastward movement,J234-R004 frame 106,Direct display observation; applies only to this trial.
+234,rover,range_to_ship,5,km,Following eastward movement,J234-R004 frame 106,Direct display observation; applies only to this trial.
+234,rover,crew_vitality,100,%,Following eastward movement,J234-R004 frame 106,Direct display observation; applies only to this trial.
+234,rover,energy,98,%,At scanned site,J234-R004 frame 113,Direct display observation; applies only to this trial.
+234,rover,efficiency,33,%,At scanned site,J234-R004 frame 113,Direct display observation; applies only to this trial.
+234,rover,range_to_ship,3,km,At scanned site,J234-R004 frame 113,Direct display observation; applies only to this trial.
+234,rover,crew_vitality,100,%,At scanned site,J234-R004 frame 113,Direct display observation; applies only to this trial.
+234,rover,cargo,0,%,At scanned site,J234-R004 frame 113,Direct display observation; applies only to this trial.
+234,rover,latitude,31,degrees N,At scanned site,J234-R004 frame 113,Direct display observation; applies only to this trial.
+234,rover,longitude,41,degrees W,At scanned site,J234-R004 frame 113,Direct display observation; applies only to this trial.
+234,ecology,reported_height,50,m,Positive targeted life-form scan,J234-R004 frame 121,"Approximate instrument classification, not independently measured. Subsequent selection identified vehicle."
+234,ecology,positive_lifeform_scan,1,boolean,Targeted scan produced life-form attributes,J234-R004 frame 121,One positive scan; no collection or specimen count inferred.
+234,configuration,balance,4845,MU,Independent reopen heavy armor and class 3 engine,J234-R005 frame 34,Configuration readout; class 0 means absent; acceleration not independently measured in motion.
+234,configuration,mass,191,tons,Independent reopen heavy armor and class 3 engine,J234-R005 frame 34,Configuration readout; class 0 means absent; acceleration not independently measured in motion.
+234,configuration,displayed_acceleration,7,G,Independent reopen heavy armor and class 3 engine,J234-R005 frame 34,Configuration readout; class 0 means absent; acceleration not independently measured in motion.
+234,configuration,engine_class,3,class,Independent reopen heavy armor and class 3 engine,J234-R005 frame 34,Configuration readout; class 0 means absent; acceleration not independently measured in motion.
+234,configuration,shield_class,0,class,Independent reopen heavy armor and class 3 engine,J234-R005 frame 34,Configuration readout; class 0 means absent; acceleration not independently measured in motion.
+234,configuration,armor_class,3,class,Independent reopen heavy armor and class 3 engine,J234-R005 frame 34,Configuration readout; class 0 means absent; acceleration not independently measured in motion.
+234,configuration,laser_class,0,class,Independent reopen heavy armor and class 3 engine,J234-R005 frame 34,Configuration readout; class 0 means absent; acceleration not independently measured in motion.
+234,configuration,fuel,13.4,display units,Independent reopen heavy armor and class 3 engine,J234-R005 frame 34,Configuration readout; class 0 means absent; acceleration not independently measured in motion.
+234,configuration,balance,1757,MU,"Independent reopen shield, laser and light armor",J234-R006 frame 34,Configuration readout; class 0 means absent; acceleration not independently measured in motion.
+234,configuration,mass,129,tons,"Independent reopen shield, laser and light armor",J234-R006 frame 34,Configuration readout; class 0 means absent; acceleration not independently measured in motion.
+234,configuration,displayed_acceleration,3,G,"Independent reopen shield, laser and light armor",J234-R006 frame 34,Configuration readout; class 0 means absent; acceleration not independently measured in motion.
+234,configuration,engine_class,1,class,"Independent reopen shield, laser and light armor",J234-R006 frame 34,Configuration readout; class 0 means absent; acceleration not independently measured in motion.
+234,configuration,shield_class,2,class,"Independent reopen shield, laser and light armor",J234-R006 frame 34,Configuration readout; class 0 means absent; acceleration not independently measured in motion.
+234,configuration,armor_class,1,class,"Independent reopen shield, laser and light armor",J234-R006 frame 34,Configuration readout; class 0 means absent; acceleration not independently measured in motion.
+234,configuration,laser_class,1,class,"Independent reopen shield, laser and light armor",J234-R006 frame 34,Configuration readout; class 0 means absent; acceleration not independently measured in motion.
+234,configuration,fuel,13.4,display units,"Independent reopen shield, laser and light armor",J234-R006 frame 34,Configuration readout; class 0 means absent; acceleration not independently measured in motion.
+234,rover,energy,98,%,Independent reopened surface checkpoint,J234-R007 frame 30,"Independent reopen of saved local state, not new experimental treatment."
+234,rover,efficiency,33,%,Independent reopened surface checkpoint,J234-R007 frame 30,"Independent reopen of saved local state, not new experimental treatment."
+234,rover,cargo,0,%,Independent reopened surface checkpoint,J234-R007 frame 30,"Independent reopen of saved local state, not new experimental treatment."
+234,rover,crew_vitality,100,%,Independent reopened surface checkpoint,J234-R007 frame 30,"Independent reopen of saved local state, not new experimental treatment."
+234,rover,ship_range,3,km,Independent reopened surface checkpoint,J234-R007 frame 30,"Independent reopen of saved local state, not new experimental treatment."
+234,rover,latitude,31,degrees N,Independent reopened surface checkpoint,J234-R007 frame 30,"Independent reopen of saved local state, not new experimental treatment."
+234,rover,longitude,41,degrees W,Independent reopened surface checkpoint,J234-R007 frame 30,"Independent reopen of saved local state, not new experimental treatment."
