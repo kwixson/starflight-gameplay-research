@@ -1,0 +1,96 @@
+journal,category,metric,value,unit,context,source_reference,qualification
+237,rover,energy,100,%,Disembark initial reading,J237-R001 frame 42,Direct display observation; applies only to this trial.
+237,rover,efficiency,20,%,Disembark initial reading,J237-R001 frame 42,Direct display observation; applies only to this trial.
+237,rover,cargo,0,%,Disembark initial reading,J237-R001 frame 42,Direct display observation; applies only to this trial.
+237,rover,crew_vitality,100,%,Disembark initial reading,J237-R001 frame 42,Direct display observation; applies only to this trial.
+237,rover,ship_range,1,km,Disembark initial reading,J237-R001 frame 42,Direct display observation; applies only to this trial.
+237,rover,latitude,0,degrees N,Disembark initial reading,J237-R001 frame 42,Direct display observation; applies only to this trial.
+237,rover,longitude,110,degrees W,Disembark initial reading,J237-R001 frame 42,Direct display observation; applies only to this trial.
+237,rover,energy,98,%,Opposite local route sampled,J237-R001 frame 51,Direct display observation; applies only to this trial.
+237,rover,efficiency,16,%,Opposite local route sampled,J237-R001 frame 51,Direct display observation; applies only to this trial.
+237,rover,cargo,0,%,Opposite local route sampled,J237-R001 frame 51,Direct display observation; applies only to this trial.
+237,rover,crew_vitality,100,%,Opposite local route sampled,J237-R001 frame 51,Direct display observation; applies only to this trial.
+237,rover,ship_range,5,km,Opposite local route sampled,J237-R001 frame 51,Direct display observation; applies only to this trial.
+237,rover,latitude,0,degrees N,Opposite local route sampled,J237-R001 frame 51,Direct display observation; applies only to this trial.
+237,rover,longitude,110,degrees W,Opposite local route sampled,J237-R001 frame 51,Direct display observation; applies only to this trial.
+237,rover,energy,95,%,Farthest sampled range,J237-R001 frame 106,Direct display observation; applies only to this trial.
+237,rover,efficiency,18,%,Farthest sampled range,J237-R001 frame 106,Direct display observation; applies only to this trial.
+237,rover,cargo,0,%,Farthest sampled range,J237-R001 frame 106,Direct display observation; applies only to this trial.
+237,rover,crew_vitality,100,%,Farthest sampled range,J237-R001 frame 106,Direct display observation; applies only to this trial.
+237,rover,ship_range,9,km,Farthest sampled range,J237-R001 frame 106,Direct display observation; applies only to this trial.
+237,rover,energy,91,%,Return segment,J237-R001 frame 116,Direct display observation; applies only to this trial.
+237,rover,efficiency,21,%,Return segment,J237-R001 frame 116,Direct display observation; applies only to this trial.
+237,rover,cargo,0,%,Return segment,J237-R001 frame 116,Direct display observation; applies only to this trial.
+237,rover,crew_vitality,100,%,Return segment,J237-R001 frame 116,Direct display observation; applies only to this trial.
+237,rover,ship_range,4,km,Return segment,J237-R001 frame 116,Direct display observation; applies only to this trial.
+237,rover,latitude,0,degrees N,Return segment,J237-R001 frame 116,Direct display observation; applies only to this trial.
+237,rover,longitude,109,degrees W,Return segment,J237-R001 frame 116,Direct display observation; applies only to this trial.
+237,mining,surface_items_listed,0,count,Cargo surface inspection at sampled tile,J237-R001 frame 124,"Bounded negative result; no item listed at this tile, not absence of planetary deposits."
+237,rover,energy,89,%,Back at ship,J237-R001 frame 141,Direct display observation; applies only to this trial.
+237,rover,efficiency,21,%,Back at ship,J237-R001 frame 141,Direct display observation; applies only to this trial.
+237,rover,cargo,0,%,Back at ship,J237-R001 frame 141,Direct display observation; applies only to this trial.
+237,rover,crew_vitality,100,%,Back at ship,J237-R001 frame 141,Direct display observation; applies only to this trial.
+237,rover,ship_range,0,km,Back at ship,J237-R001 frame 141,Direct display observation; applies only to this trial.
+237,rover,latitude,0,degrees N,Back at ship,J237-R001 frame 141,Direct display observation; applies only to this trial.
+237,rover,longitude,110,degrees W,Back at ship,J237-R001 frame 141,Direct display observation; applies only to this trial.
+237,rover,boarding_completed,1,boolean,Normal reboarding,J237-R001 frame 147,Direct display observation; applies only to this trial.
+237,rover,energy_change,-11,percentage points,Displayed f42 to f141 interval,J237-R001 frame 141,Derived difference including all movement and menu activities; not isolated fuel cost.
+237,communications,incoming_self_identification,1,boolean,Unsolicited contact with self-reported faction,J237-R002 frame 44,No independent identity verification or affirmative reply.
+237,sensors,mass,200,tons,Actual targeted contact reading,J237-R002 frame 66,"Read reported mass as 2 × 10²; biological and energy are display indices, not physical units. Contact identity not independently linked to scanned vessel."
+237,sensors,biological_index,0,display units,Actual targeted contact reading,J237-R002 frame 66,"Read reported mass as 2 × 10²; biological and energy are display indices, not physical units. Contact identity not independently linked to scanned vessel."
+237,sensors,energy_index,100,display units,Actual targeted contact reading,J237-R002 frame 66,"Read reported mass as 2 × 10²; biological and energy are display indices, not physical units. Contact identity not independently linked to scanned vessel."
+237,sensors,constituents_listed,3,count,Actual targeted contact reading,J237-R002 frame 66,"Read reported mass as 2 × 10²; biological and energy are display indices, not physical units. Contact identity not independently linked to scanned vessel."
+237,sensors,relative_ship_size,1,ratio,Analysis of last sensor reading,J237-R002 frame 72,Game analysis; not independent measurement of combat performance.
+237,sensors,equivalent_shield_class,2,class,Analysis of last sensor reading,J237-R002 frame 72,Game analysis; not independent measurement of combat performance.
+237,sensors,shields_raised,1,boolean,Analysis of last sensor reading,J237-R002 frame 72,Game analysis; not independent measurement of combat performance.
+237,sensors,weapons_armed,0,boolean,Analysis of last sensor reading,J237-R002 frame 72,Game analysis; not independent measurement of combat performance.
+237,sensors,scout_classification,1,boolean,Analysis of last sensor reading,J237-R002 frame 72,Game analysis; not independent measurement of combat performance.
+237,navigation,sector_x,144,coordinate,Independent post-save reopening after encounter,J237-R005 frame 30,"Normal save reopened; departure displayed after reload, not proof of persistence of encounter in all saves."
+237,navigation,sector_y,106,coordinate,Independent post-save reopening after encounter,J237-R005 frame 30,"Normal save reopened; departure displayed after reload, not proof of persistence of encounter in all saves."
+237,navigation,energy,24.8,display units,Independent post-save reopening after encounter,J237-R005 frame 30,"Normal save reopened; departure displayed after reload, not proof of persistence of encounter in all saves."
+237,navigation,cargo,24,%,Independent post-save reopening after encounter,J237-R005 frame 30,"Normal save reopened; departure displayed after reload, not proof of persistence of encounter in all saves."
+237,navigation,damage_displayed,0,boolean,Independent post-save reopening after encounter,J237-R005 frame 30,"Normal save reopened; departure displayed after reload, not proof of persistence of encounter in all saves."
+237,navigation,encounter_terminated,1,boolean,Independent post-save reopening after encounter,J237-R005 frame 30,"Normal save reopened; departure displayed after reload, not proof of persistence of encounter in all saves."
+237,equipment,sector_x,123,coordinate,Installed defenses activated in local system,J237-R003 frame 46,Contrasts with unfitted-equipment refusal in J236; no shots fired.
+237,equipment,sector_y,107,coordinate,Installed defenses activated in local system,J237-R003 frame 46,Contrasts with unfitted-equipment refusal in J236; no shots fired.
+237,equipment,energy,12.1,display units,Installed defenses activated in local system,J237-R003 frame 46,Contrasts with unfitted-equipment refusal in J236; no shots fired.
+237,equipment,cargo,13,%,Installed defenses activated in local system,J237-R003 frame 46,Contrasts with unfitted-equipment refusal in J236; no shots fired.
+237,equipment,shields_raised,1,boolean,Installed defenses activated in local system,J237-R003 frame 46,Contrasts with unfitted-equipment refusal in J236; no shots fired.
+237,equipment,weapons_armed,1,boolean,Installed defenses activated in local system,J237-R003 frame 46,Contrasts with unfitted-equipment refusal in J236; no shots fired.
+237,equipment,missiles_armed,1,boolean,Installed defenses activated in local system,J237-R003 frame 46,Contrasts with unfitted-equipment refusal in J236; no shots fired.
+237,equipment,lasers_armed,1,boolean,Installed defenses activated in local system,J237-R003 frame 46,Contrasts with unfitted-equipment refusal in J236; no shots fired.
+237,equipment,damage_displayed,0,boolean,Installed defenses activated in local system,J237-R003 frame 46,Contrasts with unfitted-equipment refusal in J236; no shots fired.
+237,navigation,orbit_achieved,0,boolean,Bounded attempted local maneuver near bright blue star,J237-R003 frame 104,Failed acquisition; orientation changes seen but no verified orbit or combat engagement.
+237,trade,account_balance,30145,MU,Fuel purchase initial quotation and maximum,J237-R004 frame 59,Direct display observation; applies only to this trial.
+237,trade,fuel_volume,13.4,display volume,Fuel purchase initial quotation and maximum,J237-R004 frame 59,Direct display observation; applies only to this trial.
+237,trade,fuel_unit_cost,1000,MU per volume,Fuel purchase initial quotation and maximum,J237-R004 frame 59,Direct display observation; applies only to this trial.
+237,trade,maximum_purchase_display,30.1,display volume,Fuel purchase initial quotation and maximum,J237-R004 frame 59,Direct display observation; applies only to this trial.
+237,trade,account_balance,45,MU,Actual maximum purchase,J237-R004 frame 64,Direct display observation; applies only to this trial.
+237,trade,fuel_volume,43.5,display volume,Actual maximum purchase,J237-R004 frame 64,Direct display observation; applies only to this trial.
+237,trade,fuel_volume_change,30.1,display volume,Derived changes across first purchase,J237-R004 frame 64,"Derived f59 to f64 differences; maximum compatible with account balance, no isolated capacity test."
+237,trade,account_balance_change,-30100,MU,Derived changes across first purchase,J237-R004 frame 64,"Derived f59 to f64 differences; maximum compatible with account balance, no isolated capacity test."
+237,trade,fuel_purchase_refused,1,boolean,At 45 MU after actual maximum purchase,J237-R004 frame 68,Insufficient funds display; no additional purchase.
+237,trade,tungsten_volume,1.1,display volume,Tungsten pre-sale,J237-R004 frame 80,Direct display observation; applies only to this trial.
+237,trade,tungsten_unit_value,340,MU per volume,Tungsten pre-sale,J237-R004 frame 80,Direct display observation; applies only to this trial.
+237,trade,account_balance,45,MU,Tungsten pre-sale,J237-R004 frame 80,Direct display observation; applies only to this trial.
+237,trade,tungsten_volume,1.0,display volume,First partial sale,J237-R004 frame 85,Direct display observation; applies only to this trial.
+237,trade,fuel_volume,43.5,display volume,First partial sale,J237-R004 frame 85,Direct display observation; applies only to this trial.
+237,trade,account_balance,79,MU,First partial sale,J237-R004 frame 85,Direct display observation; applies only to this trial.
+237,trade,sale_proceeds,34,MU,First 0.1-volume tungsten sale,J237-R004 frame 85,Derived f80 to f85 balance difference; actual transaction.
+237,trade,fuel_purchase_refused,1,boolean,At 79 MU after first sale,J237-R004 frame 101,Insufficient funds display; no volume prompt or purchase.
+237,trade,tungsten_volume,0.9,display volume,Second partial sale,J237-R004 frame 118,Direct display observation; applies only to this trial.
+237,trade,fuel_volume,43.5,display volume,Second partial sale,J237-R004 frame 118,Direct display observation; applies only to this trial.
+237,trade,account_balance,113,MU,Second partial sale,J237-R004 frame 118,Direct display observation; applies only to this trial.
+237,trade,sale_proceeds,34,MU,Second 0.1-volume tungsten sale,J237-R004 frame 118,Derived f85 to f118 balance difference; intervening purchase refused.
+237,trade,account_balance,113,MU,Fuel purchase volume prompt after crossing threshold,J237-R004 frame 134,Direct display observation; applies only to this trial.
+237,trade,maximum_purchase_display,0.1,display volume,Fuel purchase volume prompt after crossing threshold,J237-R004 frame 134,Direct display observation; applies only to this trial.
+237,trade,account_balance,13,MU,Actual minimum purchase after threshold crossing,J237-R004 frame 139,Direct display observation; applies only to this trial.
+237,trade,fuel_volume,43.6,display volume,Actual minimum purchase after threshold crossing,J237-R004 frame 139,Direct display observation; applies only to this trial.
+237,trade,purchase_cost,100,MU,Actual 0.1-volume fuel purchase,J237-R004 frame 139,Derived f134 to f139 difference; threshold bound applies to quoted item and observed balances only.
+237,equipment,sector_x,123,coordinate,Independent reopening of fitted state,J237-R006 frame 30,Verified by active drop-shield and disarm choices and activation notice; energy not visible on this screen.
+237,equipment,sector_y,107,coordinate,Independent reopening of fitted state,J237-R006 frame 30,Verified by active drop-shield and disarm choices and activation notice; energy not visible on this screen.
+237,equipment,shields_raised,1,boolean,Independent reopening of fitted state,J237-R006 frame 30,Verified by active drop-shield and disarm choices and activation notice; energy not visible on this screen.
+237,equipment,weapons_armed,1,boolean,Independent reopening of fitted state,J237-R006 frame 30,Verified by active drop-shield and disarm choices and activation notice; energy not visible on this screen.
+237,trade,tungsten_volume,0.9,display volume,Independent post-save reopened manifest and balance,J237-R007 frame 39,Verified persisted outcome; no new transaction performed.
+237,trade,fuel_volume,43.6,display volume,Independent post-save reopened manifest and balance,J237-R007 frame 39,Verified persisted outcome; no new transaction performed.
+237,trade,account_balance,13,MU,Independent post-save reopened manifest and balance,J237-R007 frame 39,Verified persisted outcome; no new transaction performed.

@@ -1,5 +1,11 @@
 # Changelog
 
+## Journal 237 — 2026-12-25
+
+- Added one archive, 7 runs, 614 matching captures, 288 attempted inputs, 95 curated observations, no digest exceptions.
+- Completed controlled cash-threshold fuel trade and targeted scout analysis; contrasted fitted defense activation with prior unfitted refusal; returned from an unproductive local rover survey.
+- Three normal-save checkpoints independently reopened. Actual fractional mineral sales funded further fuel; no universal capacity limit, combat performance or local mineral absence inferred.
+
 ## Journal 236 — 2026-12-25
 
 - Added one archive, 8 runs, 622 matching captures, 222 attempted inputs, 106 curated observations, no digest exceptions.

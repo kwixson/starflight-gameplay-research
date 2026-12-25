@@ -1,0 +1,2 @@
+journal,archive_filename,research_title,archive_bytes,archive_sha256,zip_crc,run_logs,capture_records,hash_match,hash_mismatch,file_missing,key_attempts,first_utc,last_utc,archive_crc32
+237,Starflight_Journal_237.zip,"Liquidity boundary, targeted scout analysis, fitted defenses and local rover survey",2983552,f35991b3a48f77d095d91db77f061ebb91d8dd801c77cea5ea12e0054c841433,pass,7,614,614,0,0,288,2026-12-25T12:24:32.762640+00:00,2026-12-25T12:34:30.970142+00:00,45dbbbdd
