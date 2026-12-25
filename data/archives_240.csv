@@ -1,0 +1,2 @@
+journal,archive_filename,research_title,archive_bytes,archive_sha256,zip_crc,run_logs,capture_records,hash_match,hash_mismatch,file_missing,key_attempts,first_utc,last_utc,archive_crc32
+240,Starflight_Journal_240.zip,"Target-system orbital survey, southern surface encounter, storage investment and medical resupply",4605830,9160978309f55bb1ae51b573f4b2f10ff6a536185c16b88da7902f8c60bdd3d3,pass,8,791,791,0,0,1165,2026-12-25T15:21:57.326249+00:00,2026-12-25T15:37:13.096078+00:00,6f1b7916

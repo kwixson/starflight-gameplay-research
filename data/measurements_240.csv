@@ -1,0 +1,129 @@
+journal,category,metric,value,unit,context,source_reference,qualification
+240,exploration,sector_x,143,coordinate,Target sector stellar system,J240-R001 frame 30,"G class, slightly unstable; reported stellar scan."
+240,exploration,sector_y,115,coordinate,Target sector stellar system,J240-R001 frame 30,"G class, slightly unstable; reported stellar scan."
+240,exploration,ecosphere_low,3,orbit index,Target sector stellar system,J240-R001 frame 30,"G class, slightly unstable; reported stellar scan."
+240,exploration,ecosphere_high,5,orbit index,Target sector stellar system,J240-R001 frame 30,"G class, slightly unstable; reported stellar scan."
+240,communication,contact_observed,1,boolean,First unsolicited contact after approach,J240-R001 frame 109,Unidentified scanner/contact warning; no established dialogue or identity.
+240,communication,identified_faction,0,boolean,First unsolicited contact after approach,J240-R001 frame 109,Unidentified scanner/contact warning; no established dialogue or identity.
+240,communication,response_sent,0,boolean,First unsolicited contact after approach,J240-R001 frame 109,Unidentified scanner/contact warning; no established dialogue or identity.
+240,navigation,energy,20.3,display units,"First encounter terminated, status",J240-R001 frame 112,Direct display observation; applies only to this trial.
+240,navigation,cargo,20,%,"First encounter terminated, status",J240-R001 frame 112,Direct display observation; applies only to this trial.
+240,navigation,damage_displayed,0,boolean,"First encounter terminated, status",J240-R001 frame 112,Direct display observation; applies only to this trial.
+240,communication,contact_observed,1,boolean,Second unsolicited contact,J240-R001 frame 130,Unidentified warning; no dialogue established.
+240,communication,identified_faction,0,boolean,Second unsolicited contact,J240-R001 frame 130,Unidentified warning; no dialogue established.
+240,communication,response_sent,0,boolean,Second unsolicited contact,J240-R001 frame 130,Unidentified warning; no dialogue established.
+240,navigation,energy,20.3,display units,"Second encounter terminated, status",J240-R001 frame 133,Direct display observation; applies only to this trial.
+240,navigation,cargo,20,%,"Second encounter terminated, status",J240-R001 frame 133,Direct display observation; applies only to this trial.
+240,navigation,damage_displayed,0,boolean,"Second encounter terminated, status",J240-R001 frame 133,Direct display observation; applies only to this trial.
+240,exploration,mass,3e+21,tons,Fresh sensor scan in target system,J240-R001 frame 148,"Sensor readings, not actual abundance or extractable quantity; reported halogen atmosphere and water."
+240,exploration,bio_index,90,display units,Fresh sensor scan in target system,J240-R001 frame 148,"Sensor readings, not actual abundance or extractable quantity; reported halogen atmosphere and water."
+240,exploration,mineral_index,21,display units,Fresh sensor scan in target system,J240-R001 frame 148,"Sensor readings, not actual abundance or extractable quantity; reported halogen atmosphere and water."
+240,exploration,orbit_index,5,orbit index,Fresh analysis of last scan,J240-R001 frame 157,"Reported scan, not a surface visit; orbit within displayed ecosphere, no colony suitability conclusion."
+240,exploration,gravity,0.55,G,Fresh analysis of last scan,J240-R001 frame 157,"Reported scan, not a surface visit; orbit within displayed ecosphere, no colony suitability conclusion."
+240,exploration,atmospheric_density,none,display category,Fresh analysis of last scan,J240-R001 frame 157,"Reported scan, not a surface visit; orbit within displayed ecosphere, no colony suitability conclusion."
+240,exploration,weather,none,display category,Fresh analysis of last scan,J240-R001 frame 157,"Reported scan, not a surface visit; orbit within displayed ecosphere, no colony suitability conclusion."
+240,exploration,temperature,sub-arctic,display category,Fresh analysis of last scan,J240-R001 frame 157,"Reported scan, not a surface visit; orbit within displayed ecosphere, no colony suitability conclusion."
+240,exploration,predominant_surface,liquid,display category,Fresh analysis of last scan,J240-R001 frame 157,"Reported scan, not a surface visit; orbit within displayed ecosphere, no colony suitability conclusion."
+240,surface,latitude,-70,degrees,Southern landing and initial rover sample,J240-R002 frame 77,"Hazy; 81% vitality compared to prior north sample 100%; no intervening measurement, so cause of loss unresolved."
+240,surface,longitude,27,degrees,Southern landing and initial rover sample,J240-R002 frame 77,"Hazy; 81% vitality compared to prior north sample 100%; no intervening measurement, so cause of loss unresolved."
+240,surface,rover_energy,100,%,Southern landing and initial rover sample,J240-R002 frame 77,"Hazy; 81% vitality compared to prior north sample 100%; no intervening measurement, so cause of loss unresolved."
+240,surface,efficiency,25,%,Southern landing and initial rover sample,J240-R002 frame 77,"Hazy; 81% vitality compared to prior north sample 100%; no intervening measurement, so cause of loss unresolved."
+240,surface,cargo,0,%,Southern landing and initial rover sample,J240-R002 frame 77,"Hazy; 81% vitality compared to prior north sample 100%; no intervening measurement, so cause of loss unresolved."
+240,surface,vitality,81,%,Southern landing and initial rover sample,J240-R002 frame 77,"Hazy; 81% vitality compared to prior north sample 100%; no intervening measurement, so cause of loss unresolved."
+240,surface,ship_distance,1,km,Southern landing and initial rover sample,J240-R002 frame 77,"Hazy; 81% vitality compared to prior north sample 100%; no intervening measurement, so cause of loss unresolved."
+240,surface,gravity,2.5,G,Local southern terrain survey,J240-R002 frame 83,Direct display observation; applies only to this trial.
+240,surface,latitude,-70,degrees,Hostile lifeform encountered during east excursion,J240-R002 frame 104,Attack report; ship direction northwest; no extraction.
+240,surface,longitude,28,degrees,Hostile lifeform encountered during east excursion,J240-R002 frame 104,Attack report; ship direction northwest; no extraction.
+240,surface,rover_energy,98,%,Hostile lifeform encountered during east excursion,J240-R002 frame 104,Attack report; ship direction northwest; no extraction.
+240,surface,efficiency,30,%,Hostile lifeform encountered during east excursion,J240-R002 frame 104,Attack report; ship direction northwest; no extraction.
+240,surface,cargo,0,%,Hostile lifeform encountered during east excursion,J240-R002 frame 104,Attack report; ship direction northwest; no extraction.
+240,surface,vitality,81,%,Hostile lifeform encountered during east excursion,J240-R002 frame 104,Attack report; ship direction northwest; no extraction.
+240,surface,ship_distance,6,km,Hostile lifeform encountered during east excursion,J240-R002 frame 104,Attack report; ship direction northwest; no extraction.
+240,surface,attack_reported,1,boolean,Hostile lifeform encountered during east excursion,J240-R002 frame 104,Attack report; ship direction northwest; no extraction.
+240,surface,latitude,-70,degrees,Retreat toward ship,J240-R002 frame 108,Missed attack report on this frame; vitality decline cannot be assigned to that reported miss.
+240,surface,longitude,27,degrees,Retreat toward ship,J240-R002 frame 108,Missed attack report on this frame; vitality decline cannot be assigned to that reported miss.
+240,surface,rover_energy,96,%,Retreat toward ship,J240-R002 frame 108,Missed attack report on this frame; vitality decline cannot be assigned to that reported miss.
+240,surface,efficiency,24,%,Retreat toward ship,J240-R002 frame 108,Missed attack report on this frame; vitality decline cannot be assigned to that reported miss.
+240,surface,cargo,0,%,Retreat toward ship,J240-R002 frame 108,Missed attack report on this frame; vitality decline cannot be assigned to that reported miss.
+240,surface,vitality,72,%,Retreat toward ship,J240-R002 frame 108,Missed attack report on this frame; vitality decline cannot be assigned to that reported miss.
+240,surface,ship_distance,1,km,Retreat toward ship,J240-R002 frame 108,Missed attack report on this frame; vitality decline cannot be assigned to that reported miss.
+240,surface,latitude,-70,degrees,Returned to ship location,J240-R002 frame 111,Missed attack report; no extraction.
+240,surface,longitude,27,degrees,Returned to ship location,J240-R002 frame 111,Missed attack report; no extraction.
+240,surface,rover_energy,96,%,Returned to ship location,J240-R002 frame 111,Missed attack report; no extraction.
+240,surface,efficiency,23,%,Returned to ship location,J240-R002 frame 111,Missed attack report; no extraction.
+240,surface,cargo,0,%,Returned to ship location,J240-R002 frame 111,Missed attack report; no extraction.
+240,surface,vitality,63,%,Returned to ship location,J240-R002 frame 111,Missed attack report; no extraction.
+240,surface,ship_distance,0,km,Returned to ship location,J240-R002 frame 111,Missed attack report; no extraction.
+240,surface,vitality_change,-18,percentage points,f104 to f111 retreat interval,J240-R002 frame 111,"Derived difference over interval, not damage per attack."
+240,crew,vitality,64,%,"Fresh exam after boarding, before treatment",J240-R002 frame 137,"One-point difference versus rover reading, cause unisolated."
+240,crew,durability,6,display units,"Fresh exam after boarding, before treatment",J240-R002 frame 137,"One-point difference versus rover reading, cause unisolated."
+240,crew,treatment_active,0,boolean,"Fresh exam after boarding, before treatment",J240-R002 frame 137,"One-point difference versus rover reading, cause unisolated."
+240,crew,vitality,64,%,Fresh exam after initiating treatment,J240-R002 frame 152,Direct display observation; applies only to this trial.
+240,crew,durability,6,display units,Fresh exam after initiating treatment,J240-R002 frame 152,Direct display observation; applies only to this trial.
+240,crew,treatment_active,1,boolean,Fresh exam after initiating treatment,J240-R002 frame 152,Direct display observation; applies only to this trial.
+240,navigation,energy,10.5,display units,Post-ascent orbital status,J240-R002 frame 187,Direct display observation; applies only to this trial.
+240,navigation,cargo,10,%,Post-ascent orbital status,J240-R002 frame 187,Direct display observation; applies only to this trial.
+240,navigation,damage_displayed,0,boolean,Post-ascent orbital status,J240-R002 frame 187,Direct display observation; applies only to this trial.
+240,crew,medicine_skill,57,display units,Reopened training checkpoint,J240-R003 frame 30,Direct display observation; applies only to this trial.
+240,trade,pods,1,count,Initial configuration before buying pods,J240-R003 frame 84,Direct display observation; applies only to this trial.
+240,trade,mass,110,tons,Initial configuration before buying pods,J240-R003 frame 84,Direct display observation; applies only to this trial.
+240,trade,acceleration,4,G,Initial configuration before buying pods,J240-R003 frame 84,Direct display observation; applies only to this trial.
+240,trade,fuel,43.6,volume units,Initial configuration before buying pods,J240-R003 frame 84,Direct display observation; applies only to this trial.
+240,trade,balance,1683,MU,Initial configuration before buying pods,J240-R003 frame 84,Direct display observation; applies only to this trial.
+240,trade,pods,2,count,After one additional pod,J240-R003 frame 88,Direct display observation; applies only to this trial.
+240,trade,mass,120,tons,After one additional pod,J240-R003 frame 88,Direct display observation; applies only to this trial.
+240,trade,acceleration,4,G,After one additional pod,J240-R003 frame 88,Direct display observation; applies only to this trial.
+240,trade,balance,1183,MU,After one additional pod,J240-R003 frame 88,Direct display observation; applies only to this trial.
+240,trade,pods,3,count,After second additional pod,J240-R003 frame 92,Direct display observation; applies only to this trial.
+240,trade,mass,130,tons,After second additional pod,J240-R003 frame 92,Direct display observation; applies only to this trial.
+240,trade,acceleration,3,G,After second additional pod,J240-R003 frame 92,Direct display observation; applies only to this trial.
+240,trade,balance,683,MU,After second additional pod,J240-R003 frame 92,Direct display observation; applies only to this trial.
+240,trade,fuel,43.6,volume units,After second additional pod,J240-R003 frame 92,Direct display observation; applies only to this trial.
+240,trade,balance_change,-1000,MU,Derived two-pod investment changes,J240-R003 frame 92,Derived display differences f84 to f92; no actual flight acceleration or consumption tested.
+240,trade,mass_change,20,tons,Derived two-pod investment changes,J240-R003 frame 92,Derived display differences f84 to f92; no actual flight acceleration or consumption tested.
+240,trade,acceleration_change,-1,G,Derived two-pod investment changes,J240-R003 frame 92,Derived display differences f84 to f92; no actual flight acceleration or consumption tested.
+240,trade,fuel,2.0,volume units,Initial depot fuel and cash,J240-R004 frame 70,Direct display observation; applies only to this trial.
+240,trade,balance,5322,MU,Initial depot fuel and cash,J240-R004 frame 70,Direct display observation; applies only to this trial.
+240,trade,fuel_unit_price,1000,MU per volume unit,Quoted resupply,J240-R004 frame 91,Direct display observation; applies only to this trial.
+240,trade,max_affordable,5.3,volume units,Quoted resupply,J240-R004 frame 91,Direct display observation; applies only to this trial.
+240,trade,fuel,6.0,volume units,After buying fuel,J240-R004 frame 96,Changes calculated against f70.
+240,trade,balance,1322,MU,After buying fuel,J240-R004 frame 96,Changes calculated against f70.
+240,trade,fuel_change,4.0,volume units,After buying fuel,J240-R004 frame 96,Changes calculated against f70.
+240,trade,balance_change,-4000,MU,After buying fuel,J240-R004 frame 96,Changes calculated against f70.
+240,navigation,energy,6.0,display units,After reboarding at station,J240-R004 frame 145,Direct display observation; applies only to this trial.
+240,navigation,cargo,8,%,After reboarding at station,J240-R004 frame 145,Direct display observation; applies only to this trial.
+240,navigation,damage_displayed,0,boolean,After reboarding at station,J240-R004 frame 145,Direct display observation; applies only to this trial.
+240,crew,vitality,79,%,Fresh exam after resupply/reboarding,J240-R004 frame 158,Treatment still active; no observed recovery; station transition not actual flight or controlled game-time advance.
+240,crew,durability,6,display units,Fresh exam after resupply/reboarding,J240-R004 frame 158,Treatment still active; no observed recovery; station transition not actual flight or controlled game-time advance.
+240,crew,treatment_active,1,boolean,Fresh exam after resupply/reboarding,J240-R004 frame 158,Treatment still active; no observed recovery; station transition not actual flight or controlled game-time advance.
+240,trade,pods,3,count,Independent re-open of storage investment,J240-R005 frame 30,Direct display observation; applies only to this trial.
+240,trade,mass,130,tons,Independent re-open of storage investment,J240-R005 frame 30,Direct display observation; applies only to this trial.
+240,trade,acceleration,3,G,Independent re-open of storage investment,J240-R005 frame 30,Direct display observation; applies only to this trial.
+240,trade,balance,683,MU,Independent re-open of storage investment,J240-R005 frame 30,Direct display observation; applies only to this trial.
+240,trade,fuel,43.6,volume units,Independent re-open of storage investment,J240-R005 frame 30,Direct display observation; applies only to this trial.
+240,crew,game_date_prefix,06.14,display text,Orbital waiting after treatment,J240-R002 frame 189,"f187 date prefix 06.09, two requested 25-second passive windows, actual elapsed 53.95 seconds; date visibly advanced, not calibrated time conversion."
+240,crew,energy,10.5,display units,Orbital waiting after treatment,J240-R002 frame 189,"f187 date prefix 06.09, two requested 25-second passive windows, actual elapsed 53.95 seconds; date visibly advanced, not calibrated time conversion."
+240,crew,cargo,10,%,Orbital waiting after treatment,J240-R002 frame 189,"f187 date prefix 06.09, two requested 25-second passive windows, actual elapsed 53.95 seconds; date visibly advanced, not calibrated time conversion."
+240,crew,damage_displayed,0,boolean,Orbital waiting after treatment,J240-R002 frame 189,"f187 date prefix 06.09, two requested 25-second passive windows, actual elapsed 53.95 seconds; date visibly advanced, not calibrated time conversion."
+240,crew,vitality,66,%,Fresh orbital exam following ascent and elapsed game time,J240-R002 frame 204,"Difference versus f152 64%; includes ascent and navigation elapsed time, not isolated waiting or causal healing rate."
+240,crew,durability,6,display units,Fresh orbital exam following ascent and elapsed game time,J240-R002 frame 204,"Difference versus f152 64%; includes ascent and navigation elapsed time, not isolated waiting or causal healing rate."
+240,crew,treatment_active,1,boolean,Fresh orbital exam following ascent and elapsed game time,J240-R002 frame 204,"Difference versus f152 64%; includes ascent and navigation elapsed time, not isolated waiting or causal healing rate."
+240,crew,game_date_prefix,06.15,display text,Fresh orbital exam following ascent and elapsed game time,J240-R002 frame 204,"Difference versus f152 64%; includes ascent and navigation elapsed time, not isolated waiting or causal healing rate."
+240,crew,vitality_change,2,percentage points,Fresh orbital exam following ascent and elapsed game time,J240-R002 frame 204,"Difference versus f152 64%; includes ascent and navigation elapsed time, not isolated waiting or causal healing rate."
+240,exploration,sector_x,143,coordinate,Independent re-open of target-system survey,J240-R006 frame 30,Persisted last scan; not a newly acquired independent scan.
+240,exploration,sector_y,115,coordinate,Independent re-open of target-system survey,J240-R006 frame 30,Persisted last scan; not a newly acquired independent scan.
+240,exploration,orbit_index,5,orbit index,Independent re-open of target-system survey,J240-R006 frame 30,Persisted last scan; not a newly acquired independent scan.
+240,exploration,gravity,0.55,G,Independent re-open of target-system survey,J240-R006 frame 30,Persisted last scan; not a newly acquired independent scan.
+240,exploration,bio_index,90,display units,Independent re-open of target-system survey,J240-R006 frame 30,Persisted last scan; not a newly acquired independent scan.
+240,exploration,mineral_index,21,display units,Independent re-open of target-system survey,J240-R006 frame 30,Persisted last scan; not a newly acquired independent scan.
+240,crew,vitality,79,%,Independent re-open of resupplied care checkpoint,J240-R008 frame 30,"Persisted visible values, not independent new exam."
+240,crew,durability,6,display units,Independent re-open of resupplied care checkpoint,J240-R008 frame 30,"Persisted visible values, not independent new exam."
+240,crew,treatment_active,1,boolean,Independent re-open of resupplied care checkpoint,J240-R008 frame 30,"Persisted visible values, not independent new exam."
+240,crew,energy,6.0,display units,Independent re-open of resupplied care checkpoint,J240-R008 frame 30,"Persisted visible values, not independent new exam."
+240,crew,cargo,8,%,Independent re-open of resupplied care checkpoint,J240-R008 frame 30,"Persisted visible values, not independent new exam."
+240,crew,vitality,66,%,Independent re-open of southern treated orbit checkpoint,J240-R007 frame 30,"Persisted last exam and current orbital status, not new examination."
+240,crew,durability,6,display units,Independent re-open of southern treated orbit checkpoint,J240-R007 frame 30,"Persisted last exam and current orbital status, not new examination."
+240,crew,treatment_active,1,boolean,Independent re-open of southern treated orbit checkpoint,J240-R007 frame 30,"Persisted last exam and current orbital status, not new examination."
+240,crew,energy,10.5,display units,Independent re-open of southern treated orbit checkpoint,J240-R007 frame 30,"Persisted last exam and current orbital status, not new examination."
+240,crew,cargo,10,%,Independent re-open of southern treated orbit checkpoint,J240-R007 frame 30,"Persisted last exam and current orbital status, not new examination."
+240,crew,game_date_prefix,06.16,display text,Independent re-open of southern treated orbit checkpoint,J240-R007 frame 30,"Persisted last exam and current orbital status, not new examination."

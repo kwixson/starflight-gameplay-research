@@ -1,5 +1,10 @@
 # Changelog
 
+## Journal 240 — 2026-12-25
+
+- Added one archive, 8 runs, 791 capture records, all recorded SHA-256 matches, 1165 attempted inputs, 128 curated observations; no new missing captures or digest mismatches.
+- Target-system planet scan and two brief unidentified encounters; southern 2.50 G site attack-associated retreat and subsequent +2-point vitality difference during ascent and game-time advance; actual two-pod investment of 1,000 MU and 4.0-unit fuel purchase costing 4,000 MU while treatment remained active. Four independent save reopenings.
+
 ## Journal 239 — 2026-12-25
 
 - Added one archive, 8 runs, 705 capture records, all recorded SHA-256 matches, 544 attempted inputs, 127 curated observations; no new missing captures or digest mismatches.
