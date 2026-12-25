@@ -1,5 +1,10 @@
 # Changelog
 
+## Journal 244 — 2026-12-25
+
+- Added one archive, 10 runs, 882 capture records, all recorded SHA-256 matches, 1595 attempted inputs, 107 curated observations; no new missing captures or digest mismatches.
+- Actual orbit 7 survey at (151,119), mineral cargo retained during interstellar departure, separate class-B system arrival, class-3 to class-1 armor exchange followed by fuel purchase, and fresh analysis of earlier recommendation site. Independently reopened normal saves; no new alien encounter, ore sale or recommendation evaluation.
+
 ## Journal 243 — 2026-12-25
 
 - Added one archive, 10 runs, 924 capture records, all recorded SHA-256 matches, 1504 attempted inputs, 122 curated observations; no new missing captures or digest mismatches.

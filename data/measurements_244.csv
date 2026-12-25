@@ -1,0 +1,108 @@
+journal,category,metric,value,unit,context,source_reference,qualification
+244,travel,sector_x,151,sector,initial new system,J244-R001 frame 30,Direct display observation; applies only to this trial.
+244,travel,sector_y,119,sector,initial new system,J244-R001 frame 30,Direct display observation; applies only to this trial.
+244,travel,energy,12.5,display units,initial new system,J244-R001 frame 30,Direct display observation; applies only to this trial.
+244,travel,cargo,12,%,initial new system,J244-R001 frame 30,Direct display observation; applies only to this trial.
+244,travel,sector_x,153,sector,overshot from system,J244-R001 frame 42,Direct display observation; applies only to this trial.
+244,travel,sector_y,121,sector,overshot from system,J244-R001 frame 42,Direct display observation; applies only to this trial.
+244,exploration,sector_x,151,sector,actual system reentry,J244-R001 frame 48,Direct display observation; applies only to this trial.
+244,exploration,sector_y,119,sector,actual system reentry,J244-R001 frame 48,Direct display observation; applies only to this trial.
+244,exploration,ecosphere_lower,5,orbit index,actual system reentry,J244-R001 frame 48,Direct display observation; applies only to this trial.
+244,exploration,ecosphere_upper,7,orbit index,actual system reentry,J244-R001 frame 48,Direct display observation; applies only to this trial.
+244,exploration,orbit_established,1,boolean,after failure and course adjustment,J244-R001 frame 77,Direct display observation; applies only to this trial.
+244,exploration,orbital_range_failure,1,boolean,failed approach,J244-R001 frame 64,Direct display observation; applies only to this trial.
+244,exploration,planet_mass,2e+23,tons,fresh orbital sensors,J244-R001 frame 94,Direct display observation; applies only to this trial.
+244,exploration,bio_index,0,display index,fresh orbital sensors,J244-R001 frame 94,Direct display observation; applies only to this trial.
+244,exploration,mineral_index,6,display index,fresh orbital sensors,J244-R001 frame 94,Direct display observation; applies only to this trial.
+244,exploration,orbit_index,7,index,fresh orbital analysis,J244-R001 frame 98,Predominantly gas; very thick atmosphere and violent weather. No landing.
+244,exploration,gravity,13.2,G,fresh orbital analysis,J244-R001 frame 98,Predominantly gas; very thick atmosphere and violent weather. No landing.
+244,exploration,landing_attempt,0,boolean,fresh orbital analysis,J244-R001 frame 98,Predominantly gas; very thick atmosphere and violent weather. No landing.
+244,exploration,sector_x,151,sector,independent reopened last survey,J244-R006 frame 30,Direct display observation; applies only to this trial.
+244,exploration,sector_y,119,sector,independent reopened last survey,J244-R006 frame 30,Direct display observation; applies only to this trial.
+244,exploration,orbit_index,7,index,independent reopened last survey,J244-R006 frame 30,Direct display observation; applies only to this trial.
+244,exploration,gravity,13.2,G,independent reopened last survey,J244-R006 frame 30,Direct display observation; applies only to this trial.
+244,exploration,bio_index,0,display index,independent reopened last survey,J244-R006 frame 30,Direct display observation; applies only to this trial.
+244,exploration,mineral_index,6,display index,independent reopened last survey,J244-R006 frame 30,Direct display observation; applies only to this trial.
+244,travel,sector_x,140,sector,actual departure with mineral cargo,J244-R002 frame 63,Direct display observation; applies only to this trial.
+244,travel,sector_y,82,sector,actual departure with mineral cargo,J244-R002 frame 63,Direct display observation; applies only to this trial.
+244,travel,energy,13.7,display units,actual departure with mineral cargo,J244-R002 frame 63,Direct display observation; applies only to this trial.
+244,travel,cargo,28,%,actual departure with mineral cargo,J244-R002 frame 63,Direct display observation; applies only to this trial.
+244,travel,sector_x,128,sector,actual interstellar displacement and warning,J244-R002 frame 67,Direct display observation; applies only to this trial.
+244,travel,sector_y,76,sector,actual interstellar displacement and warning,J244-R002 frame 67,Direct display observation; applies only to this trial.
+244,travel,energy,9.02,display units,actual interstellar displacement and warning,J244-R002 frame 67,Direct display observation; applies only to this trial.
+244,travel,low_fuel_warning,1,boolean,actual interstellar displacement and warning,J244-R002 frame 67,Direct display observation; applies only to this trial.
+244,travel,sector_x,128,sector,"charted current position, not destination",J244-R002 frame 74,Direct display observation; applies only to this trial.
+244,travel,sector_y,76,sector,"charted current position, not destination",J244-R002 frame 74,Direct display observation; applies only to this trial.
+244,travel,fuel_rounded,6,display units,"charted current position, not destination",J244-R002 frame 74,Direct display observation; applies only to this trial.
+244,cargo,iron_volume,2.5,display volume,fresh post-transit manifest,J244-R002 frame 116,Mineral quantities retained; no actual sale; route stopped low on fuel.
+244,cargo,platinum_volume,8.6,display volume,fresh post-transit manifest,J244-R002 frame 116,Mineral quantities retained; no actual sale; route stopped low on fuel.
+244,cargo,gold_volume,3.6,display volume,fresh post-transit manifest,J244-R002 frame 116,Mineral quantities retained; no actual sale; route stopped low on fuel.
+244,cargo,fuel_volume,6.7,display volume,fresh post-transit manifest,J244-R002 frame 116,Mineral quantities retained; no actual sale; route stopped low on fuel.
+244,cargo,sale_completed,0,boolean,fresh post-transit manifest,J244-R002 frame 116,Mineral quantities retained; no actual sale; route stopped low on fuel.
+244,cargo,iron_volume,2.5,display volume,independent reopened manifest,J244-R007 frame 34,Direct display observation; applies only to this trial.
+244,cargo,platinum_volume,8.6,display volume,independent reopened manifest,J244-R007 frame 34,Direct display observation; applies only to this trial.
+244,cargo,gold_volume,3.6,display volume,independent reopened manifest,J244-R007 frame 34,Direct display observation; applies only to this trial.
+244,cargo,fuel_volume,6.7,display volume,independent reopened manifest,J244-R007 frame 34,Direct display observation; applies only to this trial.
+244,travel,sector_x,144,sector,prior encounter terminated before trial,J244-R003 frame 30,Direct display observation; applies only to this trial.
+244,travel,sector_y,107,sector,prior encounter terminated before trial,J244-R003 frame 30,Direct display observation; applies only to this trial.
+244,travel,energy,24.1,display units,prior encounter terminated before trial,J244-R003 frame 30,Direct display observation; applies only to this trial.
+244,travel,cargo,24,%,prior encounter terminated before trial,J244-R003 frame 30,Direct display observation; applies only to this trial.
+244,travel,sector_x,149,sector,distinct southeast route,J244-R003 frame 45,Direct display observation; applies only to this trial.
+244,travel,sector_y,102,sector,distinct southeast route,J244-R003 frame 45,Direct display observation; applies only to this trial.
+244,travel,energy,24.04,display units,distinct southeast route,J244-R003 frame 45,Direct display observation; applies only to this trial.
+244,travel,sector_x,153,sector,continued southeast route,J244-R003 frame 53,Direct display observation; applies only to this trial.
+244,travel,sector_y,98,sector,continued southeast route,J244-R003 frame 53,Direct display observation; applies only to this trial.
+244,travel,energy,21.16,display units,continued southeast route,J244-R003 frame 53,Direct display observation; applies only to this trial.
+244,travel,sector_x,156,sector,last fresh interstellar status,J244-R003 frame 58,Direct display observation; applies only to this trial.
+244,travel,sector_y,95,sector,last fresh interstellar status,J244-R003 frame 58,Direct display observation; applies only to this trial.
+244,travel,energy,18.28,display units,last fresh interstellar status,J244-R003 frame 58,Direct display observation; applies only to this trial.
+244,travel,cargo,18,%,last fresh interstellar status,J244-R003 frame 58,Direct display observation; applies only to this trial.
+244,exploration,sector_x,156,sector,new actual system arrival,J244-R003 frame 61,"Class B, slight instability; no new identified alien contact or planet analysis."
+244,exploration,sector_y,94,sector,new actual system arrival,J244-R003 frame 61,"Class B, slight instability; no new identified alien contact or planet analysis."
+244,exploration,ecosphere_lower,6,orbit index,new actual system arrival,J244-R003 frame 61,"Class B, slight instability; no new identified alien contact or planet analysis."
+244,exploration,ecosphere_upper,8,orbit index,new actual system arrival,J244-R003 frame 61,"Class B, slight instability; no new identified alien contact or planet analysis."
+244,exploration,orbit_established,0,boolean,bounded local approach failed to establish orbit,J244-R003 frame 132,Direct display observation; applies only to this trial.
+244,trade,armor_class,3,class,initial installed equipment and reserve,J244-R004 frame 30,Direct display observation; applies only to this trial.
+244,trade,engine_class,3,class,initial installed equipment and reserve,J244-R004 frame 30,Direct display observation; applies only to this trial.
+244,trade,shield_class,1,class,initial installed equipment and reserve,J244-R004 frame 30,Direct display observation; applies only to this trial.
+244,trade,ship_mass,196,tons,initial installed equipment and reserve,J244-R004 frame 30,Direct display observation; applies only to this trial.
+244,trade,acceleration_display,7,G,initial installed equipment and reserve,J244-R004 frame 30,Direct display observation; applies only to this trial.
+244,trade,fuel_volume,13.4,display volume,initial installed equipment and reserve,J244-R004 frame 30,Direct display observation; applies only to this trial.
+244,trade,balance,245,MU,initial installed equipment and reserve,J244-R004 frame 30,Direct display observation; applies only to this trial.
+244,trade,armor_sale_quote,5900,MU,class3 installed armor,J244-R004 frame 37,Direct display observation; applies only to this trial.
+244,trade,armor_class,0,class (none),actual armor sale,J244-R004 frame 39,Direct display observation; applies only to this trial.
+244,trade,balance,6145,MU,actual armor sale,J244-R004 frame 39,Direct display observation; applies only to this trial.
+244,trade,ship_mass,115,tons,actual armor sale,J244-R004 frame 39,Direct display observation; applies only to this trial.
+244,trade,acceleration_display,13,G,actual armor sale,J244-R004 frame 39,Direct display observation; applies only to this trial.
+244,trade,class1_price,1500,MU,replacement armor quotes,J244-R004 frame 50,Direct display observation; applies only to this trial.
+244,trade,class2_price,3100,MU,replacement armor quotes,J244-R004 frame 50,Direct display observation; applies only to this trial.
+244,trade,class3_price,6200,MU,replacement armor quotes,J244-R004 frame 50,Direct display observation; applies only to this trial.
+244,trade,armor_class,1,class,actual replacement armor purchase,J244-R004 frame 52,"Displayed acceleration, not measured performance or resistance."
+244,trade,shield_class,1,class,actual replacement armor purchase,J244-R004 frame 52,"Displayed acceleration, not measured performance or resistance."
+244,trade,engine_class,3,class,actual replacement armor purchase,J244-R004 frame 52,"Displayed acceleration, not measured performance or resistance."
+244,trade,balance,4645,MU,actual replacement armor purchase,J244-R004 frame 52,"Displayed acceleration, not measured performance or resistance."
+244,trade,ship_mass,124,tons,actual replacement armor purchase,J244-R004 frame 52,"Displayed acceleration, not measured performance or resistance."
+244,trade,acceleration_display,12,G,actual replacement armor purchase,J244-R004 frame 52,"Displayed acceleration, not measured performance or resistance."
+244,trade,fuel_volume,13.4,display volume,actual replacement armor purchase,J244-R004 frame 52,"Displayed acceleration, not measured performance or resistance."
+244,trade,unit_fuel_price,1000,MU per volume,depot purchase quote,J244-R004 frame 119,Direct display observation; applies only to this trial.
+244,trade,maximum_transfer,4.6,display volume,depot purchase quote,J244-R004 frame 119,Direct display observation; applies only to this trial.
+244,trade,balance,4645,MU,depot purchase quote,J244-R004 frame 119,Direct display observation; applies only to this trial.
+244,trade,fuel_volume,16.4,display volume,actual fuel purchase,J244-R004 frame 124,Direct display observation; applies only to this trial.
+244,trade,balance,1645,MU,actual fuel purchase,J244-R004 frame 124,Direct display observation; applies only to this trial.
+244,trade,fuel_gain,3.0,display volume,actual fuel purchase,J244-R004 frame 124,Direct display observation; applies only to this trial.
+244,trade,fuel_cost,3000,MU,actual fuel purchase,J244-R004 frame 124,Direct display observation; applies only to this trial.
+244,story,planet_mass,1e+22,tons,fresh orbital sensors after relaunch,J244-R005 frame 121,Direct display observation; applies only to this trial.
+244,story,bio_index,14,display index,fresh orbital sensors after relaunch,J244-R005 frame 121,Direct display observation; applies only to this trial.
+244,story,mineral_index,14,display index,fresh orbital sensors after relaunch,J244-R005 frame 121,Direct display observation; applies only to this trial.
+244,story,orbit_index,3,index,fresh orbital analysis,J244-R005 frame 125,"Frozen surface, thin atmosphere, calm global weather; recommendation name not shown; no persistence conclusion."
+244,story,gravity,1.8,G,fresh orbital analysis,J244-R005 frame 125,"Frozen surface, thin atmosphere, calm global weather; recommendation name not shown; no persistence conclusion."
+244,story,recorded_messages,1,count,fresh orbital cargo,J244-R005 frame 139,Multiple ascent/descent events and time; no isolated cost or recommendation evaluation.
+244,story,fuel_volume,9.6,display volume,fresh orbital cargo,J244-R005 frame 139,Multiple ascent/descent events and time; no isolated cost or recommendation evaluation.
+244,story,recorded_messages,1,count,independent reopened orbital cargo,J244-R010 frame 34,Direct display observation; applies only to this trial.
+244,story,fuel_volume,9.6,display volume,independent reopened orbital cargo,J244-R010 frame 34,Direct display observation; applies only to this trial.
+244,exploration,sector_x,156,sector,independent reopened class-B system,J244-R008 frame 30,Direct display observation; applies only to this trial.
+244,exploration,sector_y,94,sector,independent reopened class-B system,J244-R008 frame 30,Direct display observation; applies only to this trial.
+244,exploration,ecosphere_lower,6,orbit index,independent reopened class-B system,J244-R008 frame 30,Direct display observation; applies only to this trial.
+244,exploration,ecosphere_upper,8,orbit index,independent reopened class-B system,J244-R008 frame 30,Direct display observation; applies only to this trial.
+244,trade,fuel_volume,16.4,display volume,independent reopened fresh depot list,J244-R009 frame 40,Direct display observation; applies only to this trial.
+244,trade,balance,1645,MU,independent reopened fresh depot list,J244-R009 frame 40,Direct display observation; applies only to this trial.
