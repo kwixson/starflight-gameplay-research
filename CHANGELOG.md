@@ -1,5 +1,10 @@
 # Changelog
 
+## Journal 241 — 2026-12-25
+
+- Added one archive, 10 runs, 779 capture records, all recorded SHA-256 matches, 701 attempted inputs, 115 curated observations; no new missing captures or digest mismatches.
+- Two bounded surface transects without extraction, confirmed departure from prior system, matched load occupancy 52% versus 26%, active-treatment fresh vitality 68% to 74% over advancing orbital game date. Independently reopened normal saves.
+
 ## Journal 240 — 2026-12-25
 
 - Added one archive, 8 runs, 791 capture records, all recorded SHA-256 matches, 1165 attempted inputs, 128 curated observations; no new missing captures or digest mismatches.

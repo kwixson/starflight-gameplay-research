@@ -1,0 +1,2 @@
+journal,archive_filename,research_title,archive_bytes,archive_sha256,zip_crc,run_logs,capture_records,hash_match,hash_mismatch,file_missing,key_attempts,first_utc,last_utc,archive_crc32
+241,Starflight_Journal_241.zip,"Contrasting surface transects, system departure, passive treatment, and matched-load cargo occupancy",4405640,bdf22304671ee9ccd8efa0b8441c7e737044acbc0f9a7356a1d7a3d25f6e62c2,pass,10,779,779,0,0,701,2026-12-25T16:27:53.798674+00:00,2026-12-25T16:39:22.011032+00:00,09789ef2

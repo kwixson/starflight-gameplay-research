@@ -1,0 +1,116 @@
+journal,category,metric,value,unit,context,source_reference,qualification
+241,surface,rover energy,100,%,First site start,J241-R001 frame 43,Direct display observation; applies only to this trial.
+241,surface,rover efficiency,16,%,First site start,J241-R001 frame 43,Direct display observation; applies only to this trial.
+241,surface,rover cargo,0,%,First site start,J241-R001 frame 43,Direct display observation; applies only to this trial.
+241,surface,crew vitality,100,%,First site start,J241-R001 frame 43,Direct display observation; applies only to this trial.
+241,surface,ship range,1,km,First site start,J241-R001 frame 43,Direct display observation; applies only to this trial.
+241,surface,rover energy,95,%,First site northeast,J241-R001 frame 49,Direct display observation; applies only to this trial.
+241,surface,rover efficiency,13,%,First site northeast,J241-R001 frame 49,Direct display observation; applies only to this trial.
+241,surface,rover cargo,0,%,First site northeast,J241-R001 frame 49,Direct display observation; applies only to this trial.
+241,surface,crew vitality,100,%,First site northeast,J241-R001 frame 49,Direct display observation; applies only to this trial.
+241,surface,ship range,10,km,First site northeast,J241-R001 frame 49,Direct display observation; applies only to this trial.
+241,surface,rover energy,92,%,First site west leg,J241-R001 frame 52,Direct display observation; applies only to this trial.
+241,surface,rover efficiency,14,%,First site west leg,J241-R001 frame 52,Direct display observation; applies only to this trial.
+241,surface,rover cargo,0,%,First site west leg,J241-R001 frame 52,Direct display observation; applies only to this trial.
+241,surface,crew vitality,100,%,First site west leg,J241-R001 frame 52,Direct display observation; applies only to this trial.
+241,surface,ship range,7,km,First site west leg,J241-R001 frame 52,Direct display observation; applies only to this trial.
+241,surface,rover energy,88,%,First site return,J241-R001 frame 55,Direct display observation; applies only to this trial.
+241,surface,rover efficiency,15,%,First site return,J241-R001 frame 55,Direct display observation; applies only to this trial.
+241,surface,rover cargo,0,%,First site return,J241-R001 frame 55,Direct display observation; applies only to this trial.
+241,surface,crew vitality,100,%,First site return,J241-R001 frame 55,Direct display observation; applies only to this trial.
+241,surface,ship range,2,km,First site return,J241-R001 frame 55,Direct display observation; applies only to this trial.
+241,surface,rover energy,87,%,First site near ship,J241-R001 frame 64,Direct display observation; applies only to this trial.
+241,surface,rover efficiency,16,%,First site near ship,J241-R001 frame 64,Direct display observation; applies only to this trial.
+241,surface,rover cargo,0,%,First site near ship,J241-R001 frame 64,Direct display observation; applies only to this trial.
+241,surface,crew vitality,100,%,First site near ship,J241-R001 frame 64,Direct display observation; applies only to this trial.
+241,surface,ship range,1,km,First site near ship,J241-R001 frame 64,Direct display observation; applies only to this trial.
+241,surface,rover energy,100,%,Second site start,J241-R001 frame 127,Direct display observation; applies only to this trial.
+241,surface,rover efficiency,31,%,Second site start,J241-R001 frame 127,Direct display observation; applies only to this trial.
+241,surface,rover cargo,0,%,Second site start,J241-R001 frame 127,Direct display observation; applies only to this trial.
+241,surface,crew vitality,100,%,Second site start,J241-R001 frame 127,Direct display observation; applies only to this trial.
+241,surface,ship range,1,km,Second site start,J241-R001 frame 127,Direct display observation; applies only to this trial.
+241,surface,rover energy,98,%,Second site northwest,J241-R001 frame 151,Direct display observation; applies only to this trial.
+241,surface,rover efficiency,22,%,Second site northwest,J241-R001 frame 151,Direct display observation; applies only to this trial.
+241,surface,rover cargo,0,%,Second site northwest,J241-R001 frame 151,Direct display observation; applies only to this trial.
+241,surface,crew vitality,100,%,Second site northwest,J241-R001 frame 151,Direct display observation; applies only to this trial.
+241,surface,ship range,7,km,Second site northwest,J241-R001 frame 151,Direct display observation; applies only to this trial.
+241,surface,rover energy,96,%,Second site near ship,J241-R001 frame 154,Direct display observation; applies only to this trial.
+241,surface,rover efficiency,31,%,Second site near ship,J241-R001 frame 154,Direct display observation; applies only to this trial.
+241,surface,rover cargo,0,%,Second site near ship,J241-R001 frame 154,Direct display observation; applies only to this trial.
+241,surface,crew vitality,100,%,Second site near ship,J241-R001 frame 154,Direct display observation; applies only to this trial.
+241,surface,ship range,1,km,Second site near ship,J241-R001 frame 154,Direct display observation; applies only to this trial.
+241,cargo,chromium,7.9,volume units,First or second site ship manifest,J241-R001 frame 34,Direct display observation; applies only to this trial.
+241,cargo,promethium,4.3,volume units,First or second site ship manifest,J241-R001 frame 34,Direct display observation; applies only to this trial.
+241,cargo,fuel,13.4,units,First or second site ship manifest,J241-R001 frame 34,Direct display observation; applies only to this trial.
+241,cargo,chromium,7.9,volume units,First or second site ship manifest,J241-R001 frame 165,Direct display observation; applies only to this trial.
+241,cargo,promethium,4.3,volume units,First or second site ship manifest,J241-R001 frame 165,Direct display observation; applies only to this trial.
+241,cargo,fuel,13.4,units,First or second site ship manifest,J241-R001 frame 165,Direct display observation; applies only to this trial.
+241,surface,gravity,0.04,G,Second site,J241-R001 frame 133,Direct display observation; applies only to this trial.
+241,surface,extracted cargo,0,volume units,Bounded two-transect trial,J241-R001 frame 165,"Same ship manifest before and after; no extraction confirmed, not absence of minerals."
+241,navigation,orbit,5,index,Persisted survey at start,J241-R002 frame 30,Direct display observation; applies only to this trial.
+241,navigation,biology,90,display units,Persisted survey at start,J241-R002 frame 30,Direct display observation; applies only to this trial.
+241,navigation,minerals,21,display units,Persisted survey at start,J241-R002 frame 30,Direct display observation; applies only to this trial.
+241,navigation,gravity,0.55,G,Persisted survey at start,J241-R002 frame 30,Direct display observation; applies only to this trial.
+241,navigation,sector x,139,coordinate,Actual departure,J241-R002 frame 96,Displayed status can be stale; position directly observed.
+241,navigation,sector y,115,coordinate,Actual departure,J241-R002 frame 96,Displayed status can be stale; position directly observed.
+241,navigation,energy,20.3,units,Actual departure,J241-R002 frame 96,Displayed status can be stale; position directly observed.
+241,navigation,cargo,20,%,Actual departure,J241-R002 frame 96,Displayed status can be stale; position directly observed.
+241,navigation,target x,131,coordinate,"Chart candidate, not completed trip",J241-R002 frame 129,Direct display observation; applies only to this trial.
+241,navigation,target y,116,coordinate,"Chart candidate, not completed trip",J241-R002 frame 129,Direct display observation; applies only to this trial.
+241,navigation,distance estimate,8,display units,"Chart candidate, not completed trip",J241-R002 frame 129,Direct display observation; applies only to this trial.
+241,navigation,fuel estimate,3,display units,"Chart candidate, not completed trip",J241-R002 frame 129,Direct display observation; applies only to this trial.
+241,navigation,energy,18.7,units,Refreshed status after chart,J241-R002 frame 133,Direct display observation; applies only to this trial.
+241,navigation,cargo,18,%,Refreshed status after chart,J241-R002 frame 133,Direct display observation; applies only to this trial.
+241,navigation,sector x,139,coordinate,Encounter motion remains at same sector,J241-R002 frame 146,Direct display observation; applies only to this trial.
+241,navigation,sector y,115,coordinate,Encounter motion remains at same sector,J241-R002 frame 146,Direct display observation; applies only to this trial.
+241,navigation,energy,18.4,units,Encounter motion remains at same sector,J241-R002 frame 146,Direct display observation; applies only to this trial.
+241,navigation,cargo,18,%,Encounter motion remains at same sector,J241-R002 frame 146,Direct display observation; applies only to this trial.
+241,crew,vitality,66,%,Treatment trial: persisted exam or fresh exam as documented,J241-R003 frame 30,Persisted display at R003 f30 and R008 f30; fresh examinations at R003 f36/44/52.
+241,crew,durability,6,display units,Treatment trial: persisted exam or fresh exam as documented,J241-R003 frame 30,Persisted display at R003 f30 and R008 f30; fresh examinations at R003 f36/44/52.
+241,crew,treatment active,1,boolean,Treatment trial: persisted exam or fresh exam as documented,J241-R003 frame 30,Persisted display at R003 f30 and R008 f30; fresh examinations at R003 f36/44/52.
+241,crew,energy,10.5,units,Treatment trial: persisted exam or fresh exam as documented,J241-R003 frame 30,Persisted display at R003 f30 and R008 f30; fresh examinations at R003 f36/44/52.
+241,crew,cargo,10,%,Treatment trial: persisted exam or fresh exam as documented,J241-R003 frame 30,Persisted display at R003 f30 and R008 f30; fresh examinations at R003 f36/44/52.
+241,crew,vitality,68,%,Treatment trial: persisted exam or fresh exam as documented,J241-R003 frame 36,Persisted display at R003 f30 and R008 f30; fresh examinations at R003 f36/44/52.
+241,crew,durability,6,display units,Treatment trial: persisted exam or fresh exam as documented,J241-R003 frame 36,Persisted display at R003 f30 and R008 f30; fresh examinations at R003 f36/44/52.
+241,crew,treatment active,1,boolean,Treatment trial: persisted exam or fresh exam as documented,J241-R003 frame 36,Persisted display at R003 f30 and R008 f30; fresh examinations at R003 f36/44/52.
+241,crew,energy,10.5,units,Treatment trial: persisted exam or fresh exam as documented,J241-R003 frame 36,Persisted display at R003 f30 and R008 f30; fresh examinations at R003 f36/44/52.
+241,crew,cargo,10,%,Treatment trial: persisted exam or fresh exam as documented,J241-R003 frame 36,Persisted display at R003 f30 and R008 f30; fresh examinations at R003 f36/44/52.
+241,crew,vitality,70,%,Treatment trial: persisted exam or fresh exam as documented,J241-R003 frame 44,Persisted display at R003 f30 and R008 f30; fresh examinations at R003 f36/44/52.
+241,crew,durability,6,display units,Treatment trial: persisted exam or fresh exam as documented,J241-R003 frame 44,Persisted display at R003 f30 and R008 f30; fresh examinations at R003 f36/44/52.
+241,crew,treatment active,1,boolean,Treatment trial: persisted exam or fresh exam as documented,J241-R003 frame 44,Persisted display at R003 f30 and R008 f30; fresh examinations at R003 f36/44/52.
+241,crew,energy,10.5,units,Treatment trial: persisted exam or fresh exam as documented,J241-R003 frame 44,Persisted display at R003 f30 and R008 f30; fresh examinations at R003 f36/44/52.
+241,crew,cargo,10,%,Treatment trial: persisted exam or fresh exam as documented,J241-R003 frame 44,Persisted display at R003 f30 and R008 f30; fresh examinations at R003 f36/44/52.
+241,crew,vitality,74,%,Treatment trial: persisted exam or fresh exam as documented,J241-R003 frame 52,Persisted display at R003 f30 and R008 f30; fresh examinations at R003 f36/44/52.
+241,crew,durability,6,display units,Treatment trial: persisted exam or fresh exam as documented,J241-R003 frame 52,Persisted display at R003 f30 and R008 f30; fresh examinations at R003 f36/44/52.
+241,crew,treatment active,1,boolean,Treatment trial: persisted exam or fresh exam as documented,J241-R003 frame 52,Persisted display at R003 f30 and R008 f30; fresh examinations at R003 f36/44/52.
+241,crew,energy,10.5,units,Treatment trial: persisted exam or fresh exam as documented,J241-R003 frame 52,Persisted display at R003 f30 and R008 f30; fresh examinations at R003 f36/44/52.
+241,crew,cargo,10,%,Treatment trial: persisted exam or fresh exam as documented,J241-R003 frame 52,Persisted display at R003 f30 and R008 f30; fresh examinations at R003 f36/44/52.
+241,crew,vitality,74,%,Treatment trial: persisted exam or fresh exam as documented,J241-R008 frame 30,Persisted display at R003 f30 and R008 f30; fresh examinations at R003 f36/44/52.
+241,crew,durability,6,display units,Treatment trial: persisted exam or fresh exam as documented,J241-R008 frame 30,Persisted display at R003 f30 and R008 f30; fresh examinations at R003 f36/44/52.
+241,crew,treatment active,1,boolean,Treatment trial: persisted exam or fresh exam as documented,J241-R008 frame 30,Persisted display at R003 f30 and R008 f30; fresh examinations at R003 f36/44/52.
+241,crew,energy,10.5,units,Treatment trial: persisted exam or fresh exam as documented,J241-R008 frame 30,Persisted display at R003 f30 and R008 f30; fresh examinations at R003 f36/44/52.
+241,crew,cargo,10,%,Treatment trial: persisted exam or fresh exam as documented,J241-R008 frame 30,Persisted display at R003 f30 and R008 f30; fresh examinations at R003 f36/44/52.
+241,crew,vitality change,6,percentage points,First fresh exam f36 to later f52,J241-R003 frame 52,Observed during passive orbital game-date advance with treatment; no untreated control.
+241,crew,elapsed capture interval,119.2,seconds,f36 to f44,J241-R003 frame 44,"Wall capture interval, not measured continuous emulator time."
+241,crew,elapsed capture interval,139.26,seconds,f44 to f52,J241-R003 frame 52,"Wall capture interval, not measured continuous emulator time."
+241,cargo,cargo occupancy,52,%,One pod compared with three pods; matched manifest,J241-R005 frame 65,Direct display observation; applies only to this trial.
+241,cargo,energy,43.6,units,One pod compared with three pods; matched manifest,J241-R005 frame 65,Direct display observation; applies only to this trial.
+241,cargo,cargo occupancy,26,%,One pod compared with three pods; matched manifest,J241-R006 frame 61,Direct display observation; applies only to this trial.
+241,cargo,energy,43.6,units,One pod compared with three pods; matched manifest,J241-R006 frame 61,Direct display observation; applies only to this trial.
+241,cargo,cargo occupancy,26,%,One pod compared with three pods; matched manifest,J241-R007 frame 30,Direct display observation; applies only to this trial.
+241,cargo,energy,43.6,units,One pod compared with three pods; matched manifest,J241-R007 frame 30,Direct display observation; applies only to this trial.
+241,cargo,tungsten,0.9,volume units,Matched manifest,J241-R005 frame 76,Sum of displayed quantities; no independent exact capacity denominator.
+241,cargo,chromium,7.9,volume units,Matched manifest,J241-R005 frame 76,Sum of displayed quantities; no independent exact capacity denominator.
+241,cargo,fuel,43.6,units,Matched manifest,J241-R005 frame 76,Sum of displayed quantities; no independent exact capacity denominator.
+241,cargo,sum displayed manifest,52.4,volume units,Matched manifest,J241-R005 frame 76,Sum of displayed quantities; no independent exact capacity denominator.
+241,cargo,tungsten,0.9,volume units,Matched manifest,J241-R006 frame 69,Sum of displayed quantities; no independent exact capacity denominator.
+241,cargo,chromium,7.9,volume units,Matched manifest,J241-R006 frame 69,Sum of displayed quantities; no independent exact capacity denominator.
+241,cargo,fuel,43.6,units,Matched manifest,J241-R006 frame 69,Sum of displayed quantities; no independent exact capacity denominator.
+241,cargo,sum displayed manifest,52.4,volume units,Matched manifest,J241-R006 frame 69,Sum of displayed quantities; no independent exact capacity denominator.
+241,configuration,cargo pods,3,count,Three pods at starport,J241-R006 frame 38,Direct display observation; applies only to this trial.
+241,configuration,mass,130,t,Three pods at starport,J241-R006 frame 38,Direct display observation; applies only to this trial.
+241,configuration,acceleration display,3,G,Three pods at starport,J241-R006 frame 38,Direct display observation; applies only to this trial.
+241,configuration,balance,683,MU,Three pods at starport,J241-R006 frame 38,Direct display observation; applies only to this trial.
+241,configuration,fuel,43.6,units,Three pods at starport,J241-R006 frame 38,Direct display observation; applies only to this trial.
+241,cargo,occupancy difference,-26,percentage points,Three-pod f61 versus one-pod R005 f65,J241-R006 frame 61,Matched load; displayed percentage not exact denominator or actual acceleration.
+241,communication,successful hail,0,boolean,Hail attempt after motion detections,J241-R002 frame 169,Displayed no available hail target; no identification or dialogue.
