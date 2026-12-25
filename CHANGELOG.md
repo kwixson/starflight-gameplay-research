@@ -1,5 +1,10 @@
 # Changelog
 
+## Journal 243 — 2026-12-25
+
+- Added one archive, 10 runs, 924 capture records, all recorded SHA-256 matches, 1504 attempted inputs, 122 curated observations; no new missing captures or digest mismatches.
+- Actual new system arrival at (151,119), unsolicited contact departure without observed damage, protected interstellar transit, retained mineral cargo after ascent, distinct planet recommendation acknowledgement, and a class-1 shield purchase for 4,000 MU. Independently reopened normal saves; scan, sale and recommendation evaluation not achieved.
+
 ## Journal 242 — 2026-12-25
 
 - Added one archive, 9 runs, 944 capture records, all recorded SHA-256 matches, 454 attempted inputs, 125 curated observations; no new missing captures or digest mismatches.

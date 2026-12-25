@@ -1,0 +1,2 @@
+journal,archive_filename,research_title,archive_bytes,archive_sha256,zip_crc,run_logs,capture_records,hash_match,hash_mismatch,file_missing,key_attempts,first_utc,last_utc,archive_crc32
+243,Starflight_Journal_243.zip,"Actual new system arrival, protected transit, mineral retention, planet recommendation, shield purchase",5208377,4995ac5b698543d6cb6b9a8b2a8995d4663d7077e3d68f1d3627b22b4fa637aa,pass,10,924,924,0,0,1504,2026-12-25T18:30:12.165351+00:00,2026-12-25T18:40:46.039204+00:00,dba1483d

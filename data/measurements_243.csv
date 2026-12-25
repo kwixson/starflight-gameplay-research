@@ -1,0 +1,123 @@
+journal,category,metric,value,unit,context,source_reference,qualification
+243,cargo,iron_volume,2.5,display volume,landed initial manifest,J243-R001 frame 33,Direct display observation; applies only to this trial.
+243,cargo,platinum_volume,8.6,display volume,landed initial manifest,J243-R001 frame 33,Direct display observation; applies only to this trial.
+243,cargo,gold_volume,3.6,display volume,landed initial manifest,J243-R001 frame 33,Direct display observation; applies only to this trial.
+243,cargo,fuel_volume,13.8,display volume,landed initial manifest,J243-R001 frame 33,Direct display observation; applies only to this trial.
+243,surface,latitude,0,deg,landed site,J243-R001 frame 30,Direct display observation; applies only to this trial.
+243,surface,longitude,110,deg W,landed site,J243-R001 frame 30,Direct display observation; applies only to this trial.
+243,travel,ascent_success,1,boolean,after launch confirmation,J243-R001 frame 57,Direct display observation; applies only to this trial.
+243,travel,sector_x,143,sector,system after leaving orbit,J243-R001 frame 79,"Reported system parameters, not verified habitability."
+243,travel,sector_y,82,sector,system after leaving orbit,J243-R001 frame 79,"Reported system parameters, not verified habitability."
+243,travel,ecosphere_lower,4,orbit index,system after leaving orbit,J243-R001 frame 79,"Reported system parameters, not verified habitability."
+243,travel,ecosphere_upper,6,orbit index,system after leaving orbit,J243-R001 frame 79,"Reported system parameters, not verified habitability."
+243,cargo,iron_volume,2.5,display volume,fresh after ascent and local movement,J243-R001 frame 141,No ore sale or home arrival; fuel delta includes multiple actions.
+243,cargo,platinum_volume,8.6,display volume,fresh after ascent and local movement,J243-R001 frame 141,No ore sale or home arrival; fuel delta includes multiple actions.
+243,cargo,gold_volume,3.6,display volume,fresh after ascent and local movement,J243-R001 frame 141,No ore sale or home arrival; fuel delta includes multiple actions.
+243,cargo,fuel_volume,13.7,display volume,fresh after ascent and local movement,J243-R001 frame 141,No ore sale or home arrival; fuel delta includes multiple actions.
+243,cargo,fuel_delta,-0.1,display volume,fresh after ascent and local movement,J243-R001 frame 141,No ore sale or home arrival; fuel delta includes multiple actions.
+243,cargo,sale_completed,0,boolean,fresh after ascent and local movement,J243-R001 frame 141,No ore sale or home arrival; fuel delta includes multiple actions.
+243,cargo,iron_volume,2.5,display volume,independent reopened system cargo,J243-R006 frame 34,Direct display observation; applies only to this trial.
+243,cargo,platinum_volume,8.6,display volume,independent reopened system cargo,J243-R006 frame 34,Direct display observation; applies only to this trial.
+243,cargo,gold_volume,3.6,display volume,independent reopened system cargo,J243-R006 frame 34,Direct display observation; applies only to this trial.
+243,cargo,fuel_volume,13.7,display volume,independent reopened system cargo,J243-R006 frame 34,Direct display observation; applies only to this trial.
+243,story,latitude,22,deg N,landing with prior recorded message,J243-R002 frame 30,Direct display observation; applies only to this trial.
+243,story,longitude,99,deg W,landing with prior recorded message,J243-R002 frame 30,Direct display observation; applies only to this trial.
+243,story,visible_player_log_entries,0,count,before recommendation,J243-R002 frame 35,Blank visible page; not a claim about all hidden pages.
+243,story,planet_recommendation_acknowledged,1,boolean,affirmative and original player-supplied name,J243-R002 frame 85,"Acknowledged logging, not evaluation, payout or persistence."
+243,story,visible_player_log_entries,0,count,after recommendation,J243-R002 frame 94,Blank visible page only.
+243,story,recorded_messages,1,count,fresh manifest after recommendation,J243-R002 frame 118,Direct display observation; applies only to this trial.
+243,story,fuel_volume,10.8,display volume,fresh manifest after recommendation,J243-R002 frame 118,Direct display observation; applies only to this trial.
+243,story,repeat_prompt_visible,1,boolean,second recommendation prompt canceled,J243-R002 frame 128,Prompt offered; duplicate not submitted or evaluated.
+243,story,recorded_messages,1,count,independent reopened cargo,J243-R007 frame 37,Recommendation persistence not confirmed.
+243,story,fuel_volume,10.8,display volume,independent reopened cargo,J243-R007 frame 37,Recommendation persistence not confirmed.
+243,travel,sector_x,139,sector,departure baseline,J243-R003 frame 30,Direct display observation; applies only to this trial.
+243,travel,sector_y,115,sector,departure baseline,J243-R003 frame 30,Direct display observation; applies only to this trial.
+243,travel,ship_energy,18.4,display units,departure baseline,J243-R003 frame 30,Direct display observation; applies only to this trial.
+243,travel,cargo_occupancy,18,%,departure baseline,J243-R003 frame 30,Direct display observation; applies only to this trial.
+243,communication,sector_x,139,sector,unsolicited self-identified contact,J243-R003 frame 69,Direct display observation; applies only to this trial.
+243,communication,sector_y,115,sector,unsolicited self-identified contact,J243-R003 frame 69,Direct display observation; applies only to this trial.
+243,communication,ship_energy,17.9,display units,unsolicited self-identified contact,J243-R003 frame 69,Direct display observation; applies only to this trial.
+243,communication,cargo_occupancy,18,%,unsolicited self-identified contact,J243-R003 frame 69,Direct display observation; applies only to this trial.
+243,communication,ship_energy,18.0,display units,"departure/termination appeared, no visible damage",J243-R003 frame 84,Initiator not established; no controlled attitude inference.
+243,communication,ship_damage_indicated,0,boolean,"departure/termination appeared, no visible damage",J243-R003 frame 84,Initiator not established; no controlled attitude inference.
+243,travel,sector_x,142,sector,eastward actual movement,J243-R003 frame 99,Direct display observation; applies only to this trial.
+243,travel,sector_y,115,sector,eastward actual movement,J243-R003 frame 99,Direct display observation; applies only to this trial.
+243,travel,ship_energy,17.94,display units,eastward actual movement,J243-R003 frame 99,Direct display observation; applies only to this trial.
+243,travel,sector_x,146,sector,northeast actual movement,J243-R003 frame 104,Direct display observation; applies only to this trial.
+243,travel,sector_y,119,sector,northeast actual movement,J243-R003 frame 104,Direct display observation; applies only to this trial.
+243,travel,ship_energy,15.36,display units,northeast actual movement,J243-R003 frame 104,Direct display observation; applies only to this trial.
+243,travel,cargo_occupancy,15,%,northeast actual movement,J243-R003 frame 104,Direct display observation; applies only to this trial.
+243,travel,sector_x,150,sector,near visible stellar marker,J243-R003 frame 111,Direct display observation; applies only to this trial.
+243,travel,sector_y,119,sector,near visible stellar marker,J243-R003 frame 111,Direct display observation; applies only to this trial.
+243,travel,ship_energy,12.66,display units,near visible stellar marker,J243-R003 frame 111,Direct display observation; applies only to this trial.
+243,travel,cargo_occupancy,12,%,near visible stellar marker,J243-R003 frame 111,Direct display observation; applies only to this trial.
+243,exploration,sector_x,151,sector,actual new stellar system arrival; automatic report,J243-R003 frame 115,"Class A, slight instability as reported; no specific orbit or planet yet."
+243,exploration,sector_y,119,sector,actual new stellar system arrival; automatic report,J243-R003 frame 115,"Class A, slight instability as reported; no specific orbit or planet yet."
+243,exploration,ecosphere_lower,5,orbit index,actual new stellar system arrival; automatic report,J243-R003 frame 115,"Class A, slight instability as reported; no specific orbit or planet yet."
+243,exploration,ecosphere_upper,7,orbit index,actual new stellar system arrival; automatic report,J243-R003 frame 115,"Class A, slight instability as reported; no specific orbit or planet yet."
+243,exploration,targeted_scan_success,0,boolean,small white point scanned,J243-R003 frame 157,"Failed target detection, no confirmed identification."
+243,travel,sector_x,151,sector,fresh status at newly reached system,J243-R003 frame 164,"Energy difference includes travel, encounter and timing, not per-distance cost."
+243,travel,sector_y,119,sector,fresh status at newly reached system,J243-R003 frame 164,"Energy difference includes travel, encounter and timing, not per-distance cost."
+243,travel,ship_energy,12.5,display units,fresh status at newly reached system,J243-R003 frame 164,"Energy difference includes travel, encounter and timing, not per-distance cost."
+243,travel,cargo_occupancy,12,%,fresh status at newly reached system,J243-R003 frame 164,"Energy difference includes travel, encounter and timing, not per-distance cost."
+243,travel,energy_difference,-5.9,display units,fresh status at newly reached system,J243-R003 frame 164,"Energy difference includes travel, encounter and timing, not per-distance cost."
+243,travel,ship_damage_indicated,0,boolean,fresh status at newly reached system,J243-R003 frame 164,"Energy difference includes travel, encounter and timing, not per-distance cost."
+243,combat,sector_x,126,sector,protected system exit,J243-R004 frame 96,No actual combat or shot.
+243,combat,sector_y,110,sector,protected system exit,J243-R004 frame 96,No actual combat or shot.
+243,combat,ship_energy,11.0,display units,protected system exit,J243-R004 frame 96,No actual combat or shot.
+243,combat,cargo_occupancy,12,%,protected system exit,J243-R004 frame 96,No actual combat or shot.
+243,combat,shield_active,1,boolean,protected system exit,J243-R004 frame 96,No actual combat or shot.
+243,combat,weapons_armed,1,boolean,protected system exit,J243-R004 frame 96,No actual combat or shot.
+243,combat,ship_damage_indicated,0,boolean,protected system exit,J243-R004 frame 96,No actual combat or shot.
+243,combat,sector_x,130,sector,protected hyperspace transit; low fuel warning,J243-R004 frame 102,Direct display observation; applies only to this trial.
+243,combat,sector_y,114,sector,protected hyperspace transit; low fuel warning,J243-R004 frame 102,Direct display observation; applies only to this trial.
+243,combat,ship_energy,9.02,display units,protected hyperspace transit; low fuel warning,J243-R004 frame 102,Direct display observation; applies only to this trial.
+243,combat,cargo_occupancy,10,%,protected hyperspace transit; low fuel warning,J243-R004 frame 102,Direct display observation; applies only to this trial.
+243,combat,shield_active,1,boolean,protected hyperspace transit; low fuel warning,J243-R004 frame 102,Direct display observation; applies only to this trial.
+243,combat,weapons_armed,1,boolean,protected hyperspace transit; low fuel warning,J243-R004 frame 102,Direct display observation; applies only to this trial.
+243,combat,ship_damage_indicated,0,boolean,protected hyperspace transit; low fuel warning,J243-R004 frame 102,Direct display observation; applies only to this trial.
+243,combat,sector_x,130,sector,independent reopen with defenses retained,J243-R009 frame 30,Further fuel decrease includes save/boot timing; not a shield drain test.
+243,combat,sector_y,114,sector,independent reopen with defenses retained,J243-R009 frame 30,Further fuel decrease includes save/boot timing; not a shield drain test.
+243,combat,ship_energy,7.72,display units,independent reopen with defenses retained,J243-R009 frame 30,Further fuel decrease includes save/boot timing; not a shield drain test.
+243,combat,cargo_occupancy,8,%,independent reopen with defenses retained,J243-R009 frame 30,Further fuel decrease includes save/boot timing; not a shield drain test.
+243,combat,shield_active,1,boolean,independent reopen with defenses retained,J243-R009 frame 30,Further fuel decrease includes save/boot timing; not a shield drain test.
+243,combat,weapons_armed,1,boolean,independent reopen with defenses retained,J243-R009 frame 30,Further fuel decrease includes save/boot timing; not a shield drain test.
+243,combat,ship_damage_indicated,0,boolean,independent reopen with defenses retained,J243-R009 frame 30,Further fuel decrease includes save/boot timing; not a shield drain test.
+243,crew,roles_assigned_to_same_crew,6,roles,trained human assigned all duties,J243-R005 frame 45,Direct display observation; applies only to this trial.
+243,crew,communications,48,points,trained human assigned all duties,J243-R005 frame 45,Direct display observation; applies only to this trial.
+243,crew,science,203,points,trained human assigned all duties,J243-R005 frame 45,Direct display observation; applies only to this trial.
+243,crew,engineering,30,points,trained human assigned all duties,J243-R005 frame 45,Direct display observation; applies only to this trial.
+243,crew,navigation,30,points,trained human assigned all duties,J243-R005 frame 45,Direct display observation; applies only to this trial.
+243,crew,medicine,30,points,trained human assigned all duties,J243-R005 frame 45,Direct display observation; applies only to this trial.
+243,crew,vitality,100,%,trained human assigned all duties,J243-R005 frame 45,Direct display observation; applies only to this trial.
+243,crew,durability,6,display units,trained human assigned all duties,J243-R005 frame 45,Direct display observation; applies only to this trial.
+243,crew,learning_rate,9,points,trained human assigned all duties,J243-R005 frame 45,Direct display observation; applies only to this trial.
+243,trade,balance,4245,MU,pre-purchase configuration,J243-R005 frame 107,Direct display observation; applies only to this trial.
+243,trade,mass,191,tons,pre-purchase configuration,J243-R005 frame 107,Direct display observation; applies only to this trial.
+243,trade,display_acceleration,7,G,pre-purchase configuration,J243-R005 frame 107,Direct display observation; applies only to this trial.
+243,trade,fuel_volume,13.4,display volume,pre-purchase configuration,J243-R005 frame 107,Direct display observation; applies only to this trial.
+243,trade,pod_count,1,count,pre-purchase configuration,J243-R005 frame 107,Direct display observation; applies only to this trial.
+243,trade,engine_class,3,class,pre-purchase configuration,J243-R005 frame 107,Direct display observation; applies only to this trial.
+243,trade,armor_class,3,class,pre-purchase configuration,J243-R005 frame 107,Direct display observation; applies only to this trial.
+243,trade,shield_present,0,boolean,pre-purchase configuration,J243-R005 frame 107,Direct display observation; applies only to this trial.
+243,trade,class1_shield_quote,4000,MU,actual shielding quotes,J243-R005 frame 118,Direct display observation; applies only to this trial.
+243,trade,class2_shield_quote,12000,MU,actual shielding quotes,J243-R005 frame 118,Direct display observation; applies only to this trial.
+243,trade,balance,245,MU,completed class1 shielding purchase,J243-R005 frame 123,"Configuration readouts, not in-flight performance."
+243,trade,shield_class,1,class,completed class1 shielding purchase,J243-R005 frame 123,"Configuration readouts, not in-flight performance."
+243,trade,mass,196,tons,completed class1 shielding purchase,J243-R005 frame 123,"Configuration readouts, not in-flight performance."
+243,trade,display_acceleration,7,G,completed class1 shielding purchase,J243-R005 frame 123,"Configuration readouts, not in-flight performance."
+243,trade,fuel_volume,13.4,display volume,completed class1 shielding purchase,J243-R005 frame 123,"Configuration readouts, not in-flight performance."
+243,trade,purchase_cost,4000,MU,completed class1 shielding purchase,J243-R005 frame 123,"Configuration readouts, not in-flight performance."
+243,trade,mass_delta,5,tons,completed class1 shielding purchase,J243-R005 frame 123,"Configuration readouts, not in-flight performance."
+243,trade,engine_class,3,class,completed class1 shielding purchase,J243-R005 frame 123,"Configuration readouts, not in-flight performance."
+243,trade,armor_class,3,class,completed class1 shielding purchase,J243-R005 frame 123,"Configuration readouts, not in-flight performance."
+243,trade,balance,245,MU,independent reopened configuration,J243-R010 frame 30,Direct display observation; applies only to this trial.
+243,trade,shield_class,1,class,independent reopened configuration,J243-R010 frame 30,Direct display observation; applies only to this trial.
+243,trade,mass,196,tons,independent reopened configuration,J243-R010 frame 30,Direct display observation; applies only to this trial.
+243,trade,display_acceleration,7,G,independent reopened configuration,J243-R010 frame 30,Direct display observation; applies only to this trial.
+243,trade,fuel_volume,13.4,display volume,independent reopened configuration,J243-R010 frame 30,Direct display observation; applies only to this trial.
+243,travel,sector_x,151,sector,independent reopened new system,J243-R008 frame 30,Direct display observation; applies only to this trial.
+243,travel,sector_y,119,sector,independent reopened new system,J243-R008 frame 30,Direct display observation; applies only to this trial.
+243,travel,ship_energy,12.5,display units,independent reopened new system,J243-R008 frame 30,Direct display observation; applies only to this trial.
+243,travel,cargo_occupancy,12,%,independent reopened new system,J243-R008 frame 30,Direct display observation; applies only to this trial.
+243,travel,ship_damage_indicated,0,boolean,independent reopened new system,J243-R008 frame 30,Direct display observation; applies only to this trial.
