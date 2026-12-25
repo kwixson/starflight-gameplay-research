@@ -1,5 +1,11 @@
 # Changelog
 
+## Journal 228 — 2026-12-24
+
+- Added one archive, 10 runs, 581 matching captures, 228 attempted inputs, 121 curated observations, no digest exceptions.
+- Ran alternative artifact purchase, paired medical care, contact inquiry and surface collection trials.
+- Normal-save checkpoints independently reopened; refer to findings for experimental limits.
+
 ## Journal 227 — 2026-12-24
 
 - Added one archive, 8 runs, 412 matching captures, 239 attempted inputs, 91 curated observations, no digest exceptions.

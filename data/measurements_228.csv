@@ -1,0 +1,122 @@
+journal,category,metric,value,unit,context,source_reference,qualification
+228,trade,balance,15011,MU,"Alternative artifact offered, before purchase",J228-R001 frame 26,Direct display observation; limited to this trial.
+228,trade,artifact_volume,0.2,displayed volume,"Alternative artifact offered, before purchase",J228-R001 frame 26,Direct display observation; limited to this trial.
+228,trade,purchase_quote,6000,MU,"Alternative artifact offered, before purchase",J228-R001 frame 26,Direct display observation; limited to this trial.
+228,trade,other_artifact_quote,30000,MU,"Alternative artifact offered, before purchase",J228-R001 frame 26,Direct display observation; limited to this trial.
+228,trade,balance,9011,MU,After acquisition,J228-R001 frame 40,Debit is calculated from frames 26 and 40; one completed purchase.
+228,trade,purchase_debit,6000,MU,After acquisition,J228-R001 frame 40,Debit is calculated from frames 26 and 40; one completed purchase.
+228,trade,artifact_volume,0.2,displayed volume,Fresh sell manifest,J228-R001 frame 45,Direct display observation; limited to this trial.
+228,trade,resale_quote,3000,MU,Fresh sell manifest,J228-R001 frame 45,Direct display observation; limited to this trial.
+228,trade,tungsten_volume,1.1,displayed volume,Fresh sell manifest,J228-R001 frame 45,Direct display observation; limited to this trial.
+228,trade,chromium_volume,5.8,displayed volume,Fresh sell manifest,J228-R001 frame 45,Direct display observation; limited to this trial.
+228,trade,promethium_volume,4.3,displayed volume,Fresh sell manifest,J228-R001 frame 45,Direct display observation; limited to this trial.
+228,trade,fuel_volume,13.4,displayed volume,Fresh sell manifest,J228-R001 frame 45,Direct display observation; limited to this trial.
+228,trade,quote_to_purchase_ratio,50,percent,Alternative artifact,J228-R001 frame 45,"Calculated from frames 26 and 45; quote only, no resale attempted."
+228,trade,owned_artifact_value,3000,MU,Analysis selection includes owned and formerly sold objects,J228-R001 frame 50,"Listed in analysis menu, not evidence of ownership of the second item."
+228,trade,other_artifact_value,15000,MU,Analysis selection includes owned and formerly sold objects,J228-R001 frame 50,"Listed in analysis menu, not evidence of ownership of the second item."
+228,trade,balance,9011,MU,After artifact assessment,J228-R001 frame 55,No balance change observed; no functional activation test.
+228,crew,vitality,45,display points,"Care branch, fresh examination",J228-R002 frame 25,Direct display observation; limited to this trial.
+228,crew,durability,6,display points,"Care branch, fresh examination",J228-R002 frame 25,Direct display observation; limited to this trial.
+228,crew,treatment_active,1,boolean,"Care branch, fresh examination",J228-R002 frame 25,Direct display observation; limited to this trial.
+228,crew,vitality,45,display points,"Care branch, fresh examination",J228-R002 frame 42,Direct display observation; limited to this trial.
+228,crew,durability,6,display points,"Care branch, fresh examination",J228-R002 frame 42,Direct display observation; limited to this trial.
+228,crew,treatment_active,1,boolean,"Care branch, fresh examination",J228-R002 frame 42,Direct display observation; limited to this trial.
+228,crew,vitality,47,display points,"Care branch, fresh examination",J228-R002 frame 62,Direct display observation; limited to this trial.
+228,crew,durability,6,display points,"Care branch, fresh examination",J228-R002 frame 62,Direct display observation; limited to this trial.
+228,crew,treatment_active,1,boolean,"Care branch, fresh examination",J228-R002 frame 62,Direct display observation; limited to this trial.
+228,crew,vitality,49,display points,"Care branch, fresh examination",J228-R002 frame 75,Direct display observation; limited to this trial.
+228,crew,durability,6,display points,"Care branch, fresh examination",J228-R002 frame 75,Direct display observation; limited to this trial.
+228,crew,treatment_active,1,boolean,"Care branch, fresh examination",J228-R002 frame 75,Direct display observation; limited to this trial.
+228,crew,vitality_change,4,display points,Care branch endpoint versus initial,J228-R002 frame 75,Calculated from frames 25 and 75; two sets of six requested 10-second waits with intervening menus; elapsed real time not game time.
+228,crew,requested_passive_wait,60,host seconds,"Care branch, six 10-second intervals",J228-R002 frame 48,Requested host-time waits; not a calibrated game clock.
+228,crew,requested_passive_wait,60,host seconds,"Care branch, six 10-second intervals",J228-R002 frame 68,Requested host-time waits; not a calibrated game clock.
+228,crew,vitality,45,display points,"Attempted control, fresh examination",J228-R003 frame 25,Control did not remain untreated; active treatment explicitly confirmed.
+228,crew,durability,6,display points,"Attempted control, fresh examination",J228-R003 frame 25,Control did not remain untreated; active treatment explicitly confirmed.
+228,crew,treatment_active,1,boolean,"Attempted control, fresh examination",J228-R003 frame 25,Control did not remain untreated; active treatment explicitly confirmed.
+228,crew,vitality,45,display points,"Attempted control, fresh examination",J228-R003 frame 42,Control did not remain untreated; active treatment explicitly confirmed.
+228,crew,durability,6,display points,"Attempted control, fresh examination",J228-R003 frame 42,Control did not remain untreated; active treatment explicitly confirmed.
+228,crew,treatment_active,1,boolean,"Attempted control, fresh examination",J228-R003 frame 42,Control did not remain untreated; active treatment explicitly confirmed.
+228,crew,vitality,49,display points,"Attempted control, fresh examination",J228-R003 frame 96,Control did not remain untreated; active treatment explicitly confirmed.
+228,crew,durability,6,display points,"Attempted control, fresh examination",J228-R003 frame 96,Control did not remain untreated; active treatment explicitly confirmed.
+228,crew,treatment_active,1,boolean,"Attempted control, fresh examination",J228-R003 frame 96,Control did not remain untreated; active treatment explicitly confirmed.
+228,crew,cessation_observed,1,boolean,"Attempted control, treatment stopped",J228-R003 frame 34,Cessation followed by restart or blocked selection; not a sustained untreated interval.
+228,crew,cessation_observed,1,boolean,"Attempted control, treatment stopped",J228-R003 frame 55,Cessation followed by restart or blocked selection; not a sustained untreated interval.
+228,crew,cessation_observed,1,boolean,"Attempted control, treatment stopped",J228-R003 frame 65,Cessation followed by restart or blocked selection; not a sustained untreated interval.
+228,crew,restart_observed,1,boolean,"Attempted control, treatment restarted",J228-R003 frame 35,Direct display observation; limited to this trial.
+228,crew,restart_observed,1,boolean,"Attempted control, treatment restarted",J228-R003 frame 57,Direct display observation; limited to this trial.
+228,crew,restart_observed,1,boolean,"Attempted control, treatment restarted",J228-R003 frame 90,Direct display observation; limited to this trial.
+228,crew,vitality_change,4,display points,Attempted control endpoint versus initial,J228-R003 frame 96,Calculated from frames 25 and 96; repeated cessation/restarts and selector waits confound comparison.
+228,communication,x,150,display coordinate,"Recognized contact, pre/post dialogue",J228-R004 frame 18,Direct display observation; limited to this trial.
+228,communication,y,98,display coordinate,"Recognized contact, pre/post dialogue",J228-R004 frame 18,Direct display observation; limited to this trial.
+228,communication,energy,15.4,display units,"Recognized contact, pre/post dialogue",J228-R004 frame 18,Direct display observation; limited to this trial.
+228,communication,cargo,15,percent,"Recognized contact, pre/post dialogue",J228-R004 frame 18,Direct display observation; limited to this trial.
+228,communication,damage_indicated,0,boolean,"Recognized contact, pre/post dialogue",J228-R004 frame 18,Direct display observation; limited to this trial.
+228,communication,shields_raised,0,boolean,"Recognized contact, pre/post dialogue",J228-R004 frame 18,Direct display observation; limited to this trial.
+228,communication,weapons_armed,0,boolean,"Recognized contact, pre/post dialogue",J228-R004 frame 18,Direct display observation; limited to this trial.
+228,communication,x,150,display coordinate,"Recognized contact, pre/post dialogue",J228-R004 frame 61,Direct display observation; limited to this trial.
+228,communication,y,98,display coordinate,"Recognized contact, pre/post dialogue",J228-R004 frame 61,Direct display observation; limited to this trial.
+228,communication,energy,15.4,display units,"Recognized contact, pre/post dialogue",J228-R004 frame 61,Direct display observation; limited to this trial.
+228,communication,cargo,15,percent,"Recognized contact, pre/post dialogue",J228-R004 frame 61,Direct display observation; limited to this trial.
+228,communication,damage_indicated,0,boolean,"Recognized contact, pre/post dialogue",J228-R004 frame 61,Direct display observation; limited to this trial.
+228,communication,shields_raised,0,boolean,"Recognized contact, pre/post dialogue",J228-R004 frame 61,Direct display observation; limited to this trial.
+228,communication,weapons_armed,0,boolean,"Recognized contact, pre/post dialogue",J228-R004 frame 61,Direct display observation; limited to this trial.
+228,communication,distinct_general_information_reply,1,count,General-information inquiry,J228-R004 frame 37,Directly observed response; claims not independently corroborated.
+228,communication,distinct_general_information_reply,1,count,General-information inquiry,J228-R004 frame 54,Directly observed response; claims not independently corroborated.
+228,communication,distinct_replies_total,2,count,Two same-topic inquiries,J228-R004 frame 54,Compared frames 37 and 54; single encounter.
+228,surface,energy,100,percent,"Rover outbound, collection or return",J228-R005 frame 26,Direct display observation; limited to this trial.
+228,surface,efficiency,18,percent,"Rover outbound, collection or return",J228-R005 frame 26,Direct display observation; limited to this trial.
+228,surface,cargo,0,percent,"Rover outbound, collection or return",J228-R005 frame 26,Direct display observation; limited to this trial.
+228,surface,vitality,100,percent,"Rover outbound, collection or return",J228-R005 frame 26,Direct display observation; limited to this trial.
+228,surface,ship_range,1,km,"Rover outbound, collection or return",J228-R005 frame 26,Direct display observation; limited to this trial.
+228,surface,energy,96,percent,"Rover outbound, collection or return",J228-R005 frame 50,Direct display observation; limited to this trial.
+228,surface,efficiency,17,percent,"Rover outbound, collection or return",J228-R005 frame 50,Direct display observation; limited to this trial.
+228,surface,cargo,0,percent,"Rover outbound, collection or return",J228-R005 frame 50,Direct display observation; limited to this trial.
+228,surface,vitality,100,percent,"Rover outbound, collection or return",J228-R005 frame 50,Direct display observation; limited to this trial.
+228,surface,ship_range,13,km,"Rover outbound, collection or return",J228-R005 frame 50,Direct display observation; limited to this trial.
+228,surface,energy,95,percent,"Rover outbound, collection or return",J228-R005 frame 57,Direct display observation; limited to this trial.
+228,surface,efficiency,17,percent,"Rover outbound, collection or return",J228-R005 frame 57,Direct display observation; limited to this trial.
+228,surface,cargo,0,percent,"Rover outbound, collection or return",J228-R005 frame 57,Direct display observation; limited to this trial.
+228,surface,vitality,100,percent,"Rover outbound, collection or return",J228-R005 frame 57,Direct display observation; limited to this trial.
+228,surface,ship_range,14,km,"Rover outbound, collection or return",J228-R005 frame 57,Direct display observation; limited to this trial.
+228,surface,energy,95,percent,"Rover outbound, collection or return",J228-R005 frame 68,Direct display observation; limited to this trial.
+228,surface,efficiency,17,percent,"Rover outbound, collection or return",J228-R005 frame 68,Direct display observation; limited to this trial.
+228,surface,cargo,17,percent,"Rover outbound, collection or return",J228-R005 frame 68,Direct display observation; limited to this trial.
+228,surface,vitality,100,percent,"Rover outbound, collection or return",J228-R005 frame 68,Direct display observation; limited to this trial.
+228,surface,ship_range,14,km,"Rover outbound, collection or return",J228-R005 frame 68,Direct display observation; limited to this trial.
+228,surface,energy,92,percent,"Rover outbound, collection or return",J228-R005 frame 82,Direct display observation; limited to this trial.
+228,surface,efficiency,18,percent,"Rover outbound, collection or return",J228-R005 frame 82,Direct display observation; limited to this trial.
+228,surface,cargo,17,percent,"Rover outbound, collection or return",J228-R005 frame 82,Direct display observation; limited to this trial.
+228,surface,vitality,100,percent,"Rover outbound, collection or return",J228-R005 frame 82,Direct display observation; limited to this trial.
+228,surface,ship_range,0,km,"Rover outbound, collection or return",J228-R005 frame 82,Direct display observation; limited to this trial.
+228,surface,gravity,0.04,G,Local environment scan,J228-R005 frame 31,Direct display observation; limited to this trial.
+228,mining,promethium_volume,8.7,displayed volume,Deposit before transfer,J228-R005 frame 57,Direct display observation; limited to this trial.
+228,mining,unit_quote,300,MU per displayed volume,Deposit before transfer,J228-R005 frame 57,Direct display observation; limited to this trial.
+228,mining,promethium_transferred,8.7,displayed volume,Deposit moved into rover,J228-R005 frame 68,Direct display observation; limited to this trial.
+228,mining,nominal_gross_quote,2610,MU,Promethium deposit,J228-R005 frame 68,Calculated 8.7 × 300; no sale conducted.
+228,surface,rover_energy_change,-8,percentage points,Return versus initial,J228-R005 frame 82,Calculated from frames 26 and 82; one route only.
+228,mining,magnesium_volume,2.5,displayed volume,Fresh ship manifest after return,J228-R005 frame 95,Direct display observation; limited to this trial.
+228,mining,tungsten_volume,1.1,displayed volume,Fresh ship manifest after return,J228-R005 frame 95,Direct display observation; limited to this trial.
+228,mining,chromium_volume,7.9,displayed volume,Fresh ship manifest after return,J228-R005 frame 95,Direct display observation; limited to this trial.
+228,mining,promethium_volume,13.0,displayed volume,Fresh ship manifest after return,J228-R005 frame 95,Direct display observation; limited to this trial.
+228,mining,promethium_increase,8.7,displayed volume,Compared source manifest 4.3 and returned 13.0,J228-R005 frame 95,"Matches rover transfer, no sale."
+228,trade,balance,9011,MU,Independent reopened depot manifest,J228-R006 frame 27,Direct display observation; limited to this trial.
+228,trade,artifact_volume,0.2,displayed volume,Independent reopened depot manifest,J228-R006 frame 27,Direct display observation; limited to this trial.
+228,trade,resale_quote,3000,MU,Independent reopened depot manifest,J228-R006 frame 27,Direct display observation; limited to this trial.
+228,communication,x,150,display coordinate,Independent reopen after termination,J228-R009 frame 18,Direct display observation; limited to this trial.
+228,communication,y,98,display coordinate,Independent reopen after termination,J228-R009 frame 18,Direct display observation; limited to this trial.
+228,communication,energy,15.4,display units,Independent reopen after termination,J228-R009 frame 18,Direct display observation; limited to this trial.
+228,communication,cargo,15,percent,Independent reopen after termination,J228-R009 frame 18,Direct display observation; limited to this trial.
+228,surface,energy,92,percent,Rover near ship on return,J228-R005 frame 76,Direct display observation; limited to this trial.
+228,surface,cargo,17,percent,Rover near ship on return,J228-R005 frame 76,Direct display observation; limited to this trial.
+228,surface,vitality,100,percent,Rover near ship on return,J228-R005 frame 76,Direct display observation; limited to this trial.
+228,surface,ship_range,2,km,Rover near ship on return,J228-R005 frame 76,Direct display observation; limited to this trial.
+228,crew,vitality,49,display points,"Reopened pair, fresh examination",J228-R007 frame 25,Direct display observation; limited to this trial.
+228,crew,durability,6,display points,"Reopened pair, fresh examination",J228-R007 frame 25,Direct display observation; limited to this trial.
+228,crew,treatment_active,1,boolean,"Reopened pair, fresh examination",J228-R007 frame 25,Direct display observation; limited to this trial.
+228,crew,vitality,49,display points,"Reopened pair, fresh examination",J228-R008 frame 25,Direct display observation; limited to this trial.
+228,crew,durability,6,display points,"Reopened pair, fresh examination",J228-R008 frame 25,Direct display observation; limited to this trial.
+228,crew,treatment_active,1,boolean,"Reopened pair, fresh examination",J228-R008 frame 25,Direct display observation; limited to this trial.
+228,mining,magnesium_volume,2.5,displayed volume,Independent reopened landed manifest,J228-R010 frame 23,Direct display observation; limited to this trial.
+228,mining,tungsten_volume,1.1,displayed volume,Independent reopened landed manifest,J228-R010 frame 23,Direct display observation; limited to this trial.
+228,mining,chromium_volume,7.9,displayed volume,Independent reopened landed manifest,J228-R010 frame 23,Direct display observation; limited to this trial.
+228,mining,promethium_volume,13.0,displayed volume,Independent reopened landed manifest,J228-R010 frame 23,Direct display observation; limited to this trial.

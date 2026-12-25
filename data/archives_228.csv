@@ -1,0 +1,2 @@
+journal,archive_filename,research_title,archive_bytes,archive_sha256,zip_crc,run_logs,capture_records,hash_match,hash_mismatch,file_missing,key_attempts,first_utc,last_utc,archive_crc32
+228,Starflight_Journal_228.zip,"Alternative artifact purchase, paired medical care, contact inquiry and surface collection",3836359,7418651bfdfb209eeb184c7b3201fc707ab174e448348e1aab0fac8c697ab12a,pass,10,581,581,0,0,228,2026-12-25T03:21:33.897000+00:00,2026-12-25T03:28:52.468649+00:00,be570810
