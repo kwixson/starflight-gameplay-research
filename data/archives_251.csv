@@ -1,0 +1,2 @@
+journal,archive_filename,research_title,archive_bytes,archive_sha256,zip_crc,run_logs,capture_records,hash_match,hash_mismatch,file_missing,key_attempts,first_utc,last_utc,archive_crc32
+251,Starflight_Journal_251.zip,"Artifact price comparison, communications repair, orbital survey, contact scouting, surface risk",4093761,3a89ffbde624e2346dd8bf44ecade7b31c3a5d2a83adb3a7a60da0f207400299,pass,9,748,748,0,0,732,2026-12-26T02:28:57.804554+00:00,2026-12-26T02:39:54.974774+00:00,e013397e

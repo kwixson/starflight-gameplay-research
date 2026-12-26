@@ -1,0 +1,80 @@
+journal,category,metric,value,unit,context,source_reference,qualification
+251,trade,balance,19073,MU,"Buy-list quote, lower balance",J251-R001 frame 63,Displayed quotes and arithmetic only; no purchase witnessed.
+251,trade,protective artifact unit purchase quote,30000,MU,"Buy-list quote, lower balance",J251-R001 frame 63,Displayed quotes and arithmetic only; no purchase witnessed.
+251,trade,protective artifact volume,0.3,displayed volume,"Buy-list quote, lower balance",J251-R001 frame 63,Displayed quotes and arithmetic only; no purchase witnessed.
+251,trade,second artifact unit purchase quote,6000,MU,"Buy-list quote, lower balance",J251-R001 frame 63,Displayed quotes and arithmetic only; no purchase witnessed.
+251,trade,second artifact volume,0.2,displayed volume,"Buy-list quote, lower balance",J251-R001 frame 63,Displayed quotes and arithmetic only; no purchase witnessed.
+251,trade,purchase quote less balance,10927,MU,"Buy-list quote, lower balance",J251-R001 frame 63,Displayed quotes and arithmetic only; no purchase witnessed.
+251,trade,protective artifact unit value,15000,MU,Analysis list,J251-R001 frame 107,Analysis list values are not actual purchase or realized sale; ownership not established.
+251,trade,second artifact unit value,3000,MU,Analysis list,J251-R001 frame 107,Analysis list values are not actual purchase or realized sale; ownership not established.
+251,trade,balance,19073,MU,Analysis list,J251-R001 frame 107,Analysis list values are not actual purchase or realized sale; ownership not established.
+251,repair,communications efficiency,44,%,Fresh first communications detail,J251-R002 frame 44,Direct display observation; this trial only.
+251,repair,communications operative,0,boolean,Fresh first communications detail,J251-R002 frame 44,Direct display observation; this trial only.
+251,repair,estimated repair time,3,displayed days,Fresh first communications detail,J251-R002 frame 44,Direct display observation; this trial only.
+251,repair,active repair,1,boolean,Fresh first communications detail,J251-R002 frame 44,Direct display observation; this trial only.
+251,repair,communications efficiency,45,%,Fresh later communications detail,J251-R002 frame 69,Within-branch change from f44; elapsed time not calibrated; no causal rate inferred.
+251,repair,communications operative,0,boolean,Fresh later communications detail,J251-R002 frame 69,Within-branch change from f44; elapsed time not calibrated; no causal rate inferred.
+251,repair,estimated repair time,3,displayed days,Fresh later communications detail,J251-R002 frame 69,Within-branch change from f44; elapsed time not calibrated; no causal rate inferred.
+251,repair,active repair,1,boolean,Fresh later communications detail,J251-R002 frame 69,Within-branch change from f44; elapsed time not calibrated; no causal rate inferred.
+251,repair,efficiency change,1,percentage points,Fresh later communications detail,J251-R002 frame 69,Within-branch change from f44; elapsed time not calibrated; no causal rate inferred.
+251,contact,sector x,116,sector,New unsolicited brief alien encounter during repair,J251-R002 frame 61,Veloxi identification observed before termination; no outgoing reply and no test of operative two-way communications.
+251,contact,sector y,144,sector,New unsolicited brief alien encounter during repair,J251-R002 frame 61,Veloxi identification observed before termination; no outgoing reply and no test of operative two-way communications.
+251,contact,energy,11.2,displayed units,New unsolicited brief alien encounter during repair,J251-R002 frame 61,Veloxi identification observed before termination; no outgoing reply and no test of operative two-way communications.
+251,contact,cargo,27,%,New unsolicited brief alien encounter during repair,J251-R002 frame 61,Veloxi identification observed before termination; no outgoing reply and no test of operative two-way communications.
+251,contact,shields raised,0,boolean,New unsolicited brief alien encounter during repair,J251-R002 frame 61,Veloxi identification observed before termination; no outgoing reply and no test of operative two-way communications.
+251,contact,weapons armed,0,boolean,New unsolicited brief alien encounter during repair,J251-R002 frame 61,Veloxi identification observed before termination; no outgoing reply and no test of operative two-way communications.
+251,contact,identified encounter,1,count,New unsolicited brief alien encounter during repair,J251-R002 frame 61,Veloxi identification observed before termination; no outgoing reply and no test of operative two-way communications.
+251,survey,sector x,123,sector,"Fresh orbital analysis, declined descent",J251-R003 frame 40,"Corroborative survey, not a novel planet discovery or proof of unsafe landing."
+251,survey,sector y,101,sector,"Fresh orbital analysis, declined descent",J251-R003 frame 40,"Corroborative survey, not a novel planet discovery or proof of unsafe landing."
+251,survey,orbit,2,number,"Fresh orbital analysis, declined descent",J251-R003 frame 40,"Corroborative survey, not a novel planet discovery or proof of unsafe landing."
+251,survey,mass,1e+22,displayed tons,"Fresh orbital analysis, declined descent",J251-R003 frame 40,"Corroborative survey, not a novel planet discovery or proof of unsafe landing."
+251,survey,bio reading,34,displayed units,"Fresh orbital analysis, declined descent",J251-R003 frame 40,"Corroborative survey, not a novel planet discovery or proof of unsafe landing."
+251,survey,mineral reading,20,displayed units,"Fresh orbital analysis, declined descent",J251-R003 frame 40,"Corroborative survey, not a novel planet discovery or proof of unsafe landing."
+251,survey,gravity,2.5,G,"Fresh orbital analysis, declined descent",J251-R003 frame 40,"Corroborative survey, not a novel planet discovery or proof of unsafe landing."
+251,survey,descent attempted,0,boolean,"Fresh orbital analysis, declined descent",J251-R003 frame 40,"Corroborative survey, not a novel planet discovery or proof of unsafe landing."
+251,contact,sector x,139,sector,"Scouted sector, attempted hail",J251-R004 frame 101,Hail reported no available recipient despite motion indicator; no alien identity established.
+251,contact,sector y,114,sector,"Scouted sector, attempted hail",J251-R004 frame 101,Hail reported no available recipient despite motion indicator; no alien identity established.
+251,contact,hail yielded a respondent,0,boolean,"Scouted sector, attempted hail",J251-R004 frame 101,Hail reported no available recipient despite motion indicator; no alien identity established.
+251,exploration,sector x,118,sector,Safe descent before disembarkation,J251-R005 frame 85,Successful descent does not establish safe surface exploration.
+251,exploration,sector y,146,sector,Safe descent before disembarkation,J251-R005 frame 85,Successful descent does not establish safe surface exploration.
+251,exploration,landing latitude,-29,degrees,Safe descent before disembarkation,J251-R005 frame 85,Successful descent does not establish safe surface exploration.
+251,exploration,landing longitude,176,degrees,Safe descent before disembarkation,J251-R005 frame 85,Successful descent does not establish safe surface exploration.
+251,exploration,descent completed,1,boolean,Safe descent before disembarkation,J251-R005 frame 85,Successful descent does not establish safe surface exploration.
+251,crew,vitality,100,%,Initial rover attack screen,J251-R005 frame 91,Direct display observation; this trial only.
+251,crew,rover energy,100,%,Initial rover attack screen,J251-R005 frame 91,Direct display observation; this trial only.
+251,crew,rover efficiency,11,%,Initial rover attack screen,J251-R005 frame 91,Direct display observation; this trial only.
+251,crew,rover cargo,0,%,Initial rover attack screen,J251-R005 frame 91,Direct display observation; this trial only.
+251,crew,ship range unavailable,1,boolean,Initial rover attack screen,J251-R005 frame 91,Direct display observation; this trial only.
+251,crew,vitality,56,%,Subsequent attack screen,J251-R005 frame 95,Direct display observation; this trial only.
+251,crew,vitality,47,%,Final observed attack screen,J251-R005 frame 99,Unsuccessful prospect; halted without saving. Not evidence that ship destroyed or all lifeforms hostile.
+251,crew,vitality change,-53,percentage points,Final observed attack screen,J251-R005 frame 99,Unsuccessful prospect; halted without saving. Not evidence that ship destroyed or all lifeforms hostile.
+251,crew,rover energy,100,%,Final observed attack screen,J251-R005 frame 99,Unsuccessful prospect; halted without saving. Not evidence that ship destroyed or all lifeforms hostile.
+251,crew,rover efficiency,11,%,Final observed attack screen,J251-R005 frame 99,Unsuccessful prospect; halted without saving. Not evidence that ship destroyed or all lifeforms hostile.
+251,crew,rover cargo,0,%,Final observed attack screen,J251-R005 frame 99,Unsuccessful prospect; halted without saving. Not evidence that ship destroyed or all lifeforms hostile.
+251,crew,ship range unavailable,1,boolean,Final observed attack screen,J251-R005 frame 99,Unsuccessful prospect; halted without saving. Not evidence that ship destroyed or all lifeforms hostile.
+251,trade,balance,32473,MU,Independent starting bank checkpoint,J251-R006 frame 34,Separate older starting pair; not funds from R001.
+251,trade,displayed interest rate,12,%,Independent starting bank checkpoint,J251-R006 frame 34,Separate older starting pair; not funds from R001.
+251,trade,balance,32473,MU,Configuration before prospective depot visit,J251-R006 frame 47,Direct display observation; this trial only.
+251,trade,mass,110,tons,Configuration before prospective depot visit,J251-R006 frame 47,Direct display observation; this trial only.
+251,trade,acceleration,4,G,Configuration before prospective depot visit,J251-R006 frame 47,Direct display observation; this trial only.
+251,trade,fuel,13.4,displayed volume,Configuration before prospective depot visit,J251-R006 frame 47,Direct display observation; this trial only.
+251,contact,sector x,139,sector,Independent reopened scout fresh status,J251-R008 frame 40,"Fresh status on reopened same save, not additional trial; no damage reported."
+251,contact,sector y,114,sector,Independent reopened scout fresh status,J251-R008 frame 40,"Fresh status on reopened same save, not additional trial; no damage reported."
+251,contact,energy,20.8,displayed units,Independent reopened scout fresh status,J251-R008 frame 40,"Fresh status on reopened same save, not additional trial; no damage reported."
+251,contact,cargo,20,%,Independent reopened scout fresh status,J251-R008 frame 40,"Fresh status on reopened same save, not additional trial; no damage reported."
+251,contact,shields raised,0,boolean,Independent reopened scout fresh status,J251-R008 frame 40,"Fresh status on reopened same save, not additional trial; no damage reported."
+251,contact,weapons armed,0,boolean,Independent reopened scout fresh status,J251-R008 frame 40,"Fresh status on reopened same save, not additional trial; no damage reported."
+251,trade,balance before,32473,MU,Funded protective purchase selection,J251-R006 frame 117,Direct display observation; this trial only.
+251,trade,purchase price,30000,MU,Funded protective purchase selection,J251-R006 frame 117,Direct display observation; this trial only.
+251,trade,artifact volume,0.3,displayed volume,Funded protective purchase selection,J251-R006 frame 117,Direct display observation; this trial only.
+251,trade,balance after,2473,MU,After actual transaction,J251-R006 frame 122,Selected item disappeared from purchase list; cargo f130 independently confirms possession.
+251,trade,balance change,-30000,MU,After actual transaction,J251-R006 frame 122,Selected item disappeared from purchase list; cargo f130 independently confirms possession.
+251,trade,artifact volume,0.3,displayed volume,Owned cargo in depot,J251-R006 frame 130,"Quote, not actual sale. Do not infer a general rate."
+251,trade,artifact resale quote,15000,MU,Owned cargo in depot,J251-R006 frame 130,"Quote, not actual sale. Do not infer a general rate."
+251,trade,fuel,13.4,displayed volume,Owned cargo in depot,J251-R006 frame 130,"Quote, not actual sale. Do not infer a general rate."
+251,trade,balance,2473,MU,Owned cargo in depot,J251-R006 frame 130,"Quote, not actual sale. Do not infer a general rate."
+251,trade,resale quote over paid cost,50,%,Owned cargo in depot,J251-R006 frame 130,"Quote, not actual sale. Do not infer a general rate."
+251,trade,artifact volume,0.3,displayed volume,Reopened owned cargo and unchanged bank balance,J251-R009 frame 40,Fresh cargo list after independent normal-save reopen; no sale performed.
+251,trade,artifact resale quote,15000,MU,Reopened owned cargo and unchanged bank balance,J251-R009 frame 40,Fresh cargo list after independent normal-save reopen; no sale performed.
+251,trade,fuel,13.4,displayed volume,Reopened owned cargo and unchanged bank balance,J251-R009 frame 40,Fresh cargo list after independent normal-save reopen; no sale performed.
+251,trade,balance,2473,MU,Reopened owned cargo and unchanged bank balance,J251-R009 frame 40,Fresh cargo list after independent normal-save reopen; no sale performed.
