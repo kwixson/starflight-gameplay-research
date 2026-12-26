@@ -1,0 +1,131 @@
+journal,category,metric,value,unit,context,source_reference,qualification
+257,crew,vitality,93,%,Fresh examination after passive window,J257-R001 frame 42,Direct display observation; this trial only.
+257,crew,durability,6,rating,Fresh examination after passive window,J257-R001 frame 42,Direct display observation; this trial only.
+257,crew,care_active,1,boolean,Fresh examination after passive window,J257-R001 frame 42,Direct display observation; this trial only.
+257,navigation,game_day_display,6.0,day display,Fresh status before local maneuver,J257-R001 frame 61,Direct display observation; this trial only.
+257,navigation,energy,12.3,display units,Fresh status before local maneuver,J257-R001 frame 61,Direct display observation; this trial only.
+257,navigation,damage_present,0,boolean,Fresh status before local maneuver,J257-R001 frame 61,Direct display observation; this trial only.
+257,navigation,game_day_display,6.05,day display,Status after local maneuver,J257-R001 frame 127,Direct display observation; this trial only.
+257,navigation,energy,12.3,display units,Status after local maneuver,J257-R001 frame 127,Direct display observation; this trial only.
+257,navigation,sector_x,118,coordinate,Status after local maneuver,J257-R001 frame 127,Direct display observation; this trial only.
+257,navigation,sector_y,146,coordinate,Status after local maneuver,J257-R001 frame 127,Direct display observation; this trial only.
+257,crew,vitality,97,%,Fresh post-maneuver examination,J257-R001 frame 167,Direct display observation; this trial only.
+257,crew,durability,6,rating,Fresh post-maneuver examination,J257-R001 frame 167,Direct display observation; this trial only.
+257,crew,care_active,1,boolean,Fresh post-maneuver examination,J257-R001 frame 167,Direct display observation; this trial only.
+257,crew,vitality_change,4,percentage points,Between fresh examinations f42 and f167,J257-R001 frame 167,Derived; no untreated control and exact improvement time unknown.
+257,crew,vitality,97,%,End status and exam,J257-R001 frame 203,Direct display observation; this trial only.
+257,crew,care_active,1,boolean,End status and exam,J257-R001 frame 203,Direct display observation; this trial only.
+257,crew,game_day_display,6.09,day display,End status and exam,J257-R001 frame 203,Direct display observation; this trial only.
+257,crew,energy,12.3,display units,End status and exam,J257-R001 frame 203,Direct display observation; this trial only.
+257,crew,damage_present,0,boolean,End status and exam,J257-R001 frame 203,Direct display observation; this trial only.
+257,navigation,displayed_day_change,0.09,day display units,f61 to f203,J257-R001 frame 203,Derived from displayed game date; not exact treatment duration.
+257,engineering,hull_efficiency,80,%,Fresh hull report,J257-R002 frame 66,Direct display observation; this trial only.
+257,engineering,estimated_repair_days,1,days,Fresh hull report,J257-R002 frame 66,Direct display observation; this trial only.
+257,engineering,comm_efficiency,46,%,Fresh communications report,J257-R002 frame 71,Direct display observation; this trial only.
+257,engineering,comm_operative,0,boolean,Fresh communications report,J257-R002 frame 71,Direct display observation; this trial only.
+257,engineering,comm_repair_active,1,boolean,Fresh communications report,J257-R002 frame 71,Direct display observation; this trial only.
+257,engineering,estimated_repair_days,3,days,Fresh communications report,J257-R002 frame 71,Direct display observation; this trial only.
+257,engineering,comm_efficiency,46,%,Reinspection after nominal 90-second passive interval,J257-R002 frame 78,Direct display observation; this trial only.
+257,engineering,comm_operative,0,boolean,Reinspection after nominal 90-second passive interval,J257-R002 frame 78,Direct display observation; this trial only.
+257,engineering,estimated_repair_days,3,days,Reinspection after nominal 90-second passive interval,J257-R002 frame 78,Direct display observation; this trial only.
+257,communication,sector_x,116,coordinate,Damaged ship before incoming contact,J257-R002 frame 106,Direct display observation; this trial only.
+257,communication,sector_y,144,coordinate,Damaged ship before incoming contact,J257-R002 frame 106,Direct display observation; this trial only.
+257,communication,energy,11.2,display units,Damaged ship before incoming contact,J257-R002 frame 106,Direct display observation; this trial only.
+257,communication,cargo,27,%,Damaged ship before incoming contact,J257-R002 frame 106,Direct display observation; this trial only.
+257,communication,game_day_display,7.14,day display,Damaged ship before incoming contact,J257-R002 frame 106,Direct display observation; this trial only.
+257,communication,incoming_received,1,boolean,Recognizable incoming message; no outgoing response at this point,J257-R002 frame 121,Direct display observation; this trial only.
+257,combat,target_mass,500,displayed tons,Fresh targeted sensor read,J257-R002 frame 134,Direct display observation; this trial only.
+257,combat,bio_index,100,index,Fresh targeted sensor read,J257-R002 frame 134,Direct display observation; this trial only.
+257,combat,energy_index,100,index,Fresh targeted sensor read,J257-R002 frame 134,Direct display observation; this trial only.
+257,combat,relative_size,4,display units,Fresh analysis of last reading,J257-R002 frame 142,Displayed shield/type uncertain; no assumption of speaker identity.
+257,combat,target_armed,0,boolean,Fresh analysis of last reading,J257-R002 frame 142,Displayed shield/type uncertain; no assumption of speaker identity.
+257,communication,outgoing_response_success,0,boolean,Actual response command; explicit inoperative feedback,J257-R002 frame 170,Failed response; no successful transmission or exchange.
+257,engineering,comm_efficiency,48,%,Final active repair report,J257-R002 frame 184,Direct display observation; this trial only.
+257,engineering,comm_operative,0,boolean,Final active repair report,J257-R002 frame 184,Direct display observation; this trial only.
+257,engineering,comm_repair_active,1,boolean,Final active repair report,J257-R002 frame 184,Direct display observation; this trial only.
+257,engineering,estimated_repair_days,3,days,Final active repair report,J257-R002 frame 184,Direct display observation; this trial only.
+257,engineering,comm_efficiency_change,2,percentage points,f71 to f184,J257-R002 frame 184,"Derived, not calibrated rate."
+257,exploration,sector_x,125,coordinate,Home system start,J257-R003 frame 30,Direct display observation; this trial only.
+257,exploration,sector_y,100,coordinate,Home system start,J257-R003 frame 30,Direct display observation; this trial only.
+257,exploration,ecosphere_inner,3,orbit,Home system start,J257-R003 frame 30,Direct display observation; this trial only.
+257,exploration,ecosphere_outer,5,orbit,Home system start,J257-R003 frame 30,Direct display observation; this trial only.
+257,exploration,sensor_target_acquired,0,boolean,Targeting nearby small marker,J257-R003 frame 119,Failed bounded attempt; not evidence of global absence.
+257,exploration,energy,16.4,display units,Fresh ending status,J257-R003 frame 125,Direct display observation; this trial only.
+257,exploration,cargo,16,%,Fresh ending status,J257-R003 frame 125,Direct display observation; this trial only.
+257,exploration,damage_present,0,boolean,Fresh ending status,J257-R003 frame 125,Direct display observation; this trial only.
+257,survey,rover_energy,100,%,Distinct prospect circuit deployment,J257-R004 frame 37,Direct display observation; this trial only.
+257,survey,efficiency,18,%,Distinct prospect circuit deployment,J257-R004 frame 37,Direct display observation; this trial only.
+257,survey,cargo,0,%,Distinct prospect circuit deployment,J257-R004 frame 37,Direct display observation; this trial only.
+257,survey,vitality,100,%,Distinct prospect circuit deployment,J257-R004 frame 37,Direct display observation; this trial only.
+257,survey,ship_range,1,km,Distinct prospect circuit deployment,J257-R004 frame 37,Direct display observation; this trial only.
+257,survey,rover_energy,98,%,Southwestern movement,J257-R004 frame 43,Direct display observation; this trial only.
+257,survey,efficiency,16,%,Southwestern movement,J257-R004 frame 43,Direct display observation; this trial only.
+257,survey,ship_range,6,km,Southwestern movement,J257-R004 frame 43,Direct display observation; this trial only.
+257,survey,rover_energy,96,%,Corrected northwestern movement,J257-R004 frame 51,Direct display observation; this trial only.
+257,survey,efficiency,19,%,Corrected northwestern movement,J257-R004 frame 51,Direct display observation; this trial only.
+257,survey,ship_range,7,km,Corrected northwestern movement,J257-R004 frame 51,Direct display observation; this trial only.
+257,survey,rover_energy,92,%,Westward prospect,J257-R004 frame 65,Direct display observation; this trial only.
+257,survey,efficiency,17,%,Westward prospect,J257-R004 frame 65,Direct display observation; this trial only.
+257,survey,ship_range,13,km,Westward prospect,J257-R004 frame 65,Direct display observation; this trial only.
+257,mining,lead_volume,3.9,volume units,Positive local surface inventory,J257-R004 frame 73,Direct display observation; this trial only.
+257,mining,unit_value,40,MU/volume unit,Positive local surface inventory,J257-R004 frame 73,Direct display observation; this trial only.
+257,mining,rover_cargo,0,%,Positive local surface inventory,J257-R004 frame 73,Direct display observation; this trial only.
+257,mining,lead_volume,3.9,volume units,After actual lead pickup,J257-R004 frame 83,Direct display observation; this trial only.
+257,mining,rover_cargo,7,%,After actual lead pickup,J257-R004 frame 83,Direct display observation; this trial only.
+257,mining,rover_energy,92,%,After actual lead pickup,J257-R004 frame 83,Direct display observation; this trial only.
+257,mining,vitality,100,%,After actual lead pickup,J257-R004 frame 83,Direct display observation; this trial only.
+257,survey,rover_energy,89,%,Return course correction,J257-R004 frame 96,Direct display observation; this trial only.
+257,survey,efficiency,20,%,Return course correction,J257-R004 frame 96,Direct display observation; this trial only.
+257,survey,ship_range,8,km,Return course correction,J257-R004 frame 96,Direct display observation; this trial only.
+257,survey,rover_energy,86,%,Near ship,J257-R004 frame 106,Direct display observation; this trial only.
+257,survey,efficiency,19,%,Near ship,J257-R004 frame 106,Direct display observation; this trial only.
+257,survey,ship_range,1,km,Near ship,J257-R004 frame 106,Direct display observation; this trial only.
+257,survey,rover_cargo,7,%,Near ship,J257-R004 frame 106,Direct display observation; this trial only.
+257,survey,vitality,100,%,Near ship,J257-R004 frame 106,Direct display observation; this trial only.
+257,survey,rover_energy_change,-14,percentage points,Deployment f37 to near-ship f106,J257-R004 frame 106,Derived; not a calibrated movement rate.
+257,survey,reboarded,1,boolean,Successful return at original landing,J257-R004 frame 114,Direct display observation; this trial only.
+257,mining,lead_volume,3.9,volume units,Fresh ship cargo after reboarding,J257-R004 frame 120,Direct display observation; this trial only.
+257,mining,fuel,12.3,volume units,Fresh ship cargo after reboarding,J257-R004 frame 120,Direct display observation; this trial only.
+257,mining,quoted_gross_value,156,MU,3.9 times 40 displayed unit value,J257-R004 frame 120,"Derived gross quote, not realized sale."
+257,mining,lead_volume,3.9,volume units,Independent reopened fresh cargo,J257-R006 frame 35,Direct display observation; this trial only.
+257,mining,fuel,12.3,volume units,Independent reopened fresh cargo,J257-R006 frame 35,Direct display observation; this trial only.
+257,mining,latitude,-64,degrees,Independent reopened fresh cargo,J257-R006 frame 35,Direct display observation; this trial only.
+257,mining,longitude,0,degrees,Independent reopened fresh cargo,J257-R006 frame 35,Direct display observation; this trial only.
+257,navigation,sector_x,139,coordinate,Scout start,J257-R005 frame 30,Direct display observation; this trial only.
+257,navigation,sector_y,114,coordinate,Scout start,J257-R005 frame 30,Direct display observation; this trial only.
+257,navigation,destination_x,151,coordinate,First corrected chart destination,J257-R005 frame 128,"Chart estimates, not measured actual expenditure."
+257,navigation,destination_y,121,coordinate,First corrected chart destination,J257-R005 frame 128,"Chart estimates, not measured actual expenditure."
+257,navigation,estimated_distance,13,display units,First corrected chart destination,J257-R005 frame 128,"Chart estimates, not measured actual expenditure."
+257,navigation,estimated_fuel,6,display units,First corrected chart destination,J257-R005 frame 128,"Chart estimates, not measured actual expenditure."
+257,navigation,sector_x,150,coordinate,Intermediate actual position,J257-R005 frame 163,Direct display observation; this trial only.
+257,navigation,sector_y,121,coordinate,Intermediate actual position,J257-R005 frame 163,Direct display observation; this trial only.
+257,navigation,destination_x,163,coordinate,Second chart destination,J257-R005 frame 191,"Chart estimates, not measured actual expenditure."
+257,navigation,destination_y,119,coordinate,Second chart destination,J257-R005 frame 191,"Chart estimates, not measured actual expenditure."
+257,navigation,estimated_distance,13,display units,Second chart destination,J257-R005 frame 191,"Chart estimates, not measured actual expenditure."
+257,navigation,estimated_fuel,6,display units,Second chart destination,J257-R005 frame 191,"Chart estimates, not measured actual expenditure."
+257,exploration,sector_x,163,coordinate,Actual new system entry on this branch,J257-R005 frame 217,Direct display observation; this trial only.
+257,exploration,sector_y,119,coordinate,Actual new system entry on this branch,J257-R005 frame 217,Direct display observation; this trial only.
+257,exploration,ecosphere_inner,3,orbit,Actual new system entry on this branch,J257-R005 frame 217,Direct display observation; this trial only.
+257,exploration,ecosphere_outer,5,orbit,Actual new system entry on this branch,J257-R005 frame 217,Direct display observation; this trial only.
+257,navigation,energy,8.3,display units,"Fresh new system status, low reserve",J257-R005 frame 238,Direct display observation; this trial only.
+257,navigation,cargo,8,%,"Fresh new system status, low reserve",J257-R005 frame 238,Direct display observation; this trial only.
+257,navigation,damage_present,0,boolean,"Fresh new system status, low reserve",J257-R005 frame 238,Direct display observation; this trial only.
+257,navigation,reserve_change,-12.5,display units,Previous J251-R008 f40 20.80 versus current arrival,J257-R005 frame 238,"Derived from prior checkpoint report, not contemporaneous start; detour and system entry included."
+257,exploration,energy,16.4,display units,Independently reopened home-system status,J257-R007 frame 30,Direct display observation; this trial only.
+257,exploration,sector_x,125,coordinate,Independently reopened home-system status,J257-R007 frame 30,Direct display observation; this trial only.
+257,exploration,sector_y,100,coordinate,Independently reopened home-system status,J257-R007 frame 30,Direct display observation; this trial only.
+257,exploration,damage_present,0,boolean,Independently reopened home-system status,J257-R007 frame 30,Direct display observation; this trial only.
+257,crew,vitality,97,%,Independently reopened fresh medical exam,J257-R008 frame 37,Direct display observation; this trial only.
+257,crew,durability,6,rating,Independently reopened fresh medical exam,J257-R008 frame 37,Direct display observation; this trial only.
+257,crew,care_active,1,boolean,Independently reopened fresh medical exam,J257-R008 frame 37,Direct display observation; this trial only.
+257,crew,energy,12.3,display units,Independently reopened fresh medical exam,J257-R008 frame 37,Direct display observation; this trial only.
+257,crew,damage_present,0,boolean,Independently reopened fresh medical exam,J257-R008 frame 37,Direct display observation; this trial only.
+257,exploration,sector_x,163,coordinate,Independently reopened destination system status,J257-R009 frame 30,Direct display observation; this trial only.
+257,exploration,sector_y,119,coordinate,Independently reopened destination system status,J257-R009 frame 30,Direct display observation; this trial only.
+257,exploration,energy,8.3,display units,Independently reopened destination system status,J257-R009 frame 30,Direct display observation; this trial only.
+257,exploration,cargo,8,%,Independently reopened destination system status,J257-R009 frame 30,Direct display observation; this trial only.
+257,exploration,damage_present,0,boolean,Independently reopened destination system status,J257-R009 frame 30,Direct display observation; this trial only.
+257,engineering,comm_efficiency,48,%,Independently reopened and reselected component report,J257-R010 frame 37,Direct display observation; this trial only.
+257,engineering,comm_operative,0,boolean,Independently reopened and reselected component report,J257-R010 frame 37,Direct display observation; this trial only.
+257,engineering,comm_repair_active,1,boolean,Independently reopened and reselected component report,J257-R010 frame 37,Direct display observation; this trial only.
+257,engineering,estimated_repair_days,3,days,Independently reopened and reselected component report,J257-R010 frame 37,Direct display observation; this trial only.

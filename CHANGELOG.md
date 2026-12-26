@@ -1,5 +1,10 @@
 # Changelog
 
+## Journal 257 — 2026-12-26
+
+- Added one archive, 10 runs, 1133 capture records, 1133 recorded SHA-256 matches, 873 attempted inputs, 130 curated observations; no new missing captures or digest mismatches.
+- Crew recovery, local exploration, prospecting and reconnaissance; see findings for bounded unsuccessful trials.
+
 ## Journal 256 — 2026-12-26
 
 - Added one archive, 12 runs, 1246 capture records, 1246 recorded SHA-256 matches, 821 attempted inputs, 108 curated observations; no new missing captures or digest mismatches.

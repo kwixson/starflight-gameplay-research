@@ -1,0 +1,2 @@
+journal,archive_filename,research_title,archive_bytes,archive_sha256,zip_crc,run_logs,capture_records,hash_match,hash_mismatch,file_missing,key_attempts,first_utc,last_utc,archive_crc32
+257,Starflight_Journal_257.zip,"Crew recovery, local exploration, prospecting and reconnaissance",5460692,c4f4b4319874be092c8189a4570b76474a3b9f4651edd1e3491215b6a5d58f6b,pass,10,1133,1133,0,0,873,2026-12-26T08:23:13.338101+00:00,2026-12-26T08:35:40.986064+00:00,a41a6101
