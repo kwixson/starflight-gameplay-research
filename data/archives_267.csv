@@ -1,0 +1,2 @@
+journal,archive_filename,research_title,archive_bytes,archive_sha256,zip_crc,run_logs,capture_records,hash_match,hash_mismatch,file_missing,key_attempts,first_utc,last_utc,archive_crc32
+267,Starflight_Journal_267.zip,"Contact scouting, multi-commodity sale, dual-role reassignment, artifact interaction and field prospect",5313405,df1f30ec077c377496f6a4528e50e1d316fed6af5bb4c82b65d606136b19eef4,pass,10,1024,1024,0,0,349,2026-12-26T18:25:06.800431+00:00,2026-12-26T18:37:08.992725+00:00,67abbf0a

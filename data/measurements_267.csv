@@ -1,0 +1,150 @@
+journal,category,metric,value,unit,context,source_reference,qualification
+267,trade,cash,6641,MU,Fresh initial sell inventory,J267-R002 frame 36,Direct displayed observation; bounded trial.
+267,trade,tungsten,1.1,volume,Fresh initial sell inventory,J267-R002 frame 36,Direct displayed observation; bounded trial.
+267,trade,tungsten_sale_quote,340,MU/volume,Fresh initial sell inventory,J267-R002 frame 36,Direct displayed observation; bounded trial.
+267,trade,chromium,5.8,volume,Fresh initial sell inventory,J267-R002 frame 36,Direct displayed observation; bounded trial.
+267,trade,chromium_sale_quote,260,MU/volume,Fresh initial sell inventory,J267-R002 frame 36,Direct displayed observation; bounded trial.
+267,trade,promethium,2.2,volume,Fresh initial sell inventory,J267-R002 frame 36,Direct displayed observation; bounded trial.
+267,trade,fuel,13.4,volume,Fresh initial sell inventory,J267-R002 frame 36,Direct displayed observation; bounded trial.
+267,trade,artifact,0.2,volume,Fresh initial sell inventory,J267-R002 frame 36,Direct displayed observation; bounded trial.
+267,trade,tungsten_max_sale,1.1,volume,Quantity prompt,J267-R002 frame 53,Direct displayed observation; bounded trial.
+267,trade,cash,7015,MU,Full tungsten sale,J267-R002 frame 59,Direct displayed observation; bounded trial.
+267,trade,tungsten,0,volume,Full tungsten sale,J267-R002 frame 59,Direct displayed observation; bounded trial.
+267,trade,chromium,5.8,volume,Full tungsten sale,J267-R002 frame 59,Direct displayed observation; bounded trial.
+267,trade,tungsten_proceeds,374,MU,Actual sale,J267-R002 frame 59,Derived 7015 minus 6641.
+267,trade,chromium_max_sale,5.8,volume,Quantity prompt,J267-R002 frame 66,Direct displayed observation; bounded trial.
+267,trade,cash,7613,MU,Partial chromium sale,J267-R002 frame 72,Direct displayed observation; bounded trial.
+267,trade,chromium,3.5,volume,Partial chromium sale,J267-R002 frame 72,Direct displayed observation; bounded trial.
+267,trade,promethium,2.2,volume,Partial chromium sale,J267-R002 frame 72,Direct displayed observation; bounded trial.
+267,trade,fuel,13.4,volume,Partial chromium sale,J267-R002 frame 72,Direct displayed observation; bounded trial.
+267,trade,artifact,0.2,volume,Partial chromium sale,J267-R002 frame 72,Direct displayed observation; bounded trial.
+267,trade,chromium_proceeds,598,MU,Actual partial sale,J267-R002 frame 72,Derived 7613 minus 7015; agrees with 2.3 times 260.
+267,trade,total_proceeds,972,MU,Two actual sales,J267-R002 frame 72,Derived 7613 minus 6641; gross not profit.
+267,trade,tungsten_buy_listed,0,boolean,Fresh buy stock list,J267-R002 frame 78,Both absent from displayed buy list at this visit; permanent availability not established.
+267,trade,chromium_buy_listed,0,boolean,Fresh buy stock list,J267-R002 frame 78,Both absent from displayed buy list at this visit; permanent availability not established.
+267,trade,cash,7613,MU,Fresh buy stock list,J267-R002 frame 78,Both absent from displayed buy list at this visit; permanent availability not established.
+267,trade,cash,7613,MU,Fresh post-sale stock and cash,J267-R002 frame 91,Direct displayed observation; bounded trial.
+267,trade,chromium,3.5,volume,Fresh post-sale stock and cash,J267-R002 frame 91,Direct displayed observation; bounded trial.
+267,trade,tungsten,0,volume,Fresh post-sale stock and cash,J267-R002 frame 91,Direct displayed observation; bounded trial.
+267,trade,promethium,2.2,volume,Fresh post-sale stock and cash,J267-R002 frame 91,Direct displayed observation; bounded trial.
+267,trade,fuel,13.4,volume,Fresh post-sale stock and cash,J267-R002 frame 91,Direct displayed observation; bounded trial.
+267,trade,artifact,0.2,volume,Fresh post-sale stock and cash,J267-R002 frame 91,Direct displayed observation; bounded trial.
+267,trade,cash,7613,MU,Fresh post-sale stock and cash,J267-R007 frame 37,Direct displayed observation; bounded trial.
+267,trade,chromium,3.5,volume,Fresh post-sale stock and cash,J267-R007 frame 37,Direct displayed observation; bounded trial.
+267,trade,tungsten,0,volume,Fresh post-sale stock and cash,J267-R007 frame 37,Direct displayed observation; bounded trial.
+267,trade,promethium,2.2,volume,Fresh post-sale stock and cash,J267-R007 frame 37,Direct displayed observation; bounded trial.
+267,trade,fuel,13.4,volume,Fresh post-sale stock and cash,J267-R007 frame 37,Direct displayed observation; bounded trial.
+267,trade,artifact,0.2,volume,Fresh post-sale stock and cash,J267-R007 frame 37,Direct displayed observation; bounded trial.
+267,crew,navigation,50,skill,Specialist record at boot,J267-R003 frame 31,Direct displayed observation; bounded trial.
+267,crew,engineering,62,skill,Specialist record at boot,J267-R003 frame 31,Direct displayed observation; bounded trial.
+267,crew,communications,12,skill,Specialist record at boot,J267-R003 frame 31,Direct displayed observation; bounded trial.
+267,crew,science,30,skill,Specialist record at boot,J267-R003 frame 31,Direct displayed observation; bounded trial.
+267,crew,medicine,0,skill,Specialist record at boot,J267-R003 frame 31,Direct displayed observation; bounded trial.
+267,crew,vitality,100,%,Specialist record at boot,J267-R003 frame 31,Direct displayed observation; bounded trial.
+267,crew,durability,8,display units,Specialist record at boot,J267-R003 frame 31,Direct displayed observation; bounded trial.
+267,crew,learning_rate,6,display units,Specialist record at boot,J267-R003 frame 31,Direct displayed observation; bounded trial.
+267,crew,human_roles,5,roles,"Initial role assignment, human selected",J267-R003 frame 61,Direct displayed observation; bounded trial.
+267,crew,specialist_roles,1,role,"Initial role assignment, human selected",J267-R003 frame 61,Direct displayed observation; bounded trial.
+267,crew,human_navigation,30,skill,"Initial role assignment, human selected",J267-R003 frame 61,Direct displayed observation; bounded trial.
+267,crew,human_engineering,30,skill,"Initial role assignment, human selected",J267-R003 frame 61,Direct displayed observation; bounded trial.
+267,crew,human_roles,4,roles,Actual dual-role roster,J267-R003 frame 75,Direct displayed observation; bounded trial.
+267,crew,specialist_roles,2,roles,Actual dual-role roster,J267-R003 frame 75,Direct displayed observation; bounded trial.
+267,crew,specialist_navigator,1,boolean,Actual dual-role roster,J267-R003 frame 75,Direct displayed observation; bounded trial.
+267,crew,specialist_engineer,1,boolean,Actual dual-role roster,J267-R003 frame 75,Direct displayed observation; bounded trial.
+267,crew,human_roles,4,roles,Actual dual-role roster,J267-R003 frame 88,Direct displayed observation; bounded trial.
+267,crew,specialist_roles,2,roles,Actual dual-role roster,J267-R003 frame 88,Direct displayed observation; bounded trial.
+267,crew,specialist_navigator,1,boolean,Actual dual-role roster,J267-R003 frame 88,Direct displayed observation; bounded trial.
+267,crew,specialist_engineer,1,boolean,Actual dual-role roster,J267-R003 frame 88,Direct displayed observation; bounded trial.
+267,crew,human_roles,4,roles,Actual dual-role roster,J267-R003 frame 101,Direct displayed observation; bounded trial.
+267,crew,specialist_roles,2,roles,Actual dual-role roster,J267-R003 frame 101,Direct displayed observation; bounded trial.
+267,crew,specialist_navigator,1,boolean,Actual dual-role roster,J267-R003 frame 101,Direct displayed observation; bounded trial.
+267,crew,specialist_engineer,1,boolean,Actual dual-role roster,J267-R003 frame 101,Direct displayed observation; bounded trial.
+267,crew,human_roles,4,roles,Actual dual-role roster,J267-R008 frame 36,Direct displayed observation; bounded trial.
+267,crew,specialist_roles,2,roles,Actual dual-role roster,J267-R008 frame 36,Direct displayed observation; bounded trial.
+267,crew,specialist_navigator,1,boolean,Actual dual-role roster,J267-R008 frame 36,Direct displayed observation; bounded trial.
+267,crew,specialist_engineer,1,boolean,Actual dual-role roster,J267-R008 frame 36,Direct displayed observation; bounded trial.
+267,crew,assigned_navigation_delta,20,skill points,Navigator reassignment,J267-R003 frame 75,Derived 50 minus 30; not measured flight performance.
+267,crew,navigation,50,skill,Independent reopened specialist,J267-R008 frame 36,Direct displayed observation; bounded trial.
+267,crew,engineering,62,skill,Independent reopened specialist,J267-R008 frame 36,Direct displayed observation; bounded trial.
+267,crew,communications,12,skill,Independent reopened specialist,J267-R008 frame 36,Direct displayed observation; bounded trial.
+267,crew,science,30,skill,Independent reopened specialist,J267-R008 frame 36,Direct displayed observation; bounded trial.
+267,crew,medicine,0,skill,Independent reopened specialist,J267-R008 frame 36,Direct displayed observation; bounded trial.
+267,crew,vitality,100,%,Independent reopened specialist,J267-R008 frame 36,Direct displayed observation; bounded trial.
+267,artifact,fuel,12.3,volume,Landed manifest,J267-R004 frame 36,Direct displayed observation; bounded trial.
+267,artifact,artifact_volume,0.3,volume,Landed manifest,J267-R004 frame 36,Direct displayed observation; bounded trial.
+267,artifact,artifact_quote,15000,MU,Landed manifest,J267-R004 frame 36,Direct displayed observation; bounded trial.
+267,artifact,description_option,1,boolean,Item available actions,J267-R004 frame 64,"Bounded menu observation, not evidence about automatic effects."
+267,artifact,discard_option,1,boolean,Item available actions,J267-R004 frame 64,"Bounded menu observation, not evidence about automatic effects."
+267,artifact,explicit_activation_option,0,boolean,Item available actions,J267-R004 frame 64,"Bounded menu observation, not evidence about automatic effects."
+267,artifact,claimed_terrain_vehicle_protection,1,boolean,Fresh item description,J267-R004 frame 72,Game claim; no effectiveness experiment.
+267,artifact,fuel,11.7,volume,Retained orbital cargo after ascent,J267-R004 frame 142,Direct displayed observation; bounded trial.
+267,artifact,artifact_volume,0.3,volume,Retained orbital cargo after ascent,J267-R004 frame 142,Direct displayed observation; bounded trial.
+267,artifact,artifact_quote,15000,MU,Retained orbital cargo after ascent,J267-R004 frame 142,Direct displayed observation; bounded trial.
+267,navigation,ascent_success,1,boolean,Settled orbital view,J267-R004 frame 136,Direct displayed observation; bounded trial.
+267,navigation,fuel_delta,-0.6,volume,Landed to orbital manifest,J267-R004 frame 142,Derived 11.7 minus 12.3; launch plus menu interval.
+267,artifact,description_option,1,boolean,Orbital action availability,J267-R004 frame 158,"Bounded item menu, no activation-effect test."
+267,artifact,discard_option,1,boolean,Orbital action availability,J267-R004 frame 158,"Bounded item menu, no activation-effect test."
+267,artifact,explicit_activation_option,0,boolean,Orbital action availability,J267-R004 frame 158,"Bounded item menu, no activation-effect test."
+267,navigation,sector_x,155,sector,Scout starting state,J267-R001 frame 31,Direct displayed observation; bounded trial.
+267,navigation,sector_y,101,sector,Scout starting state,J267-R001 frame 31,Direct displayed observation; bounded trial.
+267,navigation,energy,21.3,display units,Scout starting state,J267-R001 frame 31,Direct displayed observation; bounded trial.
+267,navigation,damage_visible,0,boolean,Scout starting state,J267-R001 frame 31,Direct displayed observation; bounded trial.
+267,navigation,destination_x,159,sector,"Chart estimate, not traveled",J267-R001 frame 103,"Displayed estimate only, target not visited."
+267,navigation,destination_y,123,sector,"Chart estimate, not traveled",J267-R001 frame 103,"Displayed estimate only, target not visited."
+267,navigation,distance_estimate,22,display units,"Chart estimate, not traveled",J267-R001 frame 103,"Displayed estimate only, target not visited."
+267,navigation,fuel_estimate,10,display units,"Chart estimate, not traveled",J267-R001 frame 103,"Displayed estimate only, target not visited."
+267,navigation,sector_x,157,sector,Actually reached sector,J267-R001 frame 113,Direct displayed observation; bounded trial.
+267,navigation,sector_y,102,sector,Actually reached sector,J267-R001 frame 113,Direct displayed observation; bounded trial.
+267,navigation,energy,20.84,display units,Actually reached sector,J267-R001 frame 113,Direct displayed observation; bounded trial.
+267,communication,spemin_identification_received,1,boolean,Unsolicited contact,J267-R001 frame 115,Direct displayed observation; bounded trial.
+267,communication,contact_terminated,1,boolean,Encounter terminated,J267-R001 frame 117,Direct displayed observation; bounded trial.
+267,communication,energy,20.24,display units,Encounter terminated,J267-R001 frame 117,Direct displayed observation; bounded trial.
+267,communication,damage_visible,0,boolean,Encounter terminated,J267-R001 frame 117,Direct displayed observation; bounded trial.
+267,communication,recipient_available,0,boolean,Actual post-termination hail,J267-R001 frame 172,Failed reacquisition; no universal conclusion or confirmed reply.
+267,communication,energy,19.8,display units,Actual post-termination hail,J267-R001 frame 172,Failed reacquisition; no universal conclusion or confirmed reply.
+267,communication,damage_visible,0,boolean,Actual post-termination hail,J267-R001 frame 172,Failed reacquisition; no universal conclusion or confirmed reply.
+267,exploration,sector_x,156,sector,Fresh orbital sensor,J267-R005 frame 40,Direct displayed observation; bounded trial.
+267,exploration,sector_y,94,sector,Fresh orbital sensor,J267-R005 frame 40,Direct displayed observation; bounded trial.
+267,exploration,mass,6e+21,tons,Fresh orbital sensor,J267-R005 frame 40,Direct displayed observation; bounded trial.
+267,exploration,bio_rating,0,display units,Fresh orbital sensor,J267-R005 frame 40,Direct displayed observation; bounded trial.
+267,exploration,mineral_rating,26,display units,Fresh orbital sensor,J267-R005 frame 40,Direct displayed observation; bounded trial.
+267,exploration,orbit,7,number,Fresh orbital analysis,J267-R005 frame 47,Direct displayed observation; bounded trial.
+267,exploration,gravity,1.07,G,Fresh orbital analysis,J267-R005 frame 47,Direct displayed observation; bounded trial.
+267,exploration,latitude,-43,degrees,Southern site selection,J267-R005 frame 84,Direct displayed observation; bounded trial.
+267,exploration,longitude,-45,degrees,Southern site selection,J267-R005 frame 84,Direct displayed observation; bounded trial.
+267,exploration,successful_landing,1,boolean,Actual southern landing,J267-R005 frame 99,Direct displayed observation; bounded trial.
+267,fieldwork,energy,100,%,Rover sampled status,J267-R005 frame 126,Direct displayed observation; bounded trial.
+267,fieldwork,efficiency,14,%,Rover sampled status,J267-R005 frame 126,Direct displayed observation; bounded trial.
+267,fieldwork,distance_to_ship,1,km,Rover sampled status,J267-R005 frame 126,Direct displayed observation; bounded trial.
+267,fieldwork,cargo_fill,0,%,Rover sampled status,J267-R005 frame 126,Direct displayed observation; bounded trial.
+267,fieldwork,vitality,100,%,Rover sampled status,J267-R005 frame 126,Direct displayed observation; bounded trial.
+267,fieldwork,energy,98,%,Rover sampled status,J267-R005 frame 165,Direct displayed observation; bounded trial.
+267,fieldwork,efficiency,14,%,Rover sampled status,J267-R005 frame 165,Direct displayed observation; bounded trial.
+267,fieldwork,distance_to_ship,3,km,Rover sampled status,J267-R005 frame 165,Direct displayed observation; bounded trial.
+267,fieldwork,cargo_fill,0,%,Rover sampled status,J267-R005 frame 165,Direct displayed observation; bounded trial.
+267,fieldwork,vitality,100,%,Rover sampled status,J267-R005 frame 165,Direct displayed observation; bounded trial.
+267,fieldwork,energy,97,%,Rover sampled status,J267-R005 frame 169,Direct displayed observation; bounded trial.
+267,fieldwork,efficiency,14,%,Rover sampled status,J267-R005 frame 169,Direct displayed observation; bounded trial.
+267,fieldwork,distance_to_ship,2,km,Rover sampled status,J267-R005 frame 169,Direct displayed observation; bounded trial.
+267,fieldwork,cargo_fill,0,%,Rover sampled status,J267-R005 frame 169,Direct displayed observation; bounded trial.
+267,fieldwork,vitality,100,%,Rover sampled status,J267-R005 frame 169,Direct displayed observation; bounded trial.
+267,fieldwork,energy,96,%,Rover sampled status,J267-R005 frame 176,Direct displayed observation; bounded trial.
+267,fieldwork,efficiency,14,%,Rover sampled status,J267-R005 frame 176,Direct displayed observation; bounded trial.
+267,fieldwork,distance_to_ship,0,km,Rover sampled status,J267-R005 frame 176,Direct displayed observation; bounded trial.
+267,fieldwork,cargo_fill,0,%,Rover sampled status,J267-R005 frame 176,Direct displayed observation; bounded trial.
+267,fieldwork,vitality,100,%,Rover sampled status,J267-R005 frame 176,Direct displayed observation; bounded trial.
+267,exploration,local_gravity,1.07,G,Actual local environmental reading,J267-R005 frame 133,Direct displayed observation; bounded trial.
+267,fieldwork,rover_energy_delta,-4,percentage points,Return to ship,J267-R005 frame 176,"Derived 96 minus 100; short route and menu interval, not per-distance efficiency."
+267,fieldwork,successful_reboard,1,boolean,Returned to captain surface view,J267-R005 frame 184,Direct displayed observation; bounded trial.
+267,fieldwork,fuel,17.8,volume,Post-route fresh ship manifest,J267-R005 frame 192,No collection verified; no globally limiting inference.
+267,fieldwork,mineral_acquired,0,boolean,Post-route fresh ship manifest,J267-R005 frame 192,No collection verified; no globally limiting inference.
+267,navigation,sector_x,157,sector,Independent reopened scout,J267-R006 frame 31,Direct displayed observation; bounded trial.
+267,navigation,sector_y,102,sector,Independent reopened scout,J267-R006 frame 31,Direct displayed observation; bounded trial.
+267,navigation,energy,19.8,display units,Independent reopened scout,J267-R006 frame 31,Direct displayed observation; bounded trial.
+267,navigation,damage_visible,0,boolean,Independent reopened scout,J267-R006 frame 31,Direct displayed observation; bounded trial.
+267,artifact,fuel,11.7,volume,Independent fresh orbital manifest,J267-R009 frame 39,Direct displayed observation; bounded trial.
+267,artifact,artifact_volume,0.3,volume,Independent fresh orbital manifest,J267-R009 frame 39,Direct displayed observation; bounded trial.
+267,artifact,artifact_quote,15000,MU,Independent fresh orbital manifest,J267-R009 frame 39,Direct displayed observation; bounded trial.
+267,fieldwork,latitude,-43,degrees,Independent reopened southern site and manifest,J267-R010 frame 38,Direct displayed observation; bounded trial.
+267,fieldwork,longitude,-45,degrees,Independent reopened southern site and manifest,J267-R010 frame 38,Direct displayed observation; bounded trial.
+267,fieldwork,fuel,17.8,volume,Independent reopened southern site and manifest,J267-R010 frame 38,Direct displayed observation; bounded trial.

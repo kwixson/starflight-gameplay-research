@@ -1,5 +1,10 @@
 # Changelog
 
+## Journal 267 — 2026-12-26
+
+- Added one archive, 10 runs, 1024 capture records, 1024 recorded SHA-256 matches, 349 attempted inputs, 149 curated observations; no new missing captures or digest mismatches.
+- Contact scouting, commerce, assignment, artifact and mineral fieldwork; see findings for bounded unsuccessful trials.
+
 ## Journal 266 — 2026-12-26
 
 - Added one archive, 10 runs, 1197 capture records, 1197 recorded SHA-256 matches, 285 attempted inputs, 153 curated observations; no new missing captures or digest mismatches.
