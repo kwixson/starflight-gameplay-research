@@ -1,0 +1,140 @@
+journal,category,metric,value,unit,context,source_reference,qualification
+264,navigation,sector_x,155,sector,Actual position/status during route,J264-R001 frame 38,Direct displayed observation; portion of a single trial.
+264,navigation,sector_y,101,sector,Actual position/status during route,J264-R001 frame 38,Direct displayed observation; portion of a single trial.
+264,navigation,energy,21.3,display units,Actual position/status during route,J264-R001 frame 38,Direct displayed observation; portion of a single trial.
+264,navigation,cargo,21,%,Actual position/status during route,J264-R001 frame 38,Direct displayed observation; portion of a single trial.
+264,navigation,sector_x,157,sector,Actual position/status during route,J264-R001 frame 106,Direct displayed observation; portion of a single trial.
+264,navigation,sector_y,103,sector,Actual position/status during route,J264-R001 frame 106,Direct displayed observation; portion of a single trial.
+264,navigation,energy,21.24,display units,Actual position/status during route,J264-R001 frame 106,Direct displayed observation; portion of a single trial.
+264,navigation,cargo,21,%,Actual position/status during route,J264-R001 frame 106,Direct displayed observation; portion of a single trial.
+264,navigation,sector_x,163,sector,Actual position/status during route,J264-R001 frame 117,Direct displayed observation; portion of a single trial.
+264,navigation,sector_y,109,sector,Actual position/status during route,J264-R001 frame 117,Direct displayed observation; portion of a single trial.
+264,navigation,energy,18.9,display units,Actual position/status during route,J264-R001 frame 117,Direct displayed observation; portion of a single trial.
+264,navigation,cargo,18,%,Actual position/status during route,J264-R001 frame 117,Direct displayed observation; portion of a single trial.
+264,navigation,sector_x,163,sector,Actual position/status during route,J264-R001 frame 130,Direct displayed observation; portion of a single trial.
+264,navigation,sector_y,117,sector,Actual position/status during route,J264-R001 frame 130,Direct displayed observation; portion of a single trial.
+264,navigation,energy,14.88,display units,Actual position/status during route,J264-R001 frame 130,Direct displayed observation; portion of a single trial.
+264,navigation,cargo,14,%,Actual position/status during route,J264-R001 frame 130,Direct displayed observation; portion of a single trial.
+264,navigation,sector_x,163,sector,Actual position/status during route,J264-R001 frame 199,Direct displayed observation; portion of a single trial.
+264,navigation,sector_y,119,sector,Actual position/status during route,J264-R001 frame 199,Direct displayed observation; portion of a single trial.
+264,navigation,energy,12.6,display units,Actual position/status during route,J264-R001 frame 199,Direct displayed observation; portion of a single trial.
+264,navigation,cargo,12,%,Actual position/status during route,J264-R001 frame 199,Direct displayed observation; portion of a single trial.
+264,navigation,cursor_x,164,sector,Chart cursor one sector east of reported system,J264-R001 frame 95,"Chart estimate at nearby cursor, not actual route cost or precise target."
+264,navigation,cursor_y,119,sector,Chart cursor one sector east of reported system,J264-R001 frame 95,"Chart estimate at nearby cursor, not actual route cost or precise target."
+264,navigation,distance,20,display units,Chart cursor one sector east of reported system,J264-R001 frame 95,"Chart estimate at nearby cursor, not actual route cost or precise target."
+264,navigation,estimated_fuel,9,display units,Chart cursor one sector east of reported system,J264-R001 frame 95,"Chart estimate at nearby cursor, not actual route cost or precise target."
+264,exploration,sector_x,163,sector,Arrival stellar report,J264-R001 frame 136,Direct displayed observation; portion of a single trial.
+264,exploration,sector_y,119,sector,Arrival stellar report,J264-R001 frame 136,Direct displayed observation; portion of a single trial.
+264,exploration,spectral_class,G,class,Arrival stellar report,J264-R001 frame 136,Direct displayed observation; portion of a single trial.
+264,exploration,ecosphere_low,3,orbit,Arrival stellar report,J264-R001 frame 136,Direct displayed observation; portion of a single trial.
+264,exploration,ecosphere_high,5,orbit,Arrival stellar report,J264-R001 frame 136,Direct displayed observation; portion of a single trial.
+264,exploration,slightly_unstable,1,boolean,Arrival stellar report,J264-R001 frame 136,Direct displayed observation; portion of a single trial.
+264,exploration,target_orbit_verified,0,boolean,Bounded north and east local attempts; no orbit invitation or identification,J264-R001 frame 199,Negative trial; does not establish impossibility or absence of planet.
+264,navigation,display_energy_delta,-8.7,display units,"Difference 21.30 to 12.60, includes local maneuvers",J264-R001 frame 199,Derived from f38 and f199; not isolated route cost.
+264,exploration,orbit,1,orbit,Orbital scan retained at boot,J264-R002 frame 79,Retained earlier orbital scan; status directly displayed.
+264,exploration,gravity,0.04,G,Orbital scan retained at boot,J264-R002 frame 79,Retained earlier orbital scan; status directly displayed.
+264,exploration,fuel,13.4,display units,Orbital scan retained at boot,J264-R002 frame 79,Retained earlier orbital scan; status directly displayed.
+264,exploration,cargo,13,%,Orbital scan retained at boot,J264-R002 frame 79,Retained earlier orbital scan; status directly displayed.
+264,mining,latitude,10,degrees N,"Rover starts near landed ship, hazy local conditions",J264-R002 frame 145,Direct displayed observation; portion of a single trial.
+264,mining,longitude,4,degrees E,"Rover starts near landed ship, hazy local conditions",J264-R002 frame 145,Direct displayed observation; portion of a single trial.
+264,mining,energy,100,%,"Rover starts near landed ship, hazy local conditions",J264-R002 frame 145,Direct displayed observation; portion of a single trial.
+264,mining,efficiency,19,%,"Rover starts near landed ship, hazy local conditions",J264-R002 frame 145,Direct displayed observation; portion of a single trial.
+264,mining,cargo,0,%,"Rover starts near landed ship, hazy local conditions",J264-R002 frame 145,Direct displayed observation; portion of a single trial.
+264,mining,ship_range,1,km,"Rover starts near landed ship, hazy local conditions",J264-R002 frame 145,Direct displayed observation; portion of a single trial.
+264,mining,vitality,100,%,"Rover starts near landed ship, hazy local conditions",J264-R002 frame 145,Direct displayed observation; portion of a single trial.
+264,mining,longitude,3,degrees E,Local positive listing just southwest of landing region,J264-R002 frame 159,Direct displayed observation; portion of a single trial.
+264,mining,energy,98,%,Local positive listing just southwest of landing region,J264-R002 frame 159,Direct displayed observation; portion of a single trial.
+264,mining,ship_range,5,km,Local positive listing just southwest of landing region,J264-R002 frame 159,Direct displayed observation; portion of a single trial.
+264,mining,listed_promethium,9.2,volume,Local positive listing just southwest of landing region,J264-R002 frame 159,Direct displayed observation; portion of a single trial.
+264,mining,quoted_unit_value,300,MU/volume,Local positive listing just southwest of landing region,J264-R002 frame 159,Direct displayed observation; portion of a single trial.
+264,mining,rover_promethium,9.2,volume,Actual transfer to rover,J264-R002 frame 188,Direct displayed observation; portion of a single trial.
+264,mining,rover_load,18,%,Actual transfer to rover,J264-R002 frame 188,Direct displayed observation; portion of a single trial.
+264,mining,vitality,100,%,Actual transfer to rover,J264-R002 frame 188,Direct displayed observation; portion of a single trial.
+264,mining,rover_energy,97,%,Return before automatic boarding,J264-R002 frame 202,Direct displayed observation; portion of a single trial.
+264,mining,rover_efficiency,19,%,Return before automatic boarding,J264-R002 frame 202,Direct displayed observation; portion of a single trial.
+264,mining,rover_load,18,%,Return before automatic boarding,J264-R002 frame 202,Direct displayed observation; portion of a single trial.
+264,mining,ship_range,1,km,Return before automatic boarding,J264-R002 frame 202,Direct displayed observation; portion of a single trial.
+264,mining,vitality,100,%,Return before automatic boarding,J264-R002 frame 202,Direct displayed observation; portion of a single trial.
+264,mining,promethium,9.2,volume,Fresh ship manifest after boarding,J264-R002 frame 219,Direct displayed observation; portion of a single trial.
+264,mining,fuel,13.4,volume,Fresh ship manifest after boarding,J264-R002 frame 219,Direct displayed observation; portion of a single trial.
+264,trade,quoted_gross_value,2760,MU,9.2 times 300; recovered payload not sold,J264-R002 frame 219,"Derived from f159 and f219, not realized revenue or profit."
+264,mining,promethium,9.2,volume,Independent restart and fresh manifest,J264-R006 frame 37,Direct displayed observation; portion of a single trial.
+264,mining,fuel,13.4,volume,Independent restart and fresh manifest,J264-R006 frame 37,Direct displayed observation; portion of a single trial.
+264,crew,file_slot,2,slot,Newly created insectoid crew record before training,J264-R003 frame 201,Direct displayed observation; portion of a single trial.
+264,crew,science,30,skill,Newly created insectoid crew record before training,J264-R003 frame 201,Direct displayed observation; portion of a single trial.
+264,crew,navigation,50,skill,Newly created insectoid crew record before training,J264-R003 frame 201,Direct displayed observation; portion of a single trial.
+264,crew,engineering,50,skill,Newly created insectoid crew record before training,J264-R003 frame 201,Direct displayed observation; portion of a single trial.
+264,crew,communications,0,skill,Newly created insectoid crew record before training,J264-R003 frame 201,Direct displayed observation; portion of a single trial.
+264,crew,medicine,0,skill,Newly created insectoid crew record before training,J264-R003 frame 201,Direct displayed observation; portion of a single trial.
+264,crew,learning_rate,6,display units,Newly created insectoid crew record before training,J264-R003 frame 201,Direct displayed observation; portion of a single trial.
+264,crew,durability,8,display units,Newly created insectoid crew record before training,J264-R003 frame 201,Direct displayed observation; portion of a single trial.
+264,crew,vitality,100,%,Newly created insectoid crew record before training,J264-R003 frame 201,Direct displayed observation; portion of a single trial.
+264,crew,cash,32629,MU,Engineering training prompt after recruitment,J264-R003 frame 210,Direct displayed observation; portion of a single trial.
+264,crew,training_cost,300,MU/session,Engineering training prompt after recruitment,J264-R003 frame 210,Direct displayed observation; portion of a single trial.
+264,crew,maximum_sessions,34,sessions,Engineering training prompt after recruitment,J264-R003 frame 210,Direct displayed observation; portion of a single trial.
+264,crew,recruit_cash_delta,0,MU,After recruitment balance same as verified source J262 R006 f50,J264-R003 frame 210,Derived comparison to prior checkpoint; no observed net recruitment debit.
+264,crew,engineering,62,skill,Two actual training sessions,J264-R003 frame 219,Direct displayed observation; portion of a single trial.
+264,crew,vitality,100,%,Two actual training sessions,J264-R003 frame 219,Direct displayed observation; portion of a single trial.
+264,crew,skill_gain,12,skill,Two actual training sessions,J264-R003 frame 219,Direct displayed observation; portion of a single trial.
+264,crew,cash,32029,MU,Fresh post-training prompt,J264-R003 frame 231,Direct displayed observation; portion of a single trial.
+264,crew,training_cost,300,MU/session,Fresh post-training prompt,J264-R003 frame 231,Direct displayed observation; portion of a single trial.
+264,crew,maximum_sessions,32,sessions,Fresh post-training prompt,J264-R003 frame 231,Direct displayed observation; portion of a single trial.
+264,crew,cash_delta,-600,MU,Fresh post-training prompt,J264-R003 frame 231,Direct displayed observation; portion of a single trial.
+264,crew,sessions,2,sessions,Fresh post-training prompt,J264-R003 frame 231,Direct displayed observation; portion of a single trial.
+264,crew,gain_per_session,6,skill/session,Twelve points total / two actual sessions,J264-R003 frame 219,"Derived for this trial, not generalized across crew or training levels."
+264,combat,sector_x,123,sector,Matched initial conditions,J264-R004 frame 79,Direct displayed observation; portion of a single trial.
+264,combat,sector_y,107,sector,Matched initial conditions,J264-R004 frame 79,Direct displayed observation; portion of a single trial.
+264,combat,energy,11.4,display units,Matched initial conditions,J264-R004 frame 79,Direct displayed observation; portion of a single trial.
+264,combat,cargo,12,%,Matched initial conditions,J264-R004 frame 79,Direct displayed observation; portion of a single trial.
+264,combat,damage_present,0,boolean,Matched initial conditions,J264-R004 frame 79,Direct displayed observation; portion of a single trial.
+264,combat,shields_up,0,boolean,Matched initial conditions,J264-R004 frame 79,Direct displayed observation; portion of a single trial.
+264,combat,weapons_armed,0,boolean,Matched initial conditions,J264-R004 frame 79,Direct displayed observation; portion of a single trial.
+264,combat,energy,11.4,display units,Stationary weapon state comparison,J264-R004 frame 136,Direct displayed observation; portion of a single trial.
+264,combat,cargo,12,%,Stationary weapon state comparison,J264-R004 frame 136,Direct displayed observation; portion of a single trial.
+264,combat,damage_present,0,boolean,Stationary weapon state comparison,J264-R004 frame 136,Direct displayed observation; portion of a single trial.
+264,combat,shields_up,0,boolean,Stationary weapon state comparison,J264-R004 frame 136,Direct displayed observation; portion of a single trial.
+264,combat,weapons_armed,1,boolean,Stationary weapon state comparison,J264-R004 frame 136,Direct displayed observation; portion of a single trial.
+264,combat,energy,11.4,display units,Stationary weapon state comparison,J264-R004 frame 142,Direct displayed observation; portion of a single trial.
+264,combat,cargo,12,%,Stationary weapon state comparison,J264-R004 frame 142,Direct displayed observation; portion of a single trial.
+264,combat,damage_present,0,boolean,Stationary weapon state comparison,J264-R004 frame 142,Direct displayed observation; portion of a single trial.
+264,combat,shields_up,0,boolean,Stationary weapon state comparison,J264-R004 frame 142,Direct displayed observation; portion of a single trial.
+264,combat,weapons_armed,1,boolean,Stationary weapon state comparison,J264-R004 frame 142,Direct displayed observation; portion of a single trial.
+264,combat,energy,11.4,display units,Stationary weapon state comparison,J264-R004 frame 147,Direct displayed observation; portion of a single trial.
+264,combat,cargo,12,%,Stationary weapon state comparison,J264-R004 frame 147,Direct displayed observation; portion of a single trial.
+264,combat,damage_present,0,boolean,Stationary weapon state comparison,J264-R004 frame 147,Direct displayed observation; portion of a single trial.
+264,combat,shields_up,0,boolean,Stationary weapon state comparison,J264-R004 frame 147,Direct displayed observation; portion of a single trial.
+264,combat,weapons_armed,1,boolean,Stationary weapon state comparison,J264-R004 frame 147,Direct displayed observation; portion of a single trial.
+264,combat,observed_energy_delta,0,display units,Displayed reserve unchanged from first paired fresh status through final recapture,J264-R004 frame 147,"No firing, no deliberate combat; precision limited to displayed digits and one bounded comparison."
+264,combat,elapsed_wall_seconds,132.288,s,Capture timestamps f136 through f147,J264-R004 frame 147,"Derived capture interval, not exact simulation time."
+264,combat,sector_x,123,sector,Matched initial conditions,J264-R005 frame 79,Direct displayed observation; portion of a single trial.
+264,combat,sector_y,107,sector,Matched initial conditions,J264-R005 frame 79,Direct displayed observation; portion of a single trial.
+264,combat,energy,11.4,display units,Matched initial conditions,J264-R005 frame 79,Direct displayed observation; portion of a single trial.
+264,combat,cargo,12,%,Matched initial conditions,J264-R005 frame 79,Direct displayed observation; portion of a single trial.
+264,combat,damage_present,0,boolean,Matched initial conditions,J264-R005 frame 79,Direct displayed observation; portion of a single trial.
+264,combat,shields_up,0,boolean,Matched initial conditions,J264-R005 frame 79,Direct displayed observation; portion of a single trial.
+264,combat,weapons_armed,0,boolean,Matched initial conditions,J264-R005 frame 79,Direct displayed observation; portion of a single trial.
+264,combat,energy,11.4,display units,Stationary weapon state comparison,J264-R005 frame 136,Direct displayed observation; portion of a single trial.
+264,combat,cargo,12,%,Stationary weapon state comparison,J264-R005 frame 136,Direct displayed observation; portion of a single trial.
+264,combat,damage_present,0,boolean,Stationary weapon state comparison,J264-R005 frame 136,Direct displayed observation; portion of a single trial.
+264,combat,shields_up,0,boolean,Stationary weapon state comparison,J264-R005 frame 136,Direct displayed observation; portion of a single trial.
+264,combat,weapons_armed,0,boolean,Stationary weapon state comparison,J264-R005 frame 136,Direct displayed observation; portion of a single trial.
+264,combat,energy,11.4,display units,Stationary weapon state comparison,J264-R005 frame 142,Direct displayed observation; portion of a single trial.
+264,combat,cargo,12,%,Stationary weapon state comparison,J264-R005 frame 142,Direct displayed observation; portion of a single trial.
+264,combat,damage_present,0,boolean,Stationary weapon state comparison,J264-R005 frame 142,Direct displayed observation; portion of a single trial.
+264,combat,shields_up,0,boolean,Stationary weapon state comparison,J264-R005 frame 142,Direct displayed observation; portion of a single trial.
+264,combat,weapons_armed,0,boolean,Stationary weapon state comparison,J264-R005 frame 142,Direct displayed observation; portion of a single trial.
+264,combat,energy,11.4,display units,Stationary weapon state comparison,J264-R005 frame 147,Direct displayed observation; portion of a single trial.
+264,combat,cargo,12,%,Stationary weapon state comparison,J264-R005 frame 147,Direct displayed observation; portion of a single trial.
+264,combat,damage_present,0,boolean,Stationary weapon state comparison,J264-R005 frame 147,Direct displayed observation; portion of a single trial.
+264,combat,shields_up,0,boolean,Stationary weapon state comparison,J264-R005 frame 147,Direct displayed observation; portion of a single trial.
+264,combat,weapons_armed,0,boolean,Stationary weapon state comparison,J264-R005 frame 147,Direct displayed observation; portion of a single trial.
+264,combat,observed_energy_delta,0,display units,Displayed reserve unchanged from first paired fresh status through final recapture,J264-R005 frame 147,"No firing, no deliberate combat; precision limited to displayed digits and one bounded comparison."
+264,combat,elapsed_wall_seconds,131.943,s,Capture timestamps f136 through f147,J264-R005 frame 147,"Derived capture interval, not exact simulation time."
+264,navigation,sector_x,163,sector,Independent restart at reached system,J264-R007 frame 37,Direct displayed observation; portion of a single trial.
+264,navigation,sector_y,119,sector,Independent restart at reached system,J264-R007 frame 37,Direct displayed observation; portion of a single trial.
+264,navigation,energy,12.6,display units,Independent restart at reached system,J264-R007 frame 37,Direct displayed observation; portion of a single trial.
+264,navigation,cargo,12,%,Independent restart at reached system,J264-R007 frame 37,Direct displayed observation; portion of a single trial.
+264,navigation,damage_present,0,boolean,Independent restart at reached system,J264-R007 frame 37,Direct displayed observation; portion of a single trial.
+264,crew,file_slot,2,slot,Independent reopened personnel slot,J264-R008 frame 41,Direct displayed observation; portion of a single trial.
+264,crew,engineering,62,skill,Independent reopened personnel slot,J264-R008 frame 41,Direct displayed observation; portion of a single trial.
+264,crew,vitality,100,%,Independent reopened personnel slot,J264-R008 frame 41,Direct displayed observation; portion of a single trial.

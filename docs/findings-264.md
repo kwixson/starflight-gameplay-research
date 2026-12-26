@@ -1,0 +1,10 @@
+# Journal 264 — route, mining, crew and passive weapon state
+
+Independent gameplay observations from five starting branches. References point to private evidence; the public data contain only checksum metadata, measurements and original analysis.
+
+- **Actual route, incomplete target survey:** J264 R001 f38/117/130/136/199 — traveled from (155,101) to (163,119), G-class star, ecosphere 3–5, slight instability. Displayed reserve 21.30 to 12.60 including local maneuvering. Nearby chart cursor (164,119), f95, estimate 9 units, distance20, not a committed route. This reaches the system reported by a probe in J263; bounded north/east attempts did not identify or enter the reported planet's orbit. No inference about the reported mineral/biological properties.
+- **Positive mineral transfer:** R002 f145/159/188/202/219, R006 f37 — a new site at 10N4E on the nearby inner world yielded 9.2 volume promethium. Rover load 18%, crew vitality100%, return energy97%. Fresh ship manifest then independent reopening both show 9.2 and fuel13.4. Gross quoted value 2,760 MU (calculated), not a sale or profit. Single localized sample; no fresh pre-landing manifest.
+- **Recruitment and training:** R003 f166/201/210/219/231 — new insectoid record engineering50, two engineering sessions at 300 MU/session increased skill to62, and displayed balance 32,629→32,029. Pretraining balance identical to the J262 verified checkpoint, consistent with no net recruitment debit in this branch. Six points/session is derived for this individual and level; assignment and actual repair performance untested.
+- **Passive armed versus unarmed:** R004/R005 f79/117/136/142/147 — both started from the exact same checkpoint, same stationary sector, shields down. After arm state differed, fresh status through about 132 seconds of capture time retained energy11.40, cargo12%, no damage in both. No firing, no hostile test; no measurable difference at displayed precision. Capture time is not simulation time.
+
+See the incremental quantitative records and validation partitions for exact references and qualifications. Negative or bounded trials remain labeled as such.

@@ -1,0 +1,2 @@
+journal,archive_filename,research_title,archive_bytes,archive_sha256,zip_crc,run_logs,capture_records,hash_match,hash_mismatch,file_missing,key_attempts,first_utc,last_utc,archive_crc32
+264,Starflight_Journal_264.zip,"Probe route, near-home prospecting, crew development and arm-state comparison",6741522,54c3b25b23c87c963fc963d63309ab883713b1ba7d21370415166ef707105555,pass,8,1133,1133,0,0,718,2026-12-26T15:24:55.848189+00:00,2026-12-26T15:39:40.740675+00:00,c718ec7d

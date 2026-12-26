@@ -1,5 +1,10 @@
 # Changelog
 
+## Journal 264 — 2026-12-26
+
+- Added one archive, 8 runs, 1133 capture records, 1133 recorded SHA-256 matches, 718 attempted inputs, 139 curated observations; no new missing captures or digest mismatches.
+- Probe route, near-home prospecting, crew development and arm-state comparison; see findings for bounded unsuccessful trials.
+
 ## Journal 263 — 2026-12-26
 
 - Added one archive, 10 runs, 1124 capture records, 1124 recorded SHA-256 matches, 1007 attempted inputs, 144 curated observations; no new missing captures or digest mismatches.
