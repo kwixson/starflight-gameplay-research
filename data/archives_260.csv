@@ -1,0 +1,2 @@
+journal,archive_filename,research_title,archive_bytes,archive_sha256,zip_crc,run_logs,capture_records,hash_match,hash_mismatch,file_missing,key_attempts,first_utc,last_utc,archive_crc32
+260,Starflight_Journal_260.zip,"Matched shield energy, titanium precision trade, cobalt ascent, new-system hail and orbital approach",5066205,2b971b499420afacdb3053b15aec2ecd3cd0e94af479d5320c4872ce10f50b1f,pass,11,1026,1026,0,0,393,2026-12-26T11:24:45.408009+00:00,2026-12-26T11:35:26.600914+00:00,a7408a79

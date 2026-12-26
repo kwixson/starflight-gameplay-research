@@ -1,5 +1,10 @@
 # Changelog
 
+## Journal 260 — 2026-12-26
+
+- Added one archive, 11 runs, 1026 capture records, 1026 recorded SHA-256 matches, 393 attempted inputs, 161 curated observations; no new missing captures or digest mismatches.
+- Matched shield energy, titanium precision trade, cobalt ascent, new-system hail and orbital approach; see findings for bounded unsuccessful trials.
+
 ## Journal 259 — 2026-12-26
 
 - Added one archive, 11 runs, 1111 capture records, 1111 recorded SHA-256 matches, 420 attempted inputs, 150 curated observations; no new missing captures or digest mismatches.

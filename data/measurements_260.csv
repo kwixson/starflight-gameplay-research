@@ -1,0 +1,162 @@
+journal,category,metric,value,unit,context,source_reference,qualification
+260,ship,sector_x,123,coordinate,Common matched source,J260-R005 frame 30,Direct display observation; this trial only.
+260,ship,sector_y,107,coordinate,Common matched source,J260-R005 frame 30,Direct display observation; this trial only.
+260,ship,energy,11.4,display units,Common matched source,J260-R005 frame 30,Direct display observation; this trial only.
+260,ship,cargo,12,%,Common matched source,J260-R005 frame 30,Direct display observation; this trial only.
+260,ship,shield_active,0,boolean,Common matched source,J260-R005 frame 30,Direct display observation; this trial only.
+260,ship,weapons_armed,0,boolean,Common matched source,J260-R005 frame 30,Direct display observation; this trial only.
+260,ship,damage_reported,0,boolean,Common matched source,J260-R005 frame 30,Direct display observation; this trial only.
+260,ship,sector_x,123,coordinate,Common pre-treatment state,J260-R005 frame 42,Direct display observation; this trial only.
+260,ship,sector_y,107,coordinate,Common pre-treatment state,J260-R005 frame 42,Direct display observation; this trial only.
+260,ship,energy,11.4,display units,Common pre-treatment state,J260-R005 frame 42,Direct display observation; this trial only.
+260,ship,cargo,12,%,Common pre-treatment state,J260-R005 frame 42,Direct display observation; this trial only.
+260,ship,shield_active,0,boolean,Common pre-treatment state,J260-R005 frame 42,Direct display observation; this trial only.
+260,ship,weapons_armed,0,boolean,Common pre-treatment state,J260-R005 frame 42,Direct display observation; this trial only.
+260,ship,damage_reported,0,boolean,Common pre-treatment state,J260-R005 frame 42,Direct display observation; this trial only.
+260,ship,sector_x,123,coordinate,Common matched source,J260-R006 frame 30,Direct display observation; this trial only.
+260,ship,sector_y,107,coordinate,Common matched source,J260-R006 frame 30,Direct display observation; this trial only.
+260,ship,energy,11.4,display units,Common matched source,J260-R006 frame 30,Direct display observation; this trial only.
+260,ship,cargo,12,%,Common matched source,J260-R006 frame 30,Direct display observation; this trial only.
+260,ship,shield_active,0,boolean,Common matched source,J260-R006 frame 30,Direct display observation; this trial only.
+260,ship,weapons_armed,0,boolean,Common matched source,J260-R006 frame 30,Direct display observation; this trial only.
+260,ship,damage_reported,0,boolean,Common matched source,J260-R006 frame 30,Direct display observation; this trial only.
+260,ship,sector_x,123,coordinate,Common pre-treatment state,J260-R006 frame 42,Direct display observation; this trial only.
+260,ship,sector_y,107,coordinate,Common pre-treatment state,J260-R006 frame 42,Direct display observation; this trial only.
+260,ship,energy,11.4,display units,Common pre-treatment state,J260-R006 frame 42,Direct display observation; this trial only.
+260,ship,cargo,12,%,Common pre-treatment state,J260-R006 frame 42,Direct display observation; this trial only.
+260,ship,shield_active,0,boolean,Common pre-treatment state,J260-R006 frame 42,Direct display observation; this trial only.
+260,ship,weapons_armed,0,boolean,Common pre-treatment state,J260-R006 frame 42,Direct display observation; this trial only.
+260,ship,damage_reported,0,boolean,Common pre-treatment state,J260-R006 frame 42,Direct display observation; this trial only.
+260,ship,sector_x,123,coordinate,Matched movement control,J260-R005 frame 85,Direct display observation; this trial only.
+260,ship,sector_y,107,coordinate,Matched movement control,J260-R005 frame 85,Direct display observation; this trial only.
+260,ship,energy,11.4,display units,Matched movement control,J260-R005 frame 85,Direct display observation; this trial only.
+260,ship,cargo,12,%,Matched movement control,J260-R005 frame 85,Direct display observation; this trial only.
+260,ship,shield_active,0,boolean,Matched movement control,J260-R005 frame 85,Direct display observation; this trial only.
+260,ship,weapons_armed,0,boolean,Matched movement control,J260-R005 frame 85,Direct display observation; this trial only.
+260,ship,damage_reported,0,boolean,Matched movement control,J260-R005 frame 85,Direct display observation; this trial only.
+260,ship,sector_x,123,coordinate,Matched movement raised shield,J260-R006 frame 85,Direct display observation; this trial only.
+260,ship,sector_y,107,coordinate,Matched movement raised shield,J260-R006 frame 85,Direct display observation; this trial only.
+260,ship,energy,11.3,display units,Matched movement raised shield,J260-R006 frame 85,Direct display observation; this trial only.
+260,ship,cargo,12,%,Matched movement raised shield,J260-R006 frame 85,Direct display observation; this trial only.
+260,ship,shield_active,1,boolean,Matched movement raised shield,J260-R006 frame 85,Direct display observation; this trial only.
+260,ship,weapons_armed,0,boolean,Matched movement raised shield,J260-R006 frame 85,Direct display observation; this trial only.
+260,ship,damage_reported,0,boolean,Matched movement raised shield,J260-R006 frame 85,Direct display observation; this trial only.
+260,ship,sector_x,123,coordinate,Stationary follow-up control,J260-R005 frame 91,Direct display observation; this trial only.
+260,ship,sector_y,107,coordinate,Stationary follow-up control,J260-R005 frame 91,Direct display observation; this trial only.
+260,ship,energy,11.4,display units,Stationary follow-up control,J260-R005 frame 91,Direct display observation; this trial only.
+260,ship,cargo,12,%,Stationary follow-up control,J260-R005 frame 91,Direct display observation; this trial only.
+260,ship,shield_active,0,boolean,Stationary follow-up control,J260-R005 frame 91,Direct display observation; this trial only.
+260,ship,weapons_armed,0,boolean,Stationary follow-up control,J260-R005 frame 91,Direct display observation; this trial only.
+260,ship,damage_reported,0,boolean,Stationary follow-up control,J260-R005 frame 91,Direct display observation; this trial only.
+260,ship,sector_x,123,coordinate,Stationary follow-up raised shield,J260-R006 frame 91,Direct display observation; this trial only.
+260,ship,sector_y,107,coordinate,Stationary follow-up raised shield,J260-R006 frame 91,Direct display observation; this trial only.
+260,ship,energy,10.7,display units,Stationary follow-up raised shield,J260-R006 frame 91,Direct display observation; this trial only.
+260,ship,cargo,11,%,Stationary follow-up raised shield,J260-R006 frame 91,Direct display observation; this trial only.
+260,ship,shield_active,1,boolean,Stationary follow-up raised shield,J260-R006 frame 91,Direct display observation; this trial only.
+260,ship,weapons_armed,0,boolean,Stationary follow-up raised shield,J260-R006 frame 91,Direct display observation; this trial only.
+260,ship,damage_reported,0,boolean,Stationary follow-up raised shield,J260-R006 frame 91,Direct display observation; this trial only.
+260,ship,sector_x,123,coordinate,Independent control save reopen,J260-R010 frame 30,Direct display observation; this trial only.
+260,ship,sector_y,107,coordinate,Independent control save reopen,J260-R010 frame 30,Direct display observation; this trial only.
+260,ship,energy,11.4,display units,Independent control save reopen,J260-R010 frame 30,Direct display observation; this trial only.
+260,ship,cargo,12,%,Independent control save reopen,J260-R010 frame 30,Direct display observation; this trial only.
+260,ship,shield_active,0,boolean,Independent control save reopen,J260-R010 frame 30,Direct display observation; this trial only.
+260,ship,weapons_armed,0,boolean,Independent control save reopen,J260-R010 frame 30,Direct display observation; this trial only.
+260,ship,damage_reported,0,boolean,Independent control save reopen,J260-R010 frame 30,Direct display observation; this trial only.
+260,ship,sector_x,123,coordinate,Independent raised-shield save reopen,J260-R011 frame 30,Direct display observation; this trial only.
+260,ship,sector_y,107,coordinate,Independent raised-shield save reopen,J260-R011 frame 30,Direct display observation; this trial only.
+260,ship,energy,10.7,display units,Independent raised-shield save reopen,J260-R011 frame 30,Direct display observation; this trial only.
+260,ship,cargo,11,%,Independent raised-shield save reopen,J260-R011 frame 30,Direct display observation; this trial only.
+260,ship,shield_active,1,boolean,Independent raised-shield save reopen,J260-R011 frame 30,Direct display observation; this trial only.
+260,ship,weapons_armed,0,boolean,Independent raised-shield save reopen,J260-R011 frame 30,Direct display observation; this trial only.
+260,ship,damage_reported,0,boolean,Independent raised-shield save reopen,J260-R011 frame 30,Direct display observation; this trial only.
+260,defense,paired_energy_difference,0.1,display units,Control minus raised after short movement,J260-R006 frame 85,Calculated R005 versus R006 f85; includes activation and elapsed time.
+260,defense,paired_energy_difference,0.7,display units,Control minus raised after stationary follow-up,J260-R006 frame 91,Calculated R005 versus R006 f91; trial only.
+260,defense,elapsed_capture_interval,214.19,seconds,"f85 to f91, includes idle and status retrieval",J260-R005 frame 91,Calculated from capture UTC; not internal simulation time.
+260,defense,energy_change,0,display units,Stationary follow-up f85 to f91,J260-R005 frame 91,"Calculated display difference, not a universal rate."
+260,defense,elapsed_capture_interval,214.35,seconds,"f85 to f91, includes idle and status retrieval",J260-R006 frame 91,Calculated from capture UTC; not internal simulation time.
+260,defense,energy_change,-0.6,display units,Stationary follow-up f85 to f91,J260-R006 frame 91,"Calculated display difference, not a universal rate."
+260,ship,sector_x,144,coordinate,Contact ended source,J260-R001 frame 30,Direct display observation; this trial only.
+260,ship,sector_y,106,coordinate,Contact ended source,J260-R001 frame 30,Direct display observation; this trial only.
+260,ship,energy,24.8,display units,Contact ended source,J260-R001 frame 30,Direct display observation; this trial only.
+260,ship,cargo,24,%,Contact ended source,J260-R001 frame 30,Direct display observation; this trial only.
+260,ship,shield_active,0,boolean,Contact ended source,J260-R001 frame 30,Direct display observation; this trial only.
+260,ship,weapons_armed,0,boolean,Contact ended source,J260-R001 frame 30,Direct display observation; this trial only.
+260,ship,damage_reported,0,boolean,Contact ended source,J260-R001 frame 30,Direct display observation; this trial only.
+260,route_preview,destination_x,143,coordinate,Uncommitted chart destination,J260-R001 frame 47,Direct chart preview; not actual transit.
+260,route_preview,destination_y,110,coordinate,Uncommitted chart destination,J260-R001 frame 47,Direct chart preview; not actual transit.
+260,route_preview,distance,4,display units,Uncommitted chart destination,J260-R001 frame 47,Direct chart preview; not actual transit.
+260,route_preview,fuel_estimate,1,display units,Uncommitted chart destination,J260-R001 frame 47,Direct chart preview; not actual transit.
+260,route_preview,destination_x,146,coordinate,Uncommitted chart destination,J260-R001 frame 53,Direct chart preview; not actual transit.
+260,route_preview,destination_y,113,coordinate,Uncommitted chart destination,J260-R001 frame 53,Direct chart preview; not actual transit.
+260,route_preview,distance,7,display units,Uncommitted chart destination,J260-R001 frame 53,Direct chart preview; not actual transit.
+260,route_preview,fuel_estimate,3,display units,Uncommitted chart destination,J260-R001 frame 53,Direct chart preview; not actual transit.
+260,exploration,sector_x,145,coordinate,New system display,J260-R001 frame 73,Direct display observation; this trial only.
+260,exploration,sector_y,107,coordinate,New system display,J260-R001 frame 73,Direct display observation; this trial only.
+260,exploration,spectral_class,F,category,New system display,J260-R001 frame 73,Direct display observation; this trial only.
+260,exploration,ecosphere_lower,4,orbit index,New system display,J260-R001 frame 73,Direct display observation; this trial only.
+260,exploration,ecosphere_upper,6,orbit index,New system display,J260-R001 frame 73,Direct display observation; this trial only.
+260,exploration,stellar_stability,slightly unstable,category,New system display,J260-R001 frame 73,Direct display observation; this trial only.
+260,exploration,motion_indications,6,count,Local motion report,J260-R001 frame 85,"Count of displayed coordinate pairs, not verified ships."
+260,contact,hail_recipient_available,0,boolean,Hail after motion report,J260-R001 frame 117,Unsuccessful actual attempt; no available recipient.
+260,ship,sector_x,145,coordinate,Fresh post-hail status,J260-R001 frame 143,Direct display observation; this trial only.
+260,ship,sector_y,107,coordinate,Fresh post-hail status,J260-R001 frame 143,Direct display observation; this trial only.
+260,ship,energy,24.4,display units,Fresh post-hail status,J260-R001 frame 143,Direct display observation; this trial only.
+260,ship,cargo,24,%,Fresh post-hail status,J260-R001 frame 143,Direct display observation; this trial only.
+260,ship,shield_active,0,boolean,Fresh post-hail status,J260-R001 frame 143,Direct display observation; this trial only.
+260,ship,weapons_armed,0,boolean,Fresh post-hail status,J260-R001 frame 143,Direct display observation; this trial only.
+260,ship,damage_reported,0,boolean,Fresh post-hail status,J260-R001 frame 143,Direct display observation; this trial only.
+260,ship,sector_x,145,coordinate,Independent new-system save reopen,J260-R007 frame 29,Direct display observation; this trial only.
+260,ship,sector_y,107,coordinate,Independent new-system save reopen,J260-R007 frame 29,Direct display observation; this trial only.
+260,ship,energy,24.4,display units,Independent new-system save reopen,J260-R007 frame 29,Direct display observation; this trial only.
+260,ship,cargo,24,%,Independent new-system save reopen,J260-R007 frame 29,Direct display observation; this trial only.
+260,ship,shield_active,0,boolean,Independent new-system save reopen,J260-R007 frame 29,Direct display observation; this trial only.
+260,ship,weapons_armed,0,boolean,Independent new-system save reopen,J260-R007 frame 29,Direct display observation; this trial only.
+260,ship,damage_reported,0,boolean,Independent new-system save reopen,J260-R007 frame 29,Direct display observation; this trial only.
+260,mining,cobalt,4.7,volume,Landed sample,J260-R002 frame 35,Direct display observation; this trial only.
+260,mining,fuel,14.9,volume,Landed sample,J260-R002 frame 35,Direct display observation; this trial only.
+260,mining,cobalt_quote,80,MU/volume,Landed sample,J260-R002 frame 35,Direct display observation; this trial only.
+260,mining,cobalt,4.7,volume,Post-ascent sample,J260-R002 frame 142,Direct display observation; this trial only.
+260,mining,fuel,14.8,volume,Post-ascent sample,J260-R002 frame 142,Direct display observation; this trial only.
+260,mining,cobalt_quote,80,MU/volume,Post-ascent sample,J260-R002 frame 142,Direct display observation; this trial only.
+260,mining,cobalt,4.7,volume,Independent ascent save reopen,J260-R008 frame 35,Direct display observation; this trial only.
+260,mining,fuel,14.8,volume,Independent ascent save reopen,J260-R008 frame 35,Direct display observation; this trial only.
+260,mining,cobalt_quote,80,MU/volume,Independent ascent save reopen,J260-R008 frame 35,Direct display observation; this trial only.
+260,mining,ascended,1,boolean,Land-site departure,J260-R002 frame 65,Direct display observation; this trial only.
+260,route_preview,chart_available,0,boolean,Not in hyperspace after ascent,J260-R002 frame 96,Refused; no route estimate.
+260,ship,energy,14.8,display units,Fresh ascent state,J260-R002 frame 122,Direct display observation; this trial only.
+260,ship,cargo,19,%,Fresh ascent state,J260-R002 frame 122,Direct display observation; this trial only.
+260,ship,shield_active,0,boolean,Fresh ascent state,J260-R002 frame 122,Direct display observation; this trial only.
+260,ship,weapons_armed,0,boolean,Fresh ascent state,J260-R002 frame 122,Direct display observation; this trial only.
+260,ship,damage_reported,0,boolean,Fresh ascent state,J260-R002 frame 122,Direct display observation; this trial only.
+260,mining,quoted_gross,376,MU,Retained cobalt,J260-R002 frame 142,Calculated quote times volume; not realized sale.
+260,trade,titanium_volume,0,volume,Initial buy list,J260-R003 frame 40,Direct display observation; this trial only.
+260,trade,fuel_volume,13.4,volume,Initial buy list,J260-R003 frame 40,Direct display observation; this trial only.
+260,trade,balance,32749,MU,Initial buy list,J260-R003 frame 40,Direct display observation; this trial only.
+260,trade,titanium_volume,0,volume,"After requested 0.05, unchanged",J260-R003 frame 51,Direct display observation; this trial only.
+260,trade,fuel_volume,13.4,volume,"After requested 0.05, unchanged",J260-R003 frame 51,Direct display observation; this trial only.
+260,trade,balance,32749,MU,"After requested 0.05, unchanged",J260-R003 frame 51,Direct display observation; this trial only.
+260,trade,titanium_volume,0.1,volume,Actual 0.1 purchase,J260-R003 frame 59,Direct display observation; this trial only.
+260,trade,fuel_volume,13.4,volume,Actual 0.1 purchase,J260-R003 frame 59,Direct display observation; this trial only.
+260,trade,balance,32701,MU,Actual 0.1 purchase,J260-R003 frame 59,Direct display observation; this trial only.
+260,trade,titanium_volume,0,volume,Actual 0.1 sale,J260-R003 frame 93,Direct display observation; this trial only.
+260,trade,fuel_volume,13.4,volume,Actual 0.1 sale,J260-R003 frame 93,Direct display observation; this trial only.
+260,trade,balance,32725,MU,Actual 0.1 sale,J260-R003 frame 93,Direct display observation; this trial only.
+260,trade,requested_volume,0.05,volume,Entered in quantity prompt,J260-R003 frame 46,Request visible; no observed transaction.
+260,trade,buy_quote,480,MU/volume,Titanium,J260-R003 frame 40,Direct display observation; this trial only.
+260,trade,sell_quote,240,MU/volume,Titanium,J260-R003 frame 68,Direct display observation; this trial only.
+260,trade,purchase_debit,48,MU,Actual 0.1 purchase,J260-R003 frame 59,Calculated change from f40.
+260,trade,sale_proceeds,24,MU,Actual 0.1 sale,J260-R003 frame 93,Calculated change from f59.
+260,trade,net_cash_change,-24,MU,Roundtrip,J260-R003 frame 93,Calculated change from f40.
+260,trade,titanium_volume,0,volume,Independent station save reopen,J260-R009 frame 45,Direct display observation; this trial only.
+260,trade,fuel_volume,13.4,volume,Independent station save reopen,J260-R009 frame 45,Direct display observation; this trial only.
+260,trade,balance,32725,MU,Independent station save reopen,J260-R009 frame 45,Direct display observation; this trial only.
+260,exploration,orbit_departure,1,boolean,Left prior orbit,J260-R004 frame 57,Direct display observation; this trial only.
+260,exploration,orbit_confirmed,0,boolean,Approach visually overlapped disk; landing rejected,J260-R004 frame 153,Bounded unsuccessful approach; no landing.
+260,exploration,sensor_target_detected,0,boolean,Near apparent planetary overlap,J260-R004 frame 186,Bounded unsuccessful sensor target attempt.
+260,ship,sector_x,143,coordinate,Fresh post-approach status,J260-R004 frame 194,Direct display observation; this trial only.
+260,ship,sector_y,115,coordinate,Fresh post-approach status,J260-R004 frame 194,Direct display observation; this trial only.
+260,ship,energy,20.3,display units,Fresh post-approach status,J260-R004 frame 194,Direct display observation; this trial only.
+260,ship,cargo,20,%,Fresh post-approach status,J260-R004 frame 194,Direct display observation; this trial only.
+260,ship,shield_active,0,boolean,Fresh post-approach status,J260-R004 frame 194,Direct display observation; this trial only.
+260,ship,weapons_armed,0,boolean,Fresh post-approach status,J260-R004 frame 194,Direct display observation; this trial only.
+260,ship,damage_reported,0,boolean,Fresh post-approach status,J260-R004 frame 194,Direct display observation; this trial only.
