@@ -1,5 +1,10 @@
 # Changelog
 
+## Journal 269 — 2026-12-26
+
+- Added one archive, 9 runs, 915 capture records, 915 recorded SHA-256 matches, 821 attempted inputs, 156 curated observations; no new missing captures or digest mismatches.
+- Polar rover return, payload transport, contact scouting, completed resale and adverse combat; see findings for bounded unsuccessful trials.
+
 ## Journal 268 — 2026-12-26
 
 - Added one archive, 9 runs, 1097 capture records, 1097 recorded SHA-256 matches, 462 attempted inputs, 207 curated observations; no new missing captures or digest mismatches.

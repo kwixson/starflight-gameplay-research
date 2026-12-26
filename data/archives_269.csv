@@ -1,0 +1,2 @@
+journal,archive_filename,research_title,archive_bytes,archive_sha256,zip_crc,run_logs,capture_records,hash_match,hash_mismatch,file_missing,key_attempts,first_utc,last_utc,archive_crc32
+269,Starflight_Journal_269.zip,"Polar return, payload transport, contact scouting, station trade and adverse combat",4432563,fa06121c2f46d888e9d23d11eff93a1b52b30b0f5f5a98952f0fa4854cb6f572,pass,9,915,915,0,0,821,2026-12-26T20:22:34.565389+00:00,2026-12-26T20:36:50.340319+00:00,5b624898

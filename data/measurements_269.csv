@@ -1,0 +1,157 @@
+journal,category,metric,value,unit,context,source_reference,qualification
+269,fieldwork,latitude_display,88,deg N,Polar rover circuit,J269-R001 frame 91,Displayed readings; latitude rounds or saturates near pole; exact crossing unconfirmed.
+269,fieldwork,longitude_display,154,deg E,Polar rover circuit,J269-R001 frame 91,Displayed readings; latitude rounds or saturates near pole; exact crossing unconfirmed.
+269,fieldwork,energy,100,%,Polar rover circuit,J269-R001 frame 91,Displayed readings; latitude rounds or saturates near pole; exact crossing unconfirmed.
+269,fieldwork,efficiency,14,%,Polar rover circuit,J269-R001 frame 91,Displayed readings; latitude rounds or saturates near pole; exact crossing unconfirmed.
+269,fieldwork,ship_range,1,km,Polar rover circuit,J269-R001 frame 91,Displayed readings; latitude rounds or saturates near pole; exact crossing unconfirmed.
+269,fieldwork,vitality,100,%,Polar rover circuit,J269-R001 frame 91,Displayed readings; latitude rounds or saturates near pole; exact crossing unconfirmed.
+269,fieldwork,cargo_fill,0,%,Polar rover circuit,J269-R001 frame 91,Displayed readings; latitude rounds or saturates near pole; exact crossing unconfirmed.
+269,fieldwork,latitude_display,89,deg N,Polar rover circuit,J269-R001 frame 130,Displayed readings; latitude rounds or saturates near pole; exact crossing unconfirmed.
+269,fieldwork,longitude_display,154,deg E,Polar rover circuit,J269-R001 frame 130,Displayed readings; latitude rounds or saturates near pole; exact crossing unconfirmed.
+269,fieldwork,energy,98,%,Polar rover circuit,J269-R001 frame 130,Displayed readings; latitude rounds or saturates near pole; exact crossing unconfirmed.
+269,fieldwork,efficiency,14,%,Polar rover circuit,J269-R001 frame 130,Displayed readings; latitude rounds or saturates near pole; exact crossing unconfirmed.
+269,fieldwork,ship_range,2,km,Polar rover circuit,J269-R001 frame 130,Displayed readings; latitude rounds or saturates near pole; exact crossing unconfirmed.
+269,fieldwork,vitality,100,%,Polar rover circuit,J269-R001 frame 130,Displayed readings; latitude rounds or saturates near pole; exact crossing unconfirmed.
+269,fieldwork,cargo_fill,0,%,Polar rover circuit,J269-R001 frame 130,Displayed readings; latitude rounds or saturates near pole; exact crossing unconfirmed.
+269,fieldwork,latitude_display,90,deg N,Polar rover circuit,J269-R001 frame 138,Displayed readings; latitude rounds or saturates near pole; exact crossing unconfirmed.
+269,fieldwork,longitude_display,154,deg E,Polar rover circuit,J269-R001 frame 138,Displayed readings; latitude rounds or saturates near pole; exact crossing unconfirmed.
+269,fieldwork,energy,96,%,Polar rover circuit,J269-R001 frame 138,Displayed readings; latitude rounds or saturates near pole; exact crossing unconfirmed.
+269,fieldwork,efficiency,14,%,Polar rover circuit,J269-R001 frame 138,Displayed readings; latitude rounds or saturates near pole; exact crossing unconfirmed.
+269,fieldwork,ship_range,6,km,Polar rover circuit,J269-R001 frame 138,Displayed readings; latitude rounds or saturates near pole; exact crossing unconfirmed.
+269,fieldwork,vitality,100,%,Polar rover circuit,J269-R001 frame 138,Displayed readings; latitude rounds or saturates near pole; exact crossing unconfirmed.
+269,fieldwork,cargo_fill,0,%,Polar rover circuit,J269-R001 frame 138,Displayed readings; latitude rounds or saturates near pole; exact crossing unconfirmed.
+269,fieldwork,latitude_display,90,deg N,Polar rover circuit,J269-R001 frame 140,Displayed readings; latitude rounds or saturates near pole; exact crossing unconfirmed.
+269,fieldwork,longitude_display,154,deg E,Polar rover circuit,J269-R001 frame 140,Displayed readings; latitude rounds or saturates near pole; exact crossing unconfirmed.
+269,fieldwork,energy,95,%,Polar rover circuit,J269-R001 frame 140,Displayed readings; latitude rounds or saturates near pole; exact crossing unconfirmed.
+269,fieldwork,efficiency,14,%,Polar rover circuit,J269-R001 frame 140,Displayed readings; latitude rounds or saturates near pole; exact crossing unconfirmed.
+269,fieldwork,ship_range,7,km,Polar rover circuit,J269-R001 frame 140,Displayed readings; latitude rounds or saturates near pole; exact crossing unconfirmed.
+269,fieldwork,vitality,100,%,Polar rover circuit,J269-R001 frame 140,Displayed readings; latitude rounds or saturates near pole; exact crossing unconfirmed.
+269,fieldwork,cargo_fill,0,%,Polar rover circuit,J269-R001 frame 140,Displayed readings; latitude rounds or saturates near pole; exact crossing unconfirmed.
+269,fieldwork,latitude_display,89,deg N,Polar rover circuit,J269-R001 frame 148,Displayed readings; latitude rounds or saturates near pole; exact crossing unconfirmed.
+269,fieldwork,longitude_display,154,deg E,Polar rover circuit,J269-R001 frame 148,Displayed readings; latitude rounds or saturates near pole; exact crossing unconfirmed.
+269,fieldwork,energy,93,%,Polar rover circuit,J269-R001 frame 148,Displayed readings; latitude rounds or saturates near pole; exact crossing unconfirmed.
+269,fieldwork,efficiency,14,%,Polar rover circuit,J269-R001 frame 148,Displayed readings; latitude rounds or saturates near pole; exact crossing unconfirmed.
+269,fieldwork,ship_range,3,km,Polar rover circuit,J269-R001 frame 148,Displayed readings; latitude rounds or saturates near pole; exact crossing unconfirmed.
+269,fieldwork,vitality,100,%,Polar rover circuit,J269-R001 frame 148,Displayed readings; latitude rounds or saturates near pole; exact crossing unconfirmed.
+269,fieldwork,cargo_fill,0,%,Polar rover circuit,J269-R001 frame 148,Displayed readings; latitude rounds or saturates near pole; exact crossing unconfirmed.
+269,fieldwork,latitude_display,88,deg N,Polar rover circuit,J269-R001 frame 154,Displayed readings; latitude rounds or saturates near pole; exact crossing unconfirmed.
+269,fieldwork,longitude_display,154,deg E,Polar rover circuit,J269-R001 frame 154,Displayed readings; latitude rounds or saturates near pole; exact crossing unconfirmed.
+269,fieldwork,energy,91,%,Polar rover circuit,J269-R001 frame 154,Displayed readings; latitude rounds or saturates near pole; exact crossing unconfirmed.
+269,fieldwork,efficiency,14,%,Polar rover circuit,J269-R001 frame 154,Displayed readings; latitude rounds or saturates near pole; exact crossing unconfirmed.
+269,fieldwork,ship_range,0,km,Polar rover circuit,J269-R001 frame 154,Displayed readings; latitude rounds or saturates near pole; exact crossing unconfirmed.
+269,fieldwork,vitality,100,%,Polar rover circuit,J269-R001 frame 154,Displayed readings; latitude rounds or saturates near pole; exact crossing unconfirmed.
+269,fieldwork,cargo_fill,0,%,Polar rover circuit,J269-R001 frame 154,Displayed readings; latitude rounds or saturates near pole; exact crossing unconfirmed.
+269,fieldwork,energy_delta,-9,percentage points,Completed return at zero range,J269-R001 frame 154,"Derived 91 minus 100; mixed circuit, not isolated movement cost."
+269,exploration,gravity,0.4,G,Local planetary description,J269-R001 frame 94,Direct displayed observation; bounded trial.
+269,fieldwork,reboard_success,1,boolean,Actual return and boarding,J269-R001 frame 157,Direct displayed observation; bounded trial.
+269,mining,fuel,15.1,volume,Fresh landed manifest,J269-R001 frame 167,Direct displayed observation; bounded trial.
+269,mining,cobalt,8.2,volume,Fresh loaded manifest,J269-R002 frame 36,Direct displayed observation; bounded trial.
+269,mining,silver,7.5,volume,Fresh loaded manifest,J269-R002 frame 36,Direct displayed observation; bounded trial.
+269,mining,rhodium,2.7,volume,Fresh loaded manifest,J269-R002 frame 36,Direct displayed observation; bounded trial.
+269,mining,fuel,15.1,volume,Fresh loaded manifest,J269-R002 frame 36,Direct displayed observation; bounded trial.
+269,mining,cobalt,8.2,volume,Fresh loaded manifest,J269-R002 frame 69,Direct displayed observation; bounded trial.
+269,mining,silver,7.5,volume,Fresh loaded manifest,J269-R002 frame 69,Direct displayed observation; bounded trial.
+269,mining,rhodium,2.7,volume,Fresh loaded manifest,J269-R002 frame 69,Direct displayed observation; bounded trial.
+269,mining,fuel,15.0,volume,Fresh loaded manifest,J269-R002 frame 69,Direct displayed observation; bounded trial.
+269,mining,cobalt,8.2,volume,Fresh loaded manifest,J269-R002 frame 159,Direct displayed observation; bounded trial.
+269,mining,silver,7.5,volume,Fresh loaded manifest,J269-R002 frame 159,Direct displayed observation; bounded trial.
+269,mining,rhodium,2.7,volume,Fresh loaded manifest,J269-R002 frame 159,Direct displayed observation; bounded trial.
+269,mining,fuel,15.0,volume,Fresh loaded manifest,J269-R002 frame 159,Direct displayed observation; bounded trial.
+269,navigation,fuel_delta,-0.1,volume,Landed to local system,J269-R002 frame 159,Derived displayed precision; not isolated ascent cost.
+269,navigation,ascent_success,1,boolean,Payload transport branch,J269-R002 frame 62,Actual tested transition or refusal; no delivery or hyperspace arrival.
+269,navigation,disembark_success,0,boolean,Payload transport branch,J269-R002 frame 90,Actual tested transition or refusal; no delivery or hyperspace arrival.
+269,navigation,chart_access,0,boolean,Payload transport branch,J269-R002 frame 112,Actual tested transition or refusal; no delivery or hyperspace arrival.
+269,navigation,orbit_departure_success,1,boolean,Payload transport branch,J269-R002 frame 118,Actual tested transition or refusal; no delivery or hyperspace arrival.
+269,navigation,chart_access,0,boolean,Payload transport branch,J269-R002 frame 134,Actual tested transition or refusal; no delivery or hyperspace arrival.
+269,exploration,sector_x,175,sector,Local system overview,J269-R002 frame 118,Direct displayed observation; bounded trial.
+269,exploration,sector_y,94,sector,Local system overview,J269-R002 frame 118,Direct displayed observation; bounded trial.
+269,exploration,ecosphere_min,1,orbit,Local system overview,J269-R002 frame 118,Direct displayed observation; bounded trial.
+269,exploration,ecosphere_max,3,orbit,Local system overview,J269-R002 frame 118,Direct displayed observation; bounded trial.
+269,navigation,sector_x,145,sector,Scout route,J269-R003 frame 33,Displayed status; moving readout can lag.
+269,navigation,sector_y,107,sector,Scout route,J269-R003 frame 33,Displayed status; moving readout can lag.
+269,navigation,energy,26.2,display units,Scout route,J269-R003 frame 33,Displayed status; moving readout can lag.
+269,navigation,sector_x,150,sector,Scout route,J269-R003 frame 41,Displayed status; moving readout can lag.
+269,navigation,sector_y,112,sector,Scout route,J269-R003 frame 41,Displayed status; moving readout can lag.
+269,navigation,energy,26.14,display units,Scout route,J269-R003 frame 41,Displayed status; moving readout can lag.
+269,navigation,sector_x,154,sector,Scout route,J269-R003 frame 46,Displayed status; moving readout can lag.
+269,navigation,sector_y,116,sector,Scout route,J269-R003 frame 46,Displayed status; moving readout can lag.
+269,navigation,energy,21.6,display units,Scout route,J269-R003 frame 46,Displayed status; moving readout can lag.
+269,navigation,sector_x,158,sector,Scout route,J269-R003 frame 53,Displayed status; moving readout can lag.
+269,navigation,sector_y,116,sector,Scout route,J269-R003 frame 53,Displayed status; moving readout can lag.
+269,navigation,energy,20,display units,Scout route,J269-R003 frame 53,Displayed status; moving readout can lag.
+269,navigation,sector_x,160,sector,Scout route,J269-R003 frame 60,Displayed status; moving readout can lag.
+269,navigation,sector_y,116,sector,Scout route,J269-R003 frame 60,Displayed status; moving readout can lag.
+269,navigation,energy,18.8,display units,Scout route,J269-R003 frame 60,Displayed status; moving readout can lag.
+269,navigation,sector_x,162,sector,Scout route,J269-R003 frame 67,Displayed status; moving readout can lag.
+269,navigation,sector_y,114,sector,Scout route,J269-R003 frame 67,Displayed status; moving readout can lag.
+269,navigation,energy,17.5,display units,Scout route,J269-R003 frame 67,Displayed status; moving readout can lag.
+269,navigation,sector_x,165,sector,Scout route,J269-R003 frame 74,Displayed status; moving readout can lag.
+269,navigation,sector_y,114,sector,Scout route,J269-R003 frame 74,Displayed status; moving readout can lag.
+269,navigation,energy,16.2,display units,Scout route,J269-R003 frame 74,Displayed status; moving readout can lag.
+269,navigation,sector_x,165,sector,Scout route,J269-R003 frame 92,Displayed status; moving readout can lag.
+269,navigation,sector_y,114,sector,Scout route,J269-R003 frame 92,Displayed status; moving readout can lag.
+269,navigation,energy,16.1,display units,Scout route,J269-R003 frame 92,Displayed status; moving readout can lag.
+269,navigation,destination_x,198,sector,Chart cursor estimate only,J269-R003 frame 79,Destination not traveled.
+269,navigation,destination_y,107,sector,Chart cursor estimate only,J269-R003 frame 79,Destination not traveled.
+269,navigation,distance_estimate,33,display units,Chart cursor estimate only,J269-R003 frame 79,Destination not traveled.
+269,navigation,fuel_estimate,15,display units,Chart cursor estimate only,J269-R003 frame 79,Destination not traveled.
+269,navigation,energy_delta,-10.1,display units,Mixed route interval,J269-R003 frame 92,Derived 16.1 minus 26.2; no isolated travel rate.
+269,communication,motion_detected,1,boolean,Fresh motion alert,J269-R003 frame 92,Direct displayed observation; bounded trial.
+269,communication,recipient_available,0,boolean,Actual hail,J269-R003 frame 104,"Negative trial; no available recipient, not proof region empty."
+269,story,reported_initial_funding,12000,MU,"Historical report, not current account",J269-R004 frame 57,Direct displayed observation; bounded trial.
+269,story,reported_approximate_distance,20,sectors,Historical in-game notice,J269-R004 frame 101,Paraphrased reported lead; not verified physical site.
+269,story,reported_approximate_distance,40,sectors,Historical in-game notice,J269-R004 frame 107,Paraphrased reported lead; not verified physical site.
+269,crew,science,203,skill points,Current human record,J269-R004 frame 141,Direct displayed observation; bounded trial.
+269,crew,navigation,30,skill points,Current human record,J269-R004 frame 141,Direct displayed observation; bounded trial.
+269,crew,engineering,30,skill points,Current human record,J269-R004 frame 141,Direct displayed observation; bounded trial.
+269,crew,communication,30,skill points,Current human record,J269-R004 frame 141,Direct displayed observation; bounded trial.
+269,crew,medicine,30,skill points,Current human record,J269-R004 frame 141,Direct displayed observation; bounded trial.
+269,crew,durability,6,display units,Current human record,J269-R004 frame 141,Direct displayed observation; bounded trial.
+269,crew,learning,9,display units,Current human record,J269-R004 frame 141,Direct displayed observation; bounded trial.
+269,crew,vitality,100,%,Current human record,J269-R004 frame 141,Direct displayed observation; bounded trial.
+269,trade,cash,6465,MU,Fresh sell manifest,J269-R004 frame 172,Direct displayed observation; bounded trial.
+269,trade,aluminum,1.7,volume,Fresh sell manifest,J269-R004 frame 172,Direct displayed observation; bounded trial.
+269,trade,aluminum_sale_quote,220,MU/volume,Fresh sell manifest,J269-R004 frame 172,Direct displayed observation; bounded trial.
+269,trade,chromium,3.5,volume,Fresh sell manifest,J269-R004 frame 172,Direct displayed observation; bounded trial.
+269,trade,promethium,2.2,volume,Fresh sell manifest,J269-R004 frame 172,Direct displayed observation; bounded trial.
+269,trade,fuel,13.4,volume,Fresh sell manifest,J269-R004 frame 172,Direct displayed observation; bounded trial.
+269,trade,artifact,0.2,volume,Fresh sell manifest,J269-R004 frame 172,Direct displayed observation; bounded trial.
+269,trade,cash,6839,MU,Actual full sale,J269-R004 frame 182,Direct displayed observation; bounded trial.
+269,trade,aluminum,0,volume,Actual full sale,J269-R004 frame 182,Direct displayed observation; bounded trial.
+269,trade,aluminum_buy_quote,440,MU/volume,Fresh buy quotes,J269-R004 frame 189,Direct displayed observation; bounded trial.
+269,trade,fuel_buy_quote,1000,MU/volume,Fresh buy quotes,J269-R004 frame 189,Direct displayed observation; bounded trial.
+269,trade,cash,6539,MU,Actual fuel purchase,J269-R004 frame 223,Direct displayed observation; bounded trial.
+269,trade,fuel,13.7,volume,Actual fuel purchase,J269-R004 frame 223,Direct displayed observation; bounded trial.
+269,trade,cash,6539,MU,Fresh ending sell manifest,J269-R004 frame 230,Direct displayed observation; bounded trial.
+269,trade,aluminum,0,volume,Fresh ending sell manifest,J269-R004 frame 230,Direct displayed observation; bounded trial.
+269,trade,chromium,3.5,volume,Fresh ending sell manifest,J269-R004 frame 230,Direct displayed observation; bounded trial.
+269,trade,promethium,2.2,volume,Fresh ending sell manifest,J269-R004 frame 230,Direct displayed observation; bounded trial.
+269,trade,fuel,13.7,volume,Fresh ending sell manifest,J269-R004 frame 230,Direct displayed observation; bounded trial.
+269,trade,artifact,0.2,volume,Fresh ending sell manifest,J269-R004 frame 230,Direct displayed observation; bounded trial.
+269,trade,aluminum_sale_proceeds,374,MU,Derived from completed transactions,J269-R004 frame 182,6839 minus 6465
+269,trade,aluminum_realized_loss,374,MU,Derived from completed transactions,J269-R004 frame 182,748 earlier debit J268-R003 f84 minus 374 actual proceeds
+269,trade,fuel_debit,300,MU,Derived from completed transactions,J269-R004 frame 223,6839 minus 6539
+269,trade,fuel_added,0.3,volume,Derived from completed transactions,J269-R004 frame 230,13.7 minus 13.4
+269,trade,net_cash_delta,74,MU,Derived from completed transactions,J269-R004 frame 230,6539 minus 6465; not overall profitability
+269,combat,sector_x,110,sector,Hazardous reopening,J269-R005 frame 33,Direct displayed observation; bounded trial.
+269,combat,sector_y,144,sector,Hazardous reopening,J269-R005 frame 33,Direct displayed observation; bounded trial.
+269,combat,critical_wound_visible,1,boolean,Hazardous reopening,J269-R005 frame 33,Direct displayed observation; bounded trial.
+269,combat,severe_damage_visible,1,boolean,Hazardous reopening,J269-R005 frame 33,Direct displayed observation; bounded trial.
+269,combat,hull_destroyed,1,boolean,Fatal branch,J269-R005 frame 36,"Explicit game over; no normal save, no inference of shot count or probability."
+269,navigation,sector_x,165,sector,Fresh reopened scout,J269-R006 frame 20,Direct displayed observation; bounded trial.
+269,navigation,sector_y,114,sector,Fresh reopened scout,J269-R006 frame 20,Direct displayed observation; bounded trial.
+269,navigation,energy,16.1,display units,Fresh reopened scout,J269-R006 frame 20,Direct displayed observation; bounded trial.
+269,navigation,damage_visible,0,boolean,Fresh reopened scout,J269-R006 frame 20,Direct displayed observation; bounded trial.
+269,mining,cobalt,8.2,volume,Fresh reopened payload,J269-R007 frame 34,Direct displayed observation; bounded trial.
+269,mining,silver,7.5,volume,Fresh reopened payload,J269-R007 frame 34,Direct displayed observation; bounded trial.
+269,mining,rhodium,2.7,volume,Fresh reopened payload,J269-R007 frame 34,Direct displayed observation; bounded trial.
+269,mining,fuel,15.0,volume,Fresh reopened payload,J269-R007 frame 34,Direct displayed observation; bounded trial.
+269,fieldwork,latitude_display,88,deg N,Fresh reopened landing,J269-R008 frame 33,Direct displayed observation; bounded trial.
+269,fieldwork,longitude_display,154,deg E,Fresh reopened landing,J269-R008 frame 33,Direct displayed observation; bounded trial.
+269,fieldwork,fuel,15.1,volume,Fresh reopened landing,J269-R008 frame 33,Direct displayed observation; bounded trial.
+269,trade,cash,6539,MU,Fresh reopened sell manifest,J269-R009 frame 34,Direct displayed observation; bounded trial.
+269,trade,aluminum,0,volume,Fresh reopened sell manifest,J269-R009 frame 34,Direct displayed observation; bounded trial.
+269,trade,chromium,3.5,volume,Fresh reopened sell manifest,J269-R009 frame 34,Direct displayed observation; bounded trial.
+269,trade,promethium,2.2,volume,Fresh reopened sell manifest,J269-R009 frame 34,Direct displayed observation; bounded trial.
+269,trade,fuel,13.7,volume,Fresh reopened sell manifest,J269-R009 frame 34,Direct displayed observation; bounded trial.
+269,trade,artifact,0.2,volume,Fresh reopened sell manifest,J269-R009 frame 34,Direct displayed observation; bounded trial.
