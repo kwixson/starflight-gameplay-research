@@ -1,5 +1,10 @@
 # Changelog
 
+## Journal 252 — 2026-12-25
+
+- Added one archive, 10 runs, 874 capture records, 874 recorded SHA-256 matches, 651 attempted inputs, 95 curated observations; no new missing captures or digest mismatches.
+- Frozen-world prospect, biological repeat-record test, contact and transaction ledger; see findings for bounded unsuccessful trials.
+
 ## Journal 251 — 2026-12-25
 
 - Added one archive, 9 runs, 748 capture records, 748 recorded SHA-256 matches, 732 attempted inputs, 79 curated observations; no new missing captures or digest mismatches.

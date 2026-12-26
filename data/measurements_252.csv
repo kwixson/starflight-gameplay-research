@@ -1,0 +1,96 @@
+journal,category,metric,value,unit,context,source_reference,qualification
+252,surface,gravity,0.4,g,Frozen planet orbital survey,J252-R001 frame 42,Direct display observation; this trial only.
+252,surface,latitude,-13,deg,Distinct landing site,J252-R001 frame 87,Direct display observation; this trial only.
+252,surface,longitude,122,deg,Distinct landing site,J252-R001 frame 87,Direct display observation; this trial only.
+252,surface,energy,100,%,Rover initial sample,J252-R001 frame 126,Direct display observation; this trial only.
+252,surface,efficiency,83,%,Rover initial sample,J252-R001 frame 126,Direct display observation; this trial only.
+252,surface,vitality,100,%,Rover initial sample,J252-R001 frame 126,Direct display observation; this trial only.
+252,surface,cargo,0,%,Rover initial sample,J252-R001 frame 126,Direct display observation; this trial only.
+252,surface,ship_range,1,km,Rover initial sample,J252-R001 frame 126,Direct display observation; this trial only.
+252,surface,energy,99,%,Intermediate sample,J252-R001 frame 141,Direct display observation; this trial only.
+252,surface,efficiency,62,%,Intermediate sample,J252-R001 frame 141,Direct display observation; this trial only.
+252,surface,ship_range,1,km,Intermediate sample,J252-R001 frame 141,Direct display observation; this trial only.
+252,surface,energy,98,%,Intermediate sample,J252-R001 frame 148,Direct display observation; this trial only.
+252,surface,efficiency,80,%,Intermediate sample,J252-R001 frame 148,Direct display observation; this trial only.
+252,surface,ship_range,2,km,Intermediate sample,J252-R001 frame 148,Direct display observation; this trial only.
+252,surface,energy,98,%,Return sample,J252-R001 frame 157,Efficiency varied across local samples; cause not established.
+252,surface,efficiency,14,%,Return sample,J252-R001 frame 157,Efficiency varied across local samples; cause not established.
+252,surface,vitality,100,%,Return sample,J252-R001 frame 157,Efficiency varied across local samples; cause not established.
+252,surface,ship_range,1,km,Return sample,J252-R001 frame 157,Efficiency varied across local samples; cause not established.
+252,mining,recovered_mineral,0,observed transfers,Bounded frozen-world survey,J252-R001 frame 167,No recovery observed in this trial; not proof of resource absence.
+252,biology,biodata_rows,1,count,First actual organism record,J252-R002 frame 91,Direct display observation; this trial only.
+252,biology,biodata_volume,0.0,display units,First actual organism record,J252-R002 frame 91,Direct display observation; this trial only.
+252,biology,biodata_value,127,MU,First actual organism record,J252-R002 frame 91,Direct display observation; this trial only.
+252,biology,biodata_rows,1,count,After second actual record action,J252-R002 frame 122,No extra row observed; replacement vs no-op unresolved.
+252,biology,biodata_volume,0.0,display units,After second actual record action,J252-R002 frame 122,No extra row observed; replacement vs no-op unresolved.
+252,biology,biodata_value,127,MU,After second actual record action,J252-R002 frame 122,No extra row observed; replacement vs no-op unresolved.
+252,biology,biodata_rows,1,count,Returned to ship,J252-R002 frame 147,Direct display observation; this trial only.
+252,biology,biodata_volume,0.0,display units,Returned to ship,J252-R002 frame 147,Direct display observation; this trial only.
+252,biology,biodata_value,127,MU,Returned to ship,J252-R002 frame 147,Direct display observation; this trial only.
+252,biology,fuel,12.5,display units,Returned to ship,J252-R002 frame 147,Direct display observation; this trial only.
+252,contact,sector_x,150,coordinate,Before passive observation,J252-R003 frame 30,Direct display observation; this trial only.
+252,contact,sector_y,98,coordinate,Before passive observation,J252-R003 frame 30,Direct display observation; this trial only.
+252,contact,energy,15.4,display units,Before passive observation,J252-R003 frame 30,Direct display observation; this trial only.
+252,contact,cargo,15,%,Before passive observation,J252-R003 frame 30,Direct display observation; this trial only.
+252,contact,outgoing_inputs,0,count,Two passive capture windows,J252-R003 frame 32,Passive messages observed; not an inferred protocol.
+252,contact,energy,15.4,display units,After passive observation,J252-R003 frame 32,Direct display observation; this trial only.
+252,contact,energy,15.4,display units,Explicit termination,J252-R003 frame 41,Direct display observation; this trial only.
+252,contact,available_recipient,0,display indication,Second immediate hail after end,J252-R003 frame 60,No recipient in this trial; not evidence of global absence.
+252,navigation,estimated_distance,5,display units,Uncommitted initial chart selection,J252-R004 frame 40,Direct display observation; this trial only.
+252,navigation,estimated_fuel,2,display units,Uncommitted initial chart selection,J252-R004 frame 40,Direct display observation; this trial only.
+252,navigation,estimated_distance,96,display units,Uncommitted overshoot,J252-R004 frame 45,"Cursor selection only, not travel."
+252,navigation,estimated_fuel,46,display units,Uncommitted overshoot,J252-R004 frame 45,"Cursor selection only, not travel."
+252,navigation,target_x,132,coordinate,Selected nearby chart target,J252-R004 frame 84,Direct display observation; this trial only.
+252,navigation,target_y,116,coordinate,Selected nearby chart target,J252-R004 frame 84,Direct display observation; this trial only.
+252,navigation,estimated_distance,6,display units,Selected nearby chart target,J252-R004 frame 84,Direct display observation; this trial only.
+252,navigation,estimated_fuel,2,display units,Selected nearby chart target,J252-R004 frame 84,Direct display observation; this trial only.
+252,navigation,sector_x,138,coordinate,Actual positions during attempted approach,J252-R004 frame 113,Direct display observation; this trial only.
+252,navigation,sector_y,114,coordinate,Actual positions during attempted approach,J252-R004 frame 113,Direct display observation; this trial only.
+252,navigation,sector_x,137,coordinate,Actual positions during attempted approach,J252-R004 frame 120,Direct display observation; this trial only.
+252,navigation,sector_y,114,coordinate,Actual positions during attempted approach,J252-R004 frame 120,Direct display observation; this trial only.
+252,navigation,sector_x,135,coordinate,Actual positions during attempted approach,J252-R004 frame 123,Direct display observation; this trial only.
+252,navigation,sector_y,116,coordinate,Actual positions during attempted approach,J252-R004 frame 123,Direct display observation; this trial only.
+252,navigation,sector_x,134,coordinate,Actual positions during attempted approach,J252-R004 frame 126,Direct display observation; this trial only.
+252,navigation,sector_y,116,coordinate,Actual positions during attempted approach,J252-R004 frame 126,Direct display observation; this trial only.
+252,navigation,sector_x,133,coordinate,Actual positions during attempted approach,J252-R004 frame 129,Direct display observation; this trial only.
+252,navigation,sector_y,116,coordinate,Actual positions during attempted approach,J252-R004 frame 129,Direct display observation; this trial only.
+252,contact,sector_x,133,coordinate,Unsolicited recognizable Veloxi contact,J252-R004 frame 136,No target arrival or completed exchange established.
+252,contact,sector_y,116,coordinate,Unsolicited recognizable Veloxi contact,J252-R004 frame 136,No target arrival or completed exchange established.
+252,trade,purchase_debit,30000,MU,Independent post-purchase ledger,J252-R005 frame 46,Ledger confirms debit; displayed rate is not measured interest.
+252,trade,balance,2473,MU,Independent post-purchase ledger,J252-R005 frame 46,Ledger confirms debit; displayed rate is not measured interest.
+252,trade,displayed_rate,12,%,Independent post-purchase ledger,J252-R005 frame 46,Ledger confirms debit; displayed rate is not measured interest.
+252,crew,engineering,30,skill,Before engineering training,J252-R005 frame 93,Direct display observation; this trial only.
+252,crew,science,59,skill,Before engineering training,J252-R005 frame 93,Direct display observation; this trial only.
+252,crew,navigation,30,skill,Before engineering training,J252-R005 frame 93,Direct display observation; this trial only.
+252,crew,communications,30,skill,Before engineering training,J252-R005 frame 93,Direct display observation; this trial only.
+252,crew,medicine,30,skill,Before engineering training,J252-R005 frame 93,Direct display observation; this trial only.
+252,crew,learning,9,display units,Before engineering training,J252-R005 frame 93,Direct display observation; this trial only.
+252,crew,vitality,100,%,Before engineering training,J252-R005 frame 93,Direct display observation; this trial only.
+252,crew,balance,2473,MU,Training quote,J252-R005 frame 106,Direct display observation; this trial only.
+252,crew,unit_cost,300,MU/session,Training quote,J252-R005 frame 106,Direct display observation; this trial only.
+252,crew,max_sessions,8,count,Training quote,J252-R005 frame 106,Direct display observation; this trial only.
+252,crew,engineering,48,skill,After two completed sessions,J252-R005 frame 112,Actual training; task performance not measured.
+252,crew,vitality,100,%,After two completed sessions,J252-R005 frame 112,Actual training; task performance not measured.
+252,crew,science,59,skill,After two completed sessions,J252-R005 frame 112,Actual training; task performance not measured.
+252,crew,navigation,30,skill,After two completed sessions,J252-R005 frame 112,Actual training; task performance not measured.
+252,crew,communications,30,skill,After two completed sessions,J252-R005 frame 112,Actual training; task performance not measured.
+252,crew,medicine,30,skill,After two completed sessions,J252-R005 frame 112,Actual training; task performance not measured.
+252,crew,balance,1873,MU,Fresh post-training quote,J252-R005 frame 122,Direct display observation; this trial only.
+252,crew,unit_cost,300,MU/session,Fresh post-training quote,J252-R005 frame 122,Direct display observation; this trial only.
+252,crew,max_sessions,6,count,Fresh post-training quote,J252-R005 frame 122,Direct display observation; this trial only.
+252,crew,cost_delta,600,MU,Difference between before and after quotes,J252-R005 frame 122,"Calculated from f106 and f122, two completed sessions; not a separate ledger entry."
+252,biology,biodata_rows,1,count,Independent reopened ship manifest,J252-R007 frame 34,Direct display observation; this trial only.
+252,biology,biodata_volume,0.0,display units,Independent reopened ship manifest,J252-R007 frame 34,Direct display observation; this trial only.
+252,biology,biodata_value,127,MU,Independent reopened ship manifest,J252-R007 frame 34,Direct display observation; this trial only.
+252,biology,fuel,12.5,display units,Independent reopened ship manifest,J252-R007 frame 34,Direct display observation; this trial only.
+252,navigation,sector_x,133,coordinate,Fresh status during new encounter,J252-R004 frame 164,"Fresh status; no damage indicated, shields down, weapons unarmed. Prior source 20.80 is not a controlled start measurement."
+252,navigation,sector_y,116,coordinate,Fresh status during new encounter,J252-R004 frame 164,"Fresh status; no damage indicated, shields down, weapons unarmed. Prior source 20.80 is not a controlled start measurement."
+252,navigation,energy,17.8,display units,Fresh status during new encounter,J252-R004 frame 164,"Fresh status; no damage indicated, shields down, weapons unarmed. Prior source 20.80 is not a controlled start measurement."
+252,navigation,cargo,17,%,Fresh status during new encounter,J252-R004 frame 164,"Fresh status; no damage indicated, shields down, weapons unarmed. Prior source 20.80 is not a controlled start measurement."
+252,surface,latitude,-13,deg,Independently reopened landed location,J252-R008 frame 30,Direct display observation; this trial only.
+252,surface,longitude,122,deg,Independently reopened landed location,J252-R008 frame 30,Direct display observation; this trial only.
+252,crew,engineering,48,skill,Independently reopened personnel record,J252-R009 frame 6,Direct display observation; this trial only.
+252,navigation,sector_x,133,coordinate,Independently reopened contact location,J252-R010 frame 18,Retained displayed status; active exchange not freshly tested.
+252,navigation,sector_y,116,coordinate,Independently reopened contact location,J252-R010 frame 18,Retained displayed status; active exchange not freshly tested.
+252,navigation,energy,17.8,display units,Independently reopened contact location,J252-R010 frame 18,Retained displayed status; active exchange not freshly tested.
+252,navigation,cargo,17,%,Independently reopened contact location,J252-R010 frame 18,Retained displayed status; active exchange not freshly tested.

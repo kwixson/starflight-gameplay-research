@@ -1,0 +1,2 @@
+journal,archive_filename,research_title,archive_bytes,archive_sha256,zip_crc,run_logs,capture_records,hash_match,hash_mismatch,file_missing,key_attempts,first_utc,last_utc,archive_crc32
+252,Starflight_Journal_252.zip,"Frozen-world prospect, repeat biological record, contact closure, route encounter, transaction ledger and training",5013871,a0ed1af9e27ba5e63c17f45b219ffc728839116cedc4667a2bc32a430b45b039,pass,10,874,874,0,0,651,2026-12-26T03:30:22.355222+00:00,2026-12-26T03:40:39.173692+00:00,95edbd6f
