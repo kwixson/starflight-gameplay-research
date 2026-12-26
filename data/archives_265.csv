@@ -1,0 +1,2 @@
+journal,archive_filename,research_title,archive_bytes,archive_sha256,zip_crc,run_logs,capture_records,hash_match,hash_mismatch,file_missing,key_attempts,first_utc,last_utc,archive_crc32
+265,Starflight_Journal_265.zip,"Mineral revisit, specialist assignment, commerce, scouting and repair",4774677,a1610b4751eb6c976c5420e703ea5790befe950acde9a31564632331923f08cb,pass,10,919,919,0,0,431,2026-12-26T16:27:44.935887+00:00,2026-12-26T16:36:10.114980+00:00,6bc1718b

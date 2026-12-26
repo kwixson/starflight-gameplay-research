@@ -1,0 +1,144 @@
+journal,category,metric,value,unit,context,source_reference,qualification
+265,crew,human_roles,6,roles,Original roster and human record,J265-R001 frame 53,Direct displayed observation; portion of one bounded trial.
+265,crew,engineering,30,skill,Original roster and human record,J265-R001 frame 53,Direct displayed observation; portion of one bounded trial.
+265,crew,science,59,skill,Original roster and human record,J265-R001 frame 53,Direct displayed observation; portion of one bounded trial.
+265,crew,navigation,30,skill,Original roster and human record,J265-R001 frame 53,Direct displayed observation; portion of one bounded trial.
+265,crew,communications,30,skill,Original roster and human record,J265-R001 frame 53,Direct displayed observation; portion of one bounded trial.
+265,crew,medicine,30,skill,Original roster and human record,J265-R001 frame 53,Direct displayed observation; portion of one bounded trial.
+265,crew,vitality,100,%,Original roster and human record,J265-R001 frame 53,Direct displayed observation; portion of one bounded trial.
+265,crew,durability,6,display units,Original roster and human record,J265-R001 frame 53,Direct displayed observation; portion of one bounded trial.
+265,crew,learning_rate,9,display units,Original roster and human record,J265-R001 frame 53,Direct displayed observation; portion of one bounded trial.
+265,crew,file_slot,2,slot,Candidate specialist selected for engineer role,J265-R001 frame 66,Direct displayed observation; portion of one bounded trial.
+265,crew,engineering,62,skill,Candidate specialist selected for engineer role,J265-R001 frame 66,Direct displayed observation; portion of one bounded trial.
+265,crew,science,30,skill,Candidate specialist selected for engineer role,J265-R001 frame 66,Direct displayed observation; portion of one bounded trial.
+265,crew,navigation,50,skill,Candidate specialist selected for engineer role,J265-R001 frame 66,Direct displayed observation; portion of one bounded trial.
+265,crew,communications,0,skill,Candidate specialist selected for engineer role,J265-R001 frame 66,Direct displayed observation; portion of one bounded trial.
+265,crew,medicine,0,skill,Candidate specialist selected for engineer role,J265-R001 frame 66,Direct displayed observation; portion of one bounded trial.
+265,crew,vitality,100,%,Candidate specialist selected for engineer role,J265-R001 frame 66,Direct displayed observation; portion of one bounded trial.
+265,crew,durability,8,display units,Candidate specialist selected for engineer role,J265-R001 frame 66,Direct displayed observation; portion of one bounded trial.
+265,crew,learning_rate,6,display units,Candidate specialist selected for engineer role,J265-R001 frame 66,Direct displayed observation; portion of one bounded trial.
+265,crew,engineering_skill_difference,32,skill points,Selected specialist vs human,J265-R001 frame 66,Derived 62 minus 30 from f66/f53; not measured performance.
+265,crew,human_roles,5,roles,"One specialist assignment, remaining roles human",J265-R001 frame 78,Direct displayed observation; portion of one bounded trial.
+265,crew,specialist_roles,1,role,"One specialist assignment, remaining roles human",J265-R001 frame 78,Direct displayed observation; portion of one bounded trial.
+265,crew,specialist_engineer,1,boolean,"One specialist assignment, remaining roles human",J265-R001 frame 78,Direct displayed observation; portion of one bounded trial.
+265,crew,human_roles,5,roles,"One specialist assignment, remaining roles human",J265-R001 frame 86,Direct displayed observation; portion of one bounded trial.
+265,crew,specialist_roles,1,role,"One specialist assignment, remaining roles human",J265-R001 frame 86,Direct displayed observation; portion of one bounded trial.
+265,crew,specialist_engineer,1,boolean,"One specialist assignment, remaining roles human",J265-R001 frame 86,Direct displayed observation; portion of one bounded trial.
+265,crew,human_roles,5,roles,"One specialist assignment, remaining roles human",J265-R006 frame 26,Direct displayed observation; portion of one bounded trial.
+265,crew,specialist_roles,1,role,"One specialist assignment, remaining roles human",J265-R006 frame 26,Direct displayed observation; portion of one bounded trial.
+265,crew,specialist_engineer,1,boolean,"One specialist assignment, remaining roles human",J265-R006 frame 26,Direct displayed observation; portion of one bounded trial.
+265,mining,promethium,9.2,volume,Fresh ship manifest before revisit/after ascent,J265-R002 frame 42,Direct displayed observation; portion of one bounded trial.
+265,mining,fuel,13.4,volume,Fresh ship manifest before revisit/after ascent,J265-R002 frame 42,Direct displayed observation; portion of one bounded trial.
+265,mining,promethium_quoted_value,300,MU/volume,Fresh ship manifest before revisit/after ascent,J265-R002 frame 42,Direct displayed observation; portion of one bounded trial.
+265,mining,promethium,9.2,volume,Fresh ship manifest before revisit/after ascent,J265-R002 frame 152,Direct displayed observation; portion of one bounded trial.
+265,mining,fuel,13.4,volume,Fresh ship manifest before revisit/after ascent,J265-R002 frame 152,Direct displayed observation; portion of one bounded trial.
+265,mining,promethium_quoted_value,300,MU/volume,Fresh ship manifest before revisit/after ascent,J265-R002 frame 152,Direct displayed observation; portion of one bounded trial.
+265,mining,latitude,10,deg N,Rover start at same landing region,J265-R002 frame 71,Direct displayed observation; portion of one bounded trial.
+265,mining,longitude,4,deg E,Rover start at same landing region,J265-R002 frame 71,Direct displayed observation; portion of one bounded trial.
+265,mining,rover_energy,100,%,Rover start at same landing region,J265-R002 frame 71,Direct displayed observation; portion of one bounded trial.
+265,mining,rover_efficiency,19,%,Rover start at same landing region,J265-R002 frame 71,Direct displayed observation; portion of one bounded trial.
+265,mining,rover_load,0,%,Rover start at same landing region,J265-R002 frame 71,Direct displayed observation; portion of one bounded trial.
+265,mining,vitality,100,%,Rover start at same landing region,J265-R002 frame 71,Direct displayed observation; portion of one bounded trial.
+265,mining,ship_range,1,km,Rover start at same landing region,J265-R002 frame 71,Direct displayed observation; portion of one bounded trial.
+265,mining,latitude,10,deg N,Same displayed region and ship range as positive J264 R002 f159,J265-R002 frame 86,Direct displayed observation; portion of one bounded trial.
+265,mining,longitude,3,deg E,Same displayed region and ship range as positive J264 R002 f159,J265-R002 frame 86,Direct displayed observation; portion of one bounded trial.
+265,mining,rover_energy,98,%,Same displayed region and ship range as positive J264 R002 f159,J265-R002 frame 86,Direct displayed observation; portion of one bounded trial.
+265,mining,rover_efficiency,19,%,Same displayed region and ship range as positive J264 R002 f159,J265-R002 frame 86,Direct displayed observation; portion of one bounded trial.
+265,mining,rover_load,0,%,Same displayed region and ship range as positive J264 R002 f159,J265-R002 frame 86,Direct displayed observation; portion of one bounded trial.
+265,mining,vitality,100,%,Same displayed region and ship range as positive J264 R002 f159,J265-R002 frame 86,Direct displayed observation; portion of one bounded trial.
+265,mining,ship_range,5,km,Same displayed region and ship range as positive J264 R002 f159,J265-R002 frame 86,Direct displayed observation; portion of one bounded trial.
+265,mining,local_promethium_listing_present,0,boolean,Prior positive site revisit,J265-R002 frame 86,"Bounded negative trial; absent from local inventory list, not all deposits or proof of universal depletion."
+265,mining,latitude,10,deg N,Reverse route at ship,J265-R002 frame 97,Direct displayed observation; portion of one bounded trial.
+265,mining,longitude,4,deg E,Reverse route at ship,J265-R002 frame 97,Direct displayed observation; portion of one bounded trial.
+265,mining,rover_energy,97,%,Reverse route at ship,J265-R002 frame 97,Direct displayed observation; portion of one bounded trial.
+265,mining,rover_efficiency,19,%,Reverse route at ship,J265-R002 frame 97,Direct displayed observation; portion of one bounded trial.
+265,mining,rover_load,0,%,Reverse route at ship,J265-R002 frame 97,Direct displayed observation; portion of one bounded trial.
+265,mining,vitality,100,%,Reverse route at ship,J265-R002 frame 97,Direct displayed observation; portion of one bounded trial.
+265,mining,ship_range,0,km,Reverse route at ship,J265-R002 frame 97,Direct displayed observation; portion of one bounded trial.
+265,exploration,ascent_success,1,boolean,Returned to orbital captain menu,J265-R002 frame 141,Observed orbital view after confirmation and abort of landing selection.
+265,navigation,sector_x,145,sector,Actual displayed position and status during route,J265-R003 frame 37,Direct displayed snapshot; energy may lag position in moving view.
+265,navigation,sector_y,107,sector,Actual displayed position and status during route,J265-R003 frame 37,Direct displayed snapshot; energy may lag position in moving view.
+265,navigation,energy,24.4,display units,Actual displayed position and status during route,J265-R003 frame 37,Direct displayed snapshot; energy may lag position in moving view.
+265,navigation,cargo_load,24,%,Actual displayed position and status during route,J265-R003 frame 37,Direct displayed snapshot; energy may lag position in moving view.
+265,navigation,sector_x,143,sector,Actual displayed position and status during route,J265-R003 frame 58,Direct displayed snapshot; energy may lag position in moving view.
+265,navigation,sector_y,109,sector,Actual displayed position and status during route,J265-R003 frame 58,Direct displayed snapshot; energy may lag position in moving view.
+265,navigation,energy,24.4,display units,Actual displayed position and status during route,J265-R003 frame 58,Direct displayed snapshot; energy may lag position in moving view.
+265,navigation,cargo_load,24,%,Actual displayed position and status during route,J265-R003 frame 58,Direct displayed snapshot; energy may lag position in moving view.
+265,navigation,sector_x,128,sector,Actual displayed position and status during route,J265-R003 frame 78,Direct displayed snapshot; energy may lag position in moving view.
+265,navigation,sector_y,109,sector,Actual displayed position and status during route,J265-R003 frame 78,Direct displayed snapshot; energy may lag position in moving view.
+265,navigation,energy,14.74,display units,Actual displayed position and status during route,J265-R003 frame 78,Direct displayed snapshot; energy may lag position in moving view.
+265,navigation,cargo_load,14,%,Actual displayed position and status during route,J265-R003 frame 78,Direct displayed snapshot; energy may lag position in moving view.
+265,navigation,sector_x,126,sector,Actual displayed position and status during route,J265-R003 frame 83,Direct displayed snapshot; energy may lag position in moving view.
+265,navigation,sector_y,107,sector,Actual displayed position and status during route,J265-R003 frame 83,Direct displayed snapshot; energy may lag position in moving view.
+265,navigation,energy,14.74,display units,Actual displayed position and status during route,J265-R003 frame 83,Direct displayed snapshot; energy may lag position in moving view.
+265,navigation,cargo_load,14,%,Actual displayed position and status during route,J265-R003 frame 83,Direct displayed snapshot; energy may lag position in moving view.
+265,navigation,sector_x,126,sector,Actual displayed position and status during route,J265-R003 frame 85,Direct displayed snapshot; energy may lag position in moving view.
+265,navigation,sector_y,105,sector,Actual displayed position and status during route,J265-R003 frame 85,Direct displayed snapshot; energy may lag position in moving view.
+265,navigation,energy,12.94,display units,Actual displayed position and status during route,J265-R003 frame 85,Direct displayed snapshot; energy may lag position in moving view.
+265,navigation,cargo_load,13,%,Actual displayed position and status during route,J265-R003 frame 85,Direct displayed snapshot; energy may lag position in moving view.
+265,exploration,interstellar_exit,1,boolean,Explicit stellar system exit,J265-R003 frame 58,Direct displayed observation; portion of one bounded trial.
+265,navigation,energy,12.9,display units,Later status after chart,J265-R003 frame 107,Direct displayed observation; portion of one bounded trial.
+265,navigation,cargo_load,12,%,Later status after chart,J265-R003 frame 107,Direct displayed observation; portion of one bounded trial.
+265,navigation,damage_present,0,boolean,Later status after chart,J265-R003 frame 107,Direct displayed observation; portion of one bounded trial.
+265,navigation,weapons_armed,0,boolean,Later status after chart,J265-R003 frame 107,Direct displayed observation; portion of one bounded trial.
+265,navigation,shields_raised,0,boolean,Later status after chart,J265-R003 frame 107,Direct displayed observation; portion of one bounded trial.
+265,navigation,display_energy_delta,-11.5,display units,Mixed southwest route and local movement,J265-R003 frame 107,"Derived 12.90 minus 24.40, not isolated route cost."
+265,communications,identified_contact_established,0,boolean,"Motion reports along bounded route, not identified or hailed",J265-R003 frame 107,Unsuccessful exploration trial; not evidence of universal contact absence.
+265,navigation,sector_x,126,sector,Chart position after independent reopen,J265-R008 frame 37,Direct displayed observation; portion of one bounded trial.
+265,navigation,sector_y,105,sector,Chart position after independent reopen,J265-R008 frame 37,Direct displayed observation; portion of one bounded trial.
+265,navigation,energy,12.9,display units,Independent reopened status,J265-R008 frame 31,Direct displayed observation; portion of one bounded trial.
+265,navigation,cargo_load,12,%,Independent reopened status,J265-R008 frame 31,Direct displayed observation; portion of one bounded trial.
+265,navigation,damage_present,0,boolean,Independent reopened status,J265-R008 frame 31,Direct displayed observation; portion of one bounded trial.
+265,trade,cash,32629,MU,Initial fresh buy list,J265-R004 frame 65,Direct displayed observation; portion of one bounded trial.
+265,trade,promethium,0,volume,Initial fresh buy list,J265-R004 frame 65,Direct displayed observation; portion of one bounded trial.
+265,trade,fuel,13.4,volume,Initial fresh buy list,J265-R004 frame 65,Direct displayed observation; portion of one bounded trial.
+265,trade,buy_quote,600,MU/volume,Initial fresh buy list,J265-R004 frame 65,Direct displayed observation; portion of one bounded trial.
+265,trade,buy_maximum_volume,54.3,volume,Actual quantity prompt for promethium,J265-R004 frame 87,Direct displayed observation; portion of one bounded trial.
+265,trade,cash,27109,MU,Actual purchase complete,J265-R004 frame 97,Direct displayed observation; portion of one bounded trial.
+265,trade,promethium,9.2,volume,Actual purchase complete,J265-R004 frame 97,Direct displayed observation; portion of one bounded trial.
+265,trade,fuel,13.4,volume,Actual purchase complete,J265-R004 frame 97,Direct displayed observation; portion of one bounded trial.
+265,trade,buy_quote,600,MU/volume,Actual purchase complete,J265-R004 frame 97,Direct displayed observation; portion of one bounded trial.
+265,trade,cash_debit,5520,MU,Before and after actual purchase,J265-R004 frame 97,Derived 32629 minus 27109.
+265,trade,cash,27109,MU,Actual sell-side quote and inventory,J265-R004 frame 109,Direct displayed observation; portion of one bounded trial.
+265,trade,promethium,9.2,volume,Actual sell-side quote and inventory,J265-R004 frame 109,Direct displayed observation; portion of one bounded trial.
+265,trade,sell_quote,300,MU/volume,Actual sell-side quote and inventory,J265-R004 frame 109,Direct displayed observation; portion of one bounded trial.
+265,trade,fuel,13.4,volume,Actual sell-side quote and inventory,J265-R004 frame 109,Direct displayed observation; portion of one bounded trial.
+265,trade,sell_maximum_volume,9.2,volume,Actual quantity prompt for acquired mineral,J265-R004 frame 116,Direct displayed observation; portion of one bounded trial.
+265,trade,cash,29869,MU,Actual full resale complete,J265-R004 frame 126,Direct displayed observation; portion of one bounded trial.
+265,trade,promethium,0,volume,Actual full resale complete,J265-R004 frame 126,Direct displayed observation; portion of one bounded trial.
+265,trade,fuel,13.4,volume,Actual full resale complete,J265-R004 frame 126,Direct displayed observation; portion of one bounded trial.
+265,trade,sale_proceeds,2760,MU,Matched bought and sold quantity in distinct depot history,J265-R004 frame 126,Derived 29869 minus 27109; not actual sale of independently mined payload.
+265,trade,roundtrip_net,-2760,MU,Matched bought and sold quantity in distinct depot history,J265-R004 frame 126,Derived 29869 minus 32629; not actual sale of independently mined payload.
+265,trade,loss_ratio,50,%,Matched bought and sold quantity in distinct depot history,J265-R004 frame 126,Derived 2760 / 5520 times 100; not actual sale of independently mined payload.
+265,repair,engine_efficiency,76,%,Initial fresh engine report,J265-R005 frame 42,Direct displayed observation; portion of one bounded trial.
+265,repair,engine_operative,0,boolean,Initial fresh engine report,J265-R005 frame 42,Direct displayed observation; portion of one bounded trial.
+265,repair,estimated_completion,1,display days,Initial fresh engine report,J265-R005 frame 42,Direct displayed observation; portion of one bounded trial.
+265,repair,sector_x,111,sector,Initial fresh engine report,J265-R005 frame 42,Direct displayed observation; portion of one bounded trial.
+265,repair,sector_y,144,sector,Initial fresh engine report,J265-R005 frame 42,Direct displayed observation; portion of one bounded trial.
+265,repair,engine_priority_selected,1,boolean,Confirmation of active repair switch from hull,J265-R005 frame 53,Direct displayed observation; portion of one bounded trial.
+265,repair,hull_efficiency,84,%,Hull during switched repair,J265-R005 frame 65,Direct displayed observation; portion of one bounded trial.
+265,repair,estimated_completion,19,display hours,Hull during switched repair,J265-R005 frame 65,Direct displayed observation; portion of one bounded trial.
+265,repair,engine_efficiency,77,%,Fresh engine report after priority change,J265-R005 frame 69,Direct displayed observation; portion of one bounded trial.
+265,repair,engine_operative,0,boolean,Fresh engine report after priority change,J265-R005 frame 69,Direct displayed observation; portion of one bounded trial.
+265,repair,engine_repair_active,1,boolean,Fresh engine report after priority change,J265-R005 frame 69,Direct displayed observation; portion of one bounded trial.
+265,repair,estimated_completion,1,display days,Fresh engine report after priority change,J265-R005 frame 69,Direct displayed observation; portion of one bounded trial.
+265,repair,engine_efficiency,77,%,Fresh engine report after priority change,J265-R005 frame 98,Direct displayed observation; portion of one bounded trial.
+265,repair,engine_operative,0,boolean,Fresh engine report after priority change,J265-R005 frame 98,Direct displayed observation; portion of one bounded trial.
+265,repair,engine_repair_active,1,boolean,Fresh engine report after priority change,J265-R005 frame 98,Direct displayed observation; portion of one bounded trial.
+265,repair,estimated_completion,1,display days,Fresh engine report after priority change,J265-R005 frame 98,Direct displayed observation; portion of one bounded trial.
+265,repair,engine_efficiency,78,%,Fresh engine report after independent reopen and item-operational notification,J265-R010 frame 37,Direct displayed observation; portion of one bounded trial.
+265,repair,engine_operative,1,boolean,Fresh engine report after independent reopen and item-operational notification,J265-R010 frame 37,Direct displayed observation; portion of one bounded trial.
+265,repair,engine_repair_active,1,boolean,Fresh engine report after independent reopen and item-operational notification,J265-R010 frame 37,Direct displayed observation; portion of one bounded trial.
+265,repair,estimated_completion,1,display days,Fresh engine report after independent reopen and item-operational notification,J265-R010 frame 37,Direct displayed observation; portion of one bounded trial.
+265,repair,observed_function_transition,1,boolean,Between 77% inoperative and 78% operative,J265-R010 frame 37,Observed in this checkpoint; not universal threshold nor exact timing.
+265,repair,hull_efficiency,84,%,"Hull still 84% during verification, three unidentified markers appeared",J265-R010 frame 67,Direct displayed observation; portion of one bounded trial.
+265,repair,visible_unidentified_markers,3,markers,"Hull still 84% during verification, three unidentified markers appeared",J265-R010 frame 67,Direct displayed observation; portion of one bounded trial.
+265,mining,promethium,9.2,volume,Independent reopened orbital manifest,J265-R007 frame 39,Direct displayed observation; portion of one bounded trial.
+265,mining,fuel,13.4,volume,Independent reopened orbital manifest,J265-R007 frame 39,Direct displayed observation; portion of one bounded trial.
+265,trade,cash,29869,MU,Independent reopened sell-side account and inventory,J265-R009 frame 39,Direct displayed observation; portion of one bounded trial.
+265,trade,promethium,0,volume,Independent reopened sell-side account and inventory,J265-R009 frame 39,Direct displayed observation; portion of one bounded trial.
+265,trade,fuel,13.4,volume,Independent reopened sell-side account and inventory,J265-R009 frame 39,Direct displayed observation; portion of one bounded trial.
+265,repair,engine_efficiency,79,%,Fresh engine report after cancel of different repair proposal,J265-R010 frame 73,Direct displayed observation; portion of one bounded trial.
+265,repair,engine_operative,1,boolean,Fresh engine report after cancel of different repair proposal,J265-R010 frame 73,Direct displayed observation; portion of one bounded trial.
+265,repair,engine_repair_active,1,boolean,Fresh engine report after cancel of different repair proposal,J265-R010 frame 73,Direct displayed observation; portion of one bounded trial.
+265,repair,estimated_completion,1,display days,Fresh engine report after cancel of different repair proposal,J265-R010 frame 73,Direct displayed observation; portion of one bounded trial.

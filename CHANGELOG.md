@@ -1,5 +1,10 @@
 # Changelog
 
+## Journal 265 — 2026-12-26
+
+- Added one archive, 10 runs, 919 capture records, 919 recorded SHA-256 matches, 431 attempted inputs, 143 curated observations; no new missing captures or digest mismatches.
+- Mineral revisit, specialist assignment, commerce, scouting and repair; see findings for bounded unsuccessful trials.
+
 ## Journal 264 — 2026-12-26
 
 - Added one archive, 8 runs, 1133 capture records, 1133 recorded SHA-256 matches, 718 attempted inputs, 139 curated observations; no new missing captures or digest mismatches.
