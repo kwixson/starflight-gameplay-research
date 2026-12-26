@@ -1,0 +1,118 @@
+journal,category,metric,value,unit,context,source_reference,qualification
+261,navigation,sector_x,145,coordinate,Actual position and displayed fuel,J261-R001 frame 30,Direct display; this trial only.
+261,navigation,sector_y,107,coordinate,Actual position and displayed fuel,J261-R001 frame 30,Direct display; this trial only.
+261,navigation,fuel_display,24.4,display units,Actual position and displayed fuel,J261-R001 frame 30,Direct display; this trial only.
+261,navigation,sector_x,137,coordinate,Actual position and displayed fuel,J261-R001 frame 85,Direct display; this trial only.
+261,navigation,sector_y,107,coordinate,Actual position and displayed fuel,J261-R001 frame 85,Direct display; this trial only.
+261,navigation,fuel_display,21.0,display units,Actual position and displayed fuel,J261-R001 frame 85,Direct display; this trial only.
+261,navigation,sector_x,140,coordinate,Actual position and displayed fuel,J261-R001 frame 108,Direct display; this trial only.
+261,navigation,sector_y,110,coordinate,Actual position and displayed fuel,J261-R001 frame 108,Direct display; this trial only.
+261,navigation,fuel_display,19.5,display units,Actual position and displayed fuel,J261-R001 frame 108,Direct display; this trial only.
+261,navigation,sector_x,143,coordinate,Actual position and displayed fuel,J261-R001 frame 120,Direct display; this trial only.
+261,navigation,sector_y,110,coordinate,Actual position and displayed fuel,J261-R001 frame 120,Direct display; this trial only.
+261,navigation,fuel_display,18.2,display units,Actual position and displayed fuel,J261-R001 frame 120,Direct display; this trial only.
+261,navigation,sector_x,145,coordinate,Actual position and displayed fuel,J261-R001 frame 132,Direct display; this trial only.
+261,navigation,sector_y,112,coordinate,Actual position and displayed fuel,J261-R001 frame 132,Direct display; this trial only.
+261,navigation,fuel_display,16.9,display units,Actual position and displayed fuel,J261-R001 frame 132,Direct display; this trial only.
+261,navigation,fuel_decrease,7.5,display units,Entire multi-leg branch,J261-R001 frame 132,Calculated from frames 30 and 132; not controlled distance cost.
+261,navigation,cursor_x,209,coordinate,Uncommitted chart preview,J261-R001 frame 91,Direct display; this trial only.
+261,navigation,cursor_y,176,coordinate,Uncommitted chart preview,J261-R001 frame 91,Direct display; this trial only.
+261,navigation,distance_preview,99,display units,Uncommitted chart preview,J261-R001 frame 91,Direct display; this trial only.
+261,navigation,fuel_preview,47,display units,Uncommitted chart preview,J261-R001 frame 91,Direct display; this trial only.
+261,communication,recipient_found,0,boolean,Hail in interstellar space,J261-R001 frame 166,Failed hail; no verified recipient or new encounter.
+261,communication,repeated_motion_notices,4,notices,Same displayed coordinate,J261-R001 frame 132,"Notice count only, not vessel count."
+261,field,rover_energy,100,%,Adverse weather revisit,J261-R002 frame 37,Direct display; this trial only.
+261,field,efficiency,24,%,Adverse weather revisit,J261-R002 frame 37,Direct display; this trial only.
+261,field,crew_vitality,100,%,Adverse weather revisit,J261-R002 frame 37,Direct display; this trial only.
+261,field,ship_range_available,0,boolean,Adverse weather revisit,J261-R002 frame 37,Direct display; this trial only.
+261,field,rover_energy,99,%,Adverse weather revisit,J261-R002 frame 42,Direct display; this trial only.
+261,field,efficiency,21,%,Adverse weather revisit,J261-R002 frame 42,Direct display; this trial only.
+261,field,crew_vitality,100,%,Adverse weather revisit,J261-R002 frame 42,Direct display; this trial only.
+261,field,ship_range_available,0,boolean,Adverse weather revisit,J261-R002 frame 42,Direct display; this trial only.
+261,field,aboard_after_retreat,1,boolean,Short return to ship,J261-R002 frame 56,Direct display; this trial only.
+261,crew,vitality,100,display units,Fresh onboard medical exam,J261-R002 frame 109,Direct display; this trial only.
+261,crew,durability,6,display units,Fresh onboard medical exam,J261-R002 frame 109,Direct display; this trial only.
+261,crew,wounded,0,boolean,Fresh onboard medical exam,J261-R002 frame 109,Direct display; this trial only.
+261,trade,titanium_volume,0,volume units,Titanium inventory and account,J261-R003 frame 39,Direct display; this trial only.
+261,trade,balance,32725,MU,Titanium inventory and account,J261-R003 frame 39,Direct display; this trial only.
+261,trade,fuel_volume,13.4,volume units,Titanium inventory and account,J261-R003 frame 39,Direct display; this trial only.
+261,trade,titanium_unit_price,480,MU,Titanium inventory and account,J261-R003 frame 39,Direct display; this trial only.
+261,trade,titanium_volume,0.1,volume units,Titanium inventory and account,J261-R003 frame 49,Direct display; this trial only.
+261,trade,balance,32677,MU,Titanium inventory and account,J261-R003 frame 49,Direct display; this trial only.
+261,trade,fuel_volume,13.4,volume units,Titanium inventory and account,J261-R003 frame 49,Direct display; this trial only.
+261,trade,titanium_unit_price,480,MU,Titanium inventory and account,J261-R003 frame 49,Direct display; this trial only.
+261,trade,titanium_volume,0.2,volume units,Titanium inventory and account,J261-R003 frame 58,Direct display; this trial only.
+261,trade,balance,32629,MU,Titanium inventory and account,J261-R003 frame 58,Direct display; this trial only.
+261,trade,fuel_volume,13.4,volume units,Titanium inventory and account,J261-R003 frame 58,Direct display; this trial only.
+261,trade,titanium_unit_price,480,MU,Titanium inventory and account,J261-R003 frame 58,Direct display; this trial only.
+261,trade,titanium_volume,0.4,volume units,Titanium inventory and account,J261-R003 frame 67,Direct display; this trial only.
+261,trade,balance,32533,MU,Titanium inventory and account,J261-R003 frame 67,Direct display; this trial only.
+261,trade,fuel_volume,13.4,volume units,Titanium inventory and account,J261-R003 frame 67,Direct display; this trial only.
+261,trade,titanium_unit_price,480,MU,Titanium inventory and account,J261-R003 frame 67,Direct display; this trial only.
+261,trade,requested_volume,0.15,volume units,"Input attempt, fractional quantity",J261-R003 frame 49,Recorded attempted quantity; associated result frame.
+261,trade,acquired_volume,0.1,volume units,Difference from previous displayed inventory and balance,J261-R003 frame 49,Calculated from adjacent observed inventory/balance frames.
+261,trade,debit,48,MU,Difference from previous displayed inventory and balance,J261-R003 frame 49,Calculated from adjacent observed inventory/balance frames.
+261,trade,requested_volume,0.19,volume units,"Input attempt, fractional quantity",J261-R003 frame 58,Recorded attempted quantity; associated result frame.
+261,trade,acquired_volume,0.1,volume units,Difference from previous displayed inventory and balance,J261-R003 frame 58,Calculated from adjacent observed inventory/balance frames.
+261,trade,debit,48,MU,Difference from previous displayed inventory and balance,J261-R003 frame 58,Calculated from adjacent observed inventory/balance frames.
+261,trade,requested_volume,0.2,volume units,"Input attempt, fractional quantity",J261-R003 frame 67,Recorded attempted quantity; associated result frame.
+261,trade,acquired_volume,0.2,volume units,Difference from previous displayed inventory and balance,J261-R003 frame 67,Calculated from adjacent observed inventory/balance frames.
+261,trade,debit,96,MU,Difference from previous displayed inventory and balance,J261-R003 frame 67,Calculated from adjacent observed inventory/balance frames.
+261,trade,titanium_volume,0.4,volume units,Independent fresh inventory after reopening,J261-R009 frame 39,Direct display; this trial only.
+261,trade,balance,32533,MU,Independent fresh inventory after reopening,J261-R009 frame 39,Direct display; this trial only.
+261,trade,fuel_volume,13.4,volume units,Independent fresh inventory after reopening,J261-R009 frame 39,Direct display; this trial only.
+261,repair,radio_efficiency,48,%,Original radio job,J261-R004 frame 30,Direct display; this trial only.
+261,repair,radio_operational,0,boolean,Original radio job,J261-R004 frame 30,Direct display; this trial only.
+261,repair,hull_efficiency,80,%,Before priority change,J261-R004 frame 59,Direct display; this trial only.
+261,repair,priority_switch_confirmed,1,boolean,Radio stopped and hull started,J261-R004 frame 71,Direct display; this trial only.
+261,repair,hull_efficiency,81,%,Fresh hull report,J261-R004 frame 76,Direct display; this trial only.
+261,repair,hull_estimate,23,hours,Fresh hull report,J261-R004 frame 76,Direct display; this trial only.
+261,repair,hull_active,1,boolean,Fresh hull report,J261-R004 frame 76,Direct display; this trial only.
+261,repair,radio_efficiency,49,%,Fresh radio report after change,J261-R004 frame 83,Direct display; this trial only.
+261,repair,radio_operational,0,boolean,Fresh radio report after change,J261-R004 frame 83,Direct display; this trial only.
+261,repair,radio_active,0,boolean,Fresh radio report after change,J261-R004 frame 83,Direct display; this trial only.
+261,repair,radio_estimate,3,days,Fresh radio report after change,J261-R004 frame 83,Direct display; this trial only.
+261,repair,hull_efficiency,81,%,After brief passive wait,J261-R004 frame 100,No further displayed change; rate unknown.
+261,records,stored_record_count,1,records,Cargo before and after playback,J261-R005 frame 34,Direct display; this trial only.
+261,records,fuel_volume,9.6,volume units,Cargo before and after playback,J261-R005 frame 34,Direct display; this trial only.
+261,records,stored_record_count,1,records,Cargo before and after playback,J261-R005 frame 118,Direct display; this trial only.
+261,records,fuel_volume,9.6,volume units,Cargo before and after playback,J261-R005 frame 118,Direct display; this trial only.
+261,records,playback_available,1,boolean,Off-surface recording opened,J261-R005 frame 53,Direct display; this trial only.
+261,records,additional_page_observed,1,boolean,Further narrative account,J261-R005 frame 80,Narrative content is not independent verification.
+261,prospecting,latitude,-13,degrees,Bounded negative transect,J261-R006 frame 39,Direct display; this trial only.
+261,prospecting,longitude,122,degrees,Bounded negative transect,J261-R006 frame 39,Direct display; this trial only.
+261,prospecting,rover_energy,100,%,Bounded negative transect,J261-R006 frame 39,Direct display; this trial only.
+261,prospecting,efficiency,83,%,Bounded negative transect,J261-R006 frame 39,Direct display; this trial only.
+261,prospecting,range,1,km,Bounded negative transect,J261-R006 frame 39,Direct display; this trial only.
+261,prospecting,crew_vitality,100,%,Bounded negative transect,J261-R006 frame 39,Direct display; this trial only.
+261,prospecting,rover_cargo,0,%,Bounded negative transect,J261-R006 frame 39,Direct display; this trial only.
+261,prospecting,latitude,-15,degrees,Bounded negative transect,J261-R006 frame 57,Direct display; this trial only.
+261,prospecting,longitude,122,degrees,Bounded negative transect,J261-R006 frame 57,Direct display; this trial only.
+261,prospecting,rover_energy,99,%,Bounded negative transect,J261-R006 frame 57,Direct display; this trial only.
+261,prospecting,efficiency,41,%,Bounded negative transect,J261-R006 frame 57,Direct display; this trial only.
+261,prospecting,range,9,km,Bounded negative transect,J261-R006 frame 57,Direct display; this trial only.
+261,prospecting,crew_vitality,100,%,Bounded negative transect,J261-R006 frame 57,Direct display; this trial only.
+261,prospecting,rover_cargo,0,%,Bounded negative transect,J261-R006 frame 57,Direct display; this trial only.
+261,prospecting,latitude,-13,degrees,Bounded negative transect,J261-R006 frame 75,Direct display; this trial only.
+261,prospecting,longitude,122,degrees,Bounded negative transect,J261-R006 frame 75,Direct display; this trial only.
+261,prospecting,rover_energy,98,%,Bounded negative transect,J261-R006 frame 75,Direct display; this trial only.
+261,prospecting,efficiency,83,%,Bounded negative transect,J261-R006 frame 75,Direct display; this trial only.
+261,prospecting,range,1,km,Bounded negative transect,J261-R006 frame 75,Direct display; this trial only.
+261,prospecting,crew_vitality,100,%,Bounded negative transect,J261-R006 frame 75,Direct display; this trial only.
+261,prospecting,rover_cargo,0,%,Bounded negative transect,J261-R006 frame 75,Direct display; this trial only.
+261,prospecting,collected_item_visible,0,boolean,Fresh cargo check; not mineral-absence proof,J261-R006 frame 65,Direct display; this trial only.
+261,prospecting,returned_aboard,1,boolean,Reboarding after reversing transect,J261-R006 frame 95,Direct display; this trial only.
+261,prospecting,fuel_volume,15.1,volume units,Fresh ship cargo after reboarding,J261-R006 frame 104,Direct display; this trial only.
+261,navigation,sector_x,145,coordinate,Reopened checkpoint display,J261-R007 frame 40,Direct display; this trial only.
+261,navigation,sector_y,112,coordinate,Reopened checkpoint display,J261-R007 frame 40,Direct display; this trial only.
+261,navigation,fuel_display,16.9,display units,Reopened checkpoint display,J261-R007 frame 40,Direct display; this trial only.
+261,navigation,damage_present,0,boolean,Reopened checkpoint display,J261-R007 frame 40,Direct display; this trial only.
+261,crew,vitality,100,display units,Fresh examination after reopen,J261-R008 frame 43,Direct display; this trial only.
+261,crew,durability,6,display units,Fresh examination after reopen,J261-R008 frame 43,Direct display; this trial only.
+261,crew,wounded,0,boolean,Fresh examination after reopen,J261-R008 frame 43,Direct display; this trial only.
+261,repair,hull_efficiency,81,%,"Retained report on reopen, not fresh rate measure",J261-R010 frame 40,Retained display; later contact interrupted new repair check.
+261,repair,hull_active,1,boolean,"Retained report on reopen, not fresh rate measure",J261-R010 frame 40,Retained display; later contact interrupted new repair check.
+261,communication,armed_contact_warning,1,boolean,Radio text during reopening,J261-R010 frame 45,Displayed warning only; no combat action or independent weapon verification.
+261,records,stored_record_count,1,records,Fresh cargo after reopen,J261-R011 frame 41,Direct display; this trial only.
+261,records,fuel_volume,9.6,volume units,Fresh cargo after reopen,J261-R011 frame 41,Direct display; this trial only.
+261,prospecting,fuel_volume,15.1,volume units,Fresh manifest after reopen,J261-R012 frame 41,Direct display; this trial only.

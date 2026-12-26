@@ -1,5 +1,10 @@
 # Changelog
 
+## Journal 261 — 2026-12-26
+
+- Added one archive, 12 runs, 1035 capture records, 1035 recorded SHA-256 matches, 503 attempted inputs, 117 curated observations; no new missing captures or digest mismatches.
+- Trade precision follow-up, field prospecting, repair priority, recorded information and navigation; see findings for bounded unsuccessful trials.
+
 ## Journal 260 — 2026-12-26
 
 - Added one archive, 11 runs, 1026 capture records, 1026 recorded SHA-256 matches, 393 attempted inputs, 161 curated observations; no new missing captures or digest mismatches.
