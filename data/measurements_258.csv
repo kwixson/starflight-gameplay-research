@@ -1,0 +1,101 @@
+journal,category,metric,value,unit,context,source_reference,qualification
+258,exploration,sector_x,163,coordinate,Initial restored local system,J258-R001 frame 30,Direct display observation; this trial only.
+258,exploration,sector_y,119,coordinate,Initial restored local system,J258-R001 frame 30,Direct display observation; this trial only.
+258,exploration,energy,8.3,display units,Initial restored local system,J258-R001 frame 30,Direct display observation; this trial only.
+258,exploration,damage_present,0,boolean,Initial restored local system,J258-R001 frame 30,Direct display observation; this trial only.
+258,exploration,cargo,8,%,Initial restored local system,J258-R001 frame 30,Direct display observation; this trial only.
+258,exploration,sensor_target_acquired,0,boolean,Directed near-marker attempt,J258-R001 frame 52,Bounded failed attempt; not planetary absence.
+258,exploration,sector_x,163,coordinate,System re-entry,J258-R001 frame 89,Direct display observation; this trial only.
+258,exploration,sector_y,119,coordinate,System re-entry,J258-R001 frame 89,Direct display observation; this trial only.
+258,exploration,ecosphere_inner,3,orbit,System re-entry,J258-R001 frame 89,Direct display observation; this trial only.
+258,exploration,ecosphere_outer,5,orbit,System re-entry,J258-R001 frame 89,Direct display observation; this trial only.
+258,exploration,sector_x,163,coordinate,Fresh final status,J258-R001 frame 140,Direct display observation; this trial only.
+258,exploration,sector_y,119,coordinate,Fresh final status,J258-R001 frame 140,Direct display observation; this trial only.
+258,exploration,energy,7.3,display units,Fresh final status,J258-R001 frame 140,Direct display observation; this trial only.
+258,exploration,cargo,7,%,Fresh final status,J258-R001 frame 140,Direct display observation; this trial only.
+258,exploration,damage_present,0,boolean,Fresh final status,J258-R001 frame 140,Direct display observation; this trial only.
+258,navigation,energy_change,-1.0,display units,From f30 to f140,J258-R001 frame 140,Derived mixed route; includes repeated exit and re-entry.
+258,exploration,ascent_completed,1,boolean,Successful ascent from prior landed site,J258-R002 frame 72,Direct display observation; this trial only.
+258,exploration,sector_x,123,coordinate,Local K-class system after orbit departure,J258-R002 frame 133,Direct display observation; this trial only.
+258,exploration,sector_y,101,coordinate,Local K-class system after orbit departure,J258-R002 frame 133,Direct display observation; this trial only.
+258,exploration,ecosphere_inner,2,orbit,Local K-class system after orbit departure,J258-R002 frame 133,Direct display observation; this trial only.
+258,exploration,ecosphere_outer,4,orbit,Local K-class system after orbit departure,J258-R002 frame 133,Direct display observation; this trial only.
+258,mining,lead_volume,3.9,volume units,Fresh manifest after ascent and local movement,J258-R002 frame 185,Direct display observation; this trial only.
+258,mining,unit_value,40,MU/volume unit,Fresh manifest after ascent and local movement,J258-R002 frame 185,Direct display observation; this trial only.
+258,mining,fuel,11.7,volume units,Fresh manifest after ascent and local movement,J258-R002 frame 185,Direct display observation; this trial only.
+258,trade,quoted_gross_value,156,MU,3.9 times 40,J258-R002 frame 185,"Derived quoted value, no actual sale."
+258,navigation,fuel_change,-0.6,volume units,Previous source J257-R006 f35 versus current manifest,J258-R002 frame 185,"Derived cross-checkpoint change, includes ascent and local movement; not calibrated."
+258,trade,home_arrival,0,boolean,"Bounded return attempt remained at 123,101",J258-R002 frame 185,No docking or sale established.
+258,crew,vitality,97,%,Initial fresh exam under care,J258-R003 frame 41,Direct display observation; this trial only.
+258,crew,durability,6,rating,Initial fresh exam under care,J258-R003 frame 41,Direct display observation; this trial only.
+258,crew,care_active,1,boolean,Initial fresh exam under care,J258-R003 frame 41,Direct display observation; this trial only.
+258,crew,healing_feedback,1,boolean,Explicit healing notification,J258-R003 frame 128,Direct display observation; this trial only.
+258,crew,vitality,100,%,Fresh exam after healing feedback,J258-R003 frame 149,Direct display observation; this trial only.
+258,crew,durability,6,rating,Fresh exam after healing feedback,J258-R003 frame 149,Direct display observation; this trial only.
+258,crew,wounded,0,boolean,Fresh exam after healing feedback,J258-R003 frame 149,Direct display observation; this trial only.
+258,crew,vitality_change,3,percentage points,f41 to f149,J258-R003 frame 149,Derived; no untreated control or exact causal rate.
+258,navigation,sector_x,118,coordinate,Fresh final status,J258-R003 frame 172,Direct display observation; this trial only.
+258,navigation,sector_y,146,coordinate,Fresh final status,J258-R003 frame 172,Direct display observation; this trial only.
+258,navigation,energy,12.3,display units,Fresh final status,J258-R003 frame 172,Direct display observation; this trial only.
+258,navigation,cargo,12,%,Fresh final status,J258-R003 frame 172,Direct display observation; this trial only.
+258,navigation,damage_present,0,boolean,Fresh final status,J258-R003 frame 172,Direct display observation; this trial only.
+258,navigation,sector_x,132,coordinate,Initial contact branch,J258-R004 frame 30,Direct display observation; this trial only.
+258,navigation,sector_y,116,coordinate,Initial contact branch,J258-R004 frame 30,Direct display observation; this trial only.
+258,navigation,energy,14.8,display units,Initial contact branch,J258-R004 frame 30,Direct display observation; this trial only.
+258,navigation,damage_present,0,boolean,Initial contact branch,J258-R004 frame 30,Direct display observation; this trial only.
+258,navigation,sector_x,127,coordinate,Actual chart position before cursor overshoot,J258-R004 frame 58,Direct display observation; this trial only.
+258,navigation,sector_y,123,coordinate,Actual chart position before cursor overshoot,J258-R004 frame 58,Direct display observation; this trial only.
+258,exploration,sector_x,128,coordinate,Fresh M-class stellar display,J258-R004 frame 80,Direct display observation; this trial only.
+258,exploration,sector_y,124,coordinate,Fresh M-class stellar display,J258-R004 frame 80,Direct display observation; this trial only.
+258,exploration,ecosphere_inner,1,orbit,Fresh M-class stellar display,J258-R004 frame 80,Direct display observation; this trial only.
+258,exploration,ecosphere_outer,3,orbit,Fresh M-class stellar display,J258-R004 frame 80,Direct display observation; this trial only.
+258,communication,hail_recipient_available,0,boolean,Actual hail at new system,J258-R004 frame 126,"Bounded unsuccessful hail, not population inference."
+258,exploration,sensor_target_acquired,0,boolean,Directed sensor attempt after motion notice,J258-R004 frame 156,Bounded failed scan; no identity established.
+258,navigation,sector_x,128,coordinate,Fresh end status,J258-R004 frame 162,Direct display observation; this trial only.
+258,navigation,sector_y,124,coordinate,Fresh end status,J258-R004 frame 162,Direct display observation; this trial only.
+258,navigation,energy,8.4,display units,Fresh end status,J258-R004 frame 162,Direct display observation; this trial only.
+258,navigation,cargo,8,%,Fresh end status,J258-R004 frame 162,Direct display observation; this trial only.
+258,navigation,damage_present,0,boolean,Fresh end status,J258-R004 frame 162,Direct display observation; this trial only.
+258,navigation,energy_change,-6.4,display units,f30 to f162,J258-R004 frame 162,"Derived mixed transit, course corrections and entries; no causal cost formula."
+258,exploration,planet_mass,6e+21,displayed tons,Fresh orbital sensor report,J258-R005 frame 36,Direct display observation; this trial only.
+258,exploration,bio_index,25,index,Fresh orbital sensor report,J258-R005 frame 36,Direct display observation; this trial only.
+258,exploration,mineral_index,20,index,Fresh orbital sensor report,J258-R005 frame 36,Direct display observation; this trial only.
+258,exploration,orbit_number,5,orbit,Fresh analysis uncertain surface and gravity fields,J258-R005 frame 41,Direct display observation; this trial only.
+258,exploration,sector_x,163,coordinate,Reopened local branch,J258-R006 frame 30,Direct display observation; this trial only.
+258,exploration,sector_y,119,coordinate,Reopened local branch,J258-R006 frame 30,Direct display observation; this trial only.
+258,exploration,energy,7.3,display units,Reopened local branch,J258-R006 frame 30,Direct display observation; this trial only.
+258,exploration,damage_present,0,boolean,Reopened local branch,J258-R006 frame 30,Direct display observation; this trial only.
+258,exploration,latitude,21,degrees north,Chosen new landing site,J258-R005 frame 101,Direct display observation; this trial only.
+258,exploration,longitude,38,degrees west,Chosen new landing site,J258-R005 frame 101,Direct display observation; this trial only.
+258,exploration,safe_landing,1,boolean,Actual safe descent,J258-R005 frame 112,Direct display observation; this trial only.
+258,surface,rover_energy,100,%,"Deployment in electrical storm, ship range unavailable",J258-R005 frame 128,Direct display observation; this trial only.
+258,surface,efficiency,15,%,"Deployment in electrical storm, ship range unavailable",J258-R005 frame 128,Direct display observation; this trial only.
+258,surface,cargo,0,%,"Deployment in electrical storm, ship range unavailable",J258-R005 frame 128,Direct display observation; this trial only.
+258,surface,vitality,85,%,"Deployment in electrical storm, ship range unavailable",J258-R005 frame 128,Direct display observation; this trial only.
+258,crew,vitality,77,%,Explicit injury after deployment,J258-R005 frame 129,Direct display observation; this trial only.
+258,surface,rover_energy,99,%,After one movement toward ship,J258-R005 frame 133,Direct display observation; this trial only.
+258,surface,efficiency,14,%,After one movement toward ship,J258-R005 frame 133,Direct display observation; this trial only.
+258,surface,cargo,0,%,After one movement toward ship,J258-R005 frame 133,Direct display observation; this trial only.
+258,surface,vitality,77,%,After one movement toward ship,J258-R005 frame 133,Direct display observation; this trial only.
+258,crew,observed_vitality_change,-8,percentage points,f128 to f129,J258-R005 frame 129,Derived between visible readings; storm coincident but exact injury cause/timing uncertain.
+258,surface,successful_reboarding,1,boolean,Actual transfer/refueling and successful return to ship despite LOST range,J258-R005 frame 139,Direct display observation; this trial only.
+258,crew,vitality,78,%,Fresh post-return examination,J258-R005 frame 170,Direct display observation; this trial only.
+258,crew,durability,6,rating,Fresh post-return examination,J258-R005 frame 170,Direct display observation; this trial only.
+258,crew,wounded,1,boolean,Fresh post-return examination,J258-R005 frame 170,Direct display observation; this trial only.
+258,crew,treatment_initiated,1,boolean,Explicit treatment confirmation,J258-R005 frame 179,Direct display observation; this trial only.
+258,mining,lead_volume,3.9,volume units,Independent fresh manifest,J258-R007 frame 35,Direct display observation; this trial only.
+258,mining,fuel,11.7,volume units,Independent fresh manifest,J258-R007 frame 35,Direct display observation; this trial only.
+258,mining,unit_value,40,MU/volume unit,Independent fresh manifest,J258-R007 frame 35,Direct display observation; this trial only.
+258,crew,vitality,100,%,Independent fresh examination,J258-R008 frame 51,Direct display observation; this trial only.
+258,crew,durability,6,rating,Independent fresh examination,J258-R008 frame 51,Direct display observation; this trial only.
+258,crew,wounded,0,boolean,Independent fresh examination,J258-R008 frame 51,Direct display observation; this trial only.
+258,crew,energy,12.3,display units,Independent fresh examination,J258-R008 frame 51,Direct display observation; this trial only.
+258,crew,damage_present,0,boolean,Independent fresh examination,J258-R008 frame 51,Direct display observation; this trial only.
+258,exploration,sector_x,128,coordinate,Independently reopened M system,J258-R009 frame 30,Direct display observation; this trial only.
+258,exploration,sector_y,124,coordinate,Independently reopened M system,J258-R009 frame 30,Direct display observation; this trial only.
+258,exploration,energy,8.4,display units,Independently reopened M system,J258-R009 frame 30,Direct display observation; this trial only.
+258,exploration,damage_present,0,boolean,Independently reopened M system,J258-R009 frame 30,Direct display observation; this trial only.
+258,crew,vitality,78,%,Independent fresh examination on landed storm branch,J258-R010 frame 37,Direct display observation; this trial only.
+258,crew,durability,6,rating,Independent fresh examination on landed storm branch,J258-R010 frame 37,Direct display observation; this trial only.
+258,crew,care_active,1,boolean,Independent fresh examination on landed storm branch,J258-R010 frame 37,Direct display observation; this trial only.
+258,crew,wounded,1,boolean,Independent fresh examination on landed storm branch,J258-R010 frame 37,Direct display observation; this trial only.

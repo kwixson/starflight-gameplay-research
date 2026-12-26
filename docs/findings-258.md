@@ -1,0 +1,14 @@
+# Journal 258 — original observational research
+
+Five independent gameplay histories used authenticated checkpoints. Recorded measurements concern visible state and bounded trials only.
+
+- **Medical recovery (R003 f41,128,149,172):** active treatment at 97% vitality, durability 6, followed by explicit healing feedback and fresh examination at 100%, not wounded, durability 6. Fuel stayed 12.30 at displayed precision and no damage indicated; date display 06.09→06.17. No untreated control or causal rate. A brief unsolicited identifiable greeting was followed by termination without exchange.
+- **Cargo logistics (R002 f30,72,133,185):** 3.9 lead recovered in the prior journal survived ascent and local maneuver (fresh manifest 3.9 lead and 11.7 fuel). The previous source listed 12.3 fuel. Net reduction 0.6 across these activities, gross quoted lead value 156 MU, no realized sale or home arrival.
+- **Local exploration (R001 f30,52,76,89,114,140):** nearby-marker targeting failed; movements left and re-entered the same G-class system. Energy 8.30→7.30 across this mixed route, no damage indicated. Not a successful planet scan or a pure intra-system cost.
+- **New system/contact (R004 f30,58,66,72,80,90,126,156,162):** sector 132,116 to a distinct M-class system 128,124, ecosphere 1–3, slightly unstable; actual energy 14.80→8.40, no damage indicated. Chart cursor overshoot was not travel. Hail and directed sensor attempt returned no recipient/target in the new system. No new alien identity or dialogue, no planetary scan. Reserve low, no further long transit.
+- **New surface site (R005 f36,41,101,112,128–135,139,170,179):** fresh orbital reading orbit 5, mass 6×10^21 displayed tons, bio 25/mineral 20, global weather uncertain. Safe landing at a distinct site was followed by an electrical storm and immediate crew injury (85→77 vitality across two observed rover readings, rover energy 100→99%, cargo 0%). Range was unavailable but one movement toward the visible ship and actual reboarding succeeded. Fresh physician exam 78%, durability 6, moderate wound; treatment initiated. No mining, exact causal injury rate, or planet-wide weather rule. Earlier healthy state from a separate history is not a matched control.
+
+Independent normal-save reopenings: R006 f30 confirmed local G-system position/fuel, R007 f35 confirmed 3.9 lead/11.7 fuel, R008 f51 verified 100% vitality with fresh examination, R009 f30 verified the M-system arrival state. 
+R010 f37 independently confirmed active treatment, vitality 78, durability 6 at the new landed site.
+
+Next: preserve fully recovered crew, redirect to different higher-reserve contact and transport histories, and use an already verified orbit for fresh planetary science rather than repeatedly trying the same failed marker approach. Avoid further immediate storm exposure at the sampled location.

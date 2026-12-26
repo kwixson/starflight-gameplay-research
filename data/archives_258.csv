@@ -1,0 +1,2 @@
+journal,archive_filename,research_title,archive_bytes,archive_sha256,zip_crc,run_logs,capture_records,hash_match,hash_mismatch,file_missing,key_attempts,first_utc,last_utc,archive_crc32
+258,Starflight_Journal_258.zip,"Medical recovery, cargo transit and comparative exploration",5682293,b32f28d86c33b14cc6babc2d90b31d58a613b7ab8f739532d3fb516ed035eced,pass,10,1108,1108,0,0,1288,2026-12-26T09:25:06.050695+00:00,2026-12-26T09:38:04.518224+00:00,f2ff852e

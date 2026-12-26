@@ -1,5 +1,10 @@
 # Changelog
 
+## Journal 258 — 2026-12-26
+
+- Added one archive, 10 runs, 1108 capture records, 1108 recorded SHA-256 matches, 1288 attempted inputs, 100 curated observations; no new missing captures or digest mismatches.
+- Medical recovery, cargo transit and comparative exploration; see findings for bounded unsuccessful trials.
+
 ## Journal 257 — 2026-12-26
 
 - Added one archive, 10 runs, 1133 capture records, 1133 recorded SHA-256 matches, 873 attempted inputs, 130 curated observations; no new missing captures or digest mismatches.
