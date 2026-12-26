@@ -1,5 +1,10 @@
 # Changelog
 
+## Journal 271 — 2026-12-26
+
+- Added one archive, 10 runs, 1232 capture records, 1232 recorded SHA-256 matches, 755 attempted inputs, 258 curated observations; no new missing captures or digest mismatches.
+- Northwest reconnaissance, zero-net ledger, rover longitude, active care and cobalt recovery; see findings for bounded unsuccessful trials.
+
 ## Journal 270 — 2026-12-26
 
 - Added one archive, 8 runs, 958 capture records, 958 recorded SHA-256 matches, 1179 attempted inputs, 97 curated observations; no new missing captures or digest mismatches.

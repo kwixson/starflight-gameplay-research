@@ -1,0 +1,2 @@
+journal,archive_filename,research_title,archive_bytes,archive_sha256,zip_crc,run_logs,capture_records,hash_match,hash_mismatch,file_missing,key_attempts,first_utc,last_utc,archive_crc32
+271,Starflight_Journal_271.zip,"Short route reconnaissance, ledger net-zero test, field survey, medical continuity and prospecting",6193673,6dee0372daa893eb5933978e171447f8f2943219e8045ae75db076eaff3735f1,pass,10,1232,1232,0,0,755,2026-12-26T22:24:26.796096+00:00,2026-12-26T22:35:45.527970+00:00,1432424c

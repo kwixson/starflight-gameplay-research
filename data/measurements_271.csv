@@ -1,0 +1,259 @@
+journal,category,metric,value,unit,context,source_reference,qualification
+271,navigation,sector_x,164,sector,Northwest route,J271-R001 frame 31,"Displayed readings; time and movement may lag, f31 retained."
+271,navigation,sector_y,104,sector,Northwest route,J271-R001 frame 31,"Displayed readings; time and movement may lag, f31 retained."
+271,navigation,energy,14.64,display units,Northwest route,J271-R001 frame 31,"Displayed readings; time and movement may lag, f31 retained."
+271,navigation,sector_x,164,sector,Northwest route,J271-R001 frame 34,"Displayed readings; time and movement may lag, f31 retained."
+271,navigation,sector_y,104,sector,Northwest route,J271-R001 frame 34,"Displayed readings; time and movement may lag, f31 retained."
+271,navigation,energy,14.6,display units,Northwest route,J271-R001 frame 34,"Displayed readings; time and movement may lag, f31 retained."
+271,navigation,sector_x,162,sector,Northwest route,J271-R001 frame 45,"Displayed readings; time and movement may lag, f31 retained."
+271,navigation,sector_y,107,sector,Northwest route,J271-R001 frame 45,"Displayed readings; time and movement may lag, f31 retained."
+271,navigation,energy,14.54,display units,Northwest route,J271-R001 frame 45,"Displayed readings; time and movement may lag, f31 retained."
+271,navigation,sector_x,159,sector,Northwest route,J271-R001 frame 53,"Displayed readings; time and movement may lag, f31 retained."
+271,navigation,sector_y,109,sector,Northwest route,J271-R001 frame 53,"Displayed readings; time and movement may lag, f31 retained."
+271,navigation,energy,12.2,display units,Northwest route,J271-R001 frame 53,"Displayed readings; time and movement may lag, f31 retained."
+271,navigation,sector_x,158,sector,Northwest route,J271-R001 frame 71,"Displayed readings; time and movement may lag, f31 retained."
+271,navigation,sector_y,109,sector,Northwest route,J271-R001 frame 71,"Displayed readings; time and movement may lag, f31 retained."
+271,navigation,energy,11.34,display units,Northwest route,J271-R001 frame 71,"Displayed readings; time and movement may lag, f31 retained."
+271,navigation,sector_x,153,sector,Northwest route,J271-R001 frame 85,"Displayed readings; time and movement may lag, f31 retained."
+271,navigation,sector_y,114,sector,Northwest route,J271-R001 frame 85,"Displayed readings; time and movement may lag, f31 retained."
+271,navigation,energy,9.1,display units,Northwest route,J271-R001 frame 85,"Displayed readings; time and movement may lag, f31 retained."
+271,navigation,sector_x,161,sector,Northwest route intermediate,J271-R001 frame 49,Direct displayed observation; bounded trial.
+271,navigation,sector_y,108,sector,Northwest route intermediate,J271-R001 frame 49,Direct displayed observation; bounded trial.
+271,navigation,sector_x,158,sector,Northwest route intermediate,J271-R001 frame 57,Direct displayed observation; bounded trial.
+271,navigation,sector_y,109,sector,Northwest route intermediate,J271-R001 frame 57,Direct displayed observation; bounded trial.
+271,navigation,sector_x,156,sector,Northwest route intermediate,J271-R001 frame 75,Direct displayed observation; bounded trial.
+271,navigation,sector_y,111,sector,Northwest route intermediate,J271-R001 frame 75,Direct displayed observation; bounded trial.
+271,navigation,sector_x,154,sector,Northwest route intermediate,J271-R001 frame 79,Direct displayed observation; bounded trial.
+271,navigation,sector_y,113,sector,Northwest route intermediate,J271-R001 frame 79,Direct displayed observation; bounded trial.
+271,communication,offset_x,0,display units,Motion indication only,J271-R001 frame 45,"Unidentified source, not ship count."
+271,communication,offset_y,-1,display units,Motion indication only,J271-R001 frame 45,"Unidentified source, not ship count."
+271,navigation,destination_x,198,sector,Chart cursor only (not traveled),J271-R001 frame 64,Direct displayed observation; bounded trial.
+271,navigation,destination_y,107,sector,Chart cursor only (not traveled),J271-R001 frame 64,Direct displayed observation; bounded trial.
+271,navigation,distance_estimate,40,display units,Chart cursor only (not traveled),J271-R001 frame 64,Direct displayed observation; bounded trial.
+271,navigation,fuel_estimate,19,display units,Chart cursor only (not traveled),J271-R001 frame 64,Direct displayed observation; bounded trial.
+271,navigation,energy_delta,-5.5,display units,"Fresh f34 to f85, mixed route",J271-R001 frame 85,"Derived, not isolated travel cost."
+271,navigation,sector_x,153,sector,Independent reopen,J271-R006 frame 56,Direct displayed observation; bounded trial.
+271,navigation,sector_y,114,sector,Independent reopen,J271-R006 frame 56,Direct displayed observation; bounded trial.
+271,navigation,energy,9.1,display units,Independent reopen,J271-R006 frame 56,Direct displayed observation; bounded trial.
+271,navigation,damage_indicated,0,boolean,Independent reopen,J271-R006 frame 56,Direct displayed observation; bounded trial.
+271,trade,balance,6539,MU,Opening sell manifest,J271-R002 frame 34,Direct displayed observation; bounded trial.
+271,trade,chromium,3.5,volume,Opening sell manifest,J271-R002 frame 34,Direct displayed observation; bounded trial.
+271,trade,promethium,2.2,volume,Opening sell manifest,J271-R002 frame 34,Direct displayed observation; bounded trial.
+271,trade,fuel,13.7,volume,Opening sell manifest,J271-R002 frame 34,Direct displayed observation; bounded trial.
+271,trade,artifact,0.2,volume,Opening sell manifest,J271-R002 frame 34,Direct displayed observation; bounded trial.
+271,trade,chromium,3.3,volume,Actual chromium sale,J271-R002 frame 54,Direct displayed observation; bounded trial.
+271,trade,sale_volume,0.2,volume,Actual chromium sale,J271-R002 frame 54,Direct displayed observation; bounded trial.
+271,trade,quote,260,MU/volume,Actual chromium sale,J271-R002 frame 54,Direct displayed observation; bounded trial.
+271,trade,balance,6591,MU,Actual chromium sale,J271-R002 frame 54,Direct displayed observation; bounded trial.
+271,trade,sale_credit,52,MU,Actual chromium sale,J271-R002 frame 54,Direct displayed observation; bounded trial.
+271,trade,promethium,2.0,volume,Actual promethium sale,J271-R002 frame 81,Direct displayed observation; bounded trial.
+271,trade,sale_volume,0.2,volume,Actual promethium sale,J271-R002 frame 81,Direct displayed observation; bounded trial.
+271,trade,quote,300,MU/volume,Actual promethium sale,J271-R002 frame 81,Direct displayed observation; bounded trial.
+271,trade,balance,6651,MU,Actual promethium sale,J271-R002 frame 81,Direct displayed observation; bounded trial.
+271,trade,sale_credit,60,MU,Actual promethium sale,J271-R002 frame 81,Direct displayed observation; bounded trial.
+271,trade,cobalt,0.7,volume,Actual cobalt purchase,J271-R002 frame 117,Direct displayed observation; bounded trial.
+271,trade,purchase_volume,0.7,volume,Actual cobalt purchase,J271-R002 frame 117,Direct displayed observation; bounded trial.
+271,trade,quote,160,MU/volume,Actual cobalt purchase,J271-R002 frame 117,Direct displayed observation; bounded trial.
+271,trade,balance,6539,MU,Actual cobalt purchase,J271-R002 frame 117,Direct displayed observation; bounded trial.
+271,trade,purchase_debit,112,MU,Actual cobalt purchase,J271-R002 frame 117,Direct displayed observation; bounded trial.
+271,trade,visit_net_cash_delta,0,MU,"Three actual transactions, f34 to f117",J271-R002 frame 117,Derived +52 +60 -112 = 0; stock changed.
+271,trade,balance,6539,MU,Bank ledger after zero-net visit,J271-R002 frame 145,"Last visible entry same as J270 R005 f101 from common opening source; suggests omission of zero-net visits, not proof of internal ledger."
+271,trade,last_trade_entry,74,MU,Bank ledger after zero-net visit,J271-R002 frame 145,"Last visible entry same as J270 R005 f101 from common opening source; suggests omission of zero-net visits, not proof of internal ledger."
+271,trade,interest_display,12,%,Bank ledger after zero-net visit,J271-R002 frame 145,"Last visible entry same as J270 R005 f101 from common opening source; suggests omission of zero-net visits, not proof of internal ledger."
+271,trade,new_zero_entry_visible,0,boolean,Bank ledger after zero-net visit,J271-R002 frame 145,"Last visible entry same as J270 R005 f101 from common opening source; suggests omission of zero-net visits, not proof of internal ledger."
+271,trade,balance,6539,MU,Independent bank reopen,J271-R007 frame 35,Direct displayed observation; bounded trial.
+271,trade,last_trade_entry,74,MU,Independent bank reopen,J271-R007 frame 35,Direct displayed observation; bounded trial.
+271,trade,new_zero_entry_visible,0,boolean,Independent bank reopen,J271-R007 frame 35,Direct displayed observation; bounded trial.
+271,fieldwork,latitude_display,69,deg N,East-longitude boundary and return,J271-R003 frame 99,Displayed values; 181E did not immediately wrap to west notation; no internal coordinate assumption.
+271,fieldwork,longitude_display,179,deg E,East-longitude boundary and return,J271-R003 frame 99,Displayed values; 181E did not immediately wrap to west notation; no internal coordinate assumption.
+271,fieldwork,energy,100,%,East-longitude boundary and return,J271-R003 frame 99,Displayed values; 181E did not immediately wrap to west notation; no internal coordinate assumption.
+271,fieldwork,efficiency,43,%,East-longitude boundary and return,J271-R003 frame 99,Displayed values; 181E did not immediately wrap to west notation; no internal coordinate assumption.
+271,fieldwork,ship_range,1,km,East-longitude boundary and return,J271-R003 frame 99,Displayed values; 181E did not immediately wrap to west notation; no internal coordinate assumption.
+271,fieldwork,cargo_fill,1,%,East-longitude boundary and return,J271-R003 frame 99,Displayed values; 181E did not immediately wrap to west notation; no internal coordinate assumption.
+271,fieldwork,vitality,100,%,East-longitude boundary and return,J271-R003 frame 99,Displayed values; 181E did not immediately wrap to west notation; no internal coordinate assumption.
+271,fieldwork,latitude_display,69,deg N,East-longitude boundary and return,J271-R003 frame 134,Displayed values; 181E did not immediately wrap to west notation; no internal coordinate assumption.
+271,fieldwork,longitude_display,180,deg E,East-longitude boundary and return,J271-R003 frame 134,Displayed values; 181E did not immediately wrap to west notation; no internal coordinate assumption.
+271,fieldwork,energy,99,%,East-longitude boundary and return,J271-R003 frame 134,Displayed values; 181E did not immediately wrap to west notation; no internal coordinate assumption.
+271,fieldwork,efficiency,80,%,East-longitude boundary and return,J271-R003 frame 134,Displayed values; 181E did not immediately wrap to west notation; no internal coordinate assumption.
+271,fieldwork,ship_range,4,km,East-longitude boundary and return,J271-R003 frame 134,Displayed values; 181E did not immediately wrap to west notation; no internal coordinate assumption.
+271,fieldwork,cargo_fill,1,%,East-longitude boundary and return,J271-R003 frame 134,Displayed values; 181E did not immediately wrap to west notation; no internal coordinate assumption.
+271,fieldwork,vitality,100,%,East-longitude boundary and return,J271-R003 frame 134,Displayed values; 181E did not immediately wrap to west notation; no internal coordinate assumption.
+271,fieldwork,latitude_display,69,deg N,East-longitude boundary and return,J271-R003 frame 143,Displayed values; 181E did not immediately wrap to west notation; no internal coordinate assumption.
+271,fieldwork,longitude_display,181,deg E,East-longitude boundary and return,J271-R003 frame 143,Displayed values; 181E did not immediately wrap to west notation; no internal coordinate assumption.
+271,fieldwork,energy,98,%,East-longitude boundary and return,J271-R003 frame 143,Displayed values; 181E did not immediately wrap to west notation; no internal coordinate assumption.
+271,fieldwork,efficiency,51,%,East-longitude boundary and return,J271-R003 frame 143,Displayed values; 181E did not immediately wrap to west notation; no internal coordinate assumption.
+271,fieldwork,ship_range,8,km,East-longitude boundary and return,J271-R003 frame 143,Displayed values; 181E did not immediately wrap to west notation; no internal coordinate assumption.
+271,fieldwork,cargo_fill,1,%,East-longitude boundary and return,J271-R003 frame 143,Displayed values; 181E did not immediately wrap to west notation; no internal coordinate assumption.
+271,fieldwork,vitality,100,%,East-longitude boundary and return,J271-R003 frame 143,Displayed values; 181E did not immediately wrap to west notation; no internal coordinate assumption.
+271,fieldwork,latitude_display,69,deg N,East-longitude boundary and return,J271-R003 frame 153,Displayed values; 181E did not immediately wrap to west notation; no internal coordinate assumption.
+271,fieldwork,longitude_display,180,deg E,East-longitude boundary and return,J271-R003 frame 153,Displayed values; 181E did not immediately wrap to west notation; no internal coordinate assumption.
+271,fieldwork,energy,98,%,East-longitude boundary and return,J271-R003 frame 153,Displayed values; 181E did not immediately wrap to west notation; no internal coordinate assumption.
+271,fieldwork,efficiency,69,%,East-longitude boundary and return,J271-R003 frame 153,Displayed values; 181E did not immediately wrap to west notation; no internal coordinate assumption.
+271,fieldwork,ship_range,3,km,East-longitude boundary and return,J271-R003 frame 153,Displayed values; 181E did not immediately wrap to west notation; no internal coordinate assumption.
+271,fieldwork,cargo_fill,1,%,East-longitude boundary and return,J271-R003 frame 153,Displayed values; 181E did not immediately wrap to west notation; no internal coordinate assumption.
+271,fieldwork,vitality,100,%,East-longitude boundary and return,J271-R003 frame 153,Displayed values; 181E did not immediately wrap to west notation; no internal coordinate assumption.
+271,fieldwork,latitude_display,69,deg N,East-longitude boundary and return,J271-R003 frame 161,Displayed values; 181E did not immediately wrap to west notation; no internal coordinate assumption.
+271,fieldwork,longitude_display,179,deg E,East-longitude boundary and return,J271-R003 frame 161,Displayed values; 181E did not immediately wrap to west notation; no internal coordinate assumption.
+271,fieldwork,energy,97,%,East-longitude boundary and return,J271-R003 frame 161,Displayed values; 181E did not immediately wrap to west notation; no internal coordinate assumption.
+271,fieldwork,efficiency,43,%,East-longitude boundary and return,J271-R003 frame 161,Displayed values; 181E did not immediately wrap to west notation; no internal coordinate assumption.
+271,fieldwork,ship_range,1,km,East-longitude boundary and return,J271-R003 frame 161,Displayed values; 181E did not immediately wrap to west notation; no internal coordinate assumption.
+271,fieldwork,cargo_fill,1,%,East-longitude boundary and return,J271-R003 frame 161,Displayed values; 181E did not immediately wrap to west notation; no internal coordinate assumption.
+271,fieldwork,vitality,100,%,East-longitude boundary and return,J271-R003 frame 161,Displayed values; 181E did not immediately wrap to west notation; no internal coordinate assumption.
+271,fieldwork,latitude_display,69,deg N,East-longitude boundary and return,J271-R003 frame 167,Displayed values; 181E did not immediately wrap to west notation; no internal coordinate assumption.
+271,fieldwork,longitude_display,179,deg E,East-longitude boundary and return,J271-R003 frame 167,Displayed values; 181E did not immediately wrap to west notation; no internal coordinate assumption.
+271,fieldwork,energy,97,%,East-longitude boundary and return,J271-R003 frame 167,Displayed values; 181E did not immediately wrap to west notation; no internal coordinate assumption.
+271,fieldwork,efficiency,40,%,East-longitude boundary and return,J271-R003 frame 167,Displayed values; 181E did not immediately wrap to west notation; no internal coordinate assumption.
+271,fieldwork,ship_range,0,km,East-longitude boundary and return,J271-R003 frame 167,Displayed values; 181E did not immediately wrap to west notation; no internal coordinate assumption.
+271,fieldwork,cargo_fill,1,%,East-longitude boundary and return,J271-R003 frame 167,Displayed values; 181E did not immediately wrap to west notation; no internal coordinate assumption.
+271,fieldwork,vitality,100,%,East-longitude boundary and return,J271-R003 frame 167,Displayed values; 181E did not immediately wrap to west notation; no internal coordinate assumption.
+271,exploration,gravity,2.5,G,Fresh local report,J271-R003 frame 102,Direct displayed observation; bounded trial.
+271,fieldwork,artifact,0.3,volume,Inherited artifact physically listed in rover,J271-R003 frame 120,"Existing item, not a new pickup; no test of protective efficacy."
+271,fieldwork,artifact_quote,15000,MU/volume,Inherited artifact physically listed in rover,J271-R003 frame 120,"Existing item, not a new pickup; no test of protective efficacy."
+271,fieldwork,fuel,11.1,volume,Fresh ship cargo after reboard,J271-R003 frame 189,Direct displayed observation; bounded trial.
+271,fieldwork,artifact,0.3,volume,Fresh ship cargo after reboard,J271-R003 frame 189,Direct displayed observation; bounded trial.
+271,fieldwork,rover_energy_delta,-3,percentage points,Mixed out-and-back f99 to f167,J271-R003 frame 167,Derived; not isolated cost.
+271,fieldwork,fuel,11.1,volume,Independent landed reopen,J271-R008 frame 35,Direct displayed observation; bounded trial.
+271,fieldwork,artifact,0.3,volume,Independent landed reopen,J271-R008 frame 35,Direct displayed observation; bounded trial.
+271,fieldwork,latitude_display,69,deg N,Independent landed reopen,J271-R008 frame 35,Direct displayed observation; bounded trial.
+271,fieldwork,longitude_display,179,deg E,Independent landed reopen,J271-R008 frame 35,Direct displayed observation; bounded trial.
+271,crew,vitality,82,%,Fresh doctor examination,J271-R004 frame 53,Direct displayed observation; bounded trial.
+271,crew,durability,6,display units,Fresh doctor examination,J271-R004 frame 53,Direct displayed observation; bounded trial.
+271,crew,care_active,1,boolean,Fresh doctor examination,J271-R004 frame 53,Direct displayed observation; bounded trial.
+271,crew,vitality,83,%,Fresh doctor examination,J271-R004 frame 154,Direct displayed observation; bounded trial.
+271,crew,durability,6,display units,Fresh doctor examination,J271-R004 frame 154,Direct displayed observation; bounded trial.
+271,crew,care_active,1,boolean,Fresh doctor examination,J271-R004 frame 154,Direct displayed observation; bounded trial.
+271,crew,vitality,75,%,Fresh doctor examination,J271-R004 frame 232,Direct displayed observation; bounded trial.
+271,crew,durability,6,display units,Fresh doctor examination,J271-R004 frame 232,Direct displayed observation; bounded trial.
+271,crew,care_active,1,boolean,Fresh doctor examination,J271-R004 frame 232,Direct displayed observation; bounded trial.
+271,fieldwork,latitude_display,22,deg N,Actual safe descent,J271-R004 frame 103,Direct displayed observation; bounded trial.
+271,fieldwork,longitude_display,38,deg W,Actual safe descent,J271-R004 frame 103,Direct displayed observation; bounded trial.
+271,fieldwork,landing_success,1,boolean,Actual safe descent,J271-R004 frame 103,Direct displayed observation; bounded trial.
+271,crew,vitality,84,%,Rover crew indicator,J271-R004 frame 182,Direct displayed observation; bounded trial.
+271,crew,rover_energy,100,%,Rover crew indicator,J271-R004 frame 182,Direct displayed observation; bounded trial.
+271,crew,ship_range,1,km,Rover crew indicator,J271-R004 frame 182,Direct displayed observation; bounded trial.
+271,crew,vitality,84,%,Rover crew indicator,J271-R004 frame 190,Direct displayed observation; bounded trial.
+271,crew,rover_energy,99,%,Rover crew indicator,J271-R004 frame 190,Direct displayed observation; bounded trial.
+271,crew,ship_range,0,km,Rover crew indicator,J271-R004 frame 190,Direct displayed observation; bounded trial.
+271,crew,vitality,74,%,Rover crew indicator,J271-R004 frame 192,Direct displayed observation; bounded trial.
+271,crew,rover_energy,99,%,Rover crew indicator,J271-R004 frame 192,Direct displayed observation; bounded trial.
+271,crew,ship_range,0,km,Rover crew indicator,J271-R004 frame 192,Direct displayed observation; bounded trial.
+271,fieldwork,lifeform_attack_observed,1,boolean,Explicit attack at zero ship range before boarding,J271-R004 frame 191,Direct displayed observation; bounded trial.
+271,crew,vitality_delta,-10,percentage points,Attack interval f191 to f192,J271-R004 frame 192,Derived 74 minus 84; not universal attack damage.
+271,mining,cobalt,8.2,volume,Fresh ship manifest,J271-R005 frame 34,Direct displayed observation; bounded trial.
+271,mining,rhodium,2.7,volume,Fresh ship manifest,J271-R005 frame 34,Direct displayed observation; bounded trial.
+271,mining,silver,7.5,volume,Fresh ship manifest,J271-R005 frame 34,Direct displayed observation; bounded trial.
+271,mining,fuel,15.1,volume,Fresh ship manifest,J271-R005 frame 34,Direct displayed observation; bounded trial.
+271,mining,cobalt,17.5,volume,Fresh ship manifest,J271-R005 frame 211,Direct displayed observation; bounded trial.
+271,mining,rhodium,2.7,volume,Fresh ship manifest,J271-R005 frame 211,Direct displayed observation; bounded trial.
+271,mining,silver,7.5,volume,Fresh ship manifest,J271-R005 frame 211,Direct displayed observation; bounded trial.
+271,mining,fuel,15.1,volume,Fresh ship manifest,J271-R005 frame 211,Direct displayed observation; bounded trial.
+271,mining,latitude_display,29,deg S,Northeast prospecting route,J271-R005 frame 46,Direct displayed observation; bounded trial.
+271,mining,longitude_display,125,deg E,Northeast prospecting route,J271-R005 frame 46,Direct displayed observation; bounded trial.
+271,mining,rover_energy,100,%,Northeast prospecting route,J271-R005 frame 46,Direct displayed observation; bounded trial.
+271,mining,efficiency,40,%,Northeast prospecting route,J271-R005 frame 46,Direct displayed observation; bounded trial.
+271,mining,ship_range,1,km,Northeast prospecting route,J271-R005 frame 46,Direct displayed observation; bounded trial.
+271,mining,cargo_fill,0,%,Northeast prospecting route,J271-R005 frame 46,Direct displayed observation; bounded trial.
+271,mining,vitality,100,%,Northeast prospecting route,J271-R005 frame 46,Direct displayed observation; bounded trial.
+271,mining,latitude_display,28,deg S,Northeast prospecting route,J271-R005 frame 72,Direct displayed observation; bounded trial.
+271,mining,longitude_display,125,deg E,Northeast prospecting route,J271-R005 frame 72,Direct displayed observation; bounded trial.
+271,mining,rover_energy,99,%,Northeast prospecting route,J271-R005 frame 72,Direct displayed observation; bounded trial.
+271,mining,efficiency,34,%,Northeast prospecting route,J271-R005 frame 72,Direct displayed observation; bounded trial.
+271,mining,ship_range,5,km,Northeast prospecting route,J271-R005 frame 72,Direct displayed observation; bounded trial.
+271,mining,cargo_fill,0,%,Northeast prospecting route,J271-R005 frame 72,Direct displayed observation; bounded trial.
+271,mining,vitality,100,%,Northeast prospecting route,J271-R005 frame 72,Direct displayed observation; bounded trial.
+271,mining,latitude_display,27,deg S,Northeast prospecting route,J271-R005 frame 83,Direct displayed observation; bounded trial.
+271,mining,longitude_display,126,deg E,Northeast prospecting route,J271-R005 frame 83,Direct displayed observation; bounded trial.
+271,mining,rover_energy,97,%,Northeast prospecting route,J271-R005 frame 83,Direct displayed observation; bounded trial.
+271,mining,efficiency,29,%,Northeast prospecting route,J271-R005 frame 83,Direct displayed observation; bounded trial.
+271,mining,ship_range,12,km,Northeast prospecting route,J271-R005 frame 83,Direct displayed observation; bounded trial.
+271,mining,cargo_fill,0,%,Northeast prospecting route,J271-R005 frame 83,Direct displayed observation; bounded trial.
+271,mining,vitality,100,%,Northeast prospecting route,J271-R005 frame 83,Direct displayed observation; bounded trial.
+271,mining,latitude_display,27,deg S,Northeast prospecting route,J271-R005 frame 97,Direct displayed observation; bounded trial.
+271,mining,longitude_display,126,deg E,Northeast prospecting route,J271-R005 frame 97,Direct displayed observation; bounded trial.
+271,mining,rover_energy,97,%,Northeast prospecting route,J271-R005 frame 97,Direct displayed observation; bounded trial.
+271,mining,efficiency,24,%,Northeast prospecting route,J271-R005 frame 97,Direct displayed observation; bounded trial.
+271,mining,ship_range,16,km,Northeast prospecting route,J271-R005 frame 97,Direct displayed observation; bounded trial.
+271,mining,cargo_fill,0,%,Northeast prospecting route,J271-R005 frame 97,Direct displayed observation; bounded trial.
+271,mining,vitality,100,%,Northeast prospecting route,J271-R005 frame 97,Direct displayed observation; bounded trial.
+271,mining,latitude_display,26,deg S,Northeast prospecting route,J271-R005 frame 107,Direct displayed observation; bounded trial.
+271,mining,longitude_display,127,deg E,Northeast prospecting route,J271-R005 frame 107,Direct displayed observation; bounded trial.
+271,mining,rover_energy,96,%,Northeast prospecting route,J271-R005 frame 107,Direct displayed observation; bounded trial.
+271,mining,efficiency,26,%,Northeast prospecting route,J271-R005 frame 107,Direct displayed observation; bounded trial.
+271,mining,ship_range,19,km,Northeast prospecting route,J271-R005 frame 107,Direct displayed observation; bounded trial.
+271,mining,cargo_fill,0,%,Northeast prospecting route,J271-R005 frame 107,Direct displayed observation; bounded trial.
+271,mining,vitality,100,%,Northeast prospecting route,J271-R005 frame 107,Direct displayed observation; bounded trial.
+271,mining,latitude_display,26,deg S,Northeast prospecting route,J271-R005 frame 126,Direct displayed observation; bounded trial.
+271,mining,longitude_display,127,deg E,Northeast prospecting route,J271-R005 frame 126,Direct displayed observation; bounded trial.
+271,mining,rover_energy,95,%,Northeast prospecting route,J271-R005 frame 126,Direct displayed observation; bounded trial.
+271,mining,efficiency,25,%,Northeast prospecting route,J271-R005 frame 126,Direct displayed observation; bounded trial.
+271,mining,ship_range,23,km,Northeast prospecting route,J271-R005 frame 126,Direct displayed observation; bounded trial.
+271,mining,cargo_fill,0,%,Northeast prospecting route,J271-R005 frame 126,Direct displayed observation; bounded trial.
+271,mining,vitality,100,%,Northeast prospecting route,J271-R005 frame 126,Direct displayed observation; bounded trial.
+271,mining,latitude_display,26,deg S,Northeast prospecting route,J271-R005 frame 138,Direct displayed observation; bounded trial.
+271,mining,longitude_display,127,deg E,Northeast prospecting route,J271-R005 frame 138,Direct displayed observation; bounded trial.
+271,mining,rover_energy,95,%,Northeast prospecting route,J271-R005 frame 138,Direct displayed observation; bounded trial.
+271,mining,efficiency,25,%,Northeast prospecting route,J271-R005 frame 138,Direct displayed observation; bounded trial.
+271,mining,ship_range,23,km,Northeast prospecting route,J271-R005 frame 138,Direct displayed observation; bounded trial.
+271,mining,cargo_fill,18,%,Northeast prospecting route,J271-R005 frame 138,Direct displayed observation; bounded trial.
+271,mining,vitality,100,%,Northeast prospecting route,J271-R005 frame 138,Direct displayed observation; bounded trial.
+271,mining,latitude_display,26,deg S,Northeast prospecting route,J271-R005 frame 151,Direct displayed observation; bounded trial.
+271,mining,longitude_display,127,deg E,Northeast prospecting route,J271-R005 frame 151,Direct displayed observation; bounded trial.
+271,mining,rover_energy,94,%,Northeast prospecting route,J271-R005 frame 151,Direct displayed observation; bounded trial.
+271,mining,efficiency,25,%,Northeast prospecting route,J271-R005 frame 151,Direct displayed observation; bounded trial.
+271,mining,ship_range,19,km,Northeast prospecting route,J271-R005 frame 151,Direct displayed observation; bounded trial.
+271,mining,cargo_fill,18,%,Northeast prospecting route,J271-R005 frame 151,Direct displayed observation; bounded trial.
+271,mining,vitality,100,%,Northeast prospecting route,J271-R005 frame 151,Direct displayed observation; bounded trial.
+271,mining,latitude_display,27,deg S,Northeast prospecting route,J271-R005 frame 161,Direct displayed observation; bounded trial.
+271,mining,longitude_display,126,deg E,Northeast prospecting route,J271-R005 frame 161,Direct displayed observation; bounded trial.
+271,mining,rover_energy,92,%,Northeast prospecting route,J271-R005 frame 161,Direct displayed observation; bounded trial.
+271,mining,efficiency,32,%,Northeast prospecting route,J271-R005 frame 161,Direct displayed observation; bounded trial.
+271,mining,ship_range,12,km,Northeast prospecting route,J271-R005 frame 161,Direct displayed observation; bounded trial.
+271,mining,cargo_fill,18,%,Northeast prospecting route,J271-R005 frame 161,Direct displayed observation; bounded trial.
+271,mining,vitality,100,%,Northeast prospecting route,J271-R005 frame 161,Direct displayed observation; bounded trial.
+271,mining,latitude_display,28,deg S,Northeast prospecting route,J271-R005 frame 175,Direct displayed observation; bounded trial.
+271,mining,longitude_display,125,deg E,Northeast prospecting route,J271-R005 frame 175,Direct displayed observation; bounded trial.
+271,mining,rover_energy,91,%,Northeast prospecting route,J271-R005 frame 175,Direct displayed observation; bounded trial.
+271,mining,efficiency,49,%,Northeast prospecting route,J271-R005 frame 175,Direct displayed observation; bounded trial.
+271,mining,ship_range,2,km,Northeast prospecting route,J271-R005 frame 175,Direct displayed observation; bounded trial.
+271,mining,cargo_fill,18,%,Northeast prospecting route,J271-R005 frame 175,Direct displayed observation; bounded trial.
+271,mining,vitality,100,%,Northeast prospecting route,J271-R005 frame 175,Direct displayed observation; bounded trial.
+271,mining,latitude_display,29,deg S,Northeast prospecting route,J271-R005 frame 186,Direct displayed observation; bounded trial.
+271,mining,longitude_display,124,deg E,Northeast prospecting route,J271-R005 frame 186,Direct displayed observation; bounded trial.
+271,mining,rover_energy,90,%,Northeast prospecting route,J271-R005 frame 186,Direct displayed observation; bounded trial.
+271,mining,efficiency,47,%,Northeast prospecting route,J271-R005 frame 186,Direct displayed observation; bounded trial.
+271,mining,ship_range,3,km,Northeast prospecting route,J271-R005 frame 186,Direct displayed observation; bounded trial.
+271,mining,cargo_fill,18,%,Northeast prospecting route,J271-R005 frame 186,Direct displayed observation; bounded trial.
+271,mining,vitality,100,%,Northeast prospecting route,J271-R005 frame 186,Direct displayed observation; bounded trial.
+271,mining,latitude_display,29,deg S,Northeast prospecting route,J271-R005 frame 191,Direct displayed observation; bounded trial.
+271,mining,longitude_display,124,deg E,Northeast prospecting route,J271-R005 frame 191,Direct displayed observation; bounded trial.
+271,mining,rover_energy,90,%,Northeast prospecting route,J271-R005 frame 191,Direct displayed observation; bounded trial.
+271,mining,efficiency,36,%,Northeast prospecting route,J271-R005 frame 191,Direct displayed observation; bounded trial.
+271,mining,ship_range,1,km,Northeast prospecting route,J271-R005 frame 191,Direct displayed observation; bounded trial.
+271,mining,cargo_fill,18,%,Northeast prospecting route,J271-R005 frame 191,Direct displayed observation; bounded trial.
+271,mining,vitality,100,%,Northeast prospecting route,J271-R005 frame 191,Direct displayed observation; bounded trial.
+271,mining,latitude_display,29,deg S,Northeast prospecting route,J271-R005 frame 194,Direct displayed observation; bounded trial.
+271,mining,longitude_display,125,deg E,Northeast prospecting route,J271-R005 frame 194,Direct displayed observation; bounded trial.
+271,mining,rover_energy,90,%,Northeast prospecting route,J271-R005 frame 194,Direct displayed observation; bounded trial.
+271,mining,efficiency,39,%,Northeast prospecting route,J271-R005 frame 194,Direct displayed observation; bounded trial.
+271,mining,ship_range,0,km,Northeast prospecting route,J271-R005 frame 194,Direct displayed observation; bounded trial.
+271,mining,cargo_fill,18,%,Northeast prospecting route,J271-R005 frame 194,Direct displayed observation; bounded trial.
+271,mining,vitality,100,%,Northeast prospecting route,J271-R005 frame 194,Direct displayed observation; bounded trial.
+271,mining,cobalt_surface,9.3,volume,Actual deposit observed,J271-R005 frame 126,Direct displayed observation; bounded trial.
+271,mining,quote,80,MU/volume,Actual deposit observed,J271-R005 frame 126,Direct displayed observation; bounded trial.
+271,mining,cobalt_pickup,9.3,volume,Actual rover pickup,J271-R005 frame 138,Direct displayed observation; bounded trial.
+271,mining,cobalt_ship_delta,9.3,volume,Fresh ship manifest delta,J271-R005 frame 211,Derived 17.5 minus 8.2.
+271,mining,gross_quote,744,MU,New cobalt pickup quoted at 80 MU/volume,J271-R005 frame 211,"Derived, not realized sale or profit."
+271,mining,rover_energy_delta,-10,percentage points,Mixed route f46 to f194,J271-R005 frame 194,"Derived, not isolated cost."
+271,mining,cobalt,17.5,volume,Independent landed reopen,J271-R009 frame 35,Direct displayed observation; bounded trial.
+271,mining,rhodium,2.7,volume,Independent landed reopen,J271-R009 frame 35,Direct displayed observation; bounded trial.
+271,mining,silver,7.5,volume,Independent landed reopen,J271-R009 frame 35,Direct displayed observation; bounded trial.
+271,mining,fuel,15.1,volume,Independent landed reopen,J271-R009 frame 35,Direct displayed observation; bounded trial.
+271,trade,balance,6539,MU,Independent fresh sell inventory,J271-R007 frame 61,Direct displayed observation; bounded trial.
+271,trade,cobalt,0.7,volume,Independent fresh sell inventory,J271-R007 frame 61,Direct displayed observation; bounded trial.
+271,trade,chromium,3.3,volume,Independent fresh sell inventory,J271-R007 frame 61,Direct displayed observation; bounded trial.
+271,trade,promethium,2,volume,Independent fresh sell inventory,J271-R007 frame 61,Direct displayed observation; bounded trial.
+271,trade,fuel,13.7,volume,Independent fresh sell inventory,J271-R007 frame 61,Direct displayed observation; bounded trial.
+271,trade,artifact,0.2,volume,Independent fresh sell inventory,J271-R007 frame 61,Direct displayed observation; bounded trial.
+271,crew,vitality,75,%,Independent fresh doctor examination,J271-R010 frame 37,Direct displayed observation; bounded trial.
+271,crew,durability,6,display units,Independent fresh doctor examination,J271-R010 frame 37,Direct displayed observation; bounded trial.
+271,crew,care_active,1,boolean,Independent fresh doctor examination,J271-R010 frame 37,Direct displayed observation; bounded trial.
