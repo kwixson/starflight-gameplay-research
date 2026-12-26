@@ -1,0 +1,67 @@
+journal,category,metric,value,unit,context,source_reference,qualification
+272,crew medicine,crew vitality,75,percent,"Fresh medical examination, active treatment; moderate injury",J272 J272-R001 frame 34,observed/derived as indicated; single case
+272,crew medicine,crew vitality,76,percent,Fresh examination after passive wait,J272 J272-R001 frame 39,observed/derived as indicated; single case
+272,crew medicine,crew vitality,77,percent,Fresh examination after second passive wait,J272 J272-R001 frame 44,observed/derived as indicated; single case
+272,crew medicine,crew vitality,78,percent,Fresh examination after third passive wait,J272 J272-R001 frame 49,observed/derived as indicated; single case
+272,crew medicine,vitality change,3,percentage points,"Start 75, end 78; uncontrolled time and treatment",J272 J272-R001 frame 49,observed/derived as indicated; single case
+272,crew medicine,durability,6,displayed units,Fresh examination; no causal rate inferred,J272 J272-R001 frame 49,observed/derived as indicated; single case
+272,navigation,reserve,14.8,percent,"Starting position 132,116; intact",J272 J272-R003 frame 31,observed/derived as indicated; single case
+272,navigation,position x,134,map units,No identified recipient,J272 J272-R003 frame 51,observed/derived as indicated; single case
+272,navigation,position y,114,map units,No identified recipient,J272 J272-R003 frame 51,observed/derived as indicated; single case
+272,navigation,position x,136,map units,No identified recipient,J272 J272-R003 frame 55,observed/derived as indicated; single case
+272,navigation,position y,112,map units,No identified recipient,J272 J272-R003 frame 55,observed/derived as indicated; single case
+272,navigation,position x,137,map units,No identified recipient,J272 J272-R003 frame 59,observed/derived as indicated; single case
+272,navigation,position y,112,map units,No identified recipient,J272 J272-R003 frame 59,observed/derived as indicated; single case
+272,navigation,position x,140,map units,No identified recipient,J272 J272-R003 frame 63,observed/derived as indicated; single case
+272,navigation,position y,115,map units,No identified recipient,J272 J272-R003 frame 63,observed/derived as indicated; single case
+272,navigation,reserve,11.20,percent,"Fresh status, intact; no outgoing hail",J272 J272-R003 frame 74,observed/derived as indicated; single case
+272,navigation,cargo fill,11,percent,Fresh status,J272 J272-R003 frame 74,observed/derived as indicated; single case
+272,navigation,reserve change,-3.60,percentage points,Start to endpoint; no generalized cost inferred,J272 J272-R003 frame 74,observed/derived as indicated; single case
+272,mining logistics,promethium cargo,9.2,displayed units,"Inherited cargo, not newly mined",J272 J272-R004 frame 31,observed/derived as indicated; single case
+272,mining logistics,fuel reserve,13.4,percent,Initial status,J272 J272-R004 frame 31,observed/derived as indicated; single case
+272,navigation,marker x,464,screen pixels,Experimental white marker centroid; not an identified station,J272 J272-R004 frame 79,observed/derived as indicated; single case
+272,navigation,marker y,58,screen pixels,Experimental marker location,J272 J272-R004 frame 79,observed/derived as indicated; single case
+272,navigation,marker x,460,screen pixels,Experimental marker location,J272 J272-R004 frame 85,observed/derived as indicated; single case
+272,navigation,marker y,58,screen pixels,Experimental marker location,J272 J272-R004 frame 85,observed/derived as indicated; single case
+272,navigation,marker x,480,screen pixels,Experimental marker location,J272 J272-R004 frame 99,observed/derived as indicated; single case
+272,navigation,marker y,70,screen pixels,Experimental marker location,J272 J272-R004 frame 99,observed/derived as indicated; single case
+272,navigation,marker x,492,screen pixels,Experimental marker location,J272 J272-R004 frame 102,observed/derived as indicated; single case
+272,navigation,marker y,76,screen pixels,Experimental marker location,J272 J272-R004 frame 102,observed/derived as indicated; single case
+272,navigation,marker x,492,screen pixels,Experimental marker location,J272 J272-R004 frame 108,observed/derived as indicated; single case
+272,navigation,marker y,78,screen pixels,Experimental marker location,J272 J272-R004 frame 108,observed/derived as indicated; single case
+272,mining logistics,successful docking,0,boolean,Ordinary orbit prompt then out of range; no sale,J272 J272-R004 frame 131,observed/derived as indicated; single case
+272,planet exploration,mass,6e21,displayed mass units,Fresh sensor; unit not confirmed,J272 J272-R005 frame 34,observed/derived as indicated; single case
+272,planet exploration,bio reading,25,displayed units,Fresh sensor,J272 J272-R005 frame 34,observed/derived as indicated; single case
+272,planet exploration,mineral reading,20,displayed units,Fresh sensor,J272 J272-R005 frame 34,observed/derived as indicated; single case
+272,planet exploration,landing latitude,33,degrees north,Successful landing,J272 J272-R005 frame 89,observed/derived as indicated; single case
+272,planet exploration,landing longitude,80,degrees east,Successful landing,J272 J272-R005 frame 89,observed/derived as indicated; single case
+272,planet exploration,gravity,1.05,G,Surface description; temperate and nitrogen/oxygen atmosphere,J272 J272-R005 frame 101,observed/derived as indicated; single case
+272,rover,energy,100,percent,Initial rover,J272 J272-R005 frame 97,observed/derived as indicated; single case
+272,rover,efficiency,14,percent,Initial rover,J272 J272-R005 frame 97,observed/derived as indicated; single case
+272,rover,distance,1,km,Initial range,J272 J272-R005 frame 97,observed/derived as indicated; single case
+272,rover,crew vitality,100,percent,Initial rover,J272 J272-R005 frame 97,observed/derived as indicated; single case
+272,rover,energy,98,percent,After local actions,J272 J272-R005 frame 153,observed/derived as indicated; single case
+272,rover,efficiency,14,percent,After local actions,J272 J272-R005 frame 153,observed/derived as indicated; single case
+272,rover,energy,97,percent,At range 3 km,J272 J272-R005 frame 169,observed/derived as indicated; single case
+272,rover,efficiency,84,percent,Transient reading; causal mechanism untested,J272 J272-R005 frame 169,observed/derived as indicated; single case
+272,rover,distance,3,km,After movement northwest,J272 J272-R005 frame 169,observed/derived as indicated; single case
+272,rover,energy,95,percent,Returned to ship,J272 J272-R005 frame 178,observed/derived as indicated; single case
+272,rover,efficiency,14,percent,Returned to prior value,J272 J272-R005 frame 178,observed/derived as indicated; single case
+272,rover,distance,0,km,At ship; boarding confirmed f183,J272 J272-R005 frame 178,observed/derived as indicated; single case
+272,rover,crew vitality,100,percent,No observed vitality loss,J272 J272-R005 frame 178,observed/derived as indicated; single case
+272,rover,latitude,34,degrees north,Coordinate changed from 33N,J272 J272-R005 frame 178,observed/derived as indicated; single case
+272,rover,longitude,80,degrees east,Same longitude,J272 J272-R005 frame 178,observed/derived as indicated; single case
+272,trade,bank balance,6539,MU,Initial fresh ledger,J272 J272-R006 frame 31,observed/derived as indicated; single case
+272,trade,interest rate,12,percent,Displayed annual basis not established,J272 J272-R006 frame 31,observed/derived as indicated; single case
+272,trade,bank balance,6539,MU,After passive wait; same visible day,J272 J272-R006 frame 40,observed/derived as indicated; single case
+272,trade,cobalt stock,0.7,displayed units,Purchased prior journal,J272 J272-R006 frame 87,observed/derived as indicated; single case
+272,trade,cobalt resale price,80,MU per unit,Fresh sell panel,J272 J272-R006 frame 87,observed/derived as indicated; single case
+272,trade,quantity sold,0.7,displayed units,Entire quantity,J272 J272-R006 frame 104,observed/derived as indicated; single case
+272,trade,bank balance,6595,MU,After sale,J272 J272-R006 frame 110,observed/derived as indicated; single case
+272,trade,proceeds,56,MU,Balance change agrees with 0.7 times 80,J272 J272-R006 frame 110,observed/derived as indicated; single case
+272,trade,realized loss,56,MU,Compared with 112 MU cost in J271; not mining proceeds,J272 J272-R006 frame 110,observed/derived as indicated; single case
+272,trade,bank posting,56,MU,Fresh bank entry; same date as opening ledger,J272 J272-R006 frame 139,observed/derived as indicated; single case
+272,timing,elapsed capture interval,87.05,seconds,"Wall-clock capture interval, not game time","J272 J272-R001 frames 34,39",derived from UTC; includes interaction/inspection overhead
+272,timing,elapsed capture interval,118.21,seconds,"Wall-clock capture interval, not game time","J272 J272-R001 frames 39,44",derived from UTC; includes interaction/inspection overhead
+272,timing,elapsed capture interval,128.86,seconds,"Wall-clock capture interval, not game time","J272 J272-R001 frames 44,49",derived from UTC; includes interaction/inspection overhead
+272,timing,elapsed capture interval,111.75,seconds,"Wall-clock capture interval, not game time","J272 J272-R006 frames 31,32",derived from UTC; includes interaction/inspection overhead

@@ -1,5 +1,10 @@
 # Changelog
 
+## Journal 272 — 2026-12-26
+
+- Added one archive, 6 runs, 754 unique captures (739 matching, 15 filename-reuse mismatches, zero missing), 764 attempted inputs and 66 measurements; three duplicate raw frame/digest rows excluded. R002 instrumentation failed; R003 fresh retry succeeded.
+- Surface care, independent survey, bounded orbital approach and cobalt resale; observations and qualifications in the new findings.
+
 ## Journal 271 — 2026-12-26
 
 - Added one archive, 10 runs, 1232 capture records, 1232 recorded SHA-256 matches, 755 attempted inputs, 258 curated observations; no new missing captures or digest mismatches.
