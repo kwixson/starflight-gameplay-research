@@ -1,0 +1,2 @@
+journal,archive_filename,research_title,archive_bytes,archive_sha256,zip_crc,run_logs,capture_records,hash_match,hash_mismatch,file_missing,key_attempts,first_utc,last_utc,archive_crc32
+256,Starflight_Journal_256.zip,"Matched navigation trial, fuel logistics, contacts and field survey",7128045,3eb722fa7b97893e0091327b55aa5cf26209ec396242787e4a1b1072a4af67a3,pass,12,1246,1246,0,0,821,2026-12-26T07:21:36.618642+00:00,2026-12-26T07:36:21.688472+00:00,0d1e0658

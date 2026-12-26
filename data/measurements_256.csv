@@ -1,0 +1,109 @@
+journal,category,metric,value,unit,context,source_reference,qualification
+256,crew,mass,115,display units,Lower skill branch ship configuration,J256-R001 frame 33,Direct display observation; this trial only.
+256,crew,acceleration,4,G,Lower skill branch ship configuration,J256-R001 frame 33,Direct display observation; this trial only.
+256,crew,engine_class,1,class,Lower skill branch ship configuration,J256-R001 frame 33,Direct display observation; this trial only.
+256,crew,missile_class,1,class,Lower skill branch ship configuration,J256-R001 frame 33,Direct display observation; this trial only.
+256,crew,shield_present,0,boolean,Lower skill branch ship configuration,J256-R001 frame 33,Direct display observation; this trial only.
+256,crew,balance,19073,MU,Lower skill branch ship configuration,J256-R001 frame 33,Direct display observation; this trial only.
+256,navigation,energy,13.4,display units,Lower-skill docked status,J256-R001 frame 97,Direct display observation; this trial only.
+256,navigation,cargo,13,%,Lower-skill docked status,J256-R001 frame 97,Direct display observation; this trial only.
+256,navigation,damage_present,0,boolean,Lower-skill docked status,J256-R001 frame 97,Direct display observation; this trial only.
+256,crew,navigation,200,skill,Higher navigation skill branch fresh roster,J256-R002 frame 33,Direct display observation; this trial only.
+256,crew,science,59,skill,Higher navigation skill branch fresh roster,J256-R002 frame 33,Direct display observation; this trial only.
+256,crew,engineering,30,skill,Higher navigation skill branch fresh roster,J256-R002 frame 33,Direct display observation; this trial only.
+256,crew,communications,30,skill,Higher navigation skill branch fresh roster,J256-R002 frame 33,Direct display observation; this trial only.
+256,crew,medicine,30,skill,Higher navigation skill branch fresh roster,J256-R002 frame 33,Direct display observation; this trial only.
+256,crew,vitality,100,%,Higher navigation skill branch fresh roster,J256-R002 frame 33,Direct display observation; this trial only.
+256,crew,learning,9,rating,Higher navigation skill branch fresh roster,J256-R002 frame 33,Direct display observation; this trial only.
+256,crew,durability,6,rating,Higher navigation skill branch fresh roster,J256-R002 frame 33,Direct display observation; this trial only.
+256,navigation,energy,13.4,display units,Higher-skill docked status,J256-R002 frame 54,Direct display observation; this trial only.
+256,navigation,cargo,13,%,Higher-skill docked status,J256-R002 frame 54,Direct display observation; this trial only.
+256,navigation,damage_present,0,boolean,Higher-skill docked status,J256-R002 frame 54,Direct display observation; this trial only.
+256,navigation,departure_completed,0,boolean,Station departure gated; no field transit observed,J256-R001 frame 112,"Unsuccessful trial; no answer supplied, no skill or travel-cost inference."
+256,navigation,departure_completed,0,boolean,Station departure gated; no field transit observed,J256-R002 frame 69,"Unsuccessful trial; no answer supplied, no skill or travel-cost inference."
+256,navigation,departure_completed,0,boolean,Station departure gated; no field transit observed,J256-R003 frame 110,"Unsuccessful trial; no answer supplied, no skill or travel-cost inference."
+256,trade,balance,32749,MU,Initial depot quote,J256-R003 frame 36,Direct display observation; this trial only.
+256,trade,fuel,13.4,volume units,Initial depot quote,J256-R003 frame 36,Direct display observation; this trial only.
+256,trade,unit_price,1000,MU/volume unit,Initial depot quote,J256-R003 frame 36,Direct display observation; this trial only.
+256,trade,purchase_limit_display,32.7,volume units,Maximum quoted before purchase,J256-R003 frame 44,Rounded displayed limit.
+256,trade,balance,22749,MU,After actual purchase,J256-R003 frame 49,Direct display observation; this trial only.
+256,trade,fuel,23.4,volume units,After actual purchase,J256-R003 frame 49,Direct display observation; this trial only.
+256,trade,fuel_gain,10,volume units,Purchase changes,J256-R003 frame 49,Derived from f36 and f49; excludes expedition costs.
+256,trade,cash_spent,10000,MU,Purchase changes,J256-R003 frame 49,Derived from f36 and f49; excludes expedition costs.
+256,navigation,energy,23.4,display units,Reopened docked status; modal-bound,J256-R008 frame 30,Direct display observation; this trial only.
+256,navigation,cargo,23,%,Reopened docked status; modal-bound,J256-R008 frame 30,Direct display observation; this trial only.
+256,navigation,damage_present,0,boolean,Reopened docked status; modal-bound,J256-R008 frame 30,Direct display observation; this trial only.
+256,communication,sector_x,133,coordinate,Contact-area starting status,J256-R004 frame 30,Direct display observation; this trial only.
+256,communication,sector_y,116,coordinate,Contact-area starting status,J256-R004 frame 30,Direct display observation; this trial only.
+256,communication,energy,17.8,display units,Contact-area starting status,J256-R004 frame 30,Direct display observation; this trial only.
+256,communication,damage_present,0,boolean,Contact-area starting status,J256-R004 frame 30,Direct display observation; this trial only.
+256,communication,payment_requested,3,fuel units,Precondition conversation,J256-R004 frame 70,Observed in this encounter; not a new threshold test.
+256,communication,energy,14.8,display units,After payment,J256-R004 frame 82,Direct display observation; this trial only.
+256,communication,distinct_historical_replies,2,count,Repeated question after changing posture,J256-R004 frame 158,Comparison of f122 and f145–158; broad paraphrase; order/time confounded. Claims not independently verified.
+256,communication,sector_x,132,coordinate,Terminated encounter; fresh status,J256-R004 frame 169,Direct display observation; this trial only.
+256,communication,sector_y,116,coordinate,Terminated encounter; fresh status,J256-R004 frame 169,Direct display observation; this trial only.
+256,communication,energy,14.8,display units,Terminated encounter; fresh status,J256-R004 frame 169,Direct display observation; this trial only.
+256,communication,damage_present,0,boolean,Terminated encounter; fresh status,J256-R004 frame 169,Direct display observation; this trial only.
+256,communication,sector_x,132,coordinate,Reopened post-contact status,J256-R009 frame 30,Direct display observation; this trial only.
+256,communication,sector_y,116,coordinate,Reopened post-contact status,J256-R009 frame 30,Direct display observation; this trial only.
+256,communication,energy,14.8,display units,Reopened post-contact status,J256-R009 frame 30,Direct display observation; this trial only.
+256,communication,damage_present,0,boolean,Reopened post-contact status,J256-R009 frame 30,Direct display observation; this trial only.
+256,survey,rover_energy,100,%,Storm disembark,J256-R005 frame 37,Direct display observation; this trial only.
+256,survey,efficiency,11,%,Storm disembark,J256-R005 frame 37,Direct display observation; this trial only.
+256,survey,vitality,98,%,Storm disembark,J256-R005 frame 37,Direct display observation; this trial only.
+256,survey,rover_energy,97,%,Storm movement,J256-R005 frame 74,Direct display observation; this trial only.
+256,survey,efficiency,11,%,Storm movement,J256-R005 frame 74,Direct display observation; this trial only.
+256,survey,vitality,98,%,Storm movement,J256-R005 frame 74,Direct display observation; this trial only.
+256,survey,rover_energy,95,%,Movement injury,J256-R005 frame 83,Direct display observation; this trial only.
+256,survey,vitality,92,%,Movement injury,J256-R005 frame 83,Direct display observation; this trial only.
+256,survey,reboarded,1,boolean,Ship reboarded despite earlier LOST indication,J256-R005 frame 93,Direct display observation; this trial only.
+256,crew,vitality,93,%,Fresh medical exam,J256-R005 frame 120,Direct display observation; this trial only.
+256,crew,durability,6,rating,Fresh medical exam,J256-R005 frame 120,Direct display observation; this trial only.
+256,crew,care_started,1,boolean,Medical treatment selected,J256-R005 frame 129,Direct display observation; this trial only.
+256,navigation,fuel,12.3,volume units,Post-ascent fresh status,J256-R005 frame 183,Direct display observation; this trial only.
+256,navigation,fuel_decrease,0.2,volume units,Net across trial from source save 12.5 to f183,J256-R005 frame 183,Derived including field activity; not isolated ascent cost.
+256,crew,vitality,93,%,Post-ascent active treatment,J256-R005 frame 208,Direct display observation; this trial only.
+256,crew,care_active,1,boolean,Post-ascent active treatment,J256-R005 frame 208,Direct display observation; this trial only.
+256,crew,vitality,93,%,Independent reopen exam,J256-R010 frame 37,Direct display observation; this trial only.
+256,crew,durability,6,rating,Independent reopen exam,J256-R010 frame 37,Direct display observation; this trial only.
+256,crew,care_active,1,boolean,Independent reopen exam,J256-R010 frame 37,Direct display observation; this trial only.
+256,navigation,sector_x,125,coordinate,Home sector source,J256-R006 frame 30,Direct display observation; this trial only.
+256,navigation,sector_y,100,coordinate,Home sector source,J256-R006 frame 30,Direct display observation; this trial only.
+256,navigation,energy,16.5,display units,Home sector source,J256-R006 frame 30,Direct display observation; this trial only.
+256,navigation,damage_present,0,boolean,Home sector source,J256-R006 frame 30,Direct display observation; this trial only.
+256,exploration,ecosphere_inner,3,orbit,Fresh stellar display,J256-R006 frame 71,Direct display observation; this trial only.
+256,exploration,ecosphere_outer,5,orbit,Fresh stellar display,J256-R006 frame 71,Direct display observation; this trial only.
+256,exploration,orbit_entered,1,boolean,Accepted approach invitation; close-up orbit,J256-R006 frame 119,Orbit identity not established; departed unintentionally subsequently.
+256,survey,latitude,-64,degrees,New site landed,J256-R007 frame 78,Direct display observation; this trial only.
+256,survey,longitude,0,degrees,New site landed,J256-R007 frame 78,Direct display observation; this trial only.
+256,survey,rover_energy,100,%,Disembark,J256-R007 frame 86,Direct display observation; this trial only.
+256,survey,efficiency,18,%,Disembark,J256-R007 frame 86,Direct display observation; this trial only.
+256,survey,cargo,0,%,Disembark,J256-R007 frame 86,Direct display observation; this trial only.
+256,survey,vitality,100,%,Disembark,J256-R007 frame 86,Direct display observation; this trial only.
+256,survey,ship_range,1,km,Disembark,J256-R007 frame 86,Direct display observation; this trial only.
+256,survey,gravity,2.5,G,Fresh local environmental description,J256-R007 frame 91,Direct display observation; this trial only.
+256,survey,rover_energy,98,%,Outbound movement,J256-R007 frame 113,Direct display observation; this trial only.
+256,survey,efficiency,17,%,Outbound movement,J256-R007 frame 113,Direct display observation; this trial only.
+256,survey,cargo,0,%,Outbound movement,J256-R007 frame 113,Direct display observation; this trial only.
+256,survey,ship_range,3,km,Outbound movement,J256-R007 frame 113,Direct display observation; this trial only.
+256,survey,vitality,100,%,Outbound movement,J256-R007 frame 113,Direct display observation; this trial only.
+256,survey,rover_energy,97,%,Cargo inspection during prospect,J256-R007 frame 128,Direct display observation; this trial only.
+256,survey,efficiency,14,%,Cargo inspection during prospect,J256-R007 frame 128,Direct display observation; this trial only.
+256,survey,cargo,0,%,Cargo inspection during prospect,J256-R007 frame 128,Direct display observation; this trial only.
+256,survey,ship_range,6,km,Cargo inspection during prospect,J256-R007 frame 128,Direct display observation; this trial only.
+256,survey,vitality,100,%,Cargo inspection during prospect,J256-R007 frame 128,Direct display observation; this trial only.
+256,survey,rover_energy,94,%,Return toward ship,J256-R007 frame 138,Direct display observation; this trial only.
+256,survey,efficiency,14,%,Return toward ship,J256-R007 frame 138,Direct display observation; this trial only.
+256,survey,cargo,0,%,Return toward ship,J256-R007 frame 138,Direct display observation; this trial only.
+256,survey,ship_range,1,km,Return toward ship,J256-R007 frame 138,Direct display observation; this trial only.
+256,survey,vitality,100,%,Return toward ship,J256-R007 frame 138,Direct display observation; this trial only.
+256,survey,reboarded,1,boolean,Reboarded at 64S0,J256-R007 frame 146,Direct display observation; this trial only.
+256,navigation,sector_x,125,coordinate,"Reopened home approach, not settled orbit",J256-R011 frame 30,Direct display observation; this trial only.
+256,navigation,sector_y,100,coordinate,"Reopened home approach, not settled orbit",J256-R011 frame 30,Direct display observation; this trial only.
+256,navigation,ecosphere_inner,3,orbit,"Reopened home approach, not settled orbit",J256-R011 frame 30,Direct display observation; this trial only.
+256,navigation,ecosphere_outer,5,orbit,"Reopened home approach, not settled orbit",J256-R011 frame 30,Direct display observation; this trial only.
+256,survey,fuel,12.3,volume units,"Fresh ship cargo, fuel only",J256-R007 frame 153,Direct display observation; this trial only.
+256,survey,latitude,-64,degrees,Independent reopened landing and fuel-only cargo,J256-R012 frame 35,Direct display observation; this trial only.
+256,survey,longitude,0,degrees,Independent reopened landing and fuel-only cargo,J256-R012 frame 35,Direct display observation; this trial only.
+256,survey,fuel,12.3,volume units,Independent reopened landing and fuel-only cargo,J256-R012 frame 35,Direct display observation; this trial only.
+256,survey,ore_collected,0,boolean,Independent reopened landing and fuel-only cargo,J256-R012 frame 35,Direct display observation; this trial only.

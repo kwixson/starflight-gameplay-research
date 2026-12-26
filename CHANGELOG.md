@@ -1,5 +1,10 @@
 # Changelog
 
+## Journal 256 — 2026-12-26
+
+- Added one archive, 12 runs, 1246 capture records, 1246 recorded SHA-256 matches, 821 attempted inputs, 108 curated observations; no new missing captures or digest mismatches.
+- Matched navigation trial, fuel logistics, contacts and field survey; see findings for bounded unsuccessful trials.
+
 ## Journal 255 — 2026-12-26
 
 - Added one archive, 11 runs, 1055 capture records, 1055 recorded SHA-256 matches, 1094 attempted inputs, 101 curated observations; no new missing captures or digest mismatches.
