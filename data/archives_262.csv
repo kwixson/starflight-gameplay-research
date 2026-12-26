@@ -1,0 +1,2 @@
+journal,archive_filename,research_title,archive_bytes,archive_sha256,zip_crc,run_logs,capture_records,hash_match,hash_mismatch,file_missing,key_attempts,first_utc,last_utc,archive_crc32
+262,Starflight_Journal_262.zip,"Damaged contact withdrawal, repair restart, sale precision, silver recovery and local exploration",5170760,1865dc058ff4a9fc41e3f1beeff224740762c0c1b8563919c2b5dbe01922a766,pass,9,1129,1129,0,0,2024,2026-12-26T13:29:00.107897+00:00,2026-12-26T13:40:44.758605+00:00,f3c4a054

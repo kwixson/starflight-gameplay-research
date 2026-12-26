@@ -1,0 +1,132 @@
+journal,category,metric,value,unit,context,source_reference,qualification
+262,repair,hull_efficiency,81,%,Retained starting report,J262-R001 frame 40,"Retained screen on boot, not freshly queried."
+262,repair,estimate,23,hours,Retained starting report,J262-R001 frame 40,"Retained screen on boot, not freshly queried."
+262,repair,active,1,boolean,Retained starting report,J262-R001 frame 40,"Retained screen on boot, not freshly queried."
+262,communication,armed_contact_warning,1,boolean,Incoming warning after cancelled switch,J262-R001 frame 51,"Warning text, not independent weapons confirmation."
+262,navigation,sector_x,111,coordinate,Westward retreat; encounter ended,J262-R001 frame 69,Direct displayed observation; this trial only.
+262,navigation,sector_y,144,coordinate,Westward retreat; encounter ended,J262-R001 frame 69,Direct displayed observation; this trial only.
+262,navigation,energy,9.04,display units,Westward retreat; encounter ended,J262-R001 frame 69,Direct displayed observation; this trial only.
+262,navigation,cargo,25,%,Westward retreat; encounter ended,J262-R001 frame 69,Direct displayed observation; this trial only.
+262,navigation,fuel_display,9.0,display units,Settled post-withdrawal status,J262-R001 frame 76,Direct displayed observation; this trial only.
+262,navigation,engine_malfunction,1,boolean,Further attempt refused,J262-R001 frame 84,Failed maneuver; no new injury/damage event established.
+262,combat,arm_refused,1,boolean,Inadvertent arm selection with no equipment,J262-R001 frame 94,Refusal; no shot.
+262,repair,hull_efficiency,83,%,Fresh report before restart,J262-R001 frame 124,Direct displayed observation; this trial only.
+262,repair,estimate,21,hours,Fresh report before restart,J262-R001 frame 124,Direct displayed observation; this trial only.
+262,repair,active_marker,0,boolean,Fresh report before restart,J262-R001 frame 124,Direct displayed observation; this trial only.
+262,repair,radio_efficiency,49,%,Fresh communications report,J262-R001 frame 136,Direct displayed observation; this trial only.
+262,repair,radio_operational,0,boolean,Fresh communications report,J262-R001 frame 136,Direct displayed observation; this trial only.
+262,repair,estimate,3,days,Fresh communications report,J262-R001 frame 136,Direct displayed observation; this trial only.
+262,repair,restart_acknowledged,1,boolean,Restarted hull job,J262-R001 frame 148,Direct displayed observation; this trial only.
+262,repair,hull_efficiency,84,%,Fresh report after restart,J262-R001 frame 153,Direct displayed observation; this trial only.
+262,repair,estimate,19,hours,Fresh report after restart,J262-R001 frame 153,Direct displayed observation; this trial only.
+262,repair,active,1,boolean,Fresh report after restart,J262-R001 frame 153,Direct displayed observation; this trial only.
+262,repair,active_confirmed,1,boolean,Fresh reopen confirmation,J262-R007 frame 48,Direct displayed observation; this trial only.
+262,navigation,sector_x,145,coordinate,Actual displayed status,J262-R002 frame 40,Direct displayed observation; this trial only.
+262,navigation,sector_y,112,coordinate,Actual displayed status,J262-R002 frame 40,Direct displayed observation; this trial only.
+262,navigation,energy,16.9,display units,Actual displayed status,J262-R002 frame 40,Direct displayed observation; this trial only.
+262,navigation,cargo,16,%,Actual displayed status,J262-R002 frame 40,Direct displayed observation; this trial only.
+262,navigation,damage_present,0,boolean,Actual displayed status,J262-R002 frame 40,Direct displayed observation; this trial only.
+262,navigation,sector_x,151,coordinate,Actual displayed status,J262-R002 frame 88,Direct displayed observation; this trial only.
+262,navigation,sector_y,118,coordinate,Actual displayed status,J262-R002 frame 88,Direct displayed observation; this trial only.
+262,navigation,energy,14.1,display units,Actual displayed status,J262-R002 frame 88,Direct displayed observation; this trial only.
+262,navigation,cargo,14,%,Actual displayed status,J262-R002 frame 88,Direct displayed observation; this trial only.
+262,navigation,damage_present,0,boolean,Actual displayed status,J262-R002 frame 88,Direct displayed observation; this trial only.
+262,navigation,sector_x,151,coordinate,Actual displayed status,J262-R002 frame 186,Direct displayed observation; this trial only.
+262,navigation,sector_y,119,coordinate,Actual displayed status,J262-R002 frame 186,Direct displayed observation; this trial only.
+262,navigation,energy,13.8,display units,Actual displayed status,J262-R002 frame 186,Direct displayed observation; this trial only.
+262,navigation,cargo,13,%,Actual displayed status,J262-R002 frame 186,Direct displayed observation; this trial only.
+262,navigation,damage_present,0,boolean,Actual displayed status,J262-R002 frame 186,Direct displayed observation; this trial only.
+262,exploration,sector_x,151,coordinate,Actual prior-system arrival,J262-R002 frame 99,Direct displayed observation; this trial only.
+262,exploration,sector_y,119,coordinate,Actual prior-system arrival,J262-R002 frame 99,Direct displayed observation; this trial only.
+262,exploration,ecosphere_inner,5,orbit number,Actual prior-system arrival,J262-R002 frame 99,Direct displayed observation; this trial only.
+262,exploration,ecosphere_outer,7,orbit number,Actual prior-system arrival,J262-R002 frame 99,Direct displayed observation; this trial only.
+262,navigation,cumulative_energy_decrease,3.1,display units,"Mixed route, not pure travel cost",J262-R002 frame 186,Calculated f40 minus f186.
+262,trade,titanium_volume,0.4,volume units,Sale inventory and balance,J262-R003 frame 60,Direct displayed observation; this trial only.
+262,trade,balance,32533,MU,Sale inventory and balance,J262-R003 frame 60,Direct displayed observation; this trial only.
+262,trade,fuel,13.4,volume units,Sale inventory and balance,J262-R003 frame 60,Direct displayed observation; this trial only.
+262,trade,titanium_volume,0.3,volume units,Sale inventory and balance,J262-R003 frame 84,Direct displayed observation; this trial only.
+262,trade,balance,32557,MU,Sale inventory and balance,J262-R003 frame 84,Direct displayed observation; this trial only.
+262,trade,fuel,13.4,volume units,Sale inventory and balance,J262-R003 frame 84,Direct displayed observation; this trial only.
+262,trade,titanium_volume,0.1,volume units,Sale inventory and balance,J262-R003 frame 93,Direct displayed observation; this trial only.
+262,trade,balance,32605,MU,Sale inventory and balance,J262-R003 frame 93,Direct displayed observation; this trial only.
+262,trade,fuel,13.4,volume units,Sale inventory and balance,J262-R003 frame 93,Direct displayed observation; this trial only.
+262,trade,titanium_volume,0,volume units,Sale inventory and balance,J262-R003 frame 102,Direct displayed observation; this trial only.
+262,trade,balance,32629,MU,Sale inventory and balance,J262-R003 frame 102,Direct displayed observation; this trial only.
+262,trade,fuel,13.4,volume units,Sale inventory and balance,J262-R003 frame 102,Direct displayed observation; this trial only.
+262,trade,requested_volume,0.19,volume units,Attempted sale entry,J262-R003 frame 84,Associated result frame; input amount recorded separately.
+262,trade,sold_volume,0.1,volume units,Calculated differences from prior shown inventory/balance,J262-R003 frame 84,Derived from adjacent displayed states.
+262,trade,proceeds,24,MU,Calculated differences from prior shown inventory/balance,J262-R003 frame 84,Derived from adjacent displayed states.
+262,trade,requested_volume,0.25,volume units,Attempted sale entry,J262-R003 frame 93,Associated result frame; input amount recorded separately.
+262,trade,sold_volume,0.2,volume units,Calculated differences from prior shown inventory/balance,J262-R003 frame 93,Derived from adjacent displayed states.
+262,trade,proceeds,48,MU,Calculated differences from prior shown inventory/balance,J262-R003 frame 93,Derived from adjacent displayed states.
+262,trade,requested_volume,0.2,volume units,Attempted sale entry,J262-R003 frame 102,Associated result frame; input amount recorded separately.
+262,trade,sold_volume,0.1,volume units,Calculated differences from prior shown inventory/balance,J262-R003 frame 102,Derived from adjacent displayed states.
+262,trade,proceeds,24,MU,Calculated differences from prior shown inventory/balance,J262-R003 frame 102,Derived from adjacent displayed states.
+262,trade,max_volume,0.1,volume units,Displayed available quantity boundary,J262-R003 frame 97,Direct displayed observation; this trial only.
+262,trade,sale_price,240,MU/volume unit,Sell quote,J262-R003 frame 60,Direct displayed observation; this trial only.
+262,trade,roundtrip_net,-96,MU,"J261 prior buy debit192, J262 proceeds96",J262-R003 frame 102,Derived cross-journal calculation; same saved trade history.
+262,trade,titanium_volume,0,volume units,Independent inventory reopen,J262-R006 frame 50,Direct displayed observation; this trial only.
+262,trade,balance,32629,MU,Independent inventory reopen,J262-R006 frame 50,Direct displayed observation; this trial only.
+262,trade,fuel,13.4,volume units,Independent inventory reopen,J262-R006 frame 50,Direct displayed observation; this trial only.
+262,prospecting,silver,6.2,volume units,Ship manifest,J262-R004 frame 45,Direct displayed observation; this trial only.
+262,prospecting,rhodium,2.7,volume units,Ship manifest,J262-R004 frame 45,Direct displayed observation; this trial only.
+262,prospecting,cobalt,2.2,volume units,Ship manifest,J262-R004 frame 45,Direct displayed observation; this trial only.
+262,prospecting,fuel,15.1,volume units,Ship manifest,J262-R004 frame 45,Direct displayed observation; this trial only.
+262,prospecting,silver,7.5,volume units,Ship manifest,J262-R004 frame 208,Direct displayed observation; this trial only.
+262,prospecting,rhodium,2.7,volume units,Ship manifest,J262-R004 frame 208,Direct displayed observation; this trial only.
+262,prospecting,cobalt,2.2,volume units,Ship manifest,J262-R004 frame 208,Direct displayed observation; this trial only.
+262,prospecting,fuel,15.1,volume units,Ship manifest,J262-R004 frame 208,Direct displayed observation; this trial only.
+262,field,rover_energy,100,%,Local sampling and return,J262-R004 frame 55,Direct displayed observation; this trial only.
+262,field,efficiency,40,%,Local sampling and return,J262-R004 frame 55,Direct displayed observation; this trial only.
+262,field,ship_range,1,km,Local sampling and return,J262-R004 frame 55,Direct displayed observation; this trial only.
+262,field,rover_cargo,0,%,Local sampling and return,J262-R004 frame 55,Direct displayed observation; this trial only.
+262,field,crew_vitality,100,%,Local sampling and return,J262-R004 frame 55,Direct displayed observation; this trial only.
+262,field,rover_energy,98,%,Local sampling and return,J262-R004 frame 73,Direct displayed observation; this trial only.
+262,field,efficiency,27,%,Local sampling and return,J262-R004 frame 73,Direct displayed observation; this trial only.
+262,field,ship_range,6,km,Local sampling and return,J262-R004 frame 73,Direct displayed observation; this trial only.
+262,field,rover_cargo,0,%,Local sampling and return,J262-R004 frame 73,Direct displayed observation; this trial only.
+262,field,crew_vitality,100,%,Local sampling and return,J262-R004 frame 73,Direct displayed observation; this trial only.
+262,field,rover_energy,97,%,Local sampling and return,J262-R004 frame 89,Direct displayed observation; this trial only.
+262,field,efficiency,26,%,Local sampling and return,J262-R004 frame 89,Direct displayed observation; this trial only.
+262,field,ship_range,9,km,Local sampling and return,J262-R004 frame 89,Direct displayed observation; this trial only.
+262,field,rover_cargo,0,%,Local sampling and return,J262-R004 frame 89,Direct displayed observation; this trial only.
+262,field,crew_vitality,100,%,Local sampling and return,J262-R004 frame 89,Direct displayed observation; this trial only.
+262,field,rover_energy,95,%,Local sampling and return,J262-R004 frame 135,Direct displayed observation; this trial only.
+262,field,efficiency,25,%,Local sampling and return,J262-R004 frame 135,Direct displayed observation; this trial only.
+262,field,ship_range,9,km,Local sampling and return,J262-R004 frame 135,Direct displayed observation; this trial only.
+262,field,rover_cargo,0,%,Local sampling and return,J262-R004 frame 135,Direct displayed observation; this trial only.
+262,field,crew_vitality,100,%,Local sampling and return,J262-R004 frame 135,Direct displayed observation; this trial only.
+262,field,rover_energy,95,%,Local sampling and return,J262-R004 frame 149,Direct displayed observation; this trial only.
+262,field,efficiency,25,%,Local sampling and return,J262-R004 frame 149,Direct displayed observation; this trial only.
+262,field,ship_range,9,km,Local sampling and return,J262-R004 frame 149,Direct displayed observation; this trial only.
+262,field,rover_cargo,2,%,Local sampling and return,J262-R004 frame 149,Direct displayed observation; this trial only.
+262,field,crew_vitality,100,%,Local sampling and return,J262-R004 frame 149,Direct displayed observation; this trial only.
+262,field,rover_energy,92,%,Local sampling and return,J262-R004 frame 192,Direct displayed observation; this trial only.
+262,field,efficiency,39,%,Local sampling and return,J262-R004 frame 192,Direct displayed observation; this trial only.
+262,field,ship_range,0,km,Local sampling and return,J262-R004 frame 192,Direct displayed observation; this trial only.
+262,field,rover_cargo,2,%,Local sampling and return,J262-R004 frame 192,Direct displayed observation; this trial only.
+262,field,crew_vitality,100,%,Local sampling and return,J262-R004 frame 192,Direct displayed observation; this trial only.
+262,prospecting,silver_volume,1.3,volume units,Local silver listing,J262-R004 frame 135,Direct displayed observation; this trial only.
+262,prospecting,quote,360,MU/volume unit,Local silver listing,J262-R004 frame 135,Direct displayed observation; this trial only.
+262,prospecting,quoted_gross,468,MU,"1.3 times360, not realized sale",J262-R004 frame 149,"Calculated from local listing, no profit inferred."
+262,prospecting,returned_aboard,1,boolean,Actual reboarding,J262-R004 frame 197,Direct displayed observation; this trial only.
+262,prospecting,silver,7.5,volume units,Fresh reopened manifest,J262-R008 frame 45,Direct displayed observation; this trial only.
+262,prospecting,rhodium,2.7,volume units,Fresh reopened manifest,J262-R008 frame 45,Direct displayed observation; this trial only.
+262,prospecting,cobalt,2.2,volume units,Fresh reopened manifest,J262-R008 frame 45,Direct displayed observation; this trial only.
+262,prospecting,fuel,15.1,volume units,Fresh reopened manifest,J262-R008 frame 45,Direct displayed observation; this trial only.
+262,exploration,sector_x,128,coordinate,Same sector fresh status,J262-R005 frame 40,Direct displayed observation; this trial only.
+262,exploration,sector_y,124,coordinate,Same sector fresh status,J262-R005 frame 40,Direct displayed observation; this trial only.
+262,exploration,fuel_display,8.4,display units,Same sector fresh status,J262-R005 frame 40,Direct displayed observation; this trial only.
+262,exploration,cargo,8,%,Same sector fresh status,J262-R005 frame 40,Direct displayed observation; this trial only.
+262,exploration,damage_present,0,boolean,Same sector fresh status,J262-R005 frame 40,Direct displayed observation; this trial only.
+262,exploration,sector_x,128,coordinate,Same sector fresh status,J262-R005 frame 210,Direct displayed observation; this trial only.
+262,exploration,sector_y,124,coordinate,Same sector fresh status,J262-R005 frame 210,Direct displayed observation; this trial only.
+262,exploration,fuel_display,8.4,display units,Same sector fresh status,J262-R005 frame 210,Direct displayed observation; this trial only.
+262,exploration,cargo,8,%,Same sector fresh status,J262-R005 frame 210,Direct displayed observation; this trial only.
+262,exploration,damage_present,0,boolean,Same sector fresh status,J262-R005 frame 210,Direct displayed observation; this trial only.
+262,exploration,target_identified,0,boolean,Bounded fresh aiming attempt,J262-R005 frame 201,No target found; does not prove no valid object anywhere.
+262,navigation,sector_x,151,coordinate,Reopened route endpoint,J262-R009 frame 40,Direct displayed observation; this trial only.
+262,navigation,sector_y,119,coordinate,Reopened route endpoint,J262-R009 frame 40,Direct displayed observation; this trial only.
+262,navigation,energy,13.8,display units,Reopened route endpoint,J262-R009 frame 40,Direct displayed observation; this trial only.
+262,navigation,cargo,13,%,Reopened route endpoint,J262-R009 frame 40,Direct displayed observation; this trial only.
+262,navigation,damage_present,0,boolean,Reopened route endpoint,J262-R009 frame 40,Direct displayed observation; this trial only.
