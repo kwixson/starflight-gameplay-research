@@ -1,5 +1,10 @@
 # Changelog
 
+## Journal 250 — 2026-12-25
+
+- Added one archive, 10 runs, 737 capture records, 737 recorded SHA-256 matches, 400 attempted inputs, 97 curated observations; no new missing captures or digest mismatches.
+- Cobalt ascent, attempted matched orbital medical comparison, missile exchange and recommendation transit; see findings for bounded unsuccessful trials.
+
 ## Journal 249 — 2026-12-25
 
 - Added one archive, 9 runs, 705 capture records, 705 recorded SHA-256 matches, 267 attempted inputs, 107 curated observations; no new missing captures or digest mismatches.

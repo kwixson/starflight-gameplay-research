@@ -1,0 +1,2 @@
+journal,archive_filename,research_title,archive_bytes,archive_sha256,zip_crc,run_logs,capture_records,hash_match,hash_mismatch,file_missing,key_attempts,first_utc,last_utc,archive_crc32
+250,Starflight_Journal_250.zip,"Cobalt ascent, attempted matched orbital medical comparison, missile exchange, recommendation transit",4393848,85243ac1031abeac04f26b265dab0a54fe12ddb9f853eea393415107f44a73f8,pass,10,737,737,0,0,400,2026-12-26T01:22:11.198176+00:00,2026-12-26T01:29:57.859443+00:00,e35d1b8a

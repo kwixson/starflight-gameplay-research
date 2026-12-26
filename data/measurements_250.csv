@@ -1,0 +1,98 @@
+journal,category,metric,value,unit,context,source_reference,qualification
+250,exploration,latitude,29,degrees S,initial landed checkpoint,J250-R001 frame 30,Direct display observation; this trial only.
+250,exploration,longitude,125,degrees E,initial landed checkpoint,J250-R001 frame 30,Direct display observation; this trial only.
+250,mining,cobalt,2.2,volume,post-ascent ship manifest,J250-R001 frame 64,"Displayed cargo, not realized sale."
+250,mining,fuel,15.0,volume,post-ascent ship manifest,J250-R001 frame 64,"Displayed cargo, not realized sale."
+250,mining,cobalt displayed value,80,MU,post-ascent ship manifest,J250-R001 frame 64,"Displayed cargo, not realized sale."
+250,mining,cobalt,2.2,volume,post-ascent ship manifest,J250-R001 frame 128,"Displayed cargo, not realized sale."
+250,mining,fuel,15.0,volume,post-ascent ship manifest,J250-R001 frame 128,"Displayed cargo, not realized sale."
+250,mining,cobalt displayed value,80,MU,post-ascent ship manifest,J250-R001 frame 128,"Displayed cargo, not realized sale."
+250,mining,cobalt,2.2,volume,post-ascent ship manifest,J250-R006 frame 34,"Displayed cargo, not realized sale."
+250,mining,fuel,15.0,volume,post-ascent ship manifest,J250-R006 frame 34,"Displayed cargo, not realized sale."
+250,mining,cobalt displayed value,80,MU,post-ascent ship manifest,J250-R006 frame 34,"Displayed cargo, not realized sale."
+250,exploration,sector X,175,coordinate,local system display,J250-R001 frame 82,Direct display observation; this trial only.
+250,exploration,sector Y,94,coordinate,local system display,J250-R001 frame 82,Direct display observation; this trial only.
+250,exploration,sector X,175,coordinate,local system display,J250-R001 frame 107,Direct display observation; this trial only.
+250,exploration,sector Y,94,coordinate,local system display,J250-R001 frame 107,Direct display observation; this trial only.
+250,exploration,sector X,175,coordinate,local system display,J250-R001 frame 128,Direct display observation; this trial only.
+250,exploration,sector Y,94,coordinate,local system display,J250-R001 frame 128,Direct display observation; this trial only.
+250,exploration,sector X,175,coordinate,local system display,J250-R006 frame 34,Direct display observation; this trial only.
+250,exploration,sector Y,94,coordinate,local system display,J250-R006 frame 34,Direct display observation; this trial only.
+250,exploration,sector X,175,coordinate,local system display,J250-R005 frame 127,Direct display observation; this trial only.
+250,exploration,sector Y,94,coordinate,local system display,J250-R005 frame 127,Direct display observation; this trial only.
+250,exploration,sector X,175,coordinate,local system display,J250-R005 frame 135,Direct display observation; this trial only.
+250,exploration,sector Y,94,coordinate,local system display,J250-R005 frame 135,Direct display observation; this trial only.
+250,exploration,sector X,175,coordinate,local system display,J250-R005 frame 176,Direct display observation; this trial only.
+250,exploration,sector Y,94,coordinate,local system display,J250-R005 frame 176,Direct display observation; this trial only.
+250,exploration,sector X,175,coordinate,local system display,J250-R010 frame 34,Direct display observation; this trial only.
+250,exploration,sector Y,94,coordinate,local system display,J250-R010 frame 34,Direct display observation; this trial only.
+250,exploration,new system reached,0,boolean,bounded local maneuvers,J250-R001 frame 128,No confirmed system exit or home arrival in recorded trial.
+250,exploration,new system reached,0,boolean,bounded local maneuvers,J250-R005 frame 176,No confirmed system exit or home arrival in recorded trial.
+250,crew,vitality,66,%,fresh or initial injured-patient exam,J250-R002 frame 30,Direct display observation; this trial only.
+250,crew,durability,6,display units,fresh or initial injured-patient exam,J250-R002 frame 30,Direct display observation; this trial only.
+250,crew,treatment reported,1,boolean,fresh or initial injured-patient exam,J250-R002 frame 30,Direct display observation; this trial only.
+250,crew,energy,10.5,volume,fresh or initial injured-patient exam,J250-R002 frame 30,Direct display observation; this trial only.
+250,crew,vitality,68,%,fresh or initial injured-patient exam,J250-R002 frame 35,Direct display observation; this trial only.
+250,crew,durability,6,display units,fresh or initial injured-patient exam,J250-R002 frame 35,Direct display observation; this trial only.
+250,crew,treatment reported,1,boolean,fresh or initial injured-patient exam,J250-R002 frame 35,Direct display observation; this trial only.
+250,crew,energy,10.5,volume,fresh or initial injured-patient exam,J250-R002 frame 35,Direct display observation; this trial only.
+250,crew,vitality,70,%,fresh or initial injured-patient exam,J250-R002 frame 42,Direct display observation; this trial only.
+250,crew,durability,6,display units,fresh or initial injured-patient exam,J250-R002 frame 42,Direct display observation; this trial only.
+250,crew,treatment reported,1,boolean,fresh or initial injured-patient exam,J250-R002 frame 42,Direct display observation; this trial only.
+250,crew,energy,10.5,volume,fresh or initial injured-patient exam,J250-R002 frame 42,Direct display observation; this trial only.
+250,crew,vitality,66,%,fresh or initial injured-patient exam,J250-R003 frame 30,Direct display observation; this trial only.
+250,crew,durability,6,display units,fresh or initial injured-patient exam,J250-R003 frame 30,Direct display observation; this trial only.
+250,crew,treatment reported,1,boolean,fresh or initial injured-patient exam,J250-R003 frame 30,Direct display observation; this trial only.
+250,crew,energy,10.5,volume,fresh or initial injured-patient exam,J250-R003 frame 30,Direct display observation; this trial only.
+250,crew,vitality,70,%,fresh or initial injured-patient exam,J250-R007 frame 39,Direct display observation; this trial only.
+250,crew,durability,6,display units,fresh or initial injured-patient exam,J250-R007 frame 39,Direct display observation; this trial only.
+250,crew,treatment reported,1,boolean,fresh or initial injured-patient exam,J250-R007 frame 39,Direct display observation; this trial only.
+250,crew,energy,10.5,volume,fresh or initial injured-patient exam,J250-R007 frame 39,Direct display observation; this trial only.
+250,crew,vitality,68,%,fresh or initial injured-patient exam,J250-R008 frame 43,Direct display observation; this trial only.
+250,crew,durability,6,display units,fresh or initial injured-patient exam,J250-R008 frame 43,Direct display observation; this trial only.
+250,crew,treatment reported,1,boolean,fresh or initial injured-patient exam,J250-R008 frame 43,Direct display observation; this trial only.
+250,crew,energy,10.5,volume,fresh or initial injured-patient exam,J250-R008 frame 43,Direct display observation; this trial only.
+250,crew,continued-care vitality change,2,percentage points,f35 to f42 active care,J250-R002 frame 42,Derived from two fresh exams; no causal comparator.
+250,crew,nominal passive wait,70,wall seconds,two deliberate 35-second windows,J250-R002 frame 37,Nominal requested delays; not in-game time.
+250,crew,elapsed wall gap between exams,115.96484,wall seconds,f35 to f42 timestamp difference,J250-R002 frame 42,Wall clock includes paused periods; not simulation duration.
+250,crew,explicit cessation acknowledgement,1,boolean,stopped treatment,J250-R003 frame 36,Direct display observation; this trial only.
+250,crew,patient-selection modal persisted,1,boolean,normal save reopened sole-patient selection,J250-R008 frame 30,Direct display observation; this trial only.
+250,crew,valid elapsed untreated control,0,boolean,modal prevents comparable normal play,J250-R008 frame 43,Failed control; treatment restarted prior to endpoint exam.
+250,trade,missile class,2,class; 0=none,missile exchange configuration,J250-R004 frame 34,Direct display observation; this trial only.
+250,trade,balance,4473,MU,missile exchange configuration,J250-R004 frame 34,Direct display observation; this trial only.
+250,trade,mass,115,tons,missile exchange configuration,J250-R004 frame 34,Direct display observation; this trial only.
+250,trade,acceleration,4,G,missile exchange configuration,J250-R004 frame 34,Direct display observation; this trial only.
+250,trade,fuel,13.4,volume,missile exchange configuration,J250-R004 frame 34,Direct display observation; this trial only.
+250,trade,missile class,0,class; 0=none,missile exchange configuration,J250-R004 frame 48,Direct display observation; this trial only.
+250,trade,balance,31073,MU,missile exchange configuration,J250-R004 frame 48,Direct display observation; this trial only.
+250,trade,mass,110,tons,missile exchange configuration,J250-R004 frame 48,Direct display observation; this trial only.
+250,trade,acceleration,4,G,missile exchange configuration,J250-R004 frame 48,Direct display observation; this trial only.
+250,trade,fuel,13.4,volume,missile exchange configuration,J250-R004 frame 48,Direct display observation; this trial only.
+250,trade,missile class,1,class; 0=none,missile exchange configuration,J250-R004 frame 67,Direct display observation; this trial only.
+250,trade,balance,19073,MU,missile exchange configuration,J250-R004 frame 67,Direct display observation; this trial only.
+250,trade,mass,115,tons,missile exchange configuration,J250-R004 frame 67,Direct display observation; this trial only.
+250,trade,acceleration,4,G,missile exchange configuration,J250-R004 frame 67,Direct display observation; this trial only.
+250,trade,fuel,13.4,volume,missile exchange configuration,J250-R004 frame 67,Direct display observation; this trial only.
+250,trade,missile class,1,class; 0=none,missile exchange configuration,J250-R009 frame 34,Direct display observation; this trial only.
+250,trade,balance,19073,MU,missile exchange configuration,J250-R009 frame 34,Direct display observation; this trial only.
+250,trade,mass,115,tons,missile exchange configuration,J250-R009 frame 34,Direct display observation; this trial only.
+250,trade,acceleration,4,G,missile exchange configuration,J250-R009 frame 34,Direct display observation; this trial only.
+250,trade,fuel,13.4,volume,missile exchange configuration,J250-R009 frame 34,Direct display observation; this trial only.
+250,trade,class II resale quote,26600,MU,owned launcher,J250-R004 frame 43,Direct display observation; this trial only.
+250,trade,actual resale credit,26600,MU,balance difference f34 to f48,J250-R004 frame 48,Derived from visible balance change.
+250,trade,realized resale ratio,95,%,relative to J249 R001 f65 acquisition cost 28000,J250-R004 frame 48,Derived; not a universal price rule.
+250,trade,realized resale loss,1400,MU,relative to prior verified class II purchase,J250-R004 frame 48,Derived; excludes unrelated transactions.
+250,trade,class I purchase quote,12000,MU,selection before acquisition,J250-R004 frame 63,Direct display observation; this trial only.
+250,trade,actual purchase debit,12000,MU,class I launcher acquired,J250-R004 frame 67,Derived from f48 and f67 balance.
+250,trade,net exchange balance gain,14600,MU,class II sale then class I purchase,J250-R004 frame 67,Derived from f34 and f67.
+250,story,latitude,22,degrees N,previously recommended landed site,J250-R005 frame 30,Direct display observation; this trial only.
+250,story,longitude,99,degrees W,previously recommended landed site,J250-R005 frame 30,Direct display observation; this trial only.
+250,exploration,ship range,0,km,returned rover to ship,J250-R005 frame 68,Direct display observation; this trial only.
+250,exploration,crew vitality,100,%,returned rover to ship,J250-R005 frame 68,Direct display observation; this trial only.
+250,exploration,rover energy,99,%,returned rover to ship,J250-R005 frame 68,Direct display observation; this trial only.
+250,exploration,rover cargo,0,%,returned rover to ship,J250-R005 frame 68,Direct display observation; this trial only.
+250,story,recorded message entries,1,count,transit ship cargo,J250-R005 frame 176,Retention of one prior message; not proof of recommendation persistence.
+250,story,fuel,10.4,volume,transit ship cargo,J250-R005 frame 176,Retention of one prior message; not proof of recommendation persistence.
+250,story,recorded message entries,1,count,transit ship cargo,J250-R010 frame 34,Retention of one prior message; not proof of recommendation persistence.
+250,story,fuel,10.4,volume,transit ship cargo,J250-R010 frame 34,Retention of one prior message; not proof of recommendation persistence.
+250,story,new recommendation evaluation,0,boolean,post-recommendation transit,J250-R005 frame 176,No home arrival or evaluation accomplished.
