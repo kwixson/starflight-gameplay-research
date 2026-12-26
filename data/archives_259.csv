@@ -1,0 +1,2 @@
+journal,archive_filename,research_title,archive_bytes,archive_sha256,zip_crc,run_logs,capture_records,hash_match,hash_mismatch,file_missing,key_attempts,first_utc,last_utc,archive_crc32
+259,Starflight_Journal_259.zip,"Contact branching, comparative crew training, cobalt extraction, fuel resale and defense",6073524,9ddc504d534dc057a2dbe9dab39e87b4f99429881b96eea469abe6470c8f0cda,pass,11,1111,1111,0,0,420,2026-12-26T10:29:54.182902+00:00,2026-12-26T10:39:51.417976+00:00,1b9a5510

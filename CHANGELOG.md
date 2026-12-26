@@ -1,5 +1,10 @@
 # Changelog
 
+## Journal 259 — 2026-12-26
+
+- Added one archive, 11 runs, 1111 capture records, 1111 recorded SHA-256 matches, 420 attempted inputs, 150 curated observations; no new missing captures or digest mismatches.
+- Contact branching, comparative training, cobalt extraction, fuel resale and mixed defense; see findings for bounded unsuccessful trials.
+
 ## Journal 258 — 2026-12-26
 
 - Added one archive, 10 runs, 1108 capture records, 1108 recorded SHA-256 matches, 1288 attempted inputs, 100 curated observations; no new missing captures or digest mismatches.

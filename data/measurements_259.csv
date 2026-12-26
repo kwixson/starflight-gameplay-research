@@ -1,0 +1,151 @@
+journal,category,metric,value,unit,context,source_reference,qualification
+259,communication,sector_x,144,coordinate,Negative-answer branch after termination,J259-R001 frame 156,Direct display observation; this trial only.
+259,communication,sector_y,106,coordinate,Negative-answer branch after termination,J259-R001 frame 156,Direct display observation; this trial only.
+259,communication,display_energy,24.8,display units,Negative-answer branch after termination,J259-R001 frame 156,Direct display observation; this trial only.
+259,communication,cargo_full,24,%,Negative-answer branch after termination,J259-R001 frame 156,Direct display observation; this trial only.
+259,communication,damage_indicated,0,boolean,Negative-answer branch after termination,J259-R001 frame 156,Direct display observation; this trial only.
+259,communication,shield_up,0,boolean,Negative-answer branch after termination,J259-R001 frame 156,Direct display observation; this trial only.
+259,communication,weapon_armed,0,boolean,Negative-answer branch after termination,J259-R001 frame 156,Direct display observation; this trial only.
+259,communication,sector_x,144,coordinate,Affirmative-answer branch after termination,J259-R006 frame 108,Direct display observation; this trial only.
+259,communication,sector_y,106,coordinate,Affirmative-answer branch after termination,J259-R006 frame 108,Direct display observation; this trial only.
+259,communication,display_energy,24.8,display units,Affirmative-answer branch after termination,J259-R006 frame 108,Direct display observation; this trial only.
+259,communication,cargo_full,24,%,Affirmative-answer branch after termination,J259-R006 frame 108,Direct display observation; this trial only.
+259,communication,damage_indicated,0,boolean,Affirmative-answer branch after termination,J259-R006 frame 108,Direct display observation; this trial only.
+259,communication,shield_up,0,boolean,Affirmative-answer branch after termination,J259-R006 frame 108,Direct display observation; this trial only.
+259,communication,weapon_armed,0,boolean,Affirmative-answer branch after termination,J259-R006 frame 108,Direct display observation; this trial only.
+259,communication,sector_x,144,coordinate,Negative branch independently reopened,J259-R007 frame 30,Direct display observation; this trial only.
+259,communication,sector_y,106,coordinate,Negative branch independently reopened,J259-R007 frame 30,Direct display observation; this trial only.
+259,communication,display_energy,24.8,display units,Negative branch independently reopened,J259-R007 frame 30,Direct display observation; this trial only.
+259,communication,cargo_full,24,%,Negative branch independently reopened,J259-R007 frame 30,Direct display observation; this trial only.
+259,communication,damage_indicated,0,boolean,Negative branch independently reopened,J259-R007 frame 30,Direct display observation; this trial only.
+259,communication,shield_up,0,boolean,Negative branch independently reopened,J259-R007 frame 30,Direct display observation; this trial only.
+259,communication,weapon_armed,0,boolean,Negative branch independently reopened,J259-R007 frame 30,Direct display observation; this trial only.
+259,communication,recipient_self_identified,1,boolean,Recognizable scout encounter self-identification,J259-R001 frame 38,Displayed identity claim; no independent lore verification.
+259,communication,secondary_question_observed,1,boolean,Negative initial answer followed by allegiance-related inquiry,J259-R001 frame 65,Bounded observation; not universal branch rule.
+259,communication,secondary_question_observed,0,boolean,Affirmative initial answer followed directly by contingency response,J259-R006 frame 73,"No such question in recorded response window, not absence in all circumstances."
+259,communication,refusal_of_general_information,1,boolean,Following negative-answer path,J259-R001 frame 144,Direct display observation; this trial only.
+259,communication,refusal_of_general_information,1,boolean,Following affirmative initial path,J259-R006 frame 96,Direct display observation; this trial only.
+259,communication,history_question_transmitted,1,boolean,Negative branch submitted historical inquiry,J259-R001 frame 106,"No immediately observed answer; later verification-related feedback, no verified lore."
+259,crew,medicine_skill,30,skill pts,Human before training,J259-R002 frame 73,Direct display observation; this trial only.
+259,crew,learning_rating,9,display pts,Human before training,J259-R002 frame 73,Direct display observation; this trial only.
+259,crew,durability,6,display pts,Human before training,J259-R002 frame 73,Direct display observation; this trial only.
+259,crew,vitality,100,%,Human before training,J259-R002 frame 73,Direct display observation; this trial only.
+259,crew,medicine_skill,39,skill pts,Human after one session,J259-R002 frame 90,Direct display observation; this trial only.
+259,crew,learning_rating,9,display pts,Human after one session,J259-R002 frame 90,Direct display observation; this trial only.
+259,crew,durability,6,display pts,Human after one session,J259-R002 frame 90,Direct display observation; this trial only.
+259,crew,vitality,100,%,Human after one session,J259-R002 frame 90,Direct display observation; this trial only.
+259,crew,medicine_skill,50,skill pts,Plant before training,J259-R002 frame 98,Direct display observation; this trial only.
+259,crew,learning_rating,10,display pts,Plant before training,J259-R002 frame 98,Direct display observation; this trial only.
+259,crew,durability,2,display pts,Plant before training,J259-R002 frame 98,Direct display observation; this trial only.
+259,crew,vitality,100,%,Plant before training,J259-R002 frame 98,Direct display observation; this trial only.
+259,crew,medicine_skill,60,skill pts,Plant after one session,J259-R002 frame 114,Direct display observation; this trial only.
+259,crew,learning_rating,10,display pts,Plant after one session,J259-R002 frame 114,Direct display observation; this trial only.
+259,crew,durability,2,display pts,Plant after one session,J259-R002 frame 114,Direct display observation; this trial only.
+259,crew,vitality,100,%,Plant after one session,J259-R002 frame 114,Direct display observation; this trial only.
+259,crew,medicine_skill,39,skill pts,Human independently reopened,J259-R009 frame 35,Direct display observation; this trial only.
+259,crew,learning_rating,9,display pts,Human independently reopened,J259-R009 frame 35,Direct display observation; this trial only.
+259,crew,durability,6,display pts,Human independently reopened,J259-R009 frame 35,Direct display observation; this trial only.
+259,crew,vitality,100,%,Human independently reopened,J259-R009 frame 35,Direct display observation; this trial only.
+259,crew,medicine_skill,60,skill pts,Plant independently reopened,J259-R009 frame 39,Direct display observation; this trial only.
+259,crew,learning_rating,10,display pts,Plant independently reopened,J259-R009 frame 39,Direct display observation; this trial only.
+259,crew,durability,2,display pts,Plant independently reopened,J259-R009 frame 39,Direct display observation; this trial only.
+259,crew,vitality,100,%,Plant independently reopened,J259-R009 frame 39,Direct display observation; this trial only.
+259,crew,balance,1645,MU,Training quantity quote,J259-R002 frame 84,Direct display observation; this trial only.
+259,crew,cost_per_session,300,MU/session,Training quantity quote,J259-R002 frame 84,Direct display observation; this trial only.
+259,crew,balance,1345,MU,Training quantity quote,J259-R002 frame 107,Direct display observation; this trial only.
+259,crew,cost_per_session,300,MU/session,Training quantity quote,J259-R002 frame 107,Direct display observation; this trial only.
+259,crew,balance,1045,MU,Training quantity quote,J259-R002 frame 124,Direct display observation; this trial only.
+259,crew,cost_per_session,300,MU/session,Training quantity quote,J259-R002 frame 124,Direct display observation; this trial only.
+259,crew,medicine_gain,9,skill pts,"Human, one actual session",J259-R002 frame 90,"Derived 39 minus 30, compared with f73."
+259,crew,medicine_gain,10,skill pts,"Plant, one actual session",J259-R002 frame 114,"Derived 60 minus 50, compared with f98."
+259,crew,combined_debit,600,MU,Two actual sessions,J259-R002 frame 124,Derived from balances f84 and f124; no field efficacy tested.
+259,exploration,latitude,-23,degrees,Safe landing,J259-R003 frame 115,Direct display observation; this trial only.
+259,exploration,longitude,105,degrees,Safe landing,J259-R003 frame 115,Direct display observation; this trial only.
+259,exploration,safe_landing,1,boolean,Safe landing,J259-R003 frame 115,Direct display observation; this trial only.
+259,surface,rover_energy,100,%,Local rover route,J259-R003 frame 127,Direct display observation; this trial only.
+259,surface,efficiency,31,%,Local rover route,J259-R003 frame 127,Direct display observation; this trial only.
+259,surface,ship_range,1,km,Local rover route,J259-R003 frame 127,Direct display observation; this trial only.
+259,surface,rover_cargo,0,%,Local rover route,J259-R003 frame 127,Direct display observation; this trial only.
+259,surface,crew_vitality,100,%,Local rover route,J259-R003 frame 127,Direct display observation; this trial only.
+259,surface,rover_energy,99,%,Local rover route,J259-R003 frame 135,Direct display observation; this trial only.
+259,surface,efficiency,28,%,Local rover route,J259-R003 frame 135,Direct display observation; this trial only.
+259,surface,ship_range,3,km,Local rover route,J259-R003 frame 135,Direct display observation; this trial only.
+259,surface,rover_cargo,0,%,Local rover route,J259-R003 frame 135,Direct display observation; this trial only.
+259,surface,crew_vitality,100,%,Local rover route,J259-R003 frame 135,Direct display observation; this trial only.
+259,surface,rover_energy,98,%,Local rover route,J259-R003 frame 146,Direct display observation; this trial only.
+259,surface,efficiency,26,%,Local rover route,J259-R003 frame 146,Direct display observation; this trial only.
+259,surface,ship_range,7,km,Local rover route,J259-R003 frame 146,Direct display observation; this trial only.
+259,surface,rover_cargo,0,%,Local rover route,J259-R003 frame 146,Direct display observation; this trial only.
+259,surface,crew_vitality,100,%,Local rover route,J259-R003 frame 146,Direct display observation; this trial only.
+259,surface,rover_energy,97,%,Local rover route,J259-R003 frame 192,Direct display observation; this trial only.
+259,surface,efficiency,22,%,Local rover route,J259-R003 frame 192,Direct display observation; this trial only.
+259,surface,ship_range,7,km,Local rover route,J259-R003 frame 192,Direct display observation; this trial only.
+259,surface,rover_cargo,0,%,Local rover route,J259-R003 frame 192,Direct display observation; this trial only.
+259,surface,crew_vitality,100,%,Local rover route,J259-R003 frame 192,Direct display observation; this trial only.
+259,surface,rover_energy,97,%,Local rover route,J259-R003 frame 208,Direct display observation; this trial only.
+259,surface,efficiency,22,%,Local rover route,J259-R003 frame 208,Direct display observation; this trial only.
+259,surface,ship_range,7,km,Local rover route,J259-R003 frame 208,Direct display observation; this trial only.
+259,surface,rover_cargo,9,%,Local rover route,J259-R003 frame 208,Direct display observation; this trial only.
+259,surface,crew_vitality,100,%,Local rover route,J259-R003 frame 208,Direct display observation; this trial only.
+259,surface,rover_energy,96,%,Local rover route,J259-R003 frame 219,Direct display observation; this trial only.
+259,surface,efficiency,34,%,Local rover route,J259-R003 frame 219,Direct display observation; this trial only.
+259,surface,ship_range,1,km,Local rover route,J259-R003 frame 219,Direct display observation; this trial only.
+259,surface,rover_cargo,9,%,Local rover route,J259-R003 frame 219,Direct display observation; this trial only.
+259,surface,crew_vitality,100,%,Local rover route,J259-R003 frame 219,Direct display observation; this trial only.
+259,surface,rover_energy,96,%,Local rover route,J259-R003 frame 224,Direct display observation; this trial only.
+259,surface,efficiency,32,%,Local rover route,J259-R003 frame 224,Direct display observation; this trial only.
+259,surface,ship_range,0,km,Local rover route,J259-R003 frame 224,Direct display observation; this trial only.
+259,surface,rover_cargo,9,%,Local rover route,J259-R003 frame 224,Direct display observation; this trial only.
+259,surface,crew_vitality,100,%,Local rover route,J259-R003 frame 224,Direct display observation; this trial only.
+259,mining,collectable_item_rows,0,count,Earlier local surface list,J259-R003 frame 163,No physical item displayed in this view; not absence on planet.
+259,mining,cobalt_available,4.7,volume,"At observed marker, surface listing",J259-R003 frame 192,Direct display observation; this trial only.
+259,mining,display_unit_value,80,MU/volume,"At observed marker, surface listing",J259-R003 frame 192,Direct display observation; this trial only.
+259,mining,latitude,-24,degrees,"At observed marker, surface listing",J259-R003 frame 192,Direct display observation; this trial only.
+259,mining,longitude,106,degrees,"At observed marker, surface listing",J259-R003 frame 192,Direct display observation; this trial only.
+259,mining,cobalt_in_rover,4.7,volume,Actual pickup,J259-R003 frame 208,Direct display observation; this trial only.
+259,mining,boarding_and_transfer,1,boolean,"Vehicle returned to ship, transfer feedback",J259-R003 frame 226,Direct display observation; this trial only.
+259,mining,cobalt_in_ship,4.7,volume,Fresh ship cargo after return,J259-R003 frame 238,Direct display observation; this trial only.
+259,mining,fuel,14.9,volume,Fresh ship cargo after return,J259-R003 frame 238,Direct display observation; this trial only.
+259,mining,display_unit_value,80,MU/volume,Fresh ship cargo after return,J259-R003 frame 238,Direct display observation; this trial only.
+259,mining,gross_quoted_value,376,MU,4.7 volume times displayed 80,J259-R003 frame 238,Derived quote only; no sale realized.
+259,mining,cobalt_in_ship,4.7,volume,Independently reopened fresh cargo,J259-R011 frame 35,Direct display observation; this trial only.
+259,mining,fuel,14.9,volume,Independently reopened fresh cargo,J259-R011 frame 35,Direct display observation; this trial only.
+259,defense,sector_x,123,coordinate,Before mixed local movement,J259-R004 frame 30,Direct display observation; this trial only.
+259,defense,sector_y,107,coordinate,Before mixed local movement,J259-R004 frame 30,Direct display observation; this trial only.
+259,defense,energy,11.4,display units,Before mixed local movement,J259-R004 frame 30,Direct display observation; this trial only.
+259,defense,cargo_full,12,%,Before mixed local movement,J259-R004 frame 30,Direct display observation; this trial only.
+259,defense,damage_indicated,0,boolean,Before mixed local movement,J259-R004 frame 30,Direct display observation; this trial only.
+259,defense,shield_up,0,boolean,Before mixed local movement,J259-R004 frame 30,Direct display observation; this trial only.
+259,defense,weapon_armed,0,boolean,Before mixed local movement,J259-R004 frame 30,Direct display observation; this trial only.
+259,defense,sector_x,123,coordinate,After mixed local movement,J259-R004 frame 127,Direct display observation; this trial only.
+259,defense,sector_y,107,coordinate,After mixed local movement,J259-R004 frame 127,Direct display observation; this trial only.
+259,defense,energy,11.1,display units,After mixed local movement,J259-R004 frame 127,Direct display observation; this trial only.
+259,defense,cargo_full,12,%,After mixed local movement,J259-R004 frame 127,Direct display observation; this trial only.
+259,defense,damage_indicated,0,boolean,After mixed local movement,J259-R004 frame 127,Direct display observation; this trial only.
+259,defense,shield_up,1,boolean,After mixed local movement,J259-R004 frame 127,Direct display observation; this trial only.
+259,defense,weapon_armed,0,boolean,After mixed local movement,J259-R004 frame 127,Direct display observation; this trial only.
+259,defense,sector_x,123,coordinate,Reopened local status,J259-R008 frame 30,Direct display observation; this trial only.
+259,defense,sector_y,107,coordinate,Reopened local status,J259-R008 frame 30,Direct display observation; this trial only.
+259,defense,energy,11.1,display units,Reopened local status,J259-R008 frame 30,Direct display observation; this trial only.
+259,defense,cargo_full,12,%,Reopened local status,J259-R008 frame 30,Direct display observation; this trial only.
+259,defense,damage_indicated,0,boolean,Reopened local status,J259-R008 frame 30,Direct display observation; this trial only.
+259,defense,shield_up,1,boolean,Reopened local status,J259-R008 frame 30,Direct display observation; this trial only.
+259,defense,weapon_armed,0,boolean,Reopened local status,J259-R008 frame 30,Direct display observation; this trial only.
+259,defense,energy_change,-0.3,display units,Mixed maneuver and menu activity,J259-R004 frame 127,Derived f127 minus f30; not isolated shield cost or combat result.
+259,trade,fuel_volume,13.4,volume,Before purchase,J259-R005 frame 40,Direct display observation; this trial only.
+259,trade,balance,32749,MU,Before purchase,J259-R005 frame 40,Direct display observation; this trial only.
+259,trade,unit_price,1000,MU/volume,Before purchase,J259-R005 frame 40,Direct display observation; this trial only.
+259,trade,fuel_volume,13.9,volume,After purchase of 0.5,J259-R005 frame 67,Direct display observation; this trial only.
+259,trade,balance,32249,MU,After purchase of 0.5,J259-R005 frame 67,Direct display observation; this trial only.
+259,trade,unit_price,1000,MU/volume,After purchase of 0.5,J259-R005 frame 67,Direct display observation; this trial only.
+259,trade,fuel_volume,13.9,volume,"Sell quote, before sale",J259-R005 frame 75,Direct display observation; this trial only.
+259,trade,balance,32249,MU,"Sell quote, before sale",J259-R005 frame 75,Direct display observation; this trial only.
+259,trade,unit_price,1000,MU/volume,"Sell quote, before sale",J259-R005 frame 75,Direct display observation; this trial only.
+259,trade,fuel_volume,13.4,volume,After sale of 0.5,J259-R005 frame 82,Direct display observation; this trial only.
+259,trade,balance,32749,MU,After sale of 0.5,J259-R005 frame 82,Direct display observation; this trial only.
+259,trade,unit_price,1000,MU/volume,After sale of 0.5,J259-R005 frame 82,Direct display observation; this trial only.
+259,trade,fuel_volume,13.4,volume,Reopened purchase list,J259-R010 frame 40,Direct display observation; this trial only.
+259,trade,balance,32749,MU,Reopened purchase list,J259-R010 frame 40,Direct display observation; this trial only.
+259,trade,unit_price,1000,MU/volume,Reopened purchase list,J259-R010 frame 40,Direct display observation; this trial only.
+259,trade,net_cash_change,0,MU,Completed actual fuel roundtrip,J259-R005 frame 82,Derived f82 minus f40; one location and item only.
+259,trade,net_fuel_change,0,volume,Completed actual fuel roundtrip,J259-R005 frame 82,Derived f82 minus f40.
