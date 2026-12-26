@@ -1,0 +1,2 @@
+journal,archive_filename,research_title,archive_bytes,archive_sha256,zip_crc,run_logs,capture_records,hash_match,hash_mismatch,file_missing,key_attempts,first_utc,last_utc,archive_crc32
+249,Starflight_Journal_249.zip,"Missile acquisition, artifact analysis, treatment interruption, cold-world cobalt recovery, defensive controls",4018181,d9bc7430407e358b7c6b8bbdb77f352bc0b65593b3580d985a00eaed9775ee92,pass,9,705,705,0,0,267,2026-12-26T00:22:23.355474+00:00,2026-12-26T00:29:52.628603+00:00,d6396b68

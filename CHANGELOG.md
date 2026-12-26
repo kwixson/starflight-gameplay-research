@@ -1,5 +1,10 @@
 # Changelog
 
+## Journal 249 — 2026-12-25
+
+- Added one archive, 9 runs, 705 capture records, 705 recorded SHA-256 matches, 267 attempted inputs, 107 curated observations; no new missing captures or digest mismatches.
+- Missile acquisition, artifact analysis, treatment interruption, cold-world cobalt recovery and defensive controls; see findings for bounded unsuccessful trials.
+
 ## Journal 248 — 2026-12-25
 
 - Added one archive, 8 runs, 641 capture records, 641 recorded SHA-256 matches, 297 attempted inputs, 77 curated observations; no new missing captures or digest mismatches.

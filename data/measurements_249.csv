@@ -1,0 +1,108 @@
+journal,category,metric,value,unit,context,source_reference,qualification
+249,trade,balance,32473,MU,bank historical ledger,J249-R001 frame 34,Displayed ledger; not newly incurred or independently timed.
+249,trade,advertised interest rate,12,%,bank historical ledger,J249-R001 frame 34,Displayed ledger; not newly incurred or independently timed.
+249,trade,historical bonus,35000,MU,bank historical ledger,J249-R001 frame 34,Displayed ledger; not newly incurred or independently timed.
+249,trade,historical fine,15000,MU,bank historical ledger,J249-R001 frame 34,Displayed ledger; not newly incurred or independently timed.
+249,trade,historical interest credit,4,MU,bank historical ledger,J249-R001 frame 34,Displayed ledger; not newly incurred or independently timed.
+249,trade,historical interest credit,9,MU,bank historical ledger,J249-R001 frame 34,Displayed ledger; not newly incurred or independently timed.
+249,trade,missile class,0,class; 0=none,missile acquisition configuration,J249-R001 frame 51,Direct display observation; this trial only.
+249,trade,bank balance,32473,MU,missile acquisition configuration,J249-R001 frame 51,Direct display observation; this trial only.
+249,trade,mass,110,tons,missile acquisition configuration,J249-R001 frame 51,Direct display observation; this trial only.
+249,trade,displayed acceleration,4,G,missile acquisition configuration,J249-R001 frame 51,Direct display observation; this trial only.
+249,trade,fuel,13.4,volume,missile acquisition configuration,J249-R001 frame 51,Direct display observation; this trial only.
+249,trade,missile class,2,class; 0=none,missile acquisition configuration,J249-R001 frame 65,Direct display observation; this trial only.
+249,trade,bank balance,4473,MU,missile acquisition configuration,J249-R001 frame 65,Direct display observation; this trial only.
+249,trade,mass,115,tons,missile acquisition configuration,J249-R001 frame 65,Direct display observation; this trial only.
+249,trade,displayed acceleration,4,G,missile acquisition configuration,J249-R001 frame 65,Direct display observation; this trial only.
+249,trade,fuel,13.4,volume,missile acquisition configuration,J249-R001 frame 65,Direct display observation; this trial only.
+249,trade,missile class,2,class; 0=none,missile acquisition configuration,J249-R006 frame 34,Direct display observation; this trial only.
+249,trade,bank balance,4473,MU,missile acquisition configuration,J249-R006 frame 34,Direct display observation; this trial only.
+249,trade,mass,115,tons,missile acquisition configuration,J249-R006 frame 34,Direct display observation; this trial only.
+249,trade,displayed acceleration,4,G,missile acquisition configuration,J249-R006 frame 34,Direct display observation; this trial only.
+249,trade,fuel,13.4,volume,missile acquisition configuration,J249-R006 frame 34,Direct display observation; this trial only.
+249,trade,class 1 purchase quote,12000,MU,missile quotes,J249-R001 frame 59,Direct display observation; this trial only.
+249,trade,class 2 purchase quote,28000,MU,missile quotes,J249-R001 frame 59,Direct display observation; this trial only.
+249,trade,actual missile purchase debit,28000,MU,class 2 purchased,J249-R001 frame 65,"Derived from f51 and f65 balances, matching quote."
+249,trade,repairs needed,0,boolean,undamaged repair request,J249-R001 frame 71,Explicit no-repairs response; no service purchased.
+249,story,volume,0.2,display volume,depot artifact appraisal,J249-R002 frame 42,Ownership verified by f30/f61 sell manifest. Effect statements are unverified.
+249,story,displayed value,3000,MU,depot artifact appraisal,J249-R002 frame 42,Ownership verified by f30/f61 sell manifest. Effect statements are unverified.
+249,story,owned in sell list,1,boolean,depot artifact appraisal,J249-R002 frame 42,Ownership verified by f30/f61 sell manifest. Effect statements are unverified.
+249,story,account balance,6641,MU,depot artifact appraisal,J249-R002 frame 42,Ownership verified by f30/f61 sell manifest. Effect statements are unverified.
+249,story,volume,0.3,display volume,depot artifact appraisal,J249-R002 frame 51,Ownership verified by f30/f61 sell manifest. Effect statements are unverified.
+249,story,displayed value,15000,MU,depot artifact appraisal,J249-R002 frame 51,Ownership verified by f30/f61 sell manifest. Effect statements are unverified.
+249,story,owned in sell list,0,boolean,depot artifact appraisal,J249-R002 frame 51,Ownership verified by f30/f61 sell manifest. Effect statements are unverified.
+249,story,account balance,6641,MU,depot artifact appraisal,J249-R002 frame 51,Ownership verified by f30/f61 sell manifest. Effect statements are unverified.
+249,story,analysis entries,2,count,analysis list,J249-R002 frame 36,Count of displayed items.
+249,story,account balance,6641,MU,fresh sell manifest after both appraisals,J249-R002 frame 61,Direct display observation; this trial only.
+249,story,owned artifact entries,1,count,fresh sell manifest after both appraisals,J249-R002 frame 61,Direct display observation; this trial only.
+249,crew,vitality,79,%,original wounded patient examination,J249-R003 frame 30,"0 means active treatment not indicated on fresh examination following explicit stop, not proof of hidden state."
+249,crew,durability,6,display units,original wounded patient examination,J249-R003 frame 30,"0 means active treatment not indicated on fresh examination following explicit stop, not proof of hidden state."
+249,crew,treatment reported,1,boolean,original wounded patient examination,J249-R003 frame 30,"0 means active treatment not indicated on fresh examination following explicit stop, not proof of hidden state."
+249,crew,vitality,79,%,original wounded patient examination,J249-R003 frame 61,"0 means active treatment not indicated on fresh examination following explicit stop, not proof of hidden state."
+249,crew,durability,6,display units,original wounded patient examination,J249-R003 frame 61,"0 means active treatment not indicated on fresh examination following explicit stop, not proof of hidden state."
+249,crew,treatment reported,0,boolean,original wounded patient examination,J249-R003 frame 61,"0 means active treatment not indicated on fresh examination following explicit stop, not proof of hidden state."
+249,crew,vitality,79,%,original wounded patient examination,J249-R003 frame 77,"0 means active treatment not indicated on fresh examination following explicit stop, not proof of hidden state."
+249,crew,durability,6,display units,original wounded patient examination,J249-R003 frame 77,"0 means active treatment not indicated on fresh examination following explicit stop, not proof of hidden state."
+249,crew,treatment reported,1,boolean,original wounded patient examination,J249-R003 frame 77,"0 means active treatment not indicated on fresh examination following explicit stop, not proof of hidden state."
+249,crew,vitality,79,%,original wounded patient examination,J249-R007 frame 37,"0 means active treatment not indicated on fresh examination following explicit stop, not proof of hidden state."
+249,crew,durability,6,display units,original wounded patient examination,J249-R007 frame 37,"0 means active treatment not indicated on fresh examination following explicit stop, not proof of hidden state."
+249,crew,treatment reported,1,boolean,original wounded patient examination,J249-R007 frame 37,"0 means active treatment not indicated on fresh examination following explicit stop, not proof of hidden state."
+249,crew,explicit stop acknowledgement,1,boolean,affirmative interruption,J249-R003 frame 36,Direct display observation; this trial only.
+249,crew,new patient accepted,0,boolean,attempted treatment of healthy other crew member,J249-R003 frame 49,Explicit refusal after prior interruption.
+249,crew,explicit restart acknowledgement,1,boolean,original wounded patient restarted,J249-R003 frame 69,Direct display observation; this trial only.
+249,exploration,mass,2e+21,tons,orbital instrument display,J249-R004 frame 35,Direct display observation; this trial only.
+249,exploration,biological index,0,display index,orbital instrument display,J249-R004 frame 35,Direct display observation; this trial only.
+249,exploration,mineral index,47,display index,orbital instrument display,J249-R004 frame 35,Direct display observation; this trial only.
+249,exploration,gravity,0.4,G,sensor analysis,J249-R004 frame 42,Report of last sensor reading; not global validated conditions.
+249,exploration,orbit,8,index,sensor analysis,J249-R004 frame 42,Report of last sensor reading; not global validated conditions.
+249,exploration,latitude,29,degrees S,actual landed site,J249-R004 frame 84,Direct display observation; this trial only.
+249,exploration,longitude,125,degrees E,actual landed site,J249-R004 frame 84,Direct display observation; this trial only.
+249,exploration,safe descent,1,boolean,actual landed site,J249-R004 frame 84,Direct display observation; this trial only.
+249,exploration,rover energy,100,%,cold world confirmed rover excursion,J249-R004 frame 108,Direct display observation; this trial only.
+249,exploration,displayed efficiency,40,%,cold world confirmed rover excursion,J249-R004 frame 108,Direct display observation; this trial only.
+249,exploration,rover cargo,0,%,cold world confirmed rover excursion,J249-R004 frame 108,Direct display observation; this trial only.
+249,exploration,ship range,1,km,cold world confirmed rover excursion,J249-R004 frame 108,Direct display observation; this trial only.
+249,exploration,crew vitality,100,%,cold world confirmed rover excursion,J249-R004 frame 108,Direct display observation; this trial only.
+249,exploration,rover energy,99,%,cold world confirmed rover excursion,J249-R004 frame 130,Direct display observation; this trial only.
+249,exploration,displayed efficiency,29,%,cold world confirmed rover excursion,J249-R004 frame 130,Direct display observation; this trial only.
+249,exploration,rover cargo,0,%,cold world confirmed rover excursion,J249-R004 frame 130,Direct display observation; this trial only.
+249,exploration,ship range,5,km,cold world confirmed rover excursion,J249-R004 frame 130,Direct display observation; this trial only.
+249,exploration,crew vitality,100,%,cold world confirmed rover excursion,J249-R004 frame 130,Direct display observation; this trial only.
+249,exploration,rover energy,98,%,cold world confirmed rover excursion,J249-R004 frame 140,Direct display observation; this trial only.
+249,exploration,displayed efficiency,25,%,cold world confirmed rover excursion,J249-R004 frame 140,Direct display observation; this trial only.
+249,exploration,rover cargo,0,%,cold world confirmed rover excursion,J249-R004 frame 140,Direct display observation; this trial only.
+249,exploration,ship range,5,km,cold world confirmed rover excursion,J249-R004 frame 140,Direct display observation; this trial only.
+249,exploration,crew vitality,100,%,cold world confirmed rover excursion,J249-R004 frame 140,Direct display observation; this trial only.
+249,exploration,rover energy,98,%,cold world confirmed rover excursion,J249-R004 frame 151,Direct display observation; this trial only.
+249,exploration,displayed efficiency,25,%,cold world confirmed rover excursion,J249-R004 frame 151,Direct display observation; this trial only.
+249,exploration,rover cargo,4,%,cold world confirmed rover excursion,J249-R004 frame 151,Direct display observation; this trial only.
+249,exploration,ship range,5,km,cold world confirmed rover excursion,J249-R004 frame 151,Direct display observation; this trial only.
+249,exploration,crew vitality,100,%,cold world confirmed rover excursion,J249-R004 frame 151,Direct display observation; this trial only.
+249,exploration,rover energy,97,%,cold world confirmed rover excursion,J249-R004 frame 160,Direct display observation; this trial only.
+249,exploration,displayed efficiency,40,%,cold world confirmed rover excursion,J249-R004 frame 160,Direct display observation; this trial only.
+249,exploration,rover cargo,4,%,cold world confirmed rover excursion,J249-R004 frame 160,Direct display observation; this trial only.
+249,exploration,ship range,1,km,cold world confirmed rover excursion,J249-R004 frame 160,Direct display observation; this trial only.
+249,exploration,crew vitality,100,%,cold world confirmed rover excursion,J249-R004 frame 160,Direct display observation; this trial only.
+249,exploration,rover energy,97,%,cold world confirmed rover excursion,J249-R004 frame 163,Direct display observation; this trial only.
+249,exploration,displayed efficiency,39,%,cold world confirmed rover excursion,J249-R004 frame 163,Direct display observation; this trial only.
+249,exploration,rover cargo,4,%,cold world confirmed rover excursion,J249-R004 frame 163,Direct display observation; this trial only.
+249,exploration,ship range,0,km,cold world confirmed rover excursion,J249-R004 frame 163,Direct display observation; this trial only.
+249,exploration,crew vitality,100,%,cold world confirmed rover excursion,J249-R004 frame 163,Direct display observation; this trial only.
+249,mining,cobalt surface lot,2.2,volume,nearby marker actual inventory,J249-R004 frame 140,Direct display observation; this trial only.
+249,mining,cobalt rover lot,2.2,volume,actual pickup,J249-R004 frame 151,Direct display observation; this trial only.
+249,mining,cobalt,2.2,volume,ship manifest after transfer,J249-R004 frame 178,Direct display observation; this trial only.
+249,mining,fuel,15.1,volume,ship manifest after transfer,J249-R004 frame 178,Direct display observation; this trial only.
+249,mining,displayed rover energy decline,3,percentage points,trip prior to board,J249-R004 frame 163,Derived f108 and f163; not calibrated per distance.
+249,combat,new engagement observed,0,boolean,bounded combat menu selection,J249-R005 frame 46,No target or engagement appeared; not a general rule.
+249,combat,shield raised,0,boolean,disarmed ship actual status,J249-R005 frame 97,Direct display observation; this trial only.
+249,combat,weapons armed,0,boolean,disarmed ship actual status,J249-R005 frame 97,Direct display observation; this trial only.
+249,combat,damage displayed,0,boolean,disarmed ship actual status,J249-R005 frame 97,Direct display observation; this trial only.
+249,combat,energy,11.4,volume,disarmed ship actual status,J249-R005 frame 97,Direct display observation; this trial only.
+249,combat,cargo,12,%,disarmed ship actual status,J249-R005 frame 97,Direct display observation; this trial only.
+249,combat,shield raised,0,boolean,disarmed ship actual status,J249-R008 frame 30,Direct display observation; this trial only.
+249,combat,weapons armed,0,boolean,disarmed ship actual status,J249-R008 frame 30,Direct display observation; this trial only.
+249,combat,damage displayed,0,boolean,disarmed ship actual status,J249-R008 frame 30,Direct display observation; this trial only.
+249,combat,energy,11.4,volume,disarmed ship actual status,J249-R008 frame 30,Direct display observation; this trial only.
+249,combat,cargo,12,%,disarmed ship actual status,J249-R008 frame 30,Direct display observation; this trial only.
+249,mining,cobalt,2.2,volume,independent reopened ship manifest,J249-R009 frame 34,Direct display observation; this trial only.
+249,mining,fuel,15.1,volume,independent reopened ship manifest,J249-R009 frame 34,Direct display observation; this trial only.
