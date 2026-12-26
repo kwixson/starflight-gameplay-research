@@ -1,0 +1,106 @@
+journal,category,metric,value,unit,context,source_reference,qualification
+253,contact,sector_x,133,coordinate,Fresh sector encounter,J253-R001 frame 30,Direct display observation; this trial only.
+253,contact,sector_y,116,coordinate,Fresh sector encounter,J253-R001 frame 30,Direct display observation; this trial only.
+253,contact,ship_energy,17.8,display units,Fresh sector encounter,J253-R001 frame 30,Direct display observation; this trial only.
+253,contact,ship_cargo,17,%,Fresh sector encounter,J253-R001 frame 30,Direct display observation; this trial only.
+253,contact,mass,300,tons,Targeted scan,J253-R001 frame 46,Direct display observation; this trial only.
+253,contact,biological_index,100,index,Targeted scan,J253-R001 frame 46,Direct display observation; this trial only.
+253,contact,energy_index,100,index,Targeted scan,J253-R001 frame 46,Direct display observation; this trial only.
+253,contact,relative_size,2,index,Target analysis,J253-R001 frame 51,Direct display observation; this trial only.
+253,contact,shield_equivalent_class,3,class,Target analysis,J253-R001 frame 51,Direct display observation; this trial only.
+253,contact,shields_raised,1,boolean,Target analysis,J253-R001 frame 51,Direct display observation; this trial only.
+253,contact,weapons_armed,0,boolean,Target analysis,J253-R001 frame 51,Direct display observation; this trial only.
+253,contact,fuel_requested,3,material units,Unsolicited request after friendly introduction,J253-R001 frame 80,Direct display observation; this trial only.
+253,contact,refusal_acknowledged,1,boolean,Explicit negative answer; transmission refused and terminated,J253-R001 frame 87,Direct display observation; this trial only.
+253,combat,opponent_weapons_armed,1,boolean,Later displayed armament following refusal,J253-R001 frame 95,"Temporal sequence only, not a causal rule."
+253,combat,incoming_missile_class,2,class,Repeated attack indication,J253-R001 frame 110,Direct display observation; this trial only.
+253,combat,confirmed_escape,0,boolean,Short attempted withdrawal; no demonstrated sector transition,J253-R001 frame 119,Unsuccessful bounded trial; not evidence that escape is impossible.
+253,crew,vitality,81,%,Doctor examination during encounter,J253-R001 frame 144,Direct display observation; this trial only.
+253,crew,durability,6,display units,Doctor examination during encounter,J253-R001 frame 144,Direct display observation; this trial only.
+253,crew,treatment_started,1,boolean,Doctor confirmed start of treatment,J253-R001 frame 150,Outcome not measured; encounter ongoing.
+253,mining,cobalt,2.2,material units,Baseline ship manifest,J253-R002 frame 34,Direct display observation; this trial only.
+253,mining,fuel,15.1,material units,Baseline ship manifest,J253-R002 frame 34,Direct display observation; this trial only.
+253,mining,rover_energy,100,%,Starting rover,J253-R002 frame 43,Direct display observation; this trial only.
+253,mining,efficiency,40,%,Starting rover,J253-R002 frame 43,Direct display observation; this trial only.
+253,mining,rover_cargo,0,%,Starting rover,J253-R002 frame 43,Direct display observation; this trial only.
+253,mining,ship_range,1,km,Starting rover,J253-R002 frame 43,Direct display observation; this trial only.
+253,mining,rover_energy,99,%,Western observation,J253-R002 frame 52,Direct display observation; this trial only.
+253,mining,efficiency,34,%,Western observation,J253-R002 frame 52,Direct display observation; this trial only.
+253,mining,ship_range,4,km,Western observation,J253-R002 frame 52,Direct display observation; this trial only.
+253,mining,rover_energy,98,%,Southwestern prospect,J253-R002 frame 62,Direct display observation; this trial only.
+253,mining,efficiency,25,%,Southwestern prospect,J253-R002 frame 62,Direct display observation; this trial only.
+253,mining,ship_range,8,km,Southwestern prospect,J253-R002 frame 62,Direct display observation; this trial only.
+253,mining,rhodium,2.7,material units,Southwestern prospect,J253-R002 frame 62,Direct display observation; this trial only.
+253,mining,rhodium_quote,440,display value,Southwestern prospect,J253-R002 frame 62,Direct display observation; this trial only.
+253,mining,silver,6.2,material units,Southwestern prospect,J253-R002 frame 62,Direct display observation; this trial only.
+253,mining,silver_quote,360,display value,Southwestern prospect,J253-R002 frame 62,Direct display observation; this trial only.
+253,mining,rover_cargo,12,%,First silver collection,J253-R002 frame 75,Direct display observation; this trial only.
+253,mining,rover_cargo,0,%,Silver subsequently dropped during cargo navigation,J253-R002 frame 83,"Accidental action, not intended test; later recovery observed."
+253,mining,rhodium,2.7,material units,Rhodium collected,J253-R002 frame 106,Direct display observation; this trial only.
+253,mining,rover_cargo,5,%,Rhodium collected,J253-R002 frame 106,Direct display observation; this trial only.
+253,mining,rover_cargo,17,%,Both materials recovered,J253-R002 frame 115,Direct display observation; this trial only.
+253,mining,rover_energy,97,%,Return waypoint,J253-R002 frame 125,Direct display observation; this trial only.
+253,mining,efficiency,34,%,Return waypoint,J253-R002 frame 125,Direct display observation; this trial only.
+253,mining,ship_range,4,km,Return waypoint,J253-R002 frame 125,Direct display observation; this trial only.
+253,mining,rover_cargo,17,%,Return waypoint,J253-R002 frame 125,Direct display observation; this trial only.
+253,mining,rover_energy,96,%,Near ship,J253-R002 frame 132,Direct display observation; this trial only.
+253,mining,efficiency,40,%,Near ship,J253-R002 frame 132,Direct display observation; this trial only.
+253,mining,ship_range,1,km,Near ship,J253-R002 frame 132,Direct display observation; this trial only.
+253,mining,rover_cargo,17,%,Near ship,J253-R002 frame 132,Direct display observation; this trial only.
+253,mining,rhodium,2.7,material units,Ship manifest after successful return,J253-R002 frame 143,Direct display observation; this trial only.
+253,mining,silver,6.2,material units,Ship manifest after successful return,J253-R002 frame 143,Direct display observation; this trial only.
+253,mining,cobalt,2.2,material units,Ship manifest after successful return,J253-R002 frame 143,Direct display observation; this trial only.
+253,mining,fuel,15.1,material units,Ship manifest after successful return,J253-R002 frame 143,Direct display observation; this trial only.
+253,mining,incremental_recovered_material,8.9,material units,"2.7 + 6.2, both in fresh ship manifest",J253-R002 frame 143,Derived from the manifest; no realized sale.
+253,trade,station_balance,1873,credits,Artifact selected for liquidation,J253-R003 frame 77,Direct display observation; this trial only.
+253,trade,artifact_volume,0.3,display units,Artifact selected for liquidation,J253-R003 frame 77,Direct display observation; this trial only.
+253,trade,sale_quote,15000,credits,Artifact selected for liquidation,J253-R003 frame 77,Direct display observation; this trial only.
+253,trade,fuel,13.4,material units,Artifact selected for liquidation,J253-R003 frame 77,Direct display observation; this trial only.
+253,trade,station_balance,16873,credits,After completed sale,J253-R003 frame 86,Direct display observation; this trial only.
+253,trade,artifact_in_sell_list,0,boolean,After completed sale,J253-R003 frame 86,Direct display observation; this trial only.
+253,trade,credited_sale,15000,credits,16873 - 1873,J253-R003 frame 86,Derived from observed balance change.
+253,trade,artifact_volume,0.3,display units,Fresh buy inventory after sale,J253-R003 frame 93,Direct display observation; this trial only.
+253,trade,artifact_buy_quote,30000,credits,Fresh buy inventory after sale,J253-R003 frame 93,Direct display observation; this trial only.
+253,trade,station_balance,16873,credits,Fresh buy inventory after sale,J253-R003 frame 93,Direct display observation; this trial only.
+253,trade,round_trip_loss,15000,credits,Prior J251 actual purchase at 30000; J253 actual sale at 15000,J253-R003 frame 86,"Derived; 50% loss for this item and history, not a universal price rule."
+253,exploration,mass,6e+21,tons,Orbit 5 fresh sensor readings,J253-R004 frame 36,Direct display observation; this trial only.
+253,exploration,biological_index,25,index,Orbit 5 fresh sensor readings,J253-R004 frame 36,Direct display observation; this trial only.
+253,exploration,mineral_index,20,index,Orbit 5 fresh sensor readings,J253-R004 frame 36,Direct display observation; this trial only.
+253,exploration,gravity,1.05,G,"Fresh global analysis with unresolved atmosphere, temperature and weather fields",J253-R004 frame 41,Direct display observation; this trial only.
+253,exploration,latitude,44,degrees N,New nominated landing site,J253-R004 frame 79,Direct display observation; this trial only.
+253,exploration,longitude,107,degrees E,New nominated landing site,J253-R004 frame 79,Direct display observation; this trial only.
+253,exploration,rover_energy,100,%,Rover initial condition,J253-R004 frame 99,Direct display observation; this trial only.
+253,exploration,efficiency,49,%,Rover initial condition,J253-R004 frame 99,Direct display observation; this trial only.
+253,exploration,rover_cargo,0,%,Rover initial condition,J253-R004 frame 99,Direct display observation; this trial only.
+253,exploration,vitality,100,%,Rover initial condition,J253-R004 frame 99,Direct display observation; this trial only.
+253,exploration,ship_range,1,km,Rover initial condition,J253-R004 frame 99,Direct display observation; this trial only.
+253,exploration,gravity,1.05,G,"Local temperate, hazy, rocky site with fibrous vegetation",J253-R004 frame 103,"Local reading, not a global climate assertion."
+253,exploration,fuel,12.5,material units,Successfully returned to boarded ship,J253-R004 frame 151,Direct display observation; this trial only.
+253,crew,fuel,12.5,material units,Landed biological-data manifest,J253-R005 frame 34,Direct display observation; this trial only.
+253,crew,biological_data_volume,0.0,display units,Landed biological-data manifest,J253-R005 frame 34,Direct display observation; this trial only.
+253,crew,biological_data_value,127,display value,Landed biological-data manifest,J253-R005 frame 34,Direct display observation; this trial only.
+253,crew,fuel,12.3,material units,Fresh orbital manifest after ascent,J253-R005 frame 74,Direct display observation; this trial only.
+253,crew,biological_data_volume,0,display units,Fresh orbital manifest after ascent,J253-R005 frame 74,Direct display observation; this trial only.
+253,crew,biological_data_value,127,display value,Fresh orbital manifest after ascent,J253-R005 frame 74,Direct display observation; this trial only.
+253,crew,ascent_fuel_delta,-0.2,material units,12.3 - 12.5,J253-R005 frame 74,Derived from rounded displayed fuel.
+253,exploration,mass,6e+21,tons,Fresh scan of orbit 5 with different checkpoint history,J253-R005 frame 91,Direct display observation; this trial only.
+253,exploration,biological_index,25,index,Fresh scan of orbit 5 with different checkpoint history,J253-R005 frame 91,Direct display observation; this trial only.
+253,exploration,mineral_index,20,index,Fresh scan of orbit 5 with different checkpoint history,J253-R005 frame 91,Direct display observation; this trial only.
+253,exploration,gravity,1.05,G,"Global report details thin atmosphere, broad temperature range, moderate weather",J253-R005 frame 96,Different checkpoint and crew history; no isolated variable.
+253,exploration,recommendation_acknowledged,1,boolean,Affirmatively submitted original naming label from orbit,J253-R005 frame 137,"Actual acknowledgement; station evaluation, award and persistence not demonstrated."
+253,crew,fuel,12.3,material units,Fresh manifest after recommendation,J253-R005 frame 141,Direct display observation; this trial only.
+253,crew,biological_data_volume,0,display units,Fresh manifest after recommendation,J253-R005 frame 141,Direct display observation; this trial only.
+253,crew,biological_data_value,127,display value,Fresh manifest after recommendation,J253-R005 frame 141,Direct display observation; this trial only.
+253,mining,rhodium,2.7,material units,Independent reopened ship manifest,J253-R006 frame 34,Direct display observation; this trial only.
+253,mining,silver,6.2,material units,Independent reopened ship manifest,J253-R006 frame 34,Direct display observation; this trial only.
+253,mining,cobalt,2.2,material units,Independent reopened ship manifest,J253-R006 frame 34,Direct display observation; this trial only.
+253,mining,fuel,15.1,material units,Independent reopened ship manifest,J253-R006 frame 34,Direct display observation; this trial only.
+253,trade,station_balance,16873,credits,Independent reopened sale account and manifest,J253-R007 frame 38,Direct display observation; this trial only.
+253,trade,artifact_in_sell_list,0,boolean,Independent reopened sale account and manifest,J253-R007 frame 38,Direct display observation; this trial only.
+253,trade,fuel,13.4,material units,Independent reopened sale account and manifest,J253-R007 frame 38,Direct display observation; this trial only.
+253,crew,fuel,12.3,material units,Independent reopened orbital manifest,J253-R009 frame 34,Direct display observation; this trial only.
+253,crew,biological_data_volume,0,display units,Independent reopened orbital manifest,J253-R009 frame 34,Direct display observation; this trial only.
+253,crew,biological_data_value,127,display value,Independent reopened orbital manifest,J253-R009 frame 34,Direct display observation; this trial only.
+253,exploration,latitude,44,degrees N,Independent reopened landed state and fresh cargo,J253-R008 frame 34,Direct display observation; this trial only.
+253,exploration,longitude,107,degrees E,Independent reopened landed state and fresh cargo,J253-R008 frame 34,Direct display observation; this trial only.
+253,exploration,fuel,12.5,material units,Independent reopened landed state and fresh cargo,J253-R008 frame 34,Direct display observation; this trial only.

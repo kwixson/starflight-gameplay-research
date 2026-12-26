@@ -1,5 +1,10 @@
 # Changelog
 
+## Journal 253 — 2026-12-25
+
+- Added one archive, 9 runs, 914 capture records, 914 recorded SHA-256 matches, 448 attempted inputs, 105 curated observations; no new missing captures or digest mismatches.
+- Contact scan, mineral prospect, artifact liquidation, survey and biological-data retention; see findings for bounded unsuccessful trials.
+
 ## Journal 252 — 2026-12-25
 
 - Added one archive, 10 runs, 874 capture records, 874 recorded SHA-256 matches, 651 attempted inputs, 95 curated observations; no new missing captures or digest mismatches.

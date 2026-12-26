@@ -1,0 +1,2 @@
+journal,archive_filename,research_title,archive_bytes,archive_sha256,zip_crc,run_logs,capture_records,hash_match,hash_mismatch,file_missing,key_attempts,first_utc,last_utc,archive_crc32
+253,Starflight_Journal_253.zip,"Contact scan, ore prospect, artifact liquidation, exploration and biological data retention",5158381,8e2c241d6fe5f98ff1dfc2d1f980f0d77527b6058bc23b05d61ad6026ea48356,pass,9,914,914,0,0,448,2026-12-26T04:27:15.282732+00:00,2026-12-26T04:37:34.519752+00:00,eb105cb0
