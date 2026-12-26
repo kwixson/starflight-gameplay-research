@@ -1,0 +1,92 @@
+journal,category,metric,value,unit,context,source_reference,qualification
+254,contact,fuel,17.8,fuel units,Same checkpoint as earlier refusal,J254-R001 frame 30,Direct display observation; this trial only.
+254,contact,cargo,17,%,Same checkpoint as earlier refusal,J254-R001 frame 30,Direct display observation; this trial only.
+254,contact,ship damage,0,observed,Same checkpoint as earlier refusal,J254-R001 frame 30,Direct display observation; this trial only.
+254,contact,demand,3,fuel units,Tribute demand,J254-R001 frame 59,Direct display observation; this trial only.
+254,contact,fuel,14.8,fuel units,After acceptance,J254-R001 frame 71,Direct display observation; this trial only.
+254,contact,cargo,14,%,After acceptance,J254-R001 frame 71,Direct display observation; this trial only.
+254,contact,continued conversation,1,boolean,After acceptance,J254-R001 frame 71,Direct display observation; this trial only.
+254,contact,ship damage,0,observed,After acceptance,J254-R001 frame 71,Direct display observation; this trial only.
+254,contact,fuel,14.8,fuel units,After termination and departure,J254-R001 frame 157,Direct display observation; this trial only.
+254,contact,ship damage,0,observed,After termination and departure,J254-R001 frame 157,Direct display observation; this trial only.
+254,contact,fuel,14.8,fuel units,Reopened saved state,J254-R006 frame 30,Direct display observation; this trial only.
+254,contact,cargo,14,%,Reopened saved state,J254-R006 frame 30,Direct display observation; this trial only.
+254,mining,rhodium,2.7,volume units,Before ore transport,J254-R002 frame 34,Direct display observation; this trial only.
+254,mining,silver,6.2,volume units,Before ore transport,J254-R002 frame 34,Direct display observation; this trial only.
+254,mining,cobalt,2.2,volume units,Before ore transport,J254-R002 frame 34,Direct display observation; this trial only.
+254,mining,fuel,15.1,fuel units,Before ore transport,J254-R002 frame 34,Direct display observation; this trial only.
+254,navigation,fuel,15,fuel units,Interstellar exit,J254-R002 frame 107,Direct display observation; this trial only.
+254,navigation,cargo,26,%,Interstellar exit,J254-R002 frame 107,Direct display observation; this trial only.
+254,navigation,distance,49,display units,Home course estimate,J254-R002 frame 210,Direct display observation; this trial only.
+254,navigation,estimated fuel,23,fuel units,Home course estimate,J254-R002 frame 210,Direct display observation; this trial only.
+254,navigation,available fuel,14.7,fuel units,Before emergency retrieval,J254-R002 frame 221,Direct display observation; this trial only.
+254,mining,rhodium,2.7,volume units,After emergency retrieval,J254-R002 frame 294,Direct display observation; this trial only.
+254,mining,silver,6.2,volume units,After emergency retrieval,J254-R002 frame 294,Direct display observation; this trial only.
+254,mining,cobalt,2.2,volume units,After emergency retrieval,J254-R002 frame 294,Direct display observation; this trial only.
+254,mining,fuel,14.7,fuel units,After emergency retrieval,J254-R002 frame 294,Direct display observation; this trial only.
+254,trade,towing fine,94000,MU,Assessment at station,J254-R002 frame 321,Direct display observation; this trial only.
+254,equipment,balance,16873,MU,Before investment,J254-R003 frame 48,Direct display observation; this trial only.
+254,equipment,engine class,1,class,Before investment,J254-R003 frame 48,Direct display observation; this trial only.
+254,equipment,shield installed,0,boolean,Before investment,J254-R003 frame 48,Direct display observation; this trial only.
+254,equipment,pod count,1,count,Before investment,J254-R003 frame 48,Direct display observation; this trial only.
+254,equipment,mass,110,t,Before investment,J254-R003 frame 48,Direct display observation; this trial only.
+254,equipment,acceleration,4,G,Before investment,J254-R003 frame 48,Direct display observation; this trial only.
+254,equipment,fuel,13.4,fuel units,Before investment,J254-R003 frame 48,Direct display observation; this trial only.
+254,equipment,class 2 shield price,12000,MU,Displayed quote,J254-R003 frame 57,Direct display observation; this trial only.
+254,equipment,shield class,2,class,After installation,J254-R003 frame 61,Direct display observation; this trial only.
+254,equipment,balance,4873,MU,After installation,J254-R003 frame 61,Direct display observation; this trial only.
+254,equipment,mass,115,t,After installation,J254-R003 frame 61,Direct display observation; this trial only.
+254,equipment,acceleration,4,G,After installation,J254-R003 frame 61,Direct display observation; this trial only.
+254,trade,fuel price,1000,MU per unit,Depot quote,J254-R003 frame 110,Direct display observation; this trial only.
+254,trade,available purchase cap,4.8,fuel units,Available balance constrained purchase,J254-R003 frame 114,Direct display observation; this trial only.
+254,trade,fuel,17.4,fuel units,After intended purchase,J254-R003 frame 120,Direct display observation; this trial only.
+254,trade,balance,873,MU,After intended purchase,J254-R003 frame 120,Direct display observation; this trial only.
+254,trade,fuel,18.2,fuel units,After unintended additional purchase,J254-R003 frame 149,Direct display observation; this trial only.
+254,trade,balance,73,MU,After unintended additional purchase,J254-R003 frame 149,Direct display observation; this trial only.
+254,trade,total purchased fuel,4.8,fuel units,Includes unintended 0.8,J254-R003 frame 149,Derived from initial and final displayed fuel; includes accidental additional purchase.
+254,trade,fuel,18.2,fuel units,Reopened checkpoint fresh inventory,J254-R007 frame 38,Direct display observation; this trial only.
+254,trade,balance,73,MU,Reopened checkpoint fresh inventory,J254-R007 frame 38,Direct display observation; this trial only.
+254,story,fuel,12.3,fuel units,Before return,J254-R004 frame 34,Direct display observation; this trial only.
+254,story,bio data volume,0,volume units,Before return,J254-R004 frame 34,Direct display observation; this trial only.
+254,story,bio unit value,127,MU,Before return,J254-R004 frame 34,Direct display observation; this trial only.
+254,navigation,distance,44,display units,Home course estimate,J254-R004 frame 94,Direct display observation; this trial only.
+254,navigation,estimated fuel,21,fuel units,Home course estimate,J254-R004 frame 94,Direct display observation; this trial only.
+254,navigation,available fuel,11.6,fuel units,Before emergency retrieval,J254-R004 frame 105,Direct display observation; this trial only.
+254,crew,vitality,100,display units,Doctor examination before retrieval,J254-R004 frame 124,Direct display observation; this trial only.
+254,crew,durability,6,display units,Doctor examination before retrieval,J254-R004 frame 124,Direct display observation; this trial only.
+254,crew,wounded,0,boolean,Doctor examination before retrieval,J254-R004 frame 124,Direct display observation; this trial only.
+254,story,fuel,11.6,fuel units,After retrieval,J254-R004 frame 190,Direct display observation; this trial only.
+254,story,bio data volume,0,volume units,After retrieval,J254-R004 frame 190,Direct display observation; this trial only.
+254,story,bio unit value,127,MU,After retrieval,J254-R004 frame 190,Direct display observation; this trial only.
+254,trade,towing fine,84400,MU,Station assessment,J254-R004 frame 213,Direct display observation; this trial only.
+254,story,recommendation number,2,index,Positive evaluation,J254-R004 frame 219,Direct display observation; this trial only.
+254,story,orbit,5,index,Positive evaluation,J254-R004 frame 219,Direct display observation; this trial only.
+254,story,bonus,40000,MU,Positive evaluation,J254-R004 frame 219,Direct display observation; this trial only.
+254,story,positive evaluation,1,boolean,Positive evaluation,J254-R004 frame 219,Direct display observation; this trial only.
+254,trade,bonus entry,40000,MU,Bank after rescue and evaluation,J254-R004 frame 245,Direct display observation; this trial only.
+254,trade,fine entry,-84400,MU,Bank after rescue and evaluation,J254-R004 frame 245,Direct display observation; this trial only.
+254,trade,balance,-44327,MU,Bank after rescue and evaluation,J254-R004 frame 245,Direct display observation; this trial only.
+254,trade,interest display,12,%,Bank after rescue and evaluation,J254-R004 frame 245,Direct display observation; this trial only.
+254,trade,net of two entries,-44400,MU,Bonus minus towing fine only,J254-R004 frame 245,Derived arithmetic; not entire balance.
+254,exploration,mass,2e+20,tons,Orbital analysis,J254-R005 frame 41,Direct display observation; this trial only.
+254,exploration,bio reading,0,display units,Orbital analysis,J254-R005 frame 41,Direct display observation; this trial only.
+254,exploration,gravity,0.04,G,Orbital analysis,J254-R005 frame 41,Direct display observation; this trial only.
+254,exploration,mineral reading,23,display units,Orbital analysis,J254-R005 frame 51,Direct display observation; this trial only.
+254,navigation,docking invitation,1,boolean,Local approach,J254-R005 frame 125,Direct display observation; this trial only.
+254,navigation,docking completed,0,boolean,Bounded unsuccessful approach,J254-R005 frame 167,No docking observed by this frame; not proof of impossibility.
+254,trade,bonus entry,40000,MU,Bank after independent reopening,J254-R008 frame 34,Direct display observation; this trial only.
+254,trade,fine entry,-84400,MU,Bank after independent reopening,J254-R008 frame 34,Direct display observation; this trial only.
+254,trade,balance,-44327,MU,Bank after independent reopening,J254-R008 frame 34,Direct display observation; this trial only.
+254,trade,rhodium quote,440,MU per unit,Before ore liquidation,J254-R002 frame 361,Direct display observation; this trial only.
+254,trade,silver quote,360,MU per unit,Before ore liquidation,J254-R002 frame 361,Direct display observation; this trial only.
+254,trade,cobalt quote,80,MU per unit,Before ore liquidation,J254-R002 frame 361,Direct display observation; this trial only.
+254,trade,balance,-93972,MU,Before ore liquidation,J254-R002 frame 361,Direct display observation; this trial only.
+254,trade,rhodium amount sold,2.7,volume units,Full rhodium sale,J254-R002 frame 371,Observed disappearance from fresh inventory after entering quantity.
+254,trade,balance,-92784,MU,After rhodium sale,J254-R002 frame 371,Direct display observation; this trial only.
+254,trade,silver amount sold,6.2,volume units,Full silver sale,J254-R002 frame 379,Observed disappearance from fresh inventory after entering quantity.
+254,trade,balance,-90552,MU,After silver sale,J254-R002 frame 379,Direct display observation; this trial only.
+254,trade,cobalt amount sold,2.2,volume units,Full cobalt sale,J254-R002 frame 386,Observed disappearance from fresh inventory after entering quantity.
+254,trade,balance,-90376,MU,After liquidation,J254-R002 frame 386,Direct display observation; this trial only.
+254,trade,fuel remaining,14.7,fuel units,After liquidation,J254-R002 frame 386,Direct display observation; this trial only.
+254,trade,total ore proceeds,3596,MU,All three ore sales,J254-R002 frame 386,Derived from displayed balances; 1188 + 2232 + 176 MU.
+254,trade,net of ore proceeds and towing fee,-90404,MU,Emergency return economics,J254-R002 frame 386,Derived from sale proceeds less assessed fine; excludes prior transactions.

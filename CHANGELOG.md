@@ -1,5 +1,10 @@
 # Changelog
 
+## Journal 254 — 2026-12-26
+
+- Added one archive, 8 runs, 1300 capture records, 1300 recorded SHA-256 matches, 1362 attempted inputs, 91 curated observations; no new missing captures or digest mismatches.
+- Matched contact response, delivery feasibility, equipment investment and exploration; see findings for bounded unsuccessful trials.
+
 ## Journal 253 — 2026-12-25
 
 - Added one archive, 9 runs, 914 capture records, 914 recorded SHA-256 matches, 448 attempted inputs, 105 curated observations; no new missing captures or digest mismatches.

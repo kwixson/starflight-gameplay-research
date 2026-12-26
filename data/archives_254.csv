@@ -1,0 +1,2 @@
+journal,archive_filename,research_title,archive_bytes,archive_sha256,zip_crc,run_logs,capture_records,hash_match,hash_mismatch,file_missing,key_attempts,first_utc,last_utc,archive_crc32
+254,Starflight_Journal_254.zip,"Matched contact response, delivery feasibility, equipment investment and new exploration",6570076,505d8368ccc5ee5d2e46e1b9ab7c7c32a3cf4fbce681d676d67d2de149cf2448,pass,8,1300,1300,0,0,1362,2026-12-26T05:26:57.379263+00:00,2026-12-26T05:41:24.427187+00:00,0bcbbd3f
