@@ -1,0 +1,208 @@
+journal,category,metric,value,unit,context,source_reference,qualification
+268,navigation,sector_x,157,sector,Observed scout status,J268-R001 frame 31,Displayed status; instantaneous moving readings can lag.
+268,navigation,sector_y,102,sector,Observed scout status,J268-R001 frame 31,Displayed status; instantaneous moving readings can lag.
+268,navigation,energy,19.8,display units,Observed scout status,J268-R001 frame 31,Displayed status; instantaneous moving readings can lag.
+268,navigation,damage_visible,0,boolean,Observed scout status,J268-R001 frame 31,Displayed status; instantaneous moving readings can lag.
+268,navigation,sector_x,157,sector,Observed scout status,J268-R001 frame 67,Displayed status; instantaneous moving readings can lag.
+268,navigation,sector_y,107,sector,Observed scout status,J268-R001 frame 67,Displayed status; instantaneous moving readings can lag.
+268,navigation,energy,17.16,display units,Observed scout status,J268-R001 frame 67,Displayed status; instantaneous moving readings can lag.
+268,navigation,damage_visible,0,boolean,Observed scout status,J268-R001 frame 67,Displayed status; instantaneous moving readings can lag.
+268,navigation,sector_x,157,sector,Observed scout status,J268-R001 frame 93,Displayed status; instantaneous moving readings can lag.
+268,navigation,sector_y,110,sector,Observed scout status,J268-R001 frame 93,Displayed status; instantaneous moving readings can lag.
+268,navigation,energy,16.44,display units,Observed scout status,J268-R001 frame 93,Displayed status; instantaneous moving readings can lag.
+268,navigation,damage_visible,0,boolean,Observed scout status,J268-R001 frame 93,Displayed status; instantaneous moving readings can lag.
+268,navigation,sector_x,155,sector,Observed scout status,J268-R001 frame 119,Displayed status; instantaneous moving readings can lag.
+268,navigation,sector_y,114,sector,Observed scout status,J268-R001 frame 119,Displayed status; instantaneous moving readings can lag.
+268,navigation,energy,14.64,display units,Observed scout status,J268-R001 frame 119,Displayed status; instantaneous moving readings can lag.
+268,navigation,damage_visible,0,boolean,Observed scout status,J268-R001 frame 119,Displayed status; instantaneous moving readings can lag.
+268,navigation,sector_x,155,sector,Observed scout status,J268-R001 frame 150,Displayed status; instantaneous moving readings can lag.
+268,navigation,sector_y,114,sector,Observed scout status,J268-R001 frame 150,Displayed status; instantaneous moving readings can lag.
+268,navigation,energy,13.7,display units,Observed scout status,J268-R001 frame 150,Displayed status; instantaneous moving readings can lag.
+268,navigation,damage_visible,0,boolean,Observed scout status,J268-R001 frame 150,Displayed status; instantaneous moving readings can lag.
+268,navigation,sector_x,157,sector,"Chart estimate to same cursor, not traveled",J268-R001 frame 82,Chart cursor estimate only; no arrival confirmed.
+268,navigation,sector_y,108,sector,"Chart estimate to same cursor, not traveled",J268-R001 frame 82,Chart cursor estimate only; no arrival confirmed.
+268,navigation,destination_x,159,sector,"Chart estimate to same cursor, not traveled",J268-R001 frame 82,Chart cursor estimate only; no arrival confirmed.
+268,navigation,destination_y,123,sector,"Chart estimate to same cursor, not traveled",J268-R001 frame 82,Chart cursor estimate only; no arrival confirmed.
+268,navigation,distance_estimate,14,display units,"Chart estimate to same cursor, not traveled",J268-R001 frame 82,Chart cursor estimate only; no arrival confirmed.
+268,navigation,fuel_estimate,6,display units,"Chart estimate to same cursor, not traveled",J268-R001 frame 82,Chart cursor estimate only; no arrival confirmed.
+268,navigation,sector_x,155,sector,"Chart estimate to same cursor, not traveled",J268-R001 frame 107,Chart cursor estimate only; no arrival confirmed.
+268,navigation,sector_y,112,sector,"Chart estimate to same cursor, not traveled",J268-R001 frame 107,Chart cursor estimate only; no arrival confirmed.
+268,navigation,destination_x,159,sector,"Chart estimate to same cursor, not traveled",J268-R001 frame 107,Chart cursor estimate only; no arrival confirmed.
+268,navigation,destination_y,123,sector,"Chart estimate to same cursor, not traveled",J268-R001 frame 107,Chart cursor estimate only; no arrival confirmed.
+268,navigation,distance_estimate,11,display units,"Chart estimate to same cursor, not traveled",J268-R001 frame 107,Chart cursor estimate only; no arrival confirmed.
+268,navigation,fuel_estimate,5,display units,"Chart estimate to same cursor, not traveled",J268-R001 frame 107,Chart cursor estimate only; no arrival confirmed.
+268,navigation,energy_delta,-6.1,display units,Mixed route from starting checkpoint,J268-R001 frame 150,"Derived 13.70 minus 19.80, includes maneuver and menu interval."
+268,communication,motion_detected,1,boolean,Fresh motion report,J268-R001 frame 119,Direct displayed observation; bounded trial.
+268,communication,recipient_available,0,boolean,Actual hail at new sector after motion,J268-R001 frame 150,Negative trial; motion not sufficient evidence of hailable recipient.
+268,mining,cobalt,2.2,volume,Fresh ship manifest,J268-R002 frame 36,Direct displayed observation; bounded trial.
+268,mining,silver,7.5,volume,Fresh ship manifest,J268-R002 frame 36,Direct displayed observation; bounded trial.
+268,mining,rhodium,2.7,volume,Fresh ship manifest,J268-R002 frame 36,Direct displayed observation; bounded trial.
+268,mining,fuel,15.1,volume,Fresh ship manifest,J268-R002 frame 36,Direct displayed observation; bounded trial.
+268,mining,cobalt,8.2,volume,Fresh ship manifest,J268-R002 frame 186,Direct displayed observation; bounded trial.
+268,mining,silver,7.5,volume,Fresh ship manifest,J268-R002 frame 186,Direct displayed observation; bounded trial.
+268,mining,rhodium,2.7,volume,Fresh ship manifest,J268-R002 frame 186,Direct displayed observation; bounded trial.
+268,mining,fuel,15.1,volume,Fresh ship manifest,J268-R002 frame 186,Direct displayed observation; bounded trial.
+268,fieldwork,energy,100,%,Observed rover status,J268-R002 frame 45,Direct displayed observation; bounded trial.
+268,fieldwork,efficiency,40,%,Observed rover status,J268-R002 frame 45,Direct displayed observation; bounded trial.
+268,fieldwork,ship_range,1,km,Observed rover status,J268-R002 frame 45,Direct displayed observation; bounded trial.
+268,fieldwork,cargo_fill,0,%,Observed rover status,J268-R002 frame 45,Direct displayed observation; bounded trial.
+268,fieldwork,vitality,100,%,Observed rover status,J268-R002 frame 45,Direct displayed observation; bounded trial.
+268,fieldwork,energy,99,%,Observed rover status,J268-R002 frame 58,Direct displayed observation; bounded trial.
+268,fieldwork,efficiency,43,%,Observed rover status,J268-R002 frame 58,Direct displayed observation; bounded trial.
+268,fieldwork,ship_range,3,km,Observed rover status,J268-R002 frame 58,Direct displayed observation; bounded trial.
+268,fieldwork,cargo_fill,0,%,Observed rover status,J268-R002 frame 58,Direct displayed observation; bounded trial.
+268,fieldwork,vitality,100,%,Observed rover status,J268-R002 frame 58,Direct displayed observation; bounded trial.
+268,fieldwork,energy,98,%,Observed rover status,J268-R002 frame 64,Direct displayed observation; bounded trial.
+268,fieldwork,efficiency,35,%,Observed rover status,J268-R002 frame 64,Direct displayed observation; bounded trial.
+268,fieldwork,ship_range,6,km,Observed rover status,J268-R002 frame 64,Direct displayed observation; bounded trial.
+268,fieldwork,cargo_fill,0,%,Observed rover status,J268-R002 frame 64,Direct displayed observation; bounded trial.
+268,fieldwork,vitality,100,%,Observed rover status,J268-R002 frame 64,Direct displayed observation; bounded trial.
+268,fieldwork,energy,97,%,Observed rover status,J268-R002 frame 110,Direct displayed observation; bounded trial.
+268,fieldwork,efficiency,25,%,Observed rover status,J268-R002 frame 110,Direct displayed observation; bounded trial.
+268,fieldwork,ship_range,8,km,Observed rover status,J268-R002 frame 110,Direct displayed observation; bounded trial.
+268,fieldwork,cargo_fill,0,%,Observed rover status,J268-R002 frame 110,Direct displayed observation; bounded trial.
+268,fieldwork,vitality,100,%,Observed rover status,J268-R002 frame 110,Direct displayed observation; bounded trial.
+268,fieldwork,energy,96,%,Observed rover status,J268-R002 frame 126,Direct displayed observation; bounded trial.
+268,fieldwork,efficiency,25,%,Observed rover status,J268-R002 frame 126,Direct displayed observation; bounded trial.
+268,fieldwork,ship_range,4,km,Observed rover status,J268-R002 frame 126,Direct displayed observation; bounded trial.
+268,fieldwork,cargo_fill,0,%,Observed rover status,J268-R002 frame 126,Direct displayed observation; bounded trial.
+268,fieldwork,vitality,100,%,Observed rover status,J268-R002 frame 126,Direct displayed observation; bounded trial.
+268,fieldwork,energy,96,%,Observed rover status,J268-R002 frame 139,Direct displayed observation; bounded trial.
+268,fieldwork,efficiency,25,%,Observed rover status,J268-R002 frame 139,Direct displayed observation; bounded trial.
+268,fieldwork,ship_range,4,km,Observed rover status,J268-R002 frame 139,Direct displayed observation; bounded trial.
+268,fieldwork,cargo_fill,12,%,Observed rover status,J268-R002 frame 139,Direct displayed observation; bounded trial.
+268,fieldwork,vitality,100,%,Observed rover status,J268-R002 frame 139,Direct displayed observation; bounded trial.
+268,fieldwork,energy,95,%,Observed rover status,J268-R002 frame 169,Direct displayed observation; bounded trial.
+268,fieldwork,efficiency,39,%,Observed rover status,J268-R002 frame 169,Direct displayed observation; bounded trial.
+268,fieldwork,ship_range,0,km,Observed rover status,J268-R002 frame 169,Direct displayed observation; bounded trial.
+268,fieldwork,cargo_fill,12,%,Observed rover status,J268-R002 frame 169,Direct displayed observation; bounded trial.
+268,fieldwork,vitality,100,%,Observed rover status,J268-R002 frame 169,Direct displayed observation; bounded trial.
+268,mining,cobalt_available,6.0,volume,Fresh local listing,J268-R002 frame 126,Direct displayed observation; bounded trial.
+268,mining,cobalt_quote,80,MU/volume,Fresh local listing,J268-R002 frame 126,Direct displayed observation; bounded trial.
+268,mining,rover_cobalt,6.0,volume,Actual pickup,J268-R002 frame 139,Direct displayed observation; bounded trial.
+268,mining,surface_cobalt,0,volume,Actual pickup,J268-R002 frame 139,Direct displayed observation; bounded trial.
+268,mining,cobalt_added_to_ship,6.0,volume,Fresh manifest after reboard,J268-R002 frame 186,Derived 8.2 minus 2.2; corroborated by transfer.
+268,mining,quoted_gross_value,480,MU,New cobalt cargo,J268-R002 frame 186,6.0 times 80; not realized proceeds.
+268,fieldwork,rover_energy_delta,-5,percentage points,Return at zero range,J268-R002 frame 169,"Derived from f45 and f169, mixed route not per-km cost."
+268,trade,cash,7613,MU,Fresh buy stock,J268-R003 frame 37,Direct displayed observation; bounded trial.
+268,trade,molybdenum_buy_quote,320,MU/volume,Fresh buy stock,J268-R003 frame 37,Direct displayed observation; bounded trial.
+268,trade,aluminum_buy_quote,440,MU/volume,Fresh buy stock,J268-R003 frame 37,Direct displayed observation; bounded trial.
+268,trade,molybdenum,0,volume,Fresh buy stock,J268-R003 frame 37,Direct displayed observation; bounded trial.
+268,trade,aluminum,0,volume,Fresh buy stock,J268-R003 frame 37,Direct displayed observation; bounded trial.
+268,trade,molybdenum_max_buy,23.7,volume,Quantity prompt,J268-R003 frame 60,Direct displayed observation; bounded trial.
+268,trade,molybdenum,2.5,volume,Actual molybdenum purchase,J268-R003 frame 68,Direct displayed observation; bounded trial.
+268,trade,cash,6813,MU,Actual molybdenum purchase,J268-R003 frame 68,Direct displayed observation; bounded trial.
+268,trade,aluminum_max_buy,15.4,volume,Quantity prompt,J268-R003 frame 76,Direct displayed observation; bounded trial.
+268,trade,aluminum,1.7,volume,Actual aluminum purchase,J268-R003 frame 84,Direct displayed observation; bounded trial.
+268,trade,cash,6065,MU,Actual aluminum purchase,J268-R003 frame 84,Direct displayed observation; bounded trial.
+268,trade,molybdenum_sale_quote,160,MU/volume,Fresh resale quotes,J268-R003 frame 94,Direct displayed observation; bounded trial.
+268,trade,aluminum_sale_quote,220,MU/volume,Fresh resale quotes,J268-R003 frame 94,Direct displayed observation; bounded trial.
+268,trade,cash,6465,MU,Full molybdenum resale,J268-R003 frame 120,Direct displayed observation; bounded trial.
+268,trade,molybdenum,0.0,volume,Full molybdenum resale,J268-R003 frame 120,Direct displayed observation; bounded trial.
+268,trade,aluminum,1.7,volume,Full molybdenum resale,J268-R003 frame 120,Direct displayed observation; bounded trial.
+268,trade,cash,6465,MU,Fresh final sell inventory,J268-R003 frame 130,Direct displayed observation; bounded trial.
+268,trade,molybdenum,0,volume,Fresh final sell inventory,J268-R003 frame 130,Direct displayed observation; bounded trial.
+268,trade,aluminum,1.7,volume,Fresh final sell inventory,J268-R003 frame 130,Direct displayed observation; bounded trial.
+268,trade,chromium,3.5,volume,Fresh final sell inventory,J268-R003 frame 130,Direct displayed observation; bounded trial.
+268,trade,promethium,2.2,volume,Fresh final sell inventory,J268-R003 frame 130,Direct displayed observation; bounded trial.
+268,trade,fuel,13.4,volume,Fresh final sell inventory,J268-R003 frame 130,Direct displayed observation; bounded trial.
+268,trade,artifact,0.2,volume,Fresh final sell inventory,J268-R003 frame 130,Direct displayed observation; bounded trial.
+268,trade,molybdenum_debit,800,MU,Derived from observed transactions,J268-R003 frame 68,7613 minus 6813
+268,trade,aluminum_debit,748,MU,Derived from observed transactions,J268-R003 frame 84,6813 minus 6065
+268,trade,combined_buy_debit,1548,MU,Derived from observed transactions,J268-R003 frame 84,Sum of two actual debits
+268,trade,molybdenum_proceeds,400,MU,Derived from observed transactions,J268-R003 frame 111,6465 minus 6065
+268,trade,molybdenum_net_loss,400,MU,Derived from observed transactions,J268-R003 frame 111,800 debit minus 400 proceeds
+268,trade,net_cash_decrease,1148,MU,Derived from observed transactions,J268-R003 frame 130,7613 minus 6465; aluminum retained
+268,trade,aluminum_quoted_gross,374,MU,Derived from observed transactions,J268-R003 frame 130,1.7 times 220; not realized
+268,crew,navigation,50,skill points,Specialist personnel record,J268-R004 frame 103,Direct displayed observation; bounded trial.
+268,crew,engineering,62,skill points,Specialist personnel record,J268-R004 frame 103,Direct displayed observation; bounded trial.
+268,crew,communications,12,skill points,Specialist personnel record,J268-R004 frame 103,Direct displayed observation; bounded trial.
+268,crew,science,30,skill points,Specialist personnel record,J268-R004 frame 103,Direct displayed observation; bounded trial.
+268,crew,medicine,0,skill points,Specialist personnel record,J268-R004 frame 103,Direct displayed observation; bounded trial.
+268,crew,learning,6,display units,Specialist personnel record,J268-R004 frame 103,Direct displayed observation; bounded trial.
+268,crew,vitality,100,%,Specialist personnel record,J268-R004 frame 103,Direct displayed observation; bounded trial.
+268,crew,navigation,68,skill points,Specialist personnel record,J268-R004 frame 119,Direct displayed observation; bounded trial.
+268,crew,engineering,62,skill points,Specialist personnel record,J268-R004 frame 119,Direct displayed observation; bounded trial.
+268,crew,communications,12,skill points,Specialist personnel record,J268-R004 frame 119,Direct displayed observation; bounded trial.
+268,crew,science,30,skill points,Specialist personnel record,J268-R004 frame 119,Direct displayed observation; bounded trial.
+268,crew,medicine,0,skill points,Specialist personnel record,J268-R004 frame 119,Direct displayed observation; bounded trial.
+268,crew,learning,6,display units,Specialist personnel record,J268-R004 frame 119,Direct displayed observation; bounded trial.
+268,crew,vitality,100,%,Specialist personnel record,J268-R004 frame 119,Direct displayed observation; bounded trial.
+268,crew,navigation,68,skill points,Specialist personnel record,J268-R004 frame 136,Direct displayed observation; bounded trial.
+268,crew,engineering,62,skill points,Specialist personnel record,J268-R004 frame 136,Direct displayed observation; bounded trial.
+268,crew,communications,12,skill points,Specialist personnel record,J268-R004 frame 136,Direct displayed observation; bounded trial.
+268,crew,science,30,skill points,Specialist personnel record,J268-R004 frame 136,Direct displayed observation; bounded trial.
+268,crew,medicine,0,skill points,Specialist personnel record,J268-R004 frame 136,Direct displayed observation; bounded trial.
+268,crew,learning,6,display units,Specialist personnel record,J268-R004 frame 136,Direct displayed observation; bounded trial.
+268,crew,vitality,100,%,Specialist personnel record,J268-R004 frame 136,Direct displayed observation; bounded trial.
+268,crew,balance,31429,MU,Actual navigation training quote,J268-R004 frame 110,Direct displayed observation; bounded trial.
+268,crew,training_cost,300,MU/session,Actual navigation training quote,J268-R004 frame 110,Direct displayed observation; bounded trial.
+268,crew,maximum_sessions,34,sessions,Actual navigation training quote,J268-R004 frame 110,Direct displayed observation; bounded trial.
+268,crew,balance,30529,MU,Actual navigation training quote,J268-R004 frame 128,Direct displayed observation; bounded trial.
+268,crew,training_cost,300,MU/session,Actual navigation training quote,J268-R004 frame 128,Direct displayed observation; bounded trial.
+268,crew,maximum_sessions,31,sessions,Actual navigation training quote,J268-R004 frame 128,Direct displayed observation; bounded trial.
+268,crew,training_sessions,3,sessions,Actual navigation enrollment,J268-R004 frame 119,Direct displayed observation; bounded trial.
+268,crew,navigation_skill_gain,18,skill points,Actual training,J268-R004 frame 119,"68 minus 50, field performance not measured."
+268,crew,training_debit,900,MU,Fresh balance after training,J268-R004 frame 128,31429 minus 30529.
+268,navigation,sector_x,155,sector,Independent reopened scout status,J268-R006 frame 31,Direct displayed observation; bounded trial.
+268,navigation,sector_y,114,sector,Independent reopened scout status,J268-R006 frame 31,Direct displayed observation; bounded trial.
+268,navigation,energy,13.7,display units,Independent reopened scout status,J268-R006 frame 31,Direct displayed observation; bounded trial.
+268,navigation,damage_visible,0,boolean,Independent reopened scout status,J268-R006 frame 31,Direct displayed observation; bounded trial.
+268,mining,cobalt,8.2,volume,Independent reopened manifest,J268-R007 frame 37,Direct displayed observation; bounded trial.
+268,mining,rhodium,2.7,volume,Independent reopened manifest,J268-R007 frame 37,Direct displayed observation; bounded trial.
+268,mining,silver,7.5,volume,Independent reopened manifest,J268-R007 frame 37,Direct displayed observation; bounded trial.
+268,mining,fuel,15.1,volume,Independent reopened manifest,J268-R007 frame 37,Direct displayed observation; bounded trial.
+268,trade,cash,6465,MU,Independent reopened fresh sell inventory,J268-R008 frame 37,Direct displayed observation; bounded trial.
+268,trade,aluminum,1.7,volume,Independent reopened fresh sell inventory,J268-R008 frame 37,Direct displayed observation; bounded trial.
+268,trade,molybdenum,0,volume,Independent reopened fresh sell inventory,J268-R008 frame 37,Direct displayed observation; bounded trial.
+268,trade,chromium,3.5,volume,Independent reopened fresh sell inventory,J268-R008 frame 37,Direct displayed observation; bounded trial.
+268,trade,promethium,2.2,volume,Independent reopened fresh sell inventory,J268-R008 frame 37,Direct displayed observation; bounded trial.
+268,trade,fuel,13.4,volume,Independent reopened fresh sell inventory,J268-R008 frame 37,Direct displayed observation; bounded trial.
+268,crew,navigation,68,skill points,Independent fresh personnel selection,J268-R009 frame 63,Direct displayed observation; bounded trial.
+268,crew,engineering,62,skill points,Independent fresh personnel selection,J268-R009 frame 63,Direct displayed observation; bounded trial.
+268,crew,communications,12,skill points,Independent fresh personnel selection,J268-R009 frame 63,Direct displayed observation; bounded trial.
+268,crew,vitality,100,%,Independent fresh personnel selection,J268-R009 frame 63,Direct displayed observation; bounded trial.
+268,crew,balance,30529,MU,Independent fresh training quote,J268-R009 frame 72,Direct displayed observation; bounded trial.
+268,crew,training_cost,300,MU/session,Independent fresh training quote,J268-R009 frame 72,Direct displayed observation; bounded trial.
+268,crew,maximum_sessions,31,sessions,Independent fresh training quote,J268-R009 frame 72,Direct displayed observation; bounded trial.
+268,exploration,sector_x,175,sector,Fresh orbit sensor,J268-R005 frame 39,Direct displayed observation; bounded trial.
+268,exploration,sector_y,94,sector,Fresh orbit sensor,J268-R005 frame 39,Direct displayed observation; bounded trial.
+268,exploration,mass,2e+21,tons,Fresh orbit sensor,J268-R005 frame 39,Direct displayed observation; bounded trial.
+268,exploration,bio_rating,0,display units,Fresh orbit sensor,J268-R005 frame 39,Direct displayed observation; bounded trial.
+268,exploration,mineral_rating,47,display units,Fresh orbit sensor,J268-R005 frame 39,Direct displayed observation; bounded trial.
+268,exploration,orbit,8,number,Fresh orbital analysis,J268-R005 frame 46,Direct displayed observation; bounded trial.
+268,exploration,gravity,0.4,G,Fresh orbital analysis,J268-R005 frame 46,Direct displayed observation; bounded trial.
+268,exploration,latitude,83,degrees,Distinct polar landing selected,J268-R005 frame 118,Direct displayed observation; bounded trial.
+268,exploration,longitude,164,degrees,Distinct polar landing selected,J268-R005 frame 118,Direct displayed observation; bounded trial.
+268,exploration,safe_landing,1,boolean,Actual landing,J268-R005 frame 130,Direct displayed observation; bounded trial.
+268,fieldwork,latitude,83,degrees,Polar transect status,J268-R005 frame 142,Direct displayed observation; bounded trial.
+268,fieldwork,longitude,164,degrees,Polar transect status,J268-R005 frame 142,Direct displayed observation; bounded trial.
+268,fieldwork,rover_energy,100,%,Polar transect status,J268-R005 frame 142,Direct displayed observation; bounded trial.
+268,fieldwork,efficiency,14,%,Polar transect status,J268-R005 frame 142,Direct displayed observation; bounded trial.
+268,fieldwork,ship_range,1,km,Polar transect status,J268-R005 frame 142,Direct displayed observation; bounded trial.
+268,fieldwork,cargo_fill,0,%,Polar transect status,J268-R005 frame 142,Direct displayed observation; bounded trial.
+268,fieldwork,vitality,100,%,Polar transect status,J268-R005 frame 142,Direct displayed observation; bounded trial.
+268,fieldwork,latitude,84,degrees,Polar transect status,J268-R005 frame 201,Direct displayed observation; bounded trial.
+268,fieldwork,longitude,164,degrees,Polar transect status,J268-R005 frame 201,Direct displayed observation; bounded trial.
+268,fieldwork,rover_energy,97,%,Polar transect status,J268-R005 frame 201,Direct displayed observation; bounded trial.
+268,fieldwork,efficiency,14,%,Polar transect status,J268-R005 frame 201,Direct displayed observation; bounded trial.
+268,fieldwork,ship_range,4,km,Polar transect status,J268-R005 frame 201,Direct displayed observation; bounded trial.
+268,fieldwork,cargo_fill,0,%,Polar transect status,J268-R005 frame 201,Direct displayed observation; bounded trial.
+268,fieldwork,vitality,100,%,Polar transect status,J268-R005 frame 201,Direct displayed observation; bounded trial.
+268,fieldwork,latitude,85,degrees,Polar transect status,J268-R005 frame 210,Direct displayed observation; bounded trial.
+268,fieldwork,longitude,164,degrees,Polar transect status,J268-R005 frame 210,Direct displayed observation; bounded trial.
+268,fieldwork,rover_energy,96,%,Polar transect status,J268-R005 frame 210,Direct displayed observation; bounded trial.
+268,fieldwork,efficiency,69,%,Polar transect status,J268-R005 frame 210,Direct displayed observation; bounded trial.
+268,fieldwork,ship_range,8,km,Polar transect status,J268-R005 frame 210,Direct displayed observation; bounded trial.
+268,fieldwork,cargo_fill,0,%,Polar transect status,J268-R005 frame 210,Direct displayed observation; bounded trial.
+268,fieldwork,vitality,100,%,Polar transect status,J268-R005 frame 210,Direct displayed observation; bounded trial.
+268,fieldwork,latitude,85,degrees,Polar transect status,J268-R005 frame 217,Direct displayed observation; bounded trial.
+268,fieldwork,longitude,164,degrees,Polar transect status,J268-R005 frame 217,Direct displayed observation; bounded trial.
+268,fieldwork,rover_energy,96,%,Polar transect status,J268-R005 frame 217,Direct displayed observation; bounded trial.
+268,fieldwork,efficiency,69,%,Polar transect status,J268-R005 frame 217,Direct displayed observation; bounded trial.
+268,fieldwork,ship_range,8,km,Polar transect status,J268-R005 frame 217,Direct displayed observation; bounded trial.
+268,fieldwork,cargo_fill,0,%,Polar transect status,J268-R005 frame 217,Direct displayed observation; bounded trial.
+268,fieldwork,vitality,100,%,Polar transect status,J268-R005 frame 217,Direct displayed observation; bounded trial.
+268,exploration,local_gravity,0.4,G,Local map reading,J268-R005 frame 149,Direct displayed observation; bounded trial.
+268,fieldwork,efficiency_delta,55,percentage points,Visually changed terrain crossing,J268-R005 frame 217,"Derived 69 minus 14; correlated with location, not proven causal."
+268,fieldwork,completed_return,0,boolean,Replay-only polar trial,J268-R005 frame 217,Process ended at this paused frame; no reboarding or save claimed.

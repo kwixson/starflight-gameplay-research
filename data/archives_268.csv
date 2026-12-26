@@ -1,0 +1,2 @@
+journal,archive_filename,research_title,archive_bytes,archive_sha256,zip_crc,run_logs,capture_records,hash_match,hash_mismatch,file_missing,key_attempts,first_utc,last_utc,archive_crc32
+268,Starflight_Journal_268.zip,"New contact search, mineral recovery, commodity purchasing, crew development and planetary survey",5253618,7195dfedf9b6b2aa07c3a400c5b07c341f95685562c89da03519ca11cb43caea,pass,9,1097,1097,0,0,462,2026-12-26T19:24:34.888748+00:00,2026-12-26T19:35:04.767562+00:00,85a821bd

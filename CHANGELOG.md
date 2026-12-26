@@ -1,5 +1,10 @@
 # Changelog
 
+## Journal 268 — 2026-12-26
+
+- Added one archive, 9 runs, 1097 capture records, 1097 recorded SHA-256 matches, 462 attempted inputs, 207 curated observations; no new missing captures or digest mismatches.
+- Contact search, mining, commodity purchasing, crew development and planetary survey; see findings for bounded unsuccessful trials.
+
 ## Journal 267 — 2026-12-26
 
 - Added one archive, 10 runs, 1024 capture records, 1024 recorded SHA-256 matches, 349 attempted inputs, 149 curated observations; no new missing captures or digest mismatches.
