@@ -1,5 +1,10 @@
 # Changelog
 
+## Journal 266 — 2026-12-26
+
+- Added one archive, 10 runs, 1197 capture records, 1197 recorded SHA-256 matches, 285 attempted inputs, 153 curated observations; no new missing captures or digest mismatches.
+- Propulsion recovery, contact, field science and crew; see findings for bounded unsuccessful trials.
+
 ## Journal 265 — 2026-12-26
 
 - Added one archive, 10 runs, 919 capture records, 919 recorded SHA-256 matches, 431 attempted inputs, 143 curated observations; no new missing captures or digest mismatches.

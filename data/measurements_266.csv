@@ -1,0 +1,154 @@
+journal,category,metric,value,unit,context,source_reference,qualification
+266,repair,engine_efficiency,77,%,Fresh resumed engine report,J266-R001 frame 31,Direct displayed observation; bounded trial.
+266,repair,engine_operative,0,boolean,Fresh resumed engine report,J266-R001 frame 31,Direct displayed observation; bounded trial.
+266,repair,active_repair,1,boolean,Fresh resumed engine report,J266-R001 frame 31,Direct displayed observation; bounded trial.
+266,repair,operational_notification,1,boolean,Recovery before maneuver,J266-R001 frame 36,Direct displayed observation; bounded trial.
+266,navigation,sector_x,111,sector,Actual position after recovery,J266-R001 frame 51,Direct displayed observation; bounded trial.
+266,navigation,sector_y,144,sector,Actual position after recovery,J266-R001 frame 51,Direct displayed observation; bounded trial.
+266,navigation,sector_x,110,sector,Actual position after recovery,J266-R001 frame 59,Direct displayed observation; bounded trial.
+266,navigation,sector_y,144,sector,Actual position after recovery,J266-R001 frame 59,Direct displayed observation; bounded trial.
+266,navigation,sector_x,110,sector,Actual position after recovery,J266-R001 frame 164,Direct displayed observation; bounded trial.
+266,navigation,sector_y,144,sector,Actual position after recovery,J266-R001 frame 164,Direct displayed observation; bounded trial.
+266,navigation,maneuver_success,1,boolean,One westward movement after operational notice,J266-R001 frame 59,Derived from f51/f59; no isolated energy cost measured.
+266,navigation,energy,8.7,display units,Fresh status after move,J266-R001 frame 164,Direct displayed observation; bounded trial.
+266,navigation,cargo_load,25,%,Fresh status after move,J266-R001 frame 164,Direct displayed observation; bounded trial.
+266,navigation,damage_present,1,boolean,Fresh status after move,J266-R001 frame 164,Direct displayed observation; bounded trial.
+266,navigation,weapons_armed,0,boolean,Fresh status after move,J266-R001 frame 164,Direct displayed observation; bounded trial.
+266,navigation,shields_raised,0,boolean,Fresh status after move,J266-R001 frame 164,Direct displayed observation; bounded trial.
+266,combat,armed_contact_warning,1,boolean,Later identified contact,J266-R001 frame 188,Direct displayed observation; bounded trial.
+266,navigation,sector_x,110,sector,"Independent reopen position, dangerous encounter",J266-R006 frame 31,"Direct displayed reopen; encounter progressed, not same unchanged safety state."
+266,navigation,sector_y,144,sector,"Independent reopen position, dangerous encounter",J266-R006 frame 31,"Direct displayed reopen; encounter progressed, not same unchanged safety state."
+266,navigation,crew_wound_warning,1,boolean,"Independent reopen position, dangerous encounter",J266-R006 frame 31,"Direct displayed reopen; encounter progressed, not same unchanged safety state."
+266,communications,sector_x,133,sector,Encounter status,J266-R002 frame 31,Direct displayed observation; bounded trial.
+266,communications,sector_y,116,sector,Encounter status,J266-R002 frame 31,Direct displayed observation; bounded trial.
+266,communications,energy,17.8,display units,Encounter status,J266-R002 frame 31,Direct displayed observation; bounded trial.
+266,communications,cargo_load,17,%,Encounter status,J266-R002 frame 31,Direct displayed observation; bounded trial.
+266,communications,damage_present,0,boolean,Encounter status,J266-R002 frame 31,Direct displayed observation; bounded trial.
+266,communications,sector_x,133,sector,Encounter status,J266-R002 frame 77,Direct displayed observation; bounded trial.
+266,communications,sector_y,116,sector,Encounter status,J266-R002 frame 77,Direct displayed observation; bounded trial.
+266,communications,energy,14.8,display units,Encounter status,J266-R002 frame 77,Direct displayed observation; bounded trial.
+266,communications,cargo_load,14,%,Encounter status,J266-R002 frame 77,Direct displayed observation; bounded trial.
+266,communications,damage_present,0,boolean,Encounter status,J266-R002 frame 77,Direct displayed observation; bounded trial.
+266,communications,sector_x,133,sector,Encounter status,J266-R002 frame 193,Direct displayed observation; bounded trial.
+266,communications,sector_y,116,sector,Encounter status,J266-R002 frame 193,Direct displayed observation; bounded trial.
+266,communications,energy,14.8,display units,Encounter status,J266-R002 frame 193,Direct displayed observation; bounded trial.
+266,communications,cargo_load,14,%,Encounter status,J266-R002 frame 193,Direct displayed observation; bounded trial.
+266,communications,damage_present,0,boolean,Encounter status,J266-R002 frame 193,Direct displayed observation; bounded trial.
+266,communications,sector_x,132,sector,Encounter status,J266-R002 frame 209,Direct displayed observation; bounded trial.
+266,communications,sector_y,116,sector,Encounter status,J266-R002 frame 209,Direct displayed observation; bounded trial.
+266,communications,energy,14.8,display units,Encounter status,J266-R002 frame 209,Direct displayed observation; bounded trial.
+266,communications,cargo_load,14,%,Encounter status,J266-R002 frame 209,Direct displayed observation; bounded trial.
+266,communications,damage_present,0,boolean,Encounter status,J266-R002 frame 209,Direct displayed observation; bounded trial.
+266,communications,tribute_requested,3,fuel units,Identified conversation,J266-R002 frame 72,Direct displayed observation; bounded trial.
+266,communications,reserve_delta,-3,display units,Actual accepted transfer,J266-R002 frame 77,Derived 14.80 minus 17.80.
+266,communications,actionable_location_returned,0,boolean,Other races topic,J266-R002 frame 122,Bounded negative trial; no location in this reply.
+266,communications,actionable_location_returned,0,boolean,Ancients topic,J266-R002 frame 163,Bounded negative trial; no location in this reply.
+266,communications,reported_sector_x,175,sector,Reported distress signal; story claim not confirmed by this run,J266-R002 frame 193,Reported in dialogue; consistent with earlier visited site J263 R003/R006.
+266,communications,reported_sector_y,94,sector,Reported distress signal; story claim not confirmed by this run,J266-R002 frame 193,Reported in dialogue; consistent with earlier visited site J263 R003/R006.
+266,communications,actionable_location_returned,1,boolean,Reported distress signal; story claim not confirmed by this run,J266-R002 frame 193,Reported in dialogue; consistent with earlier visited site J263 R003/R006.
+266,communications,encounter_terminated,1,boolean,Normal termination succeeded,J266-R002 frame 209,Direct displayed observation; bounded trial.
+266,exploration,latitude,10,deg N,New safe landing site,J266-R003 frame 67,Direct displayed observation; bounded trial.
+266,exploration,longitude,114,deg E,New safe landing site,J266-R003 frame 67,Direct displayed observation; bounded trial.
+266,mining,latitude,10,deg N,Distinct nearby field sampling,J266-R003 frame 76,Direct displayed observation; bounded trial.
+266,mining,longitude,114,deg E,Distinct nearby field sampling,J266-R003 frame 76,Direct displayed observation; bounded trial.
+266,mining,rover_energy,100,%,Distinct nearby field sampling,J266-R003 frame 76,Direct displayed observation; bounded trial.
+266,mining,ship_range,1,km,Distinct nearby field sampling,J266-R003 frame 76,Direct displayed observation; bounded trial.
+266,mining,rover_efficiency,14,%,Distinct nearby field sampling,J266-R003 frame 76,Direct displayed observation; bounded trial.
+266,mining,rover_load,0,%,Distinct nearby field sampling,J266-R003 frame 76,Direct displayed observation; bounded trial.
+266,mining,vitality,100,%,Distinct nearby field sampling,J266-R003 frame 76,Direct displayed observation; bounded trial.
+266,mining,latitude,10,deg N,Distinct nearby field sampling,J266-R003 frame 104,Direct displayed observation; bounded trial.
+266,mining,longitude,115,deg E,Distinct nearby field sampling,J266-R003 frame 104,Direct displayed observation; bounded trial.
+266,mining,rover_energy,97,%,Distinct nearby field sampling,J266-R003 frame 104,Direct displayed observation; bounded trial.
+266,mining,ship_range,4,km,Distinct nearby field sampling,J266-R003 frame 104,Direct displayed observation; bounded trial.
+266,mining,rover_efficiency,14,%,Distinct nearby field sampling,J266-R003 frame 104,Direct displayed observation; bounded trial.
+266,mining,rover_load,0,%,Distinct nearby field sampling,J266-R003 frame 104,Direct displayed observation; bounded trial.
+266,mining,vitality,100,%,Distinct nearby field sampling,J266-R003 frame 104,Direct displayed observation; bounded trial.
+266,mining,latitude,10,deg N,Distinct nearby field sampling,J266-R003 frame 120,Direct displayed observation; bounded trial.
+266,mining,longitude,114,deg E,Distinct nearby field sampling,J266-R003 frame 120,Direct displayed observation; bounded trial.
+266,mining,rover_energy,94,%,Distinct nearby field sampling,J266-R003 frame 120,Direct displayed observation; bounded trial.
+266,mining,ship_range,0,km,Distinct nearby field sampling,J266-R003 frame 120,Direct displayed observation; bounded trial.
+266,mining,rover_efficiency,14,%,Distinct nearby field sampling,J266-R003 frame 120,Direct displayed observation; bounded trial.
+266,mining,rover_load,0,%,Distinct nearby field sampling,J266-R003 frame 120,Direct displayed observation; bounded trial.
+266,mining,vitality,100,%,Distinct nearby field sampling,J266-R003 frame 120,Direct displayed observation; bounded trial.
+266,mining,local_ore_listing_present,0,boolean,Nearby local inventory in unpreviously tested region,J266-R003 frame 104,Bounded negative; no world-scale absence or depletion inference.
+266,mining,promethium,9.2,volume,"Retained ship manifest, no new acquisition",J266-R003 frame 136,Direct displayed observation; bounded trial.
+266,mining,fuel,13.4,volume,"Retained ship manifest, no new acquisition",J266-R003 frame 136,Direct displayed observation; bounded trial.
+266,mining,promethium,9.2,volume,"Retained ship manifest, no new acquisition",J266-R008 frame 38,Direct displayed observation; bounded trial.
+266,mining,fuel,13.4,volume,"Retained ship manifest, no new acquisition",J266-R008 frame 38,Direct displayed observation; bounded trial.
+266,crew,communications,0,skill,Specialist communications training,J266-R004 frame 102,Direct displayed observation; bounded trial.
+266,crew,engineering,62,skill,Specialist communications training,J266-R004 frame 102,Direct displayed observation; bounded trial.
+266,crew,navigation,50,skill,Specialist communications training,J266-R004 frame 102,Direct displayed observation; bounded trial.
+266,crew,science,30,skill,Specialist communications training,J266-R004 frame 102,Direct displayed observation; bounded trial.
+266,crew,medicine,0,skill,Specialist communications training,J266-R004 frame 102,Direct displayed observation; bounded trial.
+266,crew,vitality,100,%,Specialist communications training,J266-R004 frame 102,Direct displayed observation; bounded trial.
+266,crew,durability,8,display units,Specialist communications training,J266-R004 frame 102,Direct displayed observation; bounded trial.
+266,crew,learning_rate,6,display units,Specialist communications training,J266-R004 frame 102,Direct displayed observation; bounded trial.
+266,crew,communications,12,skill,Specialist communications training,J266-R004 frame 109,Direct displayed observation; bounded trial.
+266,crew,engineering,62,skill,Specialist communications training,J266-R004 frame 109,Direct displayed observation; bounded trial.
+266,crew,navigation,50,skill,Specialist communications training,J266-R004 frame 109,Direct displayed observation; bounded trial.
+266,crew,science,30,skill,Specialist communications training,J266-R004 frame 109,Direct displayed observation; bounded trial.
+266,crew,medicine,0,skill,Specialist communications training,J266-R004 frame 109,Direct displayed observation; bounded trial.
+266,crew,vitality,100,%,Specialist communications training,J266-R004 frame 109,Direct displayed observation; bounded trial.
+266,crew,durability,8,display units,Specialist communications training,J266-R004 frame 109,Direct displayed observation; bounded trial.
+266,crew,learning_rate,6,display units,Specialist communications training,J266-R004 frame 109,Direct displayed observation; bounded trial.
+266,crew,communications,12,skill,Specialist communications training,J266-R004 frame 128,Direct displayed observation; bounded trial.
+266,crew,engineering,62,skill,Specialist communications training,J266-R004 frame 128,Direct displayed observation; bounded trial.
+266,crew,navigation,50,skill,Specialist communications training,J266-R004 frame 128,Direct displayed observation; bounded trial.
+266,crew,science,30,skill,Specialist communications training,J266-R004 frame 128,Direct displayed observation; bounded trial.
+266,crew,medicine,0,skill,Specialist communications training,J266-R004 frame 128,Direct displayed observation; bounded trial.
+266,crew,vitality,100,%,Specialist communications training,J266-R004 frame 128,Direct displayed observation; bounded trial.
+266,crew,durability,8,display units,Specialist communications training,J266-R004 frame 128,Direct displayed observation; bounded trial.
+266,crew,learning_rate,6,display units,Specialist communications training,J266-R004 frame 128,Direct displayed observation; bounded trial.
+266,crew,cash,32029,MU,Fresh training prompt,J266-R004 frame 102,Direct displayed observation; bounded trial.
+266,crew,session_price,300,MU/session,Fresh training prompt,J266-R004 frame 102,Direct displayed observation; bounded trial.
+266,crew,max_sessions,17,sessions,Fresh training prompt,J266-R004 frame 102,Direct displayed observation; bounded trial.
+266,crew,cash,31429,MU,Fresh training prompt,J266-R004 frame 128,Direct displayed observation; bounded trial.
+266,crew,session_price,300,MU/session,Fresh training prompt,J266-R004 frame 128,Direct displayed observation; bounded trial.
+266,crew,max_sessions,15,sessions,Fresh training prompt,J266-R004 frame 128,Direct displayed observation; bounded trial.
+266,crew,skill_delta,12,skill,Two actual training sessions,J266-R004 frame 109,Derived from 12 minus 0; no field effectiveness claim.
+266,crew,cash_delta,-600,MU,Two actual training sessions,J266-R004 frame 128,Derived from 31429 minus 32029.
+266,crew,communications,12,skill,Independent reopened specialist record,J266-R009 frame 55,Direct displayed observation; bounded trial.
+266,crew,engineering,62,skill,Independent reopened specialist record,J266-R009 frame 55,Direct displayed observation; bounded trial.
+266,crew,navigation,50,skill,Independent reopened specialist record,J266-R009 frame 55,Direct displayed observation; bounded trial.
+266,crew,science,30,skill,Independent reopened specialist record,J266-R009 frame 55,Direct displayed observation; bounded trial.
+266,crew,medicine,0,skill,Independent reopened specialist record,J266-R009 frame 55,Direct displayed observation; bounded trial.
+266,crew,vitality,100,%,Independent reopened specialist record,J266-R009 frame 55,Direct displayed observation; bounded trial.
+266,exploration,sector_x,123,sector,Orbital survey,J266-R005 frame 31,Direct displayed observation; bounded trial.
+266,exploration,sector_y,101,sector,Orbital survey,J266-R005 frame 31,Direct displayed observation; bounded trial.
+266,exploration,orbit,2,orbit,Orbital survey,J266-R005 frame 31,Direct displayed observation; bounded trial.
+266,exploration,gravity,2.5,G,Orbital survey,J266-R005 frame 31,Direct displayed observation; bounded trial.
+266,exploration,mass,1e+22,tons,Fresh sensor report,J266-R005 frame 37,Direct displayed observation; bounded trial.
+266,exploration,biological_index,34,display units,Fresh sensor report,J266-R005 frame 37,Direct displayed observation; bounded trial.
+266,exploration,mineral_index,20,display units,Fresh sensor report,J266-R005 frame 37,Direct displayed observation; bounded trial.
+266,exploration,latitude,84,deg N,Actual polar landing,J266-R005 frame 102,Direct displayed observation; bounded trial.
+266,exploration,longitude,0,deg,Actual polar landing,J266-R005 frame 102,Direct displayed observation; bounded trial.
+266,exploration,landing_success,1,boolean,Actual polar landing,J266-R005 frame 102,Direct displayed observation; bounded trial.
+266,exploration,rover_energy,100,%,"Initial rover display, inherited load",J266-R005 frame 107,Direct displayed observation; bounded trial.
+266,exploration,rover_efficiency,16,%,"Initial rover display, inherited load",J266-R005 frame 107,Direct displayed observation; bounded trial.
+266,exploration,rover_load,1,%,"Initial rover display, inherited load",J266-R005 frame 107,Direct displayed observation; bounded trial.
+266,exploration,vitality,100,%,"Initial rover display, inherited load",J266-R005 frame 107,Direct displayed observation; bounded trial.
+266,exploration,ship_range,1,km,"Initial rover display, inherited load",J266-R005 frame 107,Direct displayed observation; bounded trial.
+266,exploration,local_gravity,2.5,G,Fresh local report,J266-R005 frame 118,Direct displayed observation; bounded trial.
+266,exploration,rover_energy,98,%,Short surface excursion; mixed conditions,J266-R005 frame 152,"Sequential displayed snapshots, not isolated causal effect."
+266,exploration,rover_efficiency,15,%,Short surface excursion; mixed conditions,J266-R005 frame 152,"Sequential displayed snapshots, not isolated causal effect."
+266,exploration,ship_range,2,km,Short surface excursion; mixed conditions,J266-R005 frame 152,"Sequential displayed snapshots, not isolated causal effect."
+266,exploration,rover_energy,98,%,Short surface excursion; mixed conditions,J266-R005 frame 162,"Sequential displayed snapshots, not isolated causal effect."
+266,exploration,rover_efficiency,11,%,Short surface excursion; mixed conditions,J266-R005 frame 162,"Sequential displayed snapshots, not isolated causal effect."
+266,exploration,ship_range,2,km,Short surface excursion; mixed conditions,J266-R005 frame 162,"Sequential displayed snapshots, not isolated causal effect."
+266,exploration,rover_energy,98,%,Short surface excursion; mixed conditions,J266-R005 frame 168,"Sequential displayed snapshots, not isolated causal effect."
+266,exploration,rover_efficiency,11,%,Short surface excursion; mixed conditions,J266-R005 frame 168,"Sequential displayed snapshots, not isolated causal effect."
+266,exploration,ship_range,1,km,Short surface excursion; mixed conditions,J266-R005 frame 168,"Sequential displayed snapshots, not isolated causal effect."
+266,exploration,rover_energy,97,%,Short surface excursion; mixed conditions,J266-R005 frame 172,"Sequential displayed snapshots, not isolated causal effect."
+266,exploration,rover_efficiency,12,%,Short surface excursion; mixed conditions,J266-R005 frame 172,"Sequential displayed snapshots, not isolated causal effect."
+266,exploration,ship_range,0,km,Short surface excursion; mixed conditions,J266-R005 frame 172,"Sequential displayed snapshots, not isolated causal effect."
+266,exploration,rain_present,1,boolean,Later local weather,J266-R005 frame 162,Direct displayed observation; bounded trial.
+266,exploration,reboard_success,1,boolean,Return to ship,J266-R005 frame 172,Direct displayed observation; bounded trial.
+266,exploration,fuel,12.3,volume,Inherited cargo; no acquisition,J266-R005 frame 197,Direct displayed observation; bounded trial.
+266,exploration,artifact,0.3,volume,Inherited cargo; no acquisition,J266-R005 frame 197,Direct displayed observation; bounded trial.
+266,communications,sector_x,132,sector,Independent reopen after encounter termination,J266-R007 frame 19,Direct displayed observation; bounded trial.
+266,communications,sector_y,116,sector,Independent reopen after encounter termination,J266-R007 frame 19,Direct displayed observation; bounded trial.
+266,communications,energy,14.8,display units,Independent reopen after encounter termination,J266-R007 frame 19,Direct displayed observation; bounded trial.
+266,communications,damage_present,0,boolean,Independent reopen after encounter termination,J266-R007 frame 19,Direct displayed observation; bounded trial.
+266,communications,cargo_load,14,%,Independent reopen after encounter termination,J266-R007 frame 19,Direct displayed observation; bounded trial.
+266,exploration,latitude,84,deg N,Independent reopened surface position,J266-R010 frame 20,Direct displayed observation; bounded trial.
+266,exploration,longitude,0,deg,Independent reopened surface position,J266-R010 frame 20,Direct displayed observation; bounded trial.

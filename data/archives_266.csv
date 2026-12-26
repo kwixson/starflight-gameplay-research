@@ -1,0 +1,2 @@
+journal,archive_filename,research_title,archive_bytes,archive_sha256,zip_crc,run_logs,capture_records,hash_match,hash_mismatch,file_missing,key_attempts,first_utc,last_utc,archive_crc32
+266,Starflight_Journal_266.zip,"Functional propulsion, contact information, field surveys and cross-training",6951982,11694291750ff42c68ccdff1e083242573760040ffeb2ae84b3e857eb22bed54,pass,10,1197,1197,0,0,285,2026-12-26T17:26:28.598734+00:00,2026-12-26T17:37:44.902768+00:00,556a4a05
