@@ -1,0 +1,2 @@
+journal,archive_filename,research_title,archive_bytes,archive_sha256,zip_crc,run_logs,capture_records,hash_match,hash_mismatch,file_missing,key_attempts,first_utc,last_utc,archive_crc32
+270,Starflight_Journal_270.zip,"Local payload delivery attempt, route reconnaissance, probe-site follow-up, shield reversal and trade ledger",4493591,2cafb8038f493e0d3741baaaa2cc7dbe145193efb84311ea3644a845730ee6bb,pass,8,958,958,0,0,1179,2026-12-26T21:24:39.800440+00:00,2026-12-26T21:38:01.789247+00:00,2373e19d

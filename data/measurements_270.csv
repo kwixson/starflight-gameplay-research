@@ -1,0 +1,98 @@
+journal,category,metric,value,unit,context,source_reference,qualification
+270,mining,promethium,9.2,volume,Loaded payload manifest,J270-R001 frame 34,Direct displayed observation; bounded trial.
+270,mining,fuel,13.4,volume,Loaded payload manifest,J270-R001 frame 34,Direct displayed observation; bounded trial.
+270,mining,promethium,9.2,volume,Loaded payload manifest,J270-R001 frame 159,Direct displayed observation; bounded trial.
+270,mining,fuel,13.4,volume,Loaded payload manifest,J270-R001 frame 159,Direct displayed observation; bounded trial.
+270,exploration,sector_x,125,sector,Home local system overview,J270-R001 frame 69,Direct displayed observation; bounded trial.
+270,exploration,sector_y,100,sector,Home local system overview,J270-R001 frame 69,Direct displayed observation; bounded trial.
+270,exploration,ecosphere_min,3,orbit,Home local system overview,J270-R001 frame 69,Direct displayed observation; bounded trial.
+270,exploration,ecosphere_max,5,orbit,Home local system overview,J270-R001 frame 69,Direct displayed observation; bounded trial.
+270,navigation,orbit_departure_success,1,boolean,Actual departure,J270-R001 frame 69,Direct displayed observation; bounded trial.
+270,navigation,orbit_invitation,1,boolean,Planet orbit invitation; not docking,J270-R001 frame 81,Direct displayed observation; bounded trial.
+270,trade,payload_delivery_success,0,boolean,Bounded attempt; no sale or docking,J270-R001 frame 159,Direct displayed observation; bounded trial.
+270,navigation,sector_x,155,sector,Route status,J270-R002 frame 31,Direct displayed observation; bounded trial.
+270,navigation,sector_y,101,sector,Route status,J270-R002 frame 31,Direct displayed observation; bounded trial.
+270,navigation,energy,21.3,display units,Route status,J270-R002 frame 31,Direct displayed observation; bounded trial.
+270,navigation,sector_x,156,sector,Route status,J270-R002 frame 72,Direct displayed observation; bounded trial.
+270,navigation,sector_y,98,sector,Route status,J270-R002 frame 72,Direct displayed observation; bounded trial.
+270,navigation,energy,20.16,display units,Route status,J270-R002 frame 72,Direct displayed observation; bounded trial.
+270,navigation,sector_x,165,sector,Route status,J270-R002 frame 92,Direct displayed observation; bounded trial.
+270,navigation,sector_y,103,sector,Route status,J270-R002 frame 92,Direct displayed observation; bounded trial.
+270,navigation,energy,16.02,display units,Route status,J270-R002 frame 92,Direct displayed observation; bounded trial.
+270,navigation,sector_x,164,sector,Route status,J270-R002 frame 122,Direct displayed observation; bounded trial.
+270,navigation,sector_y,104,sector,Route status,J270-R002 frame 122,Direct displayed observation; bounded trial.
+270,navigation,energy,14.64,display units,Route status,J270-R002 frame 122,Direct displayed observation; bounded trial.
+270,navigation,sector_x,157,sector,Route coordinates,J270-R002 frame 60,Direct displayed observation; bounded trial.
+270,navigation,sector_y,99,sector,Route coordinates,J270-R002 frame 60,Direct displayed observation; bounded trial.
+270,navigation,sector_x,158,sector,Route coordinates,J270-R002 frame 76,Direct displayed observation; bounded trial.
+270,navigation,sector_y,98,sector,Route coordinates,J270-R002 frame 76,Direct displayed observation; bounded trial.
+270,navigation,sector_x,160,sector,Route coordinates,J270-R002 frame 80,Direct displayed observation; bounded trial.
+270,navigation,sector_y,101,sector,Route coordinates,J270-R002 frame 80,Direct displayed observation; bounded trial.
+270,navigation,sector_x,163,sector,Route coordinates,J270-R002 frame 84,Direct displayed observation; bounded trial.
+270,navigation,sector_y,101,sector,Route coordinates,J270-R002 frame 84,Direct displayed observation; bounded trial.
+270,navigation,sector_x,165,sector,Route coordinates,J270-R002 frame 100,Direct displayed observation; bounded trial.
+270,navigation,sector_y,105,sector,Route coordinates,J270-R002 frame 100,Direct displayed observation; bounded trial.
+270,navigation,sector_x,164,sector,Route coordinates,J270-R002 frame 105,Direct displayed observation; bounded trial.
+270,navigation,sector_y,104,sector,Route coordinates,J270-R002 frame 105,Direct displayed observation; bounded trial.
+270,exploration,sector_x,157,sector,Actual system report,J270-R002 frame 64,Direct displayed observation; bounded trial.
+270,exploration,sector_y,98,sector,Actual system report,J270-R002 frame 64,Direct displayed observation; bounded trial.
+270,exploration,ecosphere_min,1,orbit,Actual system report,J270-R002 frame 64,Direct displayed observation; bounded trial.
+270,exploration,ecosphere_max,3,orbit,Actual system report,J270-R002 frame 64,Direct displayed observation; bounded trial.
+270,navigation,destination_x,198,sector,Chart estimate only,J270-R002 frame 112,Destination was not traveled.
+270,navigation,destination_y,107,sector,Chart estimate only,J270-R002 frame 112,Destination was not traveled.
+270,navigation,distance_estimate,33,display units,Chart estimate only,J270-R002 frame 112,Destination was not traveled.
+270,navigation,fuel_estimate,15,display units,Chart estimate only,J270-R002 frame 112,Destination was not traveled.
+270,navigation,energy_delta,-6.66,display units,Mixed route,J270-R002 frame 122,Derived ending minus initial; no isolated rate.
+270,communication,offset_x,-3,display units,Motion alert,J270-R002 frame 100,"Motion alert, unidentified source; no hail attempted."
+270,communication,offset_y,-1,display units,Motion alert,J270-R002 frame 100,"Motion alert, unidentified source; no hail attempted."
+270,exploration,energy,12.6,display units,Local probe branch,J270-R003 frame 31,Direct displayed observation; bounded trial.
+270,exploration,damage_indicated,0,boolean,Local probe branch,J270-R003 frame 31,Direct displayed observation; bounded trial.
+270,exploration,energy,12.6,display units,Local probe branch,J270-R003 frame 150,Direct displayed observation; bounded trial.
+270,exploration,damage_indicated,0,boolean,Local probe branch,J270-R003 frame 150,Direct displayed observation; bounded trial.
+270,exploration,energy,12.6,display units,Local probe branch,J270-R003 frame 171,Direct displayed observation; bounded trial.
+270,exploration,damage_indicated,0,boolean,Local probe branch,J270-R003 frame 171,Direct displayed observation; bounded trial.
+270,communication,offset_x,3,display units,Motion alert,J270-R003 frame 101,Direct displayed observation; bounded trial.
+270,communication,offset_y,-9,display units,Motion alert,J270-R003 frame 101,Direct displayed observation; bounded trial.
+270,exploration,target_acquisition_success,0,boolean,Explicit no target,J270-R003 frame 165,"Failed bounded trial, no site verification."
+270,combat,energy,10.7,display units,Shield reversal branch,J270-R004 frame 31,Direct displayed observation; bounded trial.
+270,combat,shield_raised,1,boolean,Shield reversal branch,J270-R004 frame 31,Direct displayed observation; bounded trial.
+270,combat,weapons_armed,0,boolean,Shield reversal branch,J270-R004 frame 31,Direct displayed observation; bounded trial.
+270,combat,energy,10.6,display units,Shield reversal branch,J270-R004 frame 91,Direct displayed observation; bounded trial.
+270,combat,shield_raised,0,boolean,Shield reversal branch,J270-R004 frame 91,Direct displayed observation; bounded trial.
+270,combat,weapons_armed,0,boolean,Shield reversal branch,J270-R004 frame 91,Direct displayed observation; bounded trial.
+270,combat,energy,10.6,display units,Shield reversal branch,J270-R004 frame 97,Direct displayed observation; bounded trial.
+270,combat,shield_raised,0,boolean,Shield reversal branch,J270-R004 frame 97,Direct displayed observation; bounded trial.
+270,combat,weapons_armed,0,boolean,Shield reversal branch,J270-R004 frame 97,Direct displayed observation; bounded trial.
+270,combat,shield_raised,0,boolean,Actual shield lowering,J270-R004 frame 71,Direct displayed observation; bounded trial.
+270,combat,passive_energy_delta,0,display units,Post-drop passive interval,J270-R004 frame 97,"Displayed precision; fresh f91 to f97, no combat."
+270,combat,post_drop_interval,100.688296,seconds,Capture timestamp difference f91 to f97,J270-R004 frame 97,"Measured wall time, not exact game simulation time."
+270,trade,balance,6539,MU,Opening manifest,J270-R005 frame 34,Direct displayed observation; bounded trial.
+270,trade,chromium,3.5,volume,Opening manifest,J270-R005 frame 34,Direct displayed observation; bounded trial.
+270,trade,promethium,2.2,volume,Opening manifest,J270-R005 frame 34,Direct displayed observation; bounded trial.
+270,trade,fuel,13.7,volume,Opening manifest,J270-R005 frame 34,Direct displayed observation; bounded trial.
+270,trade,artifact,0.2,volume,Opening manifest,J270-R005 frame 34,Direct displayed observation; bounded trial.
+270,trade,balance,6539,MU,Bank ledger cross-check,J270-R005 frame 101,Direct displayed observation; bounded trial.
+270,trade,last_trade_entry,74,MU,Bank ledger cross-check,J270-R005 frame 101,Direct displayed observation; bounded trial.
+270,trade,interest_display,12,%,Bank ledger cross-check,J270-R005 frame 101,Direct displayed observation; bounded trial.
+270,trade,chromium,3,volume,Actual partial sale,J270-R005 frame 150,Direct displayed observation; bounded trial.
+270,trade,sale_volume,0.5,volume,Actual partial sale,J270-R005 frame 150,Direct displayed observation; bounded trial.
+270,trade,price,260,MU/volume,Actual partial sale,J270-R005 frame 150,Direct displayed observation; bounded trial.
+270,trade,balance,6669,MU,Actual partial sale,J270-R005 frame 150,Direct displayed observation; bounded trial.
+270,trade,sale_credit,130,MU,Actual partial sale,J270-R005 frame 150,Direct displayed observation; bounded trial.
+270,trade,fuel_quote,1000,MU/volume,Fresh buy quote,J270-R005 frame 157,Direct displayed observation; bounded trial.
+270,trade,fuel,13.8,volume,Actual fuel purchase,J270-R005 frame 178,Direct displayed observation; bounded trial.
+270,trade,purchase_volume,0.1,volume,Actual fuel purchase,J270-R005 frame 178,Direct displayed observation; bounded trial.
+270,trade,balance,6569,MU,Actual fuel purchase,J270-R005 frame 178,Direct displayed observation; bounded trial.
+270,trade,purchase_debit,100,MU,Actual fuel purchase,J270-R005 frame 178,Direct displayed observation; bounded trial.
+270,trade,visit_net_cash_delta,30,MU,New visit arithmetic,J270-R005 frame 178,Derived 6569 minus 6539; not acquisition profit.
+270,combat,energy,10.6,display units,Independent reopen,J270-R006 frame 34,Direct displayed observation; bounded trial.
+270,combat,shield_raised,0,boolean,Independent reopen,J270-R006 frame 34,Direct displayed observation; bounded trial.
+270,navigation,sector_x,164,sector,Independent reopen,J270-R007 frame 31,Direct displayed observation; bounded trial.
+270,navigation,sector_y,104,sector,Independent reopen,J270-R007 frame 31,Direct displayed observation; bounded trial.
+270,navigation,energy,14.64,display units,Independent reopen,J270-R007 frame 31,Direct displayed observation; bounded trial.
+270,trade,balance,6569,MU,Second ledger visit,J270-R005 frame 205,Two displayed same-day net entries match arithmetic; visit-level aggregation is supported in this sequence only.
+270,trade,last_trade_entry,30,MU,Second ledger visit,J270-R005 frame 205,Two displayed same-day net entries match arithmetic; visit-level aggregation is supported in this sequence only.
+270,trade,previous_trade_entry,74,MU,Second ledger visit,J270-R005 frame 205,Two displayed same-day net entries match arithmetic; visit-level aggregation is supported in this sequence only.
+270,trade,interest_display,12,%,Second ledger visit,J270-R005 frame 205,Two displayed same-day net entries match arithmetic; visit-level aggregation is supported in this sequence only.
+270,mining,promethium,9.2,volume,Independent reopen,J270-R008 frame 35,Direct displayed observation; bounded trial.
+270,mining,fuel,13.4,volume,Independent reopen,J270-R008 frame 35,Direct displayed observation; bounded trial.

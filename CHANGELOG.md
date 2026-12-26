@@ -1,5 +1,10 @@
 # Changelog
 
+## Journal 270 — 2026-12-26
+
+- Added one archive, 8 runs, 958 capture records, 958 recorded SHA-256 matches, 1179 attempted inputs, 97 curated observations; no new missing captures or digest mismatches.
+- Local payload delivery attempt, route reconnaissance, probe-site follow-up, shield reversal and trade ledger; see findings for bounded unsuccessful trials.
+
 ## Journal 269 — 2026-12-26
 
 - Added one archive, 9 runs, 915 capture records, 915 recorded SHA-256 matches, 821 attempted inputs, 156 curated observations; no new missing captures or digest mismatches.
