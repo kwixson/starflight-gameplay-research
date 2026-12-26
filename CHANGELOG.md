@@ -1,5 +1,10 @@
 # Changelog
 
+## Journal 263 — 2026-12-26
+
+- Added one archive, 10 runs, 1124 capture records, 1124 recorded SHA-256 matches, 1007 attempted inputs, 144 curated observations; no new missing captures or digest mismatches.
+- Payload ascent, care during travel, orbital surveys and new contact search; see findings for bounded unsuccessful trials.
+
 ## Journal 262 — 2026-12-26
 
 - Added one archive, 9 runs, 1129 capture records, 1129 recorded SHA-256 matches, 2024 attempted inputs, 131 curated observations; no new missing captures or digest mismatches.

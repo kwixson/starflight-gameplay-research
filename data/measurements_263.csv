@@ -1,0 +1,145 @@
+journal,category,metric,value,unit,context,source_reference,qualification
+263,payload,silver,7.5,volume units,Fresh ship manifest,J263-R001 frame 41,Direct displayed observation; this trial only.
+263,payload,rhodium,2.7,volume units,Fresh ship manifest,J263-R001 frame 41,Direct displayed observation; this trial only.
+263,payload,cobalt,2.2,volume units,Fresh ship manifest,J263-R001 frame 41,Direct displayed observation; this trial only.
+263,payload,fuel,15.1,volume units,Fresh ship manifest,J263-R001 frame 41,Direct displayed observation; this trial only.
+263,payload,silver,7.5,volume units,Fresh ship manifest,J263-R001 frame 80,Direct displayed observation; this trial only.
+263,payload,rhodium,2.7,volume units,Fresh ship manifest,J263-R001 frame 80,Direct displayed observation; this trial only.
+263,payload,cobalt,2.2,volume units,Fresh ship manifest,J263-R001 frame 80,Direct displayed observation; this trial only.
+263,payload,fuel,15.0,volume units,Fresh ship manifest,J263-R001 frame 80,Direct displayed observation; this trial only.
+263,payload,silver,7.5,volume units,Fresh ship manifest,J263-R001 frame 157,Direct displayed observation; this trial only.
+263,payload,rhodium,2.7,volume units,Fresh ship manifest,J263-R001 frame 157,Direct displayed observation; this trial only.
+263,payload,cobalt,2.2,volume units,Fresh ship manifest,J263-R001 frame 157,Direct displayed observation; this trial only.
+263,payload,fuel,11.4,volume units,Fresh ship manifest,J263-R001 frame 157,Direct displayed observation; this trial only.
+263,navigation,sector_x,167,coordinate,Settled actual system exit,J263-R001 frame 118,Direct displayed observation; this trial only.
+263,navigation,sector_y,86,coordinate,Settled actual system exit,J263-R001 frame 118,Direct displayed observation; this trial only.
+263,navigation,fuel,11.4,display units,Settled actual system exit,J263-R001 frame 118,Direct displayed observation; this trial only.
+263,navigation,cargo,23,%,Settled actual system exit,J263-R001 frame 118,Direct displayed observation; this trial only.
+263,navigation,damage_present,0,boolean,Settled actual system exit,J263-R001 frame 118,Direct displayed observation; this trial only.
+263,navigation,destination_x,175,coordinate,Chart target preview only,J263-R001 frame 122,Direct displayed observation; this trial only.
+263,navigation,destination_y,94,coordinate,Chart target preview only,J263-R001 frame 122,Direct displayed observation; this trial only.
+263,navigation,distance_estimate,11,display units,Chart target preview only,J263-R001 frame 122,Direct displayed observation; this trial only.
+263,navigation,fuel_estimate,5,display units,Chart target preview only,J263-R001 frame 122,Direct displayed observation; this trial only.
+263,navigation,destination_x,125,coordinate,Chart target preview only,J263-R001 frame 128,Direct displayed observation; this trial only.
+263,navigation,destination_y,94,coordinate,Chart target preview only,J263-R001 frame 128,Direct displayed observation; this trial only.
+263,navigation,distance_estimate,42,display units,Chart target preview only,J263-R001 frame 128,Direct displayed observation; this trial only.
+263,navigation,fuel_estimate,20,display units,Chart target preview only,J263-R001 frame 128,Direct displayed observation; this trial only.
+263,navigation,destination_x,125,coordinate,Chart target preview only,J263-R001 frame 134,Direct displayed observation; this trial only.
+263,navigation,destination_y,100,coordinate,Chart target preview only,J263-R001 frame 134,Direct displayed observation; this trial only.
+263,navigation,distance_estimate,44,display units,Chart target preview only,J263-R001 frame 134,Direct displayed observation; this trial only.
+263,navigation,fuel_estimate,21,display units,Chart target preview only,J263-R001 frame 134,Direct displayed observation; this trial only.
+263,navigation,estimated_fuel_deficit,9.6,display units,Fuel estimate21 minus settled reserve11.4,J263-R001 frame 134,"Derived; route not attempted, no actual fuel cost."
+263,navigation,net_fuel_decrease,3.7,volume units,"Ascent, maneuvers, and departure",J263-R001 frame 157,Derived f41 minus f157; not isolated route cost.
+263,trade,quoted_gross,4064,MU,7.5×360 + 2.7×440 + 2.2×80,J263-R001 frame 157,"Calculated listing value, not sale or profit."
+263,crew,vitality,78,points,"Fresh exam, existing active care",J263-R002 frame 45,Direct displayed observation; this trial only.
+263,crew,durability,6,points,"Fresh exam, existing active care",J263-R002 frame 45,Direct displayed observation; this trial only.
+263,crew,active_care,1,boolean,"Fresh exam, existing active care",J263-R002 frame 45,Direct displayed observation; this trial only.
+263,crew,vitality,80,points,"Fresh exam, existing active care",J263-R002 frame 150,Direct displayed observation; this trial only.
+263,crew,durability,6,points,"Fresh exam, existing active care",J263-R002 frame 150,Direct displayed observation; this trial only.
+263,crew,active_care,1,boolean,"Fresh exam, existing active care",J263-R002 frame 150,Direct displayed observation; this trial only.
+263,crew,vitality,82,points,"Fresh exam, existing active care",J263-R007 frame 46,Direct displayed observation; this trial only.
+263,crew,durability,6,points,"Fresh exam, existing active care",J263-R007 frame 46,Direct displayed observation; this trial only.
+263,crew,active_care,1,boolean,"Fresh exam, existing active care",J263-R007 frame 46,Direct displayed observation; this trial only.
+263,crew,vitality_change,2,points,During ascent and elapsed game activity,J263-R002 frame 150,Derived f150 minus f45; no untreated comparison.
+263,crew,vitality_change,4,points,Across ascent plus reopen observation,J263-R007 frame 46,Derived from R002 f45 vs R007 f46; includes elapsed activity.
+263,crew,energy,12.3,display units,Reopened orbital ship status,J263-R007 frame 46,Direct displayed observation; this trial only.
+263,crew,damage_present,0,boolean,Reopened orbital ship status,J263-R007 frame 46,Direct displayed observation; this trial only.
+263,crew,cargo,12,%,Reopened orbital ship status,J263-R007 frame 46,Direct displayed observation; this trial only.
+263,navigation,energy,12.3,display units,Post-ascent status,J263-R002 frame 178,Direct displayed observation; this trial only.
+263,navigation,cargo,12,%,Post-ascent status,J263-R002 frame 178,Direct displayed observation; this trial only.
+263,navigation,damage_present,0,boolean,Post-ascent status,J263-R002 frame 178,Direct displayed observation; this trial only.
+263,context,sector_x,175,coordinate,Retained early distress-region checkpoint,J263-R003 frame 38,"Retained boot display, not fresh selection."
+263,context,sector_y,94,coordinate,Retained early distress-region checkpoint,J263-R003 frame 38,"Retained boot display, not fresh selection."
+263,context,fuel,12,display units,Retained early distress-region checkpoint,J263-R003 frame 38,"Retained boot display, not fresh selection."
+263,context,damage_present,0,boolean,Retained early distress-region checkpoint,J263-R003 frame 38,"Retained boot display, not fresh selection."
+263,context,nonfuel_inventory_rows,0,count,Fresh cargo,J263-R003 frame 51,Direct displayed observation; this trial only.
+263,context,readable_log_lines,0,count,Blank log editor,J263-R003 frame 57,Direct displayed observation; this trial only.
+263,exploration,orbit_confirmed,0,boolean,Landing rejected because not in orbit,J263-R003 frame 84,"Explicit rejection, no general absence inference."
+263,communication,recipient_found,0,boolean,Fresh hail attempt,J263-R003 frame 115,"Negative at this checkpoint, not general absence."
+263,exploration,mass,4e+21,displayed tons,Fresh orbital sensor readings,J263-R004 frame 43,Direct displayed observation; this trial only.
+263,exploration,biology_index,0,index,Fresh orbital sensor readings,J263-R004 frame 43,Direct displayed observation; this trial only.
+263,exploration,mineral_index,7,index,Fresh orbital sensor readings,J263-R004 frame 43,Direct displayed observation; this trial only.
+263,exploration,orbit_number,6,orbit number,Fresh planet analysis,J263-R004 frame 47,Direct displayed observation; this trial only.
+263,exploration,gravity,0.7,G,Fresh planet analysis,J263-R004 frame 47,Direct displayed observation; this trial only.
+263,exploration,latitude,-13,degrees,Selected site,J263-R004 frame 67,Direct displayed observation; this trial only.
+263,exploration,longitude,50,degrees,Selected site,J263-R004 frame 67,Direct displayed observation; this trial only.
+263,exploration,safe_landing,1,boolean,Actual landing message,J263-R004 frame 86,Direct displayed observation; this trial only.
+263,field,energy,100,%,Reported local rover state,J263-R004 frame 104,Direct displayed observation; this trial only.
+263,field,efficiency,26,%,Reported local rover state,J263-R004 frame 104,Direct displayed observation; this trial only.
+263,field,ship_range,1,km,Reported local rover state,J263-R004 frame 104,Direct displayed observation; this trial only.
+263,field,vitality,100,%,Reported local rover state,J263-R004 frame 104,Direct displayed observation; this trial only.
+263,field,cargo,0,%,Reported local rover state,J263-R004 frame 104,Direct displayed observation; this trial only.
+263,field,energy,99,%,Reported local rover state,J263-R004 frame 141,Direct displayed observation; this trial only.
+263,field,efficiency,36,%,Reported local rover state,J263-R004 frame 141,Direct displayed observation; this trial only.
+263,field,ship_range,3,km,Reported local rover state,J263-R004 frame 141,Direct displayed observation; this trial only.
+263,field,vitality,100,%,Reported local rover state,J263-R004 frame 141,Direct displayed observation; this trial only.
+263,field,cargo,0,%,Reported local rover state,J263-R004 frame 141,Direct displayed observation; this trial only.
+263,field,energy,97,%,Reported local rover state,J263-R004 frame 168,Direct displayed observation; this trial only.
+263,field,efficiency,26,%,Reported local rover state,J263-R004 frame 168,Direct displayed observation; this trial only.
+263,field,ship_range,16,km,Reported local rover state,J263-R004 frame 168,Direct displayed observation; this trial only.
+263,field,vitality,100,%,Reported local rover state,J263-R004 frame 168,Direct displayed observation; this trial only.
+263,field,cargo,0,%,Reported local rover state,J263-R004 frame 168,Direct displayed observation; this trial only.
+263,field,energy,95,%,Reported local rover state,J263-R004 frame 186,Direct displayed observation; this trial only.
+263,field,efficiency,33,%,Reported local rover state,J263-R004 frame 186,Direct displayed observation; this trial only.
+263,field,ship_range,10,km,Reported local rover state,J263-R004 frame 186,Direct displayed observation; this trial only.
+263,field,vitality,100,%,Reported local rover state,J263-R004 frame 186,Direct displayed observation; this trial only.
+263,field,cargo,0,%,Reported local rover state,J263-R004 frame 186,Direct displayed observation; this trial only.
+263,field,energy,94,%,Reported local rover state,J263-R004 frame 205,Direct displayed observation; this trial only.
+263,field,efficiency,32,%,Reported local rover state,J263-R004 frame 205,Direct displayed observation; this trial only.
+263,field,ship_range,1,km,Reported local rover state,J263-R004 frame 205,Direct displayed observation; this trial only.
+263,field,vitality,100,%,Reported local rover state,J263-R004 frame 205,Direct displayed observation; this trial only.
+263,field,cargo,0,%,Reported local rover state,J263-R004 frame 205,Direct displayed observation; this trial only.
+263,field,energy,93,%,Reported local rover state,J263-R004 frame 219,Direct displayed observation; this trial only.
+263,field,efficiency,25,%,Reported local rover state,J263-R004 frame 219,Direct displayed observation; this trial only.
+263,field,ship_range,1,km,Reported local rover state,J263-R004 frame 219,Direct displayed observation; this trial only.
+263,field,vitality,100,%,Reported local rover state,J263-R004 frame 219,Direct displayed observation; this trial only.
+263,field,cargo,0,%,Reported local rover state,J263-R004 frame 219,Direct displayed observation; this trial only.
+263,field,local_resource_rows,0,count,Fresh surface list at maximum sampled range,J263-R004 frame 172,Bounded negative; not global resource absence.
+263,field,reboarded,1,boolean,Verified landed view after retreat,J263-R004 frame 228,Direct displayed observation; this trial only.
+263,field,fuel,14.9,volume units,Fresh post-excursion ship manifest,J263-R004 frame 233,Direct displayed observation; this trial only.
+263,field,nonfuel_rows,0,count,Fresh post-excursion ship manifest,J263-R004 frame 233,Direct displayed observation; this trial only.
+263,navigation,sector_x,145,coordinate,Prior starting visible status,J263-R005 frame 21,Retained boot display.
+263,navigation,sector_y,107,coordinate,Prior starting visible status,J263-R005 frame 21,Retained boot display.
+263,navigation,fuel,26.2,display units,Prior starting visible status,J263-R005 frame 21,Retained boot display.
+263,navigation,damage_present,0,boolean,Prior starting visible status,J263-R005 frame 21,Retained boot display.
+263,navigation,sector_x,147,coordinate,Actual sector during exploratory travel,J263-R005 frame 72,Direct displayed observation; this trial only.
+263,navigation,sector_y,104,coordinate,Actual sector during exploratory travel,J263-R005 frame 72,Direct displayed observation; this trial only.
+263,navigation,sector_x,151,coordinate,Actual sector during exploratory travel,J263-R005 frame 75,Direct displayed observation; this trial only.
+263,navigation,sector_y,101,coordinate,Actual sector during exploratory travel,J263-R005 frame 75,Direct displayed observation; this trial only.
+263,navigation,sector_x,155,coordinate,Actual sector during exploratory travel,J263-R005 frame 78,Direct displayed observation; this trial only.
+263,navigation,sector_y,101,coordinate,Actual sector during exploratory travel,J263-R005 frame 78,Direct displayed observation; this trial only.
+263,communication,fuel,21.3,display units,Identified incoming probe request,J263-R005 frame 92,Direct displayed observation; this trial only.
+263,communication,damage_present,0,boolean,Identified incoming probe request,J263-R005 frame 92,Direct displayed observation; this trial only.
+263,communication,contact_pos_x,155,coordinate,Identified incoming probe request,J263-R005 frame 92,Direct displayed observation; this trial only.
+263,communication,contact_pos_y,101,coordinate,Identified incoming probe request,J263-R005 frame 92,Direct displayed observation; this trial only.
+263,communication,friendly_response,1,boolean,Actual outgoing friendly response,J263-R005 frame 125,Direct displayed observation; this trial only.
+263,communication,reported_sector_x,163,coordinate,Reported target of received probe survey,J263-R005 frame 128,"In-game probe report, not independently verified planet scan."
+263,communication,reported_sector_y,119,coordinate,Reported target of received probe survey,J263-R005 frame 128,"In-game probe report, not independently verified planet scan."
+263,communication,reported_orbit,3,orbit number,Reported target of received probe survey,J263-R005 frame 128,"In-game probe report, not independently verified planet scan."
+263,communication,reported_planet_count,7,count,Reported target of received probe survey,J263-R005 frame 128,"In-game probe report, not independently verified planet scan."
+263,communication,contact_terminated,1,boolean,Automatic ending after report,J263-R005 frame 128,Direct displayed observation; this trial only.
+263,communication,fuel,21.3,volume units,Fresh cargo after report,J263-R005 frame 147,Direct displayed observation; this trial only.
+263,communication,nonfuel_rows,0,count,Fresh cargo after report,J263-R005 frame 147,Direct displayed observation; this trial only.
+263,navigation,mixed_net_fuel_decrease,4.9,display units,Starting retained to fresh manifest,J263-R005 frame 147,"Derived f21 minus f147, not isolated route cost."
+263,communication,displayed_exchange_fuel_decrease,0,display units,Visible before and after,J263-R005 frame 129,"Derived f119 vs f129, displayed precision only."
+263,context,mass,2000,displayed tons,Earlier retained sensor report,J263-R006 frame 32,"Retained panel on boot, not fresh measurement."
+263,context,biology_index,0,index,Earlier retained sensor report,J263-R006 frame 32,"Retained panel on boot, not fresh measurement."
+263,context,energy_index,0,index,Earlier retained sensor report,J263-R006 frame 32,"Retained panel on boot, not fresh measurement."
+263,communication,general_question_transmitted,1,boolean,Visible outgoing general topic,J263-R006 frame 42,Direct displayed observation; this trial only.
+263,communication,recorded_distress_repeated,1,boolean,Recorded message repeated after general topic,J263-R006 frame 48,"Sequential observation, no causal response attribution."
+263,communication,history_question_transmitted,1,boolean,Visible outgoing distinct historical question,J263-R006 frame 78,Direct displayed observation; this trial only.
+263,communication,recorded_distress_repeated,1,boolean,Same landing clue repeated after history topic,J263-R006 frame 83,"Sequential observation, timing and unsolicited repeat confound."
+263,communication,sector_x,155,coordinate,"Independent reopen, fresh cargo",J263-R008 frame 34,Direct displayed observation; this trial only.
+263,communication,sector_y,101,coordinate,"Independent reopen, fresh cargo",J263-R008 frame 34,Direct displayed observation; this trial only.
+263,communication,fuel,21.3,volume units,"Independent reopen, fresh cargo",J263-R008 frame 34,Direct displayed observation; this trial only.
+263,communication,nonfuel_rows,0,count,"Independent reopen, fresh cargo",J263-R008 frame 34,Direct displayed observation; this trial only.
+263,communication,damage_present,0,boolean,"Independent reopen, fresh cargo",J263-R008 frame 34,Direct displayed observation; this trial only.
+263,field,latitude,-13,degrees,Independent reopen at same landed site,J263-R009 frame 34,Direct displayed observation; this trial only.
+263,field,longitude,50,degrees,Independent reopen at same landed site,J263-R009 frame 34,Direct displayed observation; this trial only.
+263,field,fuel,14.9,volume units,Independent reopen at same landed site,J263-R009 frame 34,Direct displayed observation; this trial only.
+263,field,nonfuel_rows,0,count,Independent reopen at same landed site,J263-R009 frame 34,Direct displayed observation; this trial only.
+263,payload,silver,7.5,volume units,Independent reopen cargo,J263-R010 frame 34,Direct displayed observation; this trial only.
+263,payload,rhodium,2.7,volume units,Independent reopen cargo,J263-R010 frame 34,Direct displayed observation; this trial only.
+263,payload,cobalt,2.2,volume units,Independent reopen cargo,J263-R010 frame 34,Direct displayed observation; this trial only.
+263,payload,fuel,11.4,volume units,Independent reopen cargo,J263-R010 frame 34,Direct displayed observation; this trial only.
+263,payload,damage_present,0,boolean,Independent reopen cargo,J263-R010 frame 34,Direct displayed observation; this trial only.

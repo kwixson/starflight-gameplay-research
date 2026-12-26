@@ -1,0 +1,2 @@
+journal,archive_filename,research_title,archive_bytes,archive_sha256,zip_crc,run_logs,capture_records,hash_match,hash_mismatch,file_missing,key_attempts,first_utc,last_utc,archive_crc32
+263,Starflight_Journal_263.zip,"Payload ascent, care during travel, orbital surveys and new contact search",5714093,a5af1b861958be36ee28ddb1fc99b25a5fde58bc204b8c3ed91e4a6654fc4a04,pass,10,1124,1124,0,0,1007,2026-12-26T14:25:57.063969+00:00,2026-12-26T14:38:17.522843+00:00,da462c9f
