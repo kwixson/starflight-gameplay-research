@@ -1,0 +1,102 @@
+journal,category,metric,value,unit,context,source_reference,qualification
+255,navigation,sector_x,145,coordinate,Contact-area starting state,J255-R001 frame 30,Direct display observation; this trial only.
+255,navigation,sector_y,107,coordinate,Contact-area starting state,J255-R001 frame 30,Direct display observation; this trial only.
+255,navigation,energy,26.2,display units,Contact-area starting state,J255-R001 frame 30,Direct display observation; this trial only.
+255,navigation,cargo,26,%,Contact-area starting state,J255-R001 frame 30,Direct display observation; this trial only.
+255,navigation,destination_x,125,coordinate,Chart estimate to home sector,J255-R001 frame 62,"Chart estimate, not measured expenditure."
+255,navigation,destination_y,100,coordinate,Chart estimate to home sector,J255-R001 frame 62,"Chart estimate, not measured expenditure."
+255,navigation,estimated_distance,20,display units,Chart estimate to home sector,J255-R001 frame 62,"Chart estimate, not measured expenditure."
+255,navigation,estimated_fuel,9,display units,Chart estimate to home sector,J255-R001 frame 62,"Chart estimate, not measured expenditure."
+255,communication,energy,26.0,display units,"Incidental contact, terminated without repeating earlier questions",J255-R001 frame 153,Direct display observation; this trial only.
+255,communication,sector_x,145,coordinate,"Incidental contact, terminated without repeating earlier questions",J255-R001 frame 153,Direct display observation; this trial only.
+255,communication,sector_y,106,coordinate,"Incidental contact, terminated without repeating earlier questions",J255-R001 frame 153,Direct display observation; this trial only.
+255,crew,vitality,100,%,Doctor check during transit,J255-R001 frame 176,Direct display observation; this trial only.
+255,crew,durability,6,rating,Doctor check during transit,J255-R001 frame 176,Direct display observation; this trial only.
+255,navigation,sector_x,125,coordinate,"Reached home sector, fresh status after leaving maneuver mode",J255-R001 frame 211,Direct display observation; this trial only.
+255,navigation,sector_y,100,coordinate,"Reached home sector, fresh status after leaving maneuver mode",J255-R001 frame 211,Direct display observation; this trial only.
+255,navigation,energy,16.5,display units,"Reached home sector, fresh status after leaving maneuver mode",J255-R001 frame 211,Direct display observation; this trial only.
+255,navigation,cargo,16,%,"Reached home sector, fresh status after leaving maneuver mode",J255-R001 frame 211,Direct display observation; this trial only.
+255,navigation,damage_present,0,boolean,"Reached home sector, fresh status after leaving maneuver mode",J255-R001 frame 211,Direct display observation; this trial only.
+255,navigation,display_energy_decrease,9.7,display units,"Start to arrival; includes communication, chart use and course changes",J255-R001 frame 211,Derived from frames 30 and 211. Not an isolated straight-line movement cost; 9-unit chart estimate was rounded.
+255,mining,titanium_volume,1.1,volume units,"Pre-existing land cargo, before departure from surface",J255-R002 frame 34,Direct display observation; this trial only.
+255,mining,display_unit_value,240,MU/volume unit,"Pre-existing land cargo, before departure from surface",J255-R002 frame 34,Direct display observation; this trial only.
+255,mining,fuel,13.4,volume units,"Pre-existing land cargo, before departure from surface",J255-R002 frame 34,Direct display observation; this trial only.
+255,navigation,unaided_dock_completed,1,boolean,Docked after correcting approach; previously failed towing route not used,J255-R002 frame 153,Direct display observation; this trial only.
+255,trade,titanium_volume,1.1,volume units,Docked ship cargo retained before sale,J255-R002 frame 181,Direct display observation; this trial only.
+255,trade,fuel,13.4,volume units,Docked ship cargo retained before sale,J255-R002 frame 181,Direct display observation; this trial only.
+255,trade,titanium_volume,1.1,volume units,Titanium sale prompt,J255-R002 frame 198,Direct display observation; this trial only.
+255,trade,unit_value,240,MU/volume unit,Titanium sale prompt,J255-R002 frame 198,Direct display observation; this trial only.
+255,trade,balance,32485,MU,Titanium sale prompt,J255-R002 frame 198,Direct display observation; this trial only.
+255,trade,titanium_volume,0,volume units,After full titanium sale,J255-R002 frame 204,Direct fresh cargo listing; absent titanium interpreted as zero remaining in listing.
+255,trade,fuel,13.4,volume units,After full titanium sale,J255-R002 frame 204,Direct fresh cargo listing; absent titanium interpreted as zero remaining in listing.
+255,trade,balance,32749,MU,After full titanium sale,J255-R002 frame 204,Direct fresh cargo listing; absent titanium interpreted as zero remaining in listing.
+255,trade,gross_sale_proceeds,264,MU,Complete titanium sale; no distress invoked,J255-R002 frame 204,Derived from balance difference frames 198 and 204; not full expedition profit.
+255,crew,science,59,skill,Human crew member before navigation training,J255-R003 frame 88,Direct display observation; this trial only.
+255,crew,navigation,30,skill,Human crew member before navigation training,J255-R003 frame 88,Direct display observation; this trial only.
+255,crew,engineering,30,skill,Human crew member before navigation training,J255-R003 frame 88,Direct display observation; this trial only.
+255,crew,communications,30,skill,Human crew member before navigation training,J255-R003 frame 88,Direct display observation; this trial only.
+255,crew,medicine,30,skill,Human crew member before navigation training,J255-R003 frame 88,Direct display observation; this trial only.
+255,crew,learning,9,rating,Human crew member before navigation training,J255-R003 frame 88,Direct display observation; this trial only.
+255,crew,vitality,100,%,Human crew member before navigation training,J255-R003 frame 88,Direct display observation; this trial only.
+255,crew,max_sessions,19,sessions,Initial navigation training quote,J255-R003 frame 96,Direct display observation; this trial only.
+255,crew,unit_cost,300,MU/session,Initial navigation training quote,J255-R003 frame 96,Direct display observation; this trial only.
+255,crew,balance,19073,MU,Initial navigation training quote,J255-R003 frame 96,Direct display observation; this trial only.
+255,crew,navigation,75,skill,After purchasing five sessions,J255-R003 frame 101,Direct display observation; this trial only.
+255,crew,max_sessions,14,sessions,Second quote,J255-R003 frame 107,Direct display observation; this trial only.
+255,crew,balance,17573,MU,Second quote,J255-R003 frame 107,Direct display observation; this trial only.
+255,crew,navigation,200,skill,After purchasing remaining fourteen sessions,J255-R003 frame 113,Direct display observation; this trial only.
+255,crew,cap_reached,1,boolean,Explicit maximum training feedback for navigation,J255-R003 frame 119,Direct display observation; this trial only.
+255,crew,balance,13373,MU,Unrelated skill quote after completed navigation training,J255-R003 frame 127,Direct display observation; this trial only.
+255,crew,total_training_cost,5700,MU,Total training change,J255-R003 frame 127,"Derived from frames 88, 96, 101, 107, 113, 127. Specific crew member and skill; no field-effect trial."
+255,crew,sessions_purchased,19,sessions,Total training change,J255-R003 frame 127,"Derived from frames 88, 96, 101, 107, 113, 127. Specific crew member and skill; no field-effect trial."
+255,crew,navigation_gain,170,skill,Total training change,J255-R003 frame 127,"Derived from frames 88, 96, 101, 107, 113, 127. Specific crew member and skill; no field-effect trial."
+255,crew,navigation,200,skill,Fresh independent normal-save reopening,J255-R008 frame 33,Direct display observation; this trial only.
+255,trade,fuel,18.2,volume units,Starting fuel and cash,J255-R004 frame 38,Direct display observation; this trial only.
+255,trade,balance,73,MU,Starting fuel and cash,J255-R004 frame 38,Direct display observation; this trial only.
+255,configuration,shield_class,2,class,Shield class 2 before sale,J255-R004 frame 61,Direct display observation; this trial only.
+255,configuration,ship_mass,115,display tons,Shield class 2 before sale,J255-R004 frame 61,Direct display observation; this trial only.
+255,configuration,acceleration,4,G,Shield class 2 before sale,J255-R004 frame 61,Direct display observation; this trial only.
+255,trade,shield_resale_quote,11400,MU,Class 2 equipment quote,J255-R004 frame 69,Direct display observation; this trial only.
+255,configuration,shield_class,0,class,After selling shield,J255-R004 frame 73,Direct display observation; this trial only.
+255,configuration,balance,11473,MU,After selling shield,J255-R004 frame 73,Direct display observation; this trial only.
+255,configuration,ship_mass,110,display tons,After selling shield,J255-R004 frame 73,Direct display observation; this trial only.
+255,configuration,acceleration,4,G,After selling shield,J255-R004 frame 73,Direct display observation; this trial only.
+255,trade,class1_shield_purchase_quote,4000,MU,Replacement equipment quote,J255-R004 frame 83,Direct display observation; this trial only.
+255,configuration,shield_class,1,class,After class 1 replacement,J255-R004 frame 89,Direct display observation; this trial only.
+255,configuration,balance,7473,MU,After class 1 replacement,J255-R004 frame 89,Direct display observation; this trial only.
+255,configuration,ship_mass,115,display tons,After class 1 replacement,J255-R004 frame 89,Direct display observation; this trial only.
+255,configuration,acceleration,4,G,After class 1 replacement,J255-R004 frame 89,Direct display observation; this trial only.
+255,trade,fuel_unit_price,1000,MU/volume unit,Depot fuel purchase,J255-R004 frame 120,Direct display observation; this trial only.
+255,trade,max_fuel_purchase,7.4,volume units,Displayed purchase limit,J255-R004 frame 141,Direct display observation; this trial only.
+255,trade,fuel,23.2,volume units,After fuel purchase,J255-R004 frame 148,Direct display observation; this trial only.
+255,trade,balance,2473,MU,After fuel purchase,J255-R004 frame 148,Direct display observation; this trial only.
+255,trade,net_cash_change,2400,MU,Downgrade plus purchase compared to start,J255-R004 frame 148,"Derived from frames 38, 148. Reduced protection, combat effect untested."
+255,trade,net_fuel_change,5,volume units,Downgrade plus purchase compared to start,J255-R004 frame 148,"Derived from frames 38, 148. Reduced protection, combat effect untested."
+255,trade,fuel,23.2,volume units,Fresh independent reopening,J255-R007 frame 34,Direct display observation; this trial only.
+255,trade,balance,2473,MU,Fresh independent reopening,J255-R007 frame 34,Direct display observation; this trial only.
+255,exploration,data_volume,0.0,volume units,Original data record entry,J255-R005 frame 34,Direct display observation; this trial only.
+255,exploration,data_value,127,MU displayed,Original data record entry,J255-R005 frame 34,Direct display observation; this trial only.
+255,exploration,specimen_volume,16.3,volume units,Original physical specimen,J255-R005 frame 39,Direct display observation; this trial only.
+255,exploration,specimen_value,1017,MU displayed,Original physical specimen,J255-R005 frame 39,Direct display observation; this trial only.
+255,exploration,system_x,118,coordinate,Stored record location metadata; not independently validated origin,J255-R005 frame 46,Direct display observation; this trial only.
+255,exploration,system_y,146,coordinate,Stored record location metadata; not independently validated origin,J255-R005 frame 46,Direct display observation; this trial only.
+255,exploration,planet,5,index,Stored record location metadata; not independently validated origin,J255-R005 frame 46,Direct display observation; this trial only.
+255,exploration,latitude,-90,degrees,Stored record location metadata; not independently validated origin,J255-R005 frame 46,Direct display observation; this trial only.
+255,exploration,longitude,-180,degrees,Stored record location metadata; not independently validated origin,J255-R005 frame 46,Direct display observation; this trial only.
+255,exploration,data_record_present,0,boolean,"After erasing the data record, before specimen jettison",J255-R005 frame 61,Direct display observation; this trial only.
+255,exploration,specimen_volume,16.3,volume units,"After erasing the data record, before specimen jettison",J255-R005 frame 61,Direct display observation; this trial only.
+255,exploration,specimen_value,1017,MU displayed,"After erasing the data record, before specimen jettison",J255-R005 frame 61,Direct display observation; this trial only.
+255,exploration,fuel,12.5,volume units,"After erasing the data record, before specimen jettison",J255-R005 frame 61,Direct display observation; this trial only.
+255,exploration,data_record_present,0,boolean,After jettison of whole specimen,J255-R005 frame 81,Fresh list shows only fuel; no quantity prompt or sale proceeds observed.
+255,exploration,specimen_present,0,boolean,After jettison of whole specimen,J255-R005 frame 81,Fresh list shows only fuel; no quantity prompt or sale proceeds observed.
+255,exploration,fuel,12.5,volume units,After jettison of whole specimen,J255-R005 frame 81,Fresh list shows only fuel; no quantity prompt or sale proceeds observed.
+255,exploration,data_record_present,0,boolean,Fresh independent normal-save reopening,J255-R006 frame 35,Direct display observation; this trial only.
+255,exploration,specimen_present,0,boolean,Fresh independent normal-save reopening,J255-R006 frame 35,Direct display observation; this trial only.
+255,exploration,fuel,12.5,volume units,Fresh independent normal-save reopening,J255-R006 frame 35,Direct display observation; this trial only.
+255,navigation,sector_x,125,coordinate,"Independent reopened normal save; sector, energy, damage confirmed",J255-R009 frame 30,Direct display observation; this trial only.
+255,navigation,sector_y,100,coordinate,"Independent reopened normal save; sector, energy, damage confirmed",J255-R009 frame 30,Direct display observation; this trial only.
+255,navigation,energy,16.5,display units,"Independent reopened normal save; sector, energy, damage confirmed",J255-R009 frame 30,Direct display observation; this trial only.
+255,navigation,damage_present,0,boolean,"Independent reopened normal save; sector, energy, damage confirmed",J255-R009 frame 30,Direct display observation; this trial only.
+255,trade,titanium_present,0,boolean,Independent reopened normal save after sale,J255-R010 frame 34,Direct display observation; this trial only.
+255,trade,fuel,13.4,volume units,Independent reopened normal save after sale,J255-R010 frame 34,Direct display observation; this trial only.
+255,trade,balance,32749,MU,Independent reopened normal save after sale,J255-R010 frame 34,Direct display observation; this trial only.

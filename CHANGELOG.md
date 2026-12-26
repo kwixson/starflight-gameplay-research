@@ -1,5 +1,10 @@
 # Changelog
 
+## Journal 255 — 2026-12-26
+
+- Added one archive, 11 runs, 1055 capture records, 1055 recorded SHA-256 matches, 1094 attempted inputs, 101 curated observations; no new missing captures or digest mismatches.
+- Unaided course planning, ore logistics, crew investment and distinct survey; see findings for bounded unsuccessful trials.
+
 ## Journal 254 — 2026-12-26
 
 - Added one archive, 8 runs, 1300 capture records, 1300 recorded SHA-256 matches, 1362 attempted inputs, 91 curated observations; no new missing captures or digest mismatches.

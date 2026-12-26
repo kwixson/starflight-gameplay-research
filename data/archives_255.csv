@@ -1,0 +1,2 @@
+journal,archive_filename,research_title,archive_bytes,archive_sha256,zip_crc,run_logs,capture_records,hash_match,hash_mismatch,file_missing,key_attempts,first_utc,last_utc,archive_crc32
+255,Starflight_Journal_255.zip,"Unaided course planning, ore logistics, crew investment and distinct survey",5969797,3bcef763fd60e79115c3a2513ede96a6883a43e3b1523257ac2a323e60db3420,pass,11,1055,1055,0,0,1094,2026-12-26T06:25:37.042539+00:00,2026-12-26T06:39:31.425629+00:00,1395ae88
