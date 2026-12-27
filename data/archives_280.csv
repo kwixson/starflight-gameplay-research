@@ -1,0 +1,2 @@
+journal,archive_filename,research_title,archive_bytes,archive_sha256,zip_crc,run_logs,capture_records,hash_match,hash_mismatch,file_missing,key_attempts,first_utc,last_utc,archive_crc32
+280,Starflight_Journal_280.zip,"Mining shipment navigation, station trade, communication and equipment trials",4100134,47d329bc4d8236d4f174ee269a297ee35de7f9ba9855b8c299d92c4c8b524dbb,pass,10,771,771,0,0,1439,2026-12-27T07:29:55.462971+00:00,2026-12-27T07:38:19.022756+00:00,8038b902

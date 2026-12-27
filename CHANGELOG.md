@@ -1,5 +1,10 @@
 # Changelog
 
+## Journal 280 — 2026-12-27 Michigan time
+
+- One validated archive, 10 logged runs, 771 capture rows (771 matches, 0 mismatches, 0 missing), 1439 attempted inputs, 46 curated observations.
+- Mining shipment navigation, station trade, communication and equipment trials.
+
 ## Journal 279 — 2026-12-27 Michigan time
 
 - One validated archive, 11 logged runs, 1024 capture rows (1024 matches, 0 mismatches, 0 missing), 707 attempted inputs, 82 curated observations.

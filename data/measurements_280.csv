@@ -1,0 +1,47 @@
+journal,category,metric,value,unit,context,source_reference,qualification
+280,navigation,planetary_ascent_success,1,binary,Confirmed orbit after departing landed shipment checkpoint; no settlement.,J280 J280-R001 frame 45,observed/derived as indicated; single case
+280,navigation,home_system_sector_x,125,coordinate,Home system map after ascent; navigation to station not established.,J280 J280-R001 frame 69,observed/derived as indicated; single case
+280,navigation,home_system_sector_y,100,coordinate,Home system map after ascent.,J280 J280-R001 frame 69,observed/derived as indicated; single case
+280,navigation,confirmed_dock,0,binary,Bounded maneuver/menu attempt; docking not established.,J280 J280-R001 frame 101,observed/derived as indicated; single case
+280,trade,starting_account_balance,6115,MU,Before new promethium trial at bank.,J280 J280-R002 frame 10,observed/derived as indicated; single case
+280,trade,available_promethium,2.0,cubic meters,Quantity limit on sale prompt.,J280 J280-R002 frame 69,observed/derived as indicated; single case
+280,trade,promethium_quote,300,MU per cubic meter,Displayed quote.,J280 J280-R002 frame 69,observed/derived as indicated; single case
+280,trade,account_after_over_limit_attempt,6715,MU,Attempted quantity 2.1; full 2.0 lot disappears; 600 increase.,J280 J280-R002 frame 75,observed/derived as indicated; single case
+280,trade,bank_credit,600,MU,Newest trade depot ledger entry after over-limit request.,J280 J280-R002 frame 110,observed/derived as indicated; single case
+280,trade,bank_balance,6715,MU,Bank matches depot balance.,J280 J280-R002 frame 110,observed/derived as indicated; single case
+280,communication,settled_energy,19.70,cubic meters displayed,Identified contact demands disarmament; own shields down and weapons unarmed.,J280 J280-R003 frame 98,observed/derived as indicated; single case
+280,communication,deferential_response,1,binary,Communication selection produced submissive introduction.,J280 J280-R003 frame 111,observed/derived as indicated; single case
+280,communication,other_races_question_replied,1,binary,Interlocutor rejects importance of other races rather than supplying information; speaker claim.,J280 J280-R003 frame 129,observed/derived as indicated; single case
+280,communication,damage_reported,0,binary,Status none during reply; not a combat test.,J280 J280-R003 frame 129,observed/derived as indicated; single case
+280,exploration,displayed_orbit_count,1,orbit,"F-class system at 166,121.",J280 J280-R004 frame 48,observed/derived as indicated; single case
+280,exploration,orbit_invitation,1,binary,Orbit-ready text appears followed by outside-range notice.,J280 J280-R004 frame 81,observed/derived as indicated; single case
+280,exploration,new_confirmed_orbit,0,binary,Second attempt outside range; no target scan.,J280 J280-R004 frame 89,observed/derived as indicated; single case
+280,equipment,original_checkpoint_pods,1,pod,Fresh reopening of J279 resale pair before new purchase.,J280 J280-R005 frame 30,observed/derived as indicated; single case
+280,equipment,original_checkpoint_mass,110,tons,"Fresh reopening, no shield.",J280 J280-R005 frame 30,observed/derived as indicated; single case
+280,equipment,original_checkpoint_balance,28129,MU,Fresh reopening before new purchase; corrects J279 persistence interpretation.,J280 J280-R005 frame 30,observed/derived as indicated; single case
+280,equipment,pod_purchase_balance,27629,MU,Deliberate purchase; 500 decrease from 28129.,J280 J280-R005 frame 35,observed/derived as indicated; single case
+280,equipment,pod_purchase_mass,120,tons,Two pods after purchase.,J280 J280-R005 frame 35,observed/derived as indicated; single case
+280,equipment,pod_purchase_count,2,pods,"Intentional action, not persisted original state.",J280 J280-R005 frame 35,observed/derived as indicated; single case
+280,equipment,pod_resale_balance,28129,MU,One pod sold; full 500 recovered in this case.,J280 J280-R005 frame 55,observed/derived as indicated; single case
+280,equipment,pod_resale_count,1,pod,Mass returns to 110 tons.,J280 J280-R005 frame 55,observed/derived as indicated; single case
+280,equipment,pod_resale_mass,110,tons,Rated acceleration remained 4 G.,J280 J280-R005 frame 55,observed/derived as indicated; single case
+280,equipment,reopened_resale_balance,28129,MU,Fresh independent reopen after saving: one pod and 110 tons.,J280 J280-R008 frame 6,observed/derived as indicated; single case
+280,combat,undocked_defense_trial_completed,0,binary,Launch security gate encountered; no operational defense result.,J280 J280-R006 frame 44,observed/derived as indicated; single case
+280,mining,initial_vehicle_energy,100,percent,Disembarked from previously transferred tungsten shipment.,J280 J280-R007 frame 14,observed/derived as indicated; single case
+280,mining,initial_vehicle_cargo,0,percent,Vehicle empty; crew vitality 100 percent.,J280 J280-R007 frame 14,observed/derived as indicated; single case
+280,mining,local_chromium_volume,1.0,cubic meters,Different deposit identified; displayed value 260.,J280 J280-R007 frame 38,observed/derived as indicated; single case
+280,mining,local_chromium_value_field,260,displayed units,No settlement performed.,J280 J280-R007 frame 38,observed/derived as indicated; single case
+280,mining,chromium_pickup_cargo,2,percent,1.0 cubic meters recovered; compared with J279 tungsten 5.1 at10 percent; rounding not determined.,J280 J280-R007 frame 49,observed/derived as indicated; single case
+280,mining,vehicle_energy_after_pickup,97,percent,Crew vitality 100 percent.,J280 J280-R007 frame 49,observed/derived as indicated; single case
+280,mining,return_approach_energy,94,percent,One km east of ship indicated; cargo still 2 percent.,J280 J280-R007 frame 98,observed/derived as indicated; single case
+280,communication,ancients_question_replied,1,binary,Party responds with self-aggrandizing historical claim; not independently corroborated.,J280 J280-R003 frame 150,observed/derived as indicated; single case
+280,mining,return_energy,93,percent,"At zero ship distance, transfer and refuel message; crew vitality 100 percent.",J280 J280-R007 frame 122,observed/derived as indicated; single case
+280,mining,merged_chromium,8.9,cubic meters,Prior 7.9 plus recovered 1.0; no separate chromium lot remains visible.,J280 J280-R007 frame 132,observed/derived as indicated; single case
+280,mining,retained_tungsten,5.1,cubic meters,After transfer and return.,J280 J280-R007 frame 132,observed/derived as indicated; single case
+280,mining,retained_promethium,4.3,cubic meters,After transfer and return.,J280 J280-R007 frame 132,observed/derived as indicated; single case
+280,mining,retained_fuel,13.4,cubic meters,"After transfer and return, display as observed.",J280 J280-R007 frame 132,observed/derived as indicated; single case
+280,trade,reopened_bank_balance,6715,MU,Fresh saved pair displays same newest 600 MU credit.,J280 J280-R009 frame 6,observed/derived as indicated; single case
+280,mining,reopened_chromium,8.9,cubic meters,Fresh independent reopen at 43N19W.,J280 J280-R010 frame 6,observed/derived as indicated; single case
+280,mining,reopened_tungsten,5.1,cubic meters,Fresh independent reopen.,J280 J280-R010 frame 6,observed/derived as indicated; single case
+280,mining,reopened_promethium,4.3,cubic meters,Fresh independent reopen.,J280 J280-R010 frame 6,observed/derived as indicated; single case
+280,mining,reopened_fuel,13.4,cubic meters,Fresh independent reopen.,J280 J280-R010 frame 6,observed/derived as indicated; single case
