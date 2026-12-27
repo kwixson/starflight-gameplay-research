@@ -1,0 +1,2 @@
+journal,archive_filename,research_title,archive_bytes,archive_sha256,zip_crc,run_logs,capture_records,hash_match,hash_mismatch,file_missing,key_attempts,first_utc,last_utc,archive_crc32
+296,Starflight_Journal_296.zip,Guarded orbital access and unshielded losses,4679968,98bf5a547000c2219567634ebdf46e9cbfd36198f7e9064a3945baf55f8a98b5,pass,7,917,917,0,0,669,2026-12-27T23:22:48.047300+00:00,2026-12-27T23:39:59.858518+00:00,daf9288b
