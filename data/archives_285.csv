@@ -1,0 +1,2 @@
+journal,archive_filename,research_title,archive_bytes,archive_sha256,zip_crc,run_logs,capture_records,hash_match,hash_mismatch,file_missing,key_attempts,first_utc,last_utc,archive_crc32
+285,Starflight_Journal_285.zip,"Treatment completion, budget boundaries, crew training, prospecting and historical inquiry",6241577,5f3ccebf81c6299d180bbc1c31ae80a26a9cbb8e0bd5ecd697b3bf036a995f82,pass,15,1123,1123,0,0,871,2026-12-27T12:24:02.165561+00:00,2026-12-27T12:38:32.381328+00:00,8d9cb4ff

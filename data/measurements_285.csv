@@ -1,0 +1,95 @@
+journal,category,metric,value,unit,context,source_reference,qualification
+285,medical,vitality,95,percent,Fresh examination with continuing treatment,J285 J285-R001 frame 10,observed/derived as indicated; single case
+285,medical,vitality,97,percent,Fresh examination after five passive intervals,J285 J285-R001 frame 20,observed/derived as indicated; single case
+285,medical,vitality,99,percent,Fresh examination after further passive intervals,J285 J285-R001 frame 30,observed/derived as indicated; single case
+285,medical,healing_notification,1,event,Autonomous completion notification,J285 J285-R001 frame 32,observed/derived as indicated; single case
+285,medical,vitality,100,percent,Fresh examination; no injury,J285 J285-R001 frame 40,observed/derived as indicated; single case
+285,medical,durability,6,rating,Unchanged at final fresh exam,J285 J285-R001 frame 40,observed/derived as indicated; single case
+285,medical,ship_energy,11.90,display units,Ship in orbit; no damage displayed,J285 J285-R001 frame 40,observed/derived as indicated; single case
+285,mining,vehicle_energy,100,percent,Start of new southeast transect,J285 J285-R002 frame 10,observed/derived as indicated; single case
+285,mining,vehicle_efficiency,40,percent,Start of transect,J285 J285-R002 frame 10,observed/derived as indicated; single case
+285,mining,vehicle_energy,98,percent,30S 125E,J285 J285-R002 frame 25,observed/derived as indicated; single case
+285,mining,vehicle_efficiency,26,percent,30S 125E,J285 J285-R002 frame 25,observed/derived as indicated; single case
+285,mining,ship_distance,6,km,Northwest,J285 J285-R002 frame 25,observed/derived as indicated; single case
+285,mining,ship_distance,10,km,30S 126E,J285 J285-R002 frame 32,observed/derived as indicated; single case
+285,mining,vehicle_energy,97,percent,30S 126E,J285 J285-R002 frame 32,observed/derived as indicated; single case
+285,mining,vehicle_efficiency,28,percent,30S 126E,J285 J285-R002 frame 32,observed/derived as indicated; single case
+285,mining,vehicle_energy,96,percent,31S 126E,J285 J285-R002 frame 45,observed/derived as indicated; single case
+285,mining,vehicle_efficiency,24,percent,31S 126E,J285 J285-R002 frame 45,observed/derived as indicated; single case
+285,mining,ship_distance,17,km,Northwest at far end,J285 J285-R002 frame 45,observed/derived as indicated; single case
+285,mining,new_cargo,0,volume,Empty terrain vehicle cargo view,J285 J285-R002 frame 51,observed/derived as indicated; single case
+285,mining,vehicle_energy,93,percent,Return leg; ship 3 km away,J285 J285-R002 frame 76,observed/derived as indicated; single case
+285,mining,ship_distance,1,km,Overshot west; east correction required,J285 J285-R002 frame 84,observed/derived as indicated; single case
+285,mining,vehicle_energy,92,percent,Before boarding,J285 J285-R002 frame 84,observed/derived as indicated; single case
+285,mining,ship_distance,0,km,Return at original site with refueling and transfer,J285 J285-R002 frame 90,observed/derived as indicated; single case
+285,mining,crew_vitality,100,percent,No injury observed,J285 J285-R002 frame 90,observed/derived as indicated; single case
+285,mining,rhodium_volume,2.7,volume,Fresh orbital manifest; inherited payload,J285 J285-R002 frame 121,observed/derived as indicated; single case
+285,mining,silver_volume,7.5,volume,Fresh orbital manifest; inherited payload,J285 J285-R002 frame 121,observed/derived as indicated; single case
+285,mining,cobalt_volume,8.2,volume,Fresh orbital manifest; inherited payload,J285 J285-R002 frame 121,observed/derived as indicated; single case
+285,exobiology,specimen_volume,16.3,volume,Already held; not newly collected,J285 J285-R003 frame 10,observed/derived as indicated; single case
+285,exobiology,specimen_quoted_value,1017,MU,Display value; not sale proceeds,J285 J285-R003 frame 10,observed/derived as indicated; single case
+285,exobiology,bio_record_volume,0.0,volume,Existing record,J285 J285-R003 frame 10,observed/derived as indicated; single case
+285,exobiology,bio_record_quoted_value,127,MU,Display value,J285 J285-R003 frame 10,observed/derived as indicated; single case
+285,exploration,system_x,118,coordinate,F-class star after ascent,J285 J285-R003 frame 45,observed/derived as indicated; single case
+285,exploration,system_y,146,coordinate,F-class star after ascent,J285 J285-R003 frame 45,observed/derived as indicated; single case
+285,exploration,ecosphere_low,4,orbit,Stellar parameter display,J285 J285-R003 frame 45,observed/derived as indicated; single case
+285,exploration,ecosphere_high,6,orbit,Stellar parameter display,J285 J285-R003 frame 45,observed/derived as indicated; single case
+285,exploration,sector_departure_verified,0,boolean,Movement observed but sector unchanged; not sale,J285 J285-R003 frame 108,observed/derived as indicated; single case
+285,trade,opening_balance,3539,MU,Before purchases,J285 J285-R004 frame 10,observed/derived as indicated; single case
+285,trade,molybdenum_buy_price,320,MU per volume,Purchase quotation,J285 J285-R004 frame 10,observed/derived as indicated; single case
+285,trade,molybdenum_maximum,11.0,volume,Displayed allowable amount,J285 J285-R004 frame 14,observed/derived as indicated; single case
+285,trade,molybdenum_purchased,11.0,volume,Actual purchase,J285 J285-R004 frame 21,observed/derived as indicated; single case
+285,trade,remaining_balance,19,MU,After 3520 MU debit,J285 J285-R004 frame 21,observed/derived as indicated; single case
+285,trade,cobalt_maximum,0.1,volume,Quote after first purchase,J285 J285-R004 frame 28,observed/derived as indicated; single case
+285,trade,cobalt_purchased,0.1,volume,Actual purchase,J285 J285-R004 frame 35,observed/derived as indicated; single case
+285,trade,remaining_balance,3,MU,After 16 MU debit,J285 J285-R004 frame 35,observed/derived as indicated; single case
+285,trade,additional_purchase_rejected,1,event,Insufficient funds,J285 J285-R004 frame 39,observed/derived as indicated; single case
+285,trade,molybdenum_sell_price,160,MU per volume,Fresh sell list; no sale,J285 J285-R004 frame 45,observed/derived as indicated; single case
+285,trade,cobalt_sell_price,80,MU per volume,Fresh sell list; no sale,J285 J285-R004 frame 45,observed/derived as indicated; single case
+285,trade,fuel_volume,16.7,volume,"Inherited from J284, unchanged",J285 J285-R004 frame 45,observed/derived as indicated; single case
+285,trade,bank_aggregate_debit,3536,MU,Independent bank transaction line,J285 J285-R004 frame 70,observed/derived as indicated; single case
+285,trade,bank_balance,3,MU,Independent bank display,J285 J285-R004 frame 70,observed/derived as indicated; single case
+285,crew,specialist_communications_initial,12,skill rating,Before training,J285 J285-R005 frame 9,observed/derived as indicated; single case
+285,crew,specialist_navigation,68,skill rating,Before training,J285 J285-R005 frame 9,observed/derived as indicated; single case
+285,crew,specialist_engineering,62,skill rating,Before training,J285 J285-R005 frame 9,observed/derived as indicated; single case
+285,crew,training_balance,28729,MU,Before purchase,J285 J285-R005 frame 53,observed/derived as indicated; single case
+285,crew,training_cost,300,MU per session,Communications training quote,J285 J285-R005 frame 53,observed/derived as indicated; single case
+285,crew,training_maximum,15,sessions,Before purchase,J285 J285-R005 frame 53,observed/derived as indicated; single case
+285,crew,communications_after,36,skill rating,Four purchased sessions,J285 J285-R005 frame 59,observed/derived as indicated; single case
+285,crew,communications_gain,24,skill points,Derived 36 minus 12,J285 J285-R005 frame 59,observed/derived as indicated; single case
+285,crew,training_balance,27529,MU,Fresh quote after four sessions,J285 J285-R005 frame 67,observed/derived as indicated; single case
+285,crew,training_maximum,11,sessions,Fresh quote,J285 J285-R005 frame 67,observed/derived as indicated; single case
+285,crew,specialist_communications,36,skill rating,Independent assignment-file display,J285 J285-R005 frame 106,observed/derived as indicated; single case
+285,crew,specialist_vitality,100,percent,Independent assignment-file display,J285 J285-R005 frame 106,observed/derived as indicated; single case
+285,crew,specialist_durability,8,rating,Independent assignment-file display,J285 J285-R005 frame 106,observed/derived as indicated; single case
+285,contact,initial_energy,16.10,display units,No recipient at 165 114,J285 J285-R006 frame 8,observed/derived as indicated; single case
+285,contact,energy,15.74,display units,After short southeast transit to 166 113,J285 J285-R006 frame 35,observed/derived as indicated; single case
+285,contact,energy,15.60,display units,After maneuver,J285 J285-R006 frame 45,observed/derived as indicated; single case
+285,contact,identified_recipient,0,boolean,"Two hail attempts, including passive interval; no recipient",J285 J285-R006 frame 61,observed/derived as indicated; single case
+285,survey,ecosphere_low,4,orbit,F-class stellar scan at 166 121,J285 J285-R007 frame 8,observed/derived as indicated; single case
+285,survey,ecosphere_high,6,orbit,F-class stellar scan at 166 121,J285 J285-R007 frame 8,observed/derived as indicated; single case
+285,survey,valid_sensor_target,0,boolean,Targeting attempt found no object,J285 J285-R007 frame 80,observed/derived as indicated; single case
+285,story,fuel_volume,11.6,volume,Inherited landed-distress checkpoint,J285 J285-R008 frame 6,observed/derived as indicated; single case
+285,story,historical_entry_year,3480,game year,Attributed historical record,J285 J285-R008 frame 20,observed/derived as indicated; single case
+285,story,record_retained,1,boolean,Record still listed after playback,J285 J285-R008 frame 46,observed/derived as indicated; single case
+285,contact,energy,15.40,display units,Deferential statement prompted identification as awaited party,J285 J285-R009 frame 13,observed/derived as indicated; single case
+285,story,claimed_fuel_discovery_year,3100,game year,Attributed alien response; uncorroborated,J285 J285-R009 frame 32,observed/derived as indicated; single case
+285,contact,damage,0,displayed damage,No damage throughout dialogue,J285 J285-R009 frame 32,observed/derived as indicated; single case
+285,mining,fuel_volume,15.0,volume,Fresh orbital cargo list; starting fuel 15.1,J285 J285-R002 frame 127,observed/derived as indicated; single case
+285,trade,reopened_bank_balance,3,MU,Independent normal-save reopening,J285 J285-R010 frame 6,observed/derived as indicated; single case
+285,trade,reopened_aggregate_debit,3536,MU,Independent normal-save reopening,J285 J285-R010 frame 6,observed/derived as indicated; single case
+285,contact,reopened_energy,15.60,display units,Independent normal-save reopening at 166 113,J285 J285-R011 frame 6,observed/derived as indicated; single case
+285,medical,reopened_vitality,100,percent,Fresh examination after independent reopen,J285 J285-R012 frame 10,observed/derived as indicated; single case
+285,medical,reopened_durability,6,rating,No injury on independent reopen,J285 J285-R012 frame 10,observed/derived as indicated; single case
+285,exobiology,specimen_volume_retained,16.3,volume,Fresh manifest after attempted transit,J285 J285-R003 frame 143,observed/derived as indicated; single case
+285,exploration,fuel_volume,12.3,volume,Starting fuel 12.5; no departure proven,J285 J285-R003 frame 143,observed/derived as indicated; single case
+285,crew,specialist_assigned_roles,4,roles,Navigation engineering communications and doctor; human captain and science,J285 J285-R005 frame 176,observed/derived as indicated; single case
+285,crew,specialist_communications,36,skill rating,Selected for communications,J285 J285-R005 frame 173,observed/derived as indicated; single case
+285,mining,reopened_fuel_volume,15.0,volume,Independent orbital re-open,J285 J285-R013 frame 6,observed/derived as indicated; single case
+285,mining,reopened_cobalt_volume,8.2,volume,Inherited payload retained,J285 J285-R013 frame 6,observed/derived as indicated; single case
+285,exobiology,reopened_specimen_volume,16.3,volume,Independent reopened manifest,J285 J285-R014 frame 11,observed/derived as indicated; single case
+285,exploration,reopened_fuel_volume,12.3,volume,Independent reopened manifest,J285 J285-R014 frame 11,observed/derived as indicated; single case
+285,crew,final_specialist_assigned_roles,4,roles,Final completed assignment roster,J285 J285-R005 frame 180,observed/derived as indicated; single case
+285,crew,specialist_roles_after_room_reentry,4,roles,Brief room exit and re-entry independently confirmed roster in session,J285 J285-R005 frame 225,observed/derived as indicated; single case
+285,crew,reopened_communications,36,skill rating,Independent normal-save reopen,J285 J285-R015 frame 15,observed/derived as indicated; single case
+285,crew,reopened_specialist_roles,4,roles,Persisted four roles; human captain and science,J285 J285-R015 frame 15,observed/derived as indicated; single case

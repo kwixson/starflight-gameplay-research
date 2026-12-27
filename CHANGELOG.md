@@ -1,5 +1,10 @@
 # Changelog
 
+## Journal 285 — 2026-12-27 Michigan time
+
+- One validated archive, 15 logged runs, 1123 capture rows (1123 matches, 0 mismatches, 0 missing), 871 attempted inputs, 94 curated observations.
+- Treatment completion, budget boundaries, communications training, southeast prospecting, bounded transit and historical inquiry.
+
 ## Journal 284 — 2026-12-27 Michigan time
 
 - One validated archive, 14 logged runs, 955 capture rows (955 matches, 0 mismatches, 0 missing), 471 attempted inputs, 71 curated observations.
