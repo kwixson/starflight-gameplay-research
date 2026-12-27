@@ -1,0 +1,2 @@
+journal,archive_filename,research_title,archive_bytes,archive_sha256,zip_crc,run_logs,capture_records,hash_match,hash_mismatch,file_missing,key_attempts,first_utc,last_utc,archive_crc32
+277,Starflight_Journal_277.zip,"Orbital navigation, station services, surface survey, safety and crew",3956260,ffe22b83852019d9200d75424e4d630d37b67428a79b440376e1dbded8b1c405,pass,8,1001,1001,0,0,877,2026-12-27T04:30:00.628870+00:00,2026-12-27T04:37:03.358611+00:00,523085e6

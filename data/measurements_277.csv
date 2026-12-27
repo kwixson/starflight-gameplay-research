@@ -1,0 +1,51 @@
+journal,category,metric,value,unit,context,source_reference,qualification
+277,exploration,sector_x,166,sector,Fresh verified source,J277 J277-R001 frame 28,observed/derived as indicated; single case
+277,exploration,sector_y,121,sector,Fresh verified source,J277 J277-R001 frame 28,observed/derived as indicated; single case
+277,exploration,visible_orbital_tracks,1,count,"Map visual count, not identified planets",J277 J277-R001 frame 28,observed/derived as indicated; single case
+277,exploration,distinct_orbit_established,0,boolean,Bounded targeted approach; no invitation observed,J277 J277-R001 frame 126,observed/derived as indicated; single case
+277,trade,analysis_artifact_entries,2,count,Fresh depot analysis list,J277 J277-R002 frame 76,observed/derived as indicated; single case
+277,trade,balance,6115,MU,Before analysis,J277 J277-R002 frame 76,observed/derived as indicated; single case
+277,trade,readable_artifact_volume,0.3,volume,Not listed in subsequent sell manifest,J277 J277-R002 frame 125,observed/derived as indicated; single case
+277,trade,artifact_quote,15000,MU per displayed unit,"Reported quote, not realized revenue",J277 J277-R002 frame 125,observed/derived as indicated; single case
+277,trade,balance,6115,MU,After reading first artifact,J277 J277-R002 frame 125,observed/derived as indicated; single case
+277,trade,sell_artifact_entries,1,count,"Fresh sell list, only 0.2 artifact",J277 J277-R002 frame 143,observed/derived as indicated; single case
+277,trade,titanium,0.8,volume,No sale performed,J277 J277-R002 frame 143,observed/derived as indicated; single case
+277,trade,chromium,3.3,volume,No sale performed,J277 J277-R002 frame 143,observed/derived as indicated; single case
+277,trade,promethium,2.0,volume,No sale performed,J277 J277-R002 frame 143,observed/derived as indicated; single case
+277,trade,fuel,13.7,volume,No purchase performed,J277 J277-R002 frame 143,observed/derived as indicated; single case
+277,trade,second_artifact_volume,0.2,volume,"Analysis description uncertain, no function tested",J277 J277-R002 frame 165,observed/derived as indicated; single case
+277,trade,balance,6115,MU,After reading second artifact,J277 J277-R002 frame 165,observed/derived as indicated; single case
+277,surface,rover_energy,100,percent,At disembark,J277 J277-R003 frame 50,observed/derived as indicated; single case
+277,surface,rover_efficiency,43,percent,At disembark,J277 J277-R003 frame 50,observed/derived as indicated; single case
+277,surface,vitality,100,percent,At disembark,J277 J277-R003 frame 50,observed/derived as indicated; single case
+277,surface,range_to_ship,8,km,Northeast from rover,J277 J277-R003 frame 63,observed/derived as indicated; single case
+277,surface,range_to_ship,13,km,East from rover,J277 J277-R003 frame 68,observed/derived as indicated; single case
+277,surface,rover_energy,96,percent,Western transect,J277 J277-R003 frame 68,observed/derived as indicated; single case
+277,surface,range_to_ship,0,km,Returned,J277 J277-R003 frame 123,observed/derived as indicated; single case
+277,surface,rover_energy,91,percent,9-point accumulated decline,J277 J277-R003 frame 123,observed/derived as indicated; single case
+277,surface,vitality,100,percent,No visible injury this outing,J277 J277-R003 frame 123,observed/derived as indicated; single case
+277,surface,cargo,1,percent,Inherited item; no new ore,J277 J277-R003 frame 123,observed/derived as indicated; single case
+277,trade,fuel,11.1,volume,Fresh manifest after reboard,J277 J277-R003 frame 151,observed/derived as indicated; single case
+277,surface,artifact_volume,0.3,volume,Inherited artifact retained,J277 J277-R003 frame 151,observed/derived as indicated; single case
+277,defense,energy,10.60,displayed energy,Unarmed and shields down,J277 J277-R004 frame 28,observed/derived as indicated; single case
+277,defense,armed,1,boolean,"Actual arming, no firing",J277 J277-R004 frame 67,observed/derived as indicated; single case
+277,defense,energy,10.60,displayed energy,"Armed baseline, shields down",J277 J277-R004 frame 67,observed/derived as indicated; single case
+277,defense,energy,10.60,displayed energy,"Armed, shields down",J277 J277-R004 frame 101,observed/derived as indicated; single case
+277,defense,energy,10.60,displayed energy,Refreshed status,J277 J277-R004 frame 121,observed/derived as indicated; single case
+277,defense,energy,10.60,displayed energy,"Armed, shields down, intact",J277 J277-R004 frame 131,observed/derived as indicated; single case
+277,defense,elapsed_wall_time,150.110157,seconds,"Derived f67 to f131 timestamps, not continuous game time",J277 J277-R004 frame 131,observed/derived as indicated; single case
+277,defense,displayed_energy_change,0,displayed energy,"Derived f67 to f131, no combat",J277 J277-R004 frame 131,observed/derived as indicated; single case
+277,exploration,recommendation_registered,1,boolean,"Actual confirmation, no adjudication or reward",J277 J277-R005 frame 77,observed/derived as indicated; single case
+277,crew,previous_doctor_medicine,30,skill points,Human original roster,J277 J277-R006 frame 97,observed/derived as indicated; single case
+277,crew,specialist_medicine,36,skill points,Trained specialist,J277 J277-R006 frame 102,observed/derived as indicated; single case
+277,crew,specialist_navigation,68,skill points,Existing role,J277 J277-R006 frame 102,observed/derived as indicated; single case
+277,crew,specialist_engineering,62,skill points,Existing role,J277 J277-R006 frame 102,observed/derived as indicated; single case
+277,crew,specialist_assigned_roles,3,count,"Navigation, engineering, medicine",J277 J277-R006 frame 116,observed/derived as indicated; single case
+277,crew,doctor_skill_difference,6,skill points,"Derived prior doctor30 vs assigned36, not efficacy",J277 J277-R006 frame 116,observed/derived as indicated; single case
+277,crew,reopened_specialist_medicine,36,skill points,Fresh process independently reopened and actual roster confirmed,J277 J277-R007 frame 50,observed/derived as indicated; single case
+277,crew,reopened_specialist_roles,3,count,"Navigation, engineering, medicine",J277 J277-R007 frame 50,observed/derived as indicated; single case
+277,crew,reopened_specialist_vitality,100,percent,Fresh process,J277 J277-R007 frame 50,observed/derived as indicated; single case
+277,exploration,reopened_orbit_view,1,boolean,"Same visible orbit, recommendation flag not independently verified",J277 J277-R008 frame 31,observed/derived as indicated; single case
+277,defense,energy,10.60,displayed energy,"Additional fresh status armed, shield down, date07.20",J277 J277-R004 frame 139,observed/derived as indicated; single case
+277,exploration,final_energy,10.80,displayed energy,"Fresh status, same sector, no damage",J277 J277-R001 frame 182,observed/derived as indicated; single case
+277,exploration,cargo,10,percent,Fresh status,J277 J277-R001 frame 182,observed/derived as indicated; single case

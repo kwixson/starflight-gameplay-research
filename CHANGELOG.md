@@ -1,5 +1,10 @@
 # Changelog
 
+## Journal 277 — 2026-12-26 Michigan time
+
+- One validated archive, 8 logged runs, 1001 capture rows (1001 matches, 0 mismatches, 0 missing), 877 attempted inputs, 50 curated observations.
+- Orbital navigation, station services, surface survey, safety and crew.
+
 ## Journal 276 — 2026-12-26 Michigan time
 
 - One validated archive, 9 logged runs, 885 capture rows (885 matches, 0 mismatches, 0 missing), 542 attempted inputs, 80 curated observations.
