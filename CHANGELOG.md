@@ -1,5 +1,10 @@
 # Changelog
 
+## Journal 278 — 2026-12-27 Michigan time
+
+- One validated archive, 9 logged runs, 958 capture rows (958 matches, 0 mismatches, 0 missing), 337 attempted inputs, 39 curated observations.
+- Planetary assessment, station services, care, contact and crew.
+
 ## Journal 277 — 2026-12-26 Michigan time
 
 - One validated archive, 8 logged runs, 1001 capture rows (1001 matches, 0 mismatches, 0 missing), 877 attempted inputs, 50 curated observations.

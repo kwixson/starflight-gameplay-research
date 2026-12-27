@@ -1,0 +1,2 @@
+journal,archive_filename,research_title,archive_bytes,archive_sha256,zip_crc,run_logs,capture_records,hash_match,hash_mismatch,file_missing,key_attempts,first_utc,last_utc,archive_crc32
+278,Starflight_Journal_278.zip,"Planetary assessment, station services, care, contact and crew",5246252,1a9be5619a0b178681dc8b13be908e7d5149785352cdd291fdd662f6700267cb,pass,9,958,958,0,0,337,2026-12-27T05:30:20.336445+00:00,2026-12-27T05:38:36.232590+00:00,076dc258

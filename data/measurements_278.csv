@@ -1,0 +1,40 @@
+journal,category,metric,value,unit,context,source_reference,qualification
+278,exploration,biological_index,34,displayed index,"Fresh planetary sensor reading sector 123,101",J278 J278-R001 frame 52,observed/derived as indicated; single case
+278,exploration,mineral_index,20,displayed index,Fresh planetary sensor reading,J278 J278-R001 frame 52,observed/derived as indicated; single case
+278,exploration,gravity,2.50,G,Fresh analysis orbit 2,J278 J278-R001 frame 61,observed/derived as indicated; single case
+278,exploration,reserve,12.90,displayed units,Refreshed intact stationary orbital status,J278 J278-R001 frame 111,observed/derived as indicated; single case
+278,trade,balance,6115,MU,Bank opening balance,J278 J278-R002 frame 41,observed/derived as indicated; single case
+278,trade,recent_credit,96,MU,Displayed prior credit not new earnings,J278 J278-R002 frame 41,observed/derived as indicated; single case
+278,trade,quoted_interest,12,percent,Displayed quote not measured realized yield,J278 J278-R002 frame 41,observed/derived as indicated; single case
+278,mining,rover_energy,100,percent,New outing starting energy,J278 J278-R003 frame 53,observed/derived as indicated; single case
+278,mining,rover_energy,95,percent,45N17W,J278 J278-R003 frame 66,observed/derived as indicated; single case
+278,mining,rover_energy,93,percent,44N17W,J278 J278-R003 frame 82,observed/derived as indicated; single case
+278,mining,ship_range,12,km,Ship southwest,J278 J278-R003 frame 82,observed/derived as indicated; single case
+278,mining,rover_energy,88,percent,42N19W,J278 J278-R003 frame 108,observed/derived as indicated; single case
+278,mining,rover_energy,84,percent,42N18W,J278 J278-R003 frame 127,observed/derived as indicated; single case
+278,mining,cargo_fill,0,percent,No acquisition during attempted targeted outing,J278 J278-R003 frame 127,observed/derived as indicated; single case
+278,mining,vitality,100,percent,One displayed crew member,J278 J278-R003 frame 127,observed/derived as indicated; single case
+278,crew,vitality,75,percent,Fresh examination moderate wound treatment active,J278 J278-R004 frame 49,observed/derived as indicated; single case
+278,crew,durability,6,displayed value,Fresh exam,J278 J278-R004 frame 49,observed/derived as indicated; single case
+278,biology,specimen_volume,16.3,displayed volume,Inherited specimen before ascent,J278 J278-R005 frame 48,observed/derived as indicated; single case
+278,biology,specimen_quote,1017,MU,Displayed quote not executed trade,J278 J278-R005 frame 48,observed/derived as indicated; single case
+278,biology,fuel,12.3,displayed volume,Fresh orbital cargo after ascent,J278 J278-R005 frame 102,observed/derived as indicated; single case
+278,biology,specimen_volume,16.3,displayed volume,Fresh orbital manifest unchanged,J278 J278-R005 frame 110,observed/derived as indicated; single case
+278,biology,specimen_quote,1017,MU,Same displayed quote,J278 J278-R005 frame 110,observed/derived as indicated; single case
+278,equipment,mass_before,110,tons,Configuration before purchase,J278 J278-R006 frame 90,observed/derived as indicated; single case
+278,equipment,balance_before,28729,MU,Configuration before purchase,J278 J278-R006 frame 90,observed/derived as indicated; single case
+278,equipment,class2_quote,12000,MU,Selected shielding quote,J278 J278-R006 frame 109,observed/derived as indicated; single case
+278,equipment,balance_after,16729,MU,Actual class2 shielding installed,J278 J278-R006 frame 116,observed/derived as indicated; single case
+278,equipment,purchase_debit,12000,MU,Derived from f90 and f116,J278 J278-R006 frame 116,observed/derived as indicated; single case
+278,equipment,mass_after,115,tons,After class2 shielding installed,J278 J278-R006 frame 116,observed/derived as indicated; single case
+278,equipment,mass_added,5,tons,Derived from f90 and f116,J278 J278-R006 frame 116,observed/derived as indicated; single case
+278,equipment,acceleration,4,G,Displayed unchanged,J278 J278-R006 frame 116,observed/derived as indicated; single case
+278,communication,initial_reserve,19.80,displayed units,No party to hail at initial location,J278 J278-R007 frame 38,observed/derived as indicated; single case
+278,communication,reserve,19.80,displayed units,Deferential posture transmission no damage,J278 J278-R007 frame 123,observed/derived as indicated; single case
+278,biology,fuel_before,12.5,displayed volume,Before ascent,J278 J278-R005 frame 41,observed/derived as indicated; single case
+278,biology,fuel_decrease,0.2,displayed volume,Derived f41 minus f102,J278 J278-R005 frame 102,observed/derived as indicated; single case
+278,equipment,reopen_balance,16729,MU,Independent reopen with class2 shields,J278 J278-R008 frame 6,observed/derived as indicated; single case
+278,equipment,reopen_mass,115,tons,Independent reopen,J278 J278-R008 frame 6,observed/derived as indicated; single case
+278,biology,reopen_specimen_volume,16.3,displayed volume,Independent orbital reopen,J278 J278-R009 frame 10,observed/derived as indicated; single case
+278,communication,reserve,19.80,displayed units,After deferential ancient-history question and reply,J278 J278-R007 frame 155,observed/derived as indicated; single case
+278,communication,cargo_fill,19,percent,After reply,J278 J278-R007 frame 155,observed/derived as indicated; single case
