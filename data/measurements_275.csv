@@ -1,0 +1,72 @@
+journal,category,metric,value,unit,context,source_reference,qualification
+275,communication,starting_energy,19.80,display units,"Inherited sector 157,102; no fresh hail yet",J275 J275-R001 frame 20,observed/derived as indicated; single case
+275,communication,contact_energy,19.70,display units,New contact indication after maneuver,J275 J275-R001 frame 74,observed/derived as indicated; single case
+275,communication,unsolicited_identity_demands,1,observed event,Fresh Spemin demand during encounter,J275 J275-R001 frame 92,observed/derived as indicated; single case
+275,communication,outgoing_peaceful_identification,1,event,Friendly reply sent,J275 J275-R001 frame 101,observed/derived as indicated; single case
+275,communication,question_topic_selection,1,event,"Selected historical empire topic, delivery not yet proven",J275 J275-R001 frame 107,observed/derived as indicated; single case
+275,communication,hostile_inbound_response,1,event,Hostile response visible after follow-up inputs; attribution to topic uncertain,J275 J275-R001 frame 124,observed/derived as indicated; single case
+275,communication,energy,19.70,display units,No damage; shields down and weapons unarmed,J275 J275-R001 frame 124,observed/derived as indicated; single case
+275,mining,initial_ship_fuel,17.4,cargo volume,Fresh landed manifest at 87N 45W,J275 J275-R002 frame 37,observed/derived as indicated; single case
+275,mining,initial_rover_energy,100,percent,Disembarked,J275 J275-R002 frame 44,observed/derived as indicated; single case
+275,mining,initial_rover_efficiency,14,percent,Hazy conditions observed,J275 J275-R002 frame 44,observed/derived as indicated; single case
+275,mining,initial_rover_cargo,0,percent,Empty,J275 J275-R002 frame 44,observed/derived as indicated; single case
+275,mining,outbound_range,6,km,87N 44W,J275 J275-R002 frame 54,observed/derived as indicated; single case
+275,mining,outbound_energy,96,percent,At range 6 km,J275 J275-R002 frame 54,observed/derived as indicated; single case
+275,mining,surface_items,0,items,Empty local inventory,J275 J275-R002 frame 61,observed/derived as indicated; single case
+275,mining,new_mineral_identifications,0,items,Scan displayed own vehicle only,J275 J275-R002 frame 74,observed/derived as indicated; single case
+275,mining,return_range,0,km,Returned to ship,J275 J275-R002 frame 87,observed/derived as indicated; single case
+275,mining,return_energy,92,percent,Cargo zero; vitality 100,J275 J275-R002 frame 87,observed/derived as indicated; single case
+275,mining,return_vitality,100,percent,No observed injury,J275 J275-R002 frame 87,observed/derived as indicated; single case
+275,mining,final_ship_fuel,17.4,cargo volume,Only fuel in landed manifest; unchanged,J275 J275-R002 frame 100,observed/derived as indicated; single case
+275,trade,initial_titanium_volume,1.2,cargo volume,Retained J274 purchase,J275 J275-R003 frame 95,observed/derived as indicated; single case
+275,trade,titanium_sell_unit_value,240,MU per volume,Fresh quote,J275 J275-R003 frame 95,observed/derived as indicated; single case
+275,trade,initial_balance,6019,MU,Before partial sale,J275 J275-R003 frame 95,observed/derived as indicated; single case
+275,trade,final_titanium_volume,0.8,cargo volume,Fresh post-sale manifest,J275 J275-R003 frame 103,observed/derived as indicated; single case
+275,trade,final_balance,6115,MU,Fresh post-sale balance,J275 J275-R003 frame 103,observed/derived as indicated; single case
+275,trade,volume_sold,0.4,cargo volume,Derived 1.2 minus 0.8,J275 J275-R003 frame 103,observed/derived as indicated; single case
+275,trade,sale_proceeds,96,MU,Derived 6115 minus 6019,J275 J275-R003 frame 103,observed/derived as indicated; single case
+275,trade,chromium_remaining,3.3,cargo volume,Unchanged other holding,J275 J275-R003 frame 103,observed/derived as indicated; single case
+275,trade,promethium_remaining,2.0,cargo volume,Unchanged other holding,J275 J275-R003 frame 103,observed/derived as indicated; single case
+275,trade,fuel_remaining,13.7,cargo volume,Unchanged other holding,J275 J275-R003 frame 103,observed/derived as indicated; single case
+275,trade,artifact_volume_remaining,0.2,cargo volume,Unchanged other holding,J275 J275-R003 frame 103,observed/derived as indicated; single case
+275,mining,initial_energy,100,percent,Fresh disembark 29S 125E; empty cargo,J275 J275-R004 frame 33,observed/derived as indicated; single case
+275,mining,initial_efficiency,40,percent,Initial rover status,J275 J275-R004 frame 33,observed/derived as indicated; single case
+275,mining,range,5,km,28S 124E NW transect,J275 J275-R004 frame 45,observed/derived as indicated; single case
+275,mining,energy,98,percent,Outbound,J275 J275-R004 frame 45,observed/derived as indicated; single case
+275,mining,range,12,km,27S 123E,J275 J275-R004 frame 56,observed/derived as indicated; single case
+275,mining,energy,95,percent,Outbound,J275 J275-R004 frame 56,observed/derived as indicated; single case
+275,mining,range,19,km,26S 122E,J275 J275-R004 frame 67,observed/derived as indicated; single case
+275,mining,energy,93,percent,Outbound,J275 J275-R004 frame 67,observed/derived as indicated; single case
+275,mining,range,26,km,25S 122E,J275 J275-R004 frame 78,observed/derived as indicated; single case
+275,mining,energy,90,percent,Outbound,J275 J275-R004 frame 78,observed/derived as indicated; single case
+275,mining,surface_items,0,items,Local manifest empty; bounded negative,J275 J275-R004 frame 85,observed/derived as indicated; single case
+275,mining,return_range,22,km,26S 122E,J275 J275-R004 frame 96,observed/derived as indicated; single case
+275,mining,return_range,9,km,27S 124E,J275 J275-R004 frame 117,observed/derived as indicated; single case
+275,mining,return_energy,84,percent,Return route,J275 J275-R004 frame 117,observed/derived as indicated; single case
+275,mining,return_range,2,km,28S 124E,J275 J275-R004 frame 128,observed/derived as indicated; single case
+275,mining,return_energy,82,percent,Cargo 0 and vitality 100,J275 J275-R004 frame 128,observed/derived as indicated; single case
+275,mining,return_energy,82,percent,Range 1 km; ship south,J275 J275-R004 frame 131,observed/derived as indicated; single case
+275,mining,reboard_completed,1,event,Returned to landed ship,J275 J275-R004 frame 137,observed/derived as indicated; single case
+275,crew,human_science,59,skill,File 1,J275 J275-R005 frame 20,observed/derived as indicated; single case
+275,crew,human_medicine,30,skill,File 1,J275 J275-R005 frame 20,observed/derived as indicated; single case
+275,crew,specialist_navigation,68,skill,File 2,J275 J275-R005 frame 90,observed/derived as indicated; single case
+275,crew,specialist_engineering,62,skill,File 2,J275 J275-R005 frame 90,observed/derived as indicated; single case
+275,crew,specialist_medicine,12,skill,File 2,J275 J275-R005 frame 90,observed/derived as indicated; single case
+275,crew,specialist_assigned_roles,3,roles,Navigation engineering doctor,J275 J275-R005 frame 104,observed/derived as indicated; single case
+275,crew,specialist_vitality,100,percent,Roster assignment only; not field-tested,J275 J275-R005 frame 104,observed/derived as indicated; single case
+275,crew,specialist_durability,8,rating,Roster panel,J275 J275-R005 frame 104,observed/derived as indicated; single case
+275,crew,specialist_learning_rate,6,rating,Roster panel,J275 J275-R005 frame 104,observed/derived as indicated; single case
+275,exploration,starting_energy,16.10,display units,"Sector 165,114",J275 J275-R006 frame 20,observed/derived as indicated; single case
+275,exploration,settled_energy,14.00,display units,"Sector 166,118",J275 J275-R006 frame 64,observed/derived as indicated; single case
+275,exploration,unrelated_chart_cursor_distance,32,display units,Not used as destination,J275 J275-R006 frame 71,observed/derived as indicated; single case
+275,exploration,approach_energy,13.34,display units,"Sector 166,120",J275 J275-R006 frame 81,observed/derived as indicated; single case
+275,exploration,approach_energy,13.34,display units,"Sector 165,121",J275 J275-R006 frame 86,observed/derived as indicated; single case
+275,exploration,new_system_entry,1,event,"Entered adjacent system at 166,121",J275 J275-R006 frame 93,observed/derived as indicated; single case
+275,exploration,stellar_class,F,category,Fresh stellar report,J275 J275-R006 frame 93,observed/derived as indicated; single case
+275,exploration,stellar_ecosphere,4–6,display range,Fresh report; slightly unstable,J275 J275-R006 frame 93,observed/derived as indicated; single case
+275,crew,initial_vitality,75,percent,"Moderate injury, active treatment",J275 J275-R007 frame 34,observed/derived as indicated; single case
+275,crew,treatment_stop_confirmed,1,event,Explicit cessation,J275 J275-R007 frame 46,observed/derived as indicated; single case
+275,crew,treatment_restart_confirmed,1,event,Immediate reselection,J275 J275-R007 frame 54,observed/derived as indicated; single case
+275,crew,vitality_after_restart,75,percent,Fresh examination,J275 J275-R007 frame 67,observed/derived as indicated; single case
+275,crew,vitality_final,76,percent,"Active treatment; +1 observed, not a rate estimate",J275 J275-R007 frame 89,observed/derived as indicated; single case
+275,crew,durability,6,rating,Same patient,J275 J275-R007 frame 89,observed/derived as indicated; single case

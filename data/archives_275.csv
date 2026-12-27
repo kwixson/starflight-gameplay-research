@@ -1,0 +1,2 @@
+journal,archive_filename,research_title,archive_bytes,archive_sha256,zip_crc,run_logs,capture_records,hash_match,hash_mismatch,file_missing,key_attempts,first_utc,last_utc,archive_crc32
+275,Starflight_Journal_275.zip,"Contact follow-up, surface sampling, titanium trade, crew and travel",3190867,c56e164ecba5700c6baa33b5a70b4fa597d434a296afc628b3d714249b932fe5,pass,7,766,766,0,0,417,2026-12-27T02:29:03.362112+00:00,2026-12-27T02:37:22.466751+00:00,82786e31

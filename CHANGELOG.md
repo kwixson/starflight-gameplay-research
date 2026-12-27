@@ -1,5 +1,10 @@
 # Changelog
 
+## Journal 275 — 2026-12-26 Michigan time
+
+- One validated archive, 7 logged runs, 766 capture rows (766 matches, 0 mismatches, 0 missing), 417 attempted inputs, 71 curated observations.
+- Contact follow-up, surface sampling, titanium trade, crew and travel.
+
 ## Journal 274 — 2026-12-26 Michigan time
 
 - One validated archive, 10 logged runs, 1135 capture rows (1135 matches, 0 mismatches, 0 missing), 672 attempted inputs, 82 curated observations.
