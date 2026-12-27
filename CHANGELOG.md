@@ -1,5 +1,10 @@
 # Changelog
 
+## Journal 288 — 2026-12-27 Michigan time
+
+- One validated archive, 10 logged runs, 950 capture rows (950 matches, 0 mismatches, 0 missing), 407 attempted inputs, 70 curated observations.
+- Alien conversation, named colony recommendation, actual laser purchase and orbital treatment; correction to J287 rhodium volume.
+
 ## Journal 287 — 2026-12-27 Michigan time
 
 - One validated archive, 10 logged runs, 805 capture rows (805 matches, 0 mismatches, 0 missing), 766 attempted inputs, 81 curated observations.

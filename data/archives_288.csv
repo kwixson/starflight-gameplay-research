@@ -1,0 +1,2 @@
+journal,archive_filename,research_title,archive_bytes,archive_sha256,zip_crc,run_logs,capture_records,hash_match,hash_mismatch,file_missing,key_attempts,first_utc,last_utc,archive_crc32
+288,Starflight_Journal_288.zip,"Alien replies, planet recommendation, combat equipment affordability and orbital treatment",5084640,00ad7d17f4701e887cf98d5ddac91d0a5d0967941a9acb5f6d3ce15db0098348,pass,10,950,950,0,0,407,2026-12-27T15:28:10.457063+00:00,2026-12-27T15:37:52.438515+00:00,6095320e

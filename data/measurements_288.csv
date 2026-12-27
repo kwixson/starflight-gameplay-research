@@ -1,0 +1,71 @@
+journal,category,metric,value,unit,context,source_reference,qualification
+288,communication,initial_energy,15.40,display energy,Established Mechan channel,J288 J288-R001 frame 6,observed/derived as indicated; single case
+288,communication,other_races_reply,1,reply,Response to other-races question; attributed fictional account,J288 J288-R001 frame 29,observed/derived as indicated; single case
+288,story,historical_ships_lost_claim,4,ships,Speaker's claim about its side; not independently corroborated,J288 J288-R001 frame 29,observed/derived as indicated; single case
+288,story,historical_opponent_ship_count_claim,1,ship,Speaker's claim,J288 J288-R001 frame 29,observed/derived as indicated; single case
+288,story,historical_event_year_claim,3340,fictional year,Attributed speaker account only,J288 J288-R001 frame 29,observed/derived as indicated; single case
+288,communication,imperial_history_reply,1,reply,Explicit answer to second question,J288 J288-R001 frame 49,observed/derived as indicated; single case
+288,story,speaker_confidence_claim,94,percent,Attributed confidence statement; not physical measurement,J288 J288-R001 frame 49,observed/derived as indicated; single case
+288,communication,self_history_reply,1,reply,Third distinct question in same channel,J288 J288-R001 frame 62,observed/derived as indicated; single case
+288,story,reported_departure_year,3479,fictional year,Attributed speaker account only,J288 J288-R001 frame 62,observed/derived as indicated; single case
+288,communication,final_energy,15.40,display energy,After three topic questions; unchanged,J288 J288-R001 frame 62,observed/derived as indicated; single case
+288,communication,initial_hail_recipient,0,recipient,Inherited no-recipient display,J288 J288-R002 frame 6,observed/derived as indicated; single case
+288,navigation,initial_energy,19.80,display energy,"Sector 157,102",J288 J288-R002 frame 6,observed/derived as indicated; single case
+288,communication,identified_inbound_contact,1,contact,Self-identified Spemin greeting after bounded navigation activity,J288 J288-R002 frame 60,observed/derived as indicated; single case
+288,navigation,energy_at_contact,19.60,display energy,Same displayed sector,J288 J288-R002 frame 60,observed/derived as indicated; single case
+288,communication,other_races_reply,1,reply,Dismissive answer after deferential response,J288 J288-R002 frame 149,observed/derived as indicated; single case
+288,communication,final_energy,19.60,display energy,No damage displayed; no combat,J288 J288-R002 frame 149,observed/derived as indicated; single case
+288,exploration,mass,6e21,tons,Fresh sensor observation; orbit five,J288 J288-R003 frame 24,observed/derived as indicated; single case
+288,exploration,bio_index,25,display index,Fresh sensor observation,J288 J288-R003 frame 24,observed/derived as indicated; single case
+288,exploration,mineral_index,20,display index,Fresh sensor observation,J288 J288-R003 frame 24,observed/derived as indicated; single case
+288,exploration,orbit_number,5,orbit,Fresh analysis,J288 J288-R003 frame 30,observed/derived as indicated; single case
+288,exploration,gravity,1.0,G,Fresh analysis,J288 J288-R003 frame 30,observed/derived as indicated; single case
+288,exploration,density_temperature_weather_uncertain,3,fields,Sensor analysis explicitly uncertain,J288 J288-R003 frame 30,observed/derived as indicated; single case
+288,exploration,recommendation_logged,1,entry,Player-named recommendation accepted in local log; not settlement approval,J288 J288-R003 frame 84,observed/derived as indicated; single case
+288,mining,initial_vehicle_energy,100,percent,Disembarked at inherited rocky site,J288 J288-R004 frame 19,observed/derived as indicated; single case
+288,mining,initial_vehicle_efficiency,17,percent,Display at start of excursion,J288 J288-R004 frame 19,observed/derived as indicated; single case
+288,mining,initial_vehicle_cargo,0,percent,Empty vehicle,J288 J288-R004 frame 19,observed/derived as indicated; single case
+288,mining,surface_zinc_volume,9.0,display volume,Deposit in local surface manifest,J288 J288-R004 frame 120,observed/derived as indicated; single case
+288,mining,zinc_unit_quote,140,MU per volume quote,"Displayed value, not realized sale",J288 J288-R004 frame 120,observed/derived as indicated; single case
+288,mining,vehicle_zinc_volume,9.0,display volume,Actual full transfer from surface to vehicle,J288 J288-R004 frame 131,observed/derived as indicated; single case
+288,mining,vehicle_cargo_after,18,percent,After pickup,J288 J288-R004 frame 131,observed/derived as indicated; single case
+288,mining,vehicle_energy_at_pickup,94,percent,No further energy loss during transfer,J288 J288-R004 frame 131,observed/derived as indicated; single case
+288,crew,vitality_at_pickup,100,percent,No injury displayed,J288 J288-R004 frame 131,observed/derived as indicated; single case
+288,mining,vehicle_return_energy,91,percent,"Partial return, still 6 km from ship",J288 J288-R004 frame 147,observed/derived as indicated; single case
+288,crew,landed_vitality,93,percent,"Active treatment, polar site",J288 J288-R005 frame 9,observed/derived as indicated; single case
+288,crew,durability,6,display rating,Same patient,J288 J288-R005 frame 9,observed/derived as indicated; single case
+288,exploration,return_to_orbit,1,transition,Successful ascent after launch confirmation,J288 J288-R005 frame 55,observed/derived as indicated; single case
+288,crew,orbital_vitality,95,percent,"Fresh exam following ascent, treatment continues",J288 J288-R005 frame 131,observed/derived as indicated; single case
+288,crew,vitality_gain,2,percentage points,Derived from f9 and f131; time and ascent confounded,J288 J288-R005 frame 131,observed/derived as indicated; single case
+288,trade,initial_balance,17629,MU,Station configuration,J288 J288-R006 frame 41,observed/derived as indicated; single case
+288,combat,initial_mass,110,tons,No installed weapons,J288 J288-R006 frame 41,observed/derived as indicated; single case
+288,combat,initial_acceleration,4,G,Class one engines,J288 J288-R006 frame 41,observed/derived as indicated; single case
+288,trade,initial_fuel,13.4,display volume,Unchanged through laser trial,J288 J288-R006 frame 41,observed/derived as indicated; single case
+288,combat,class3_laser_quote,54000,MU,Rejected for insufficient funds,J288 J288-R006 frame 62,observed/derived as indicated; single case
+288,combat,class1_laser_installed,1,class,Actual purchase,J288 J288-R006 frame 69,observed/derived as indicated; single case
+288,trade,laser_cost,8000,MU,Balance difference f41 and f69,J288 J288-R006 frame 69,observed/derived as indicated; single case
+288,trade,post_laser_balance,9629,MU,Actual purchase,J288 J288-R006 frame 69,observed/derived as indicated; single case
+288,combat,post_laser_mass,115,tons,Gain 5 tons,J288 J288-R006 frame 69,observed/derived as indicated; single case
+288,combat,post_laser_acceleration,4,G,No displayed change,J288 J288-R006 frame 69,observed/derived as indicated; single case
+288,trade,missile_quote,12000,MU,"Class one, attempted purchase rejected",J288 J288-R006 frame 80,observed/derived as indicated; single case
+288,trade,missile_installed_after_refusal,0,class,No installation; balance unchanged,J288 J288-R006 frame 80,observed/derived as indicated; single case
+288,trade,laser_sale_proceeds,7600,MU,Derived balance rise 9629 to 17229,J288 J288-R006 frame 111,observed/derived as indicated; single case
+288,trade,laser_round_trip_cost,400,MU,Derived purchase minus resale; five percent,J288 J288-R006 frame 111,observed/derived as indicated; single case
+288,trade,post_sale_balance,17229,MU,Actual laser sold,J288 J288-R006 frame 111,observed/derived as indicated; single case
+288,combat,post_sale_mass,110,tons,Mass restored,J288 J288-R006 frame 111,observed/derived as indicated; single case
+288,story,inherited_artifact_volume,0.3,display volume,Already acquired; not a new artifact,J288 J288-R007 frame 12,observed/derived as indicated; single case
+288,trade,inherited_artifact_quote,15000,MU,"Quote only, not sale",J288 J288-R007 frame 12,observed/derived as indicated; single case
+288,navigation,inherited_fuel,11.1,display volume,Independent restored branch,J288 J288-R007 frame 12,observed/derived as indicated; single case
+288,mining,energy_at_ship,88,percent,Return to zero displayed ship distance,J288 J288-R004 frame 155,observed/derived as indicated; single case
+288,mining,ship_distance,0,km,"Vehicle overlaps ship, before boarding",J288 J288-R004 frame 155,observed/derived as indicated; single case
+288,mining,ship_zinc_volume,9.0,display volume,Actual ship cargo after boarding,J288 J288-R004 frame 174,observed/derived as indicated; single case
+288,mining,ship_titanium_volume,1.6,display volume,Inherited ore unchanged relative to source manifest,J288 J288-R004 frame 174,observed/derived as indicated; single case
+288,mining,ship_fuel,13.4,display volume,Inherited fuel unchanged,J288 J288-R004 frame 174,observed/derived as indicated; single case
+288,combat,class1_missile_installed,1,class,Successful after laser resale,J288 J288-R006 frame 136,observed/derived as indicated; single case
+288,trade,missile_actual_cost,12000,MU,Derived from f111 and f136,J288 J288-R006 frame 136,observed/derived as indicated; single case
+288,trade,post_missile_balance,5229,MU,Actual installation,J288 J288-R006 frame 136,observed/derived as indicated; single case
+288,combat,post_missile_mass,115,tons,Same as class one laser in this configuration,J288 J288-R006 frame 136,observed/derived as indicated; single case
+288,combat,post_missile_acceleration,4,G,Unchanged; no test firing,J288 J288-R006 frame 136,observed/derived as indicated; single case
+288,exploration,duplicate_recommendation_refused,1,case,Independent normal-save reopening recognizes existing record,J288 J288-R008 frame 20,observed/derived as indicated; single case
+288,crew,reopened_vitality,95,percent,Independent fresh examination with treatment still active,J288 J288-R009 frame 10,observed/derived as indicated; single case
+288,mining,reopened_ship_zinc,9.0,display volume,Independent normal-save reopened manifest,J288 J288-R010 frame 6,observed/derived as indicated; single case
