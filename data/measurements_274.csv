@@ -1,0 +1,83 @@
+journal,category,metric,value,unit,context,source_reference,qualification
+274,travel,reserve,14.80,display units,"Restored post-contact sector 132,116",J274 J274-R001 frame 39,observed/derived as indicated; single case
+274,travel,cargo,14,percent,Starting state,J274 J274-R001 frame 39,observed/derived as indicated; single case
+274,combat,damage,none,display category,Defenses down and weapons unarmed,J274 J274-R001 frame 39,observed/derived as indicated; single case
+274,communication,hail recipient,none,category,No new recipient located,J274 J274-R001 frame 73,observed/derived as indicated; single case
+274,travel,sector x,131,coordinate,Actual settled position,J274 J274-R001 frame 121,observed/derived as indicated; single case
+274,travel,sector y,118,coordinate,Actual settled position,J274 J274-R001 frame 121,observed/derived as indicated; single case
+274,travel,reserve,13.10,display units,Settled after travel,J274 J274-R001 frame 121,observed/derived as indicated; single case
+274,travel,reserve change,-1.70,display units,Derived f39 to f121; no breakdown by movement or incidental costs,J274 J274-R001 frame 121,observed/derived as indicated; single case
+274,travel,cargo,13,percent,Settled after travel,J274 J274-R001 frame 121,observed/derived as indicated; single case
+274,combat,damage,none,category,Unarmed and shields down,J274 J274-R001 frame 121,observed/derived as indicated; single case
+274,exploration,landing latitude,87,degrees N,New safe landing,J274 J274-R002 frame 122,observed/derived as indicated; single case
+274,exploration,landing longitude,45,degrees W,New safe landing,J274 J274-R002 frame 122,observed/derived as indicated; single case
+274,rover,energy,100,percent,Initial disembark,J274 J274-R002 frame 128,observed/derived as indicated; single case
+274,rover,efficiency,14,percent,Local environmental report,J274 J274-R002 frame 150,observed/derived as indicated; single case
+274,exploration,gravity,1.07,G,"Arctic site, clear sky",J274 J274-R002 frame 150,observed/derived as indicated; single case
+274,exploration,temperature,arctic,category,Local report,J274 J274-R002 frame 150,observed/derived as indicated; single case
+274,rover,range,4,km,Ship northeast; westward route,J274 J274-R002 frame 166,observed/derived as indicated; single case
+274,rover,energy,97,percent,Westward route,J274 J274-R002 frame 166,observed/derived as indicated; single case
+274,rover,range,0,km,Return,J274 J274-R002 frame 172,observed/derived as indicated; single case
+274,rover,energy,95,percent,Return,J274 J274-R002 frame 172,observed/derived as indicated; single case
+274,rover,cargo,0,percent,Empty on return; no pickup attempted,J274 J274-R002 frame 172,observed/derived as indicated; single case
+274,crew,vitality,100,percent,Return,J274 J274-R002 frame 172,observed/derived as indicated; single case
+274,exploration,reboarded,yes,boolean,Landed captain view,J274 J274-R002 frame 178,observed/derived as indicated; single case
+274,economy,balance,6595,MU,Prior bank checkpoint,J274 J274-R003 frame 38,observed/derived as indicated; single case
+274,trade,titanium held,0,volume units,Buy screen before purchase,J274 J274-R003 frame 76,observed/derived as indicated; single case
+274,trade,titanium buy price,480,MU per volume unit,Posted price,J274 J274-R003 frame 76,observed/derived as indicated; single case
+274,trade,titanium held,1.2,volume units,After actual purchase,J274 J274-R003 frame 116,observed/derived as indicated; single case
+274,economy,balance,6019,MU,After actual purchase,J274 J274-R003 frame 116,observed/derived as indicated; single case
+274,trade,titanium sell price,240,MU per volume unit,Fresh sell quote; no sale,J274 J274-R003 frame 128,observed/derived as indicated; single case
+274,trade,fuel held,13.7,volume units,Fresh sell inventory,J274 J274-R003 frame 128,observed/derived as indicated; single case
+274,trade,promethium held,2.0,volume units,Fresh sell inventory,J274 J274-R003 frame 128,observed/derived as indicated; single case
+274,economy,transaction,-576,MU,Actual separate bank ledger entry,J274 J274-R003 frame 161,observed/derived as indicated; single case
+274,economy,balance,6019,MU,Agrees with depot,J274 J274-R003 frame 161,observed/derived as indicated; single case
+274,economy,interest rate,12,percent,Displayed; no accrued interest established,J274 J274-R003 frame 161,observed/derived as indicated; single case
+274,exploration,stellar class,K,category,Local system after launch,J274 J274-R004 frame 108,observed/derived as indicated; single case
+274,exploration,ecospheric inner,2,orbit index,Reported,J274 J274-R004 frame 142,observed/derived as indicated; single case
+274,exploration,ecospheric outer,4,orbit index,Reported,J274 J274-R004 frame 142,observed/derived as indicated; single case
+274,exploration,stability,slightly unstable,category,Reported,J274 J274-R004 frame 142,observed/derived as indicated; single case
+274,travel,sector x,123,coordinate,No new orbit established,J274 J274-R004 frame 142,observed/derived as indicated; single case
+274,travel,sector y,101,coordinate,No new orbit established,J274 J274-R004 frame 142,observed/derived as indicated; single case
+274,travel,reserve,19.80,display units,"Restored sector 157,102",J274 J274-R005 frame 39,observed/derived as indicated; single case
+274,communication,identified race,Spemin,category,New unsolicited identity demand,J274 J274-R005 frame 103,observed/derived as indicated; single case
+274,communication,response posture,friendly,category,Actual transmitted identification; selected friendly posture,J274 J274-R005 frame 141,observed/derived as indicated; single case
+274,communication,topic,general information,category,Actual transmission,J274 J274-R005 frame 155,observed/derived as indicated; single case
+274,communication,reply,received,category,New response; directed inquiry toward own race,J274 J274-R005 frame 160,observed/derived as indicated; single case
+274,combat,damage,none,category,No visible injury or combat damage inferred solely from ship panel,J274 J274-R005 frame 160,observed/derived as indicated; single case
+274,travel,reserve,19.80,display units,Unarmed and shields down,J274 J274-R005 frame 160,observed/derived as indicated; single case
+274,crew,medicine skill,0,skill points,File 2 before training,J274 J274-R006 frame 39,observed/derived as indicated; single case
+274,crew,training price,300,MU/session,Medical training quote,J274 J274-R006 frame 56,observed/derived as indicated; single case
+274,economy,balance,30529,MU,Before training,J274 J274-R006 frame 56,observed/derived as indicated; single case
+274,crew,medicine skill,12,skill points,Two actual sessions,J274 J274-R006 frame 61,observed/derived as indicated; single case
+274,economy,balance,29929,MU,After training,J274 J274-R006 frame 70,observed/derived as indicated; single case
+274,economy,training cost,600,MU,Derived from quote and balance difference,J274 J274-R006 frame 70,observed/derived as indicated; single case
+274,crew,medical skill gain,12,skill points,Derived change; field efficacy untested,J274 J274-R006 frame 61,observed/derived as indicated; single case
+274,crew,medicine skill,12,skill points,Independent reopen,J274 J274-R007 frame 38,observed/derived as indicated; single case
+274,economy,balance,29929,MU,Separate reopen quote,J274 J274-R007 frame 49,observed/derived as indicated; single case
+274,crew,training price,300,MU/session,Unchanged,J274 J274-R007 frame 49,observed/derived as indicated; single case
+274,crew,training maximum,15,sessions,Quote only; no purchase,J274 J274-R007 frame 49,observed/derived as indicated; single case
+274,mining,ship cobalt,17.5,volume units,Inherited cargo; no new recovery,J274 J274-R008 frame 31,observed/derived as indicated; single case
+274,rover,energy,100,percent,Initial disembark,J274 J274-R008 frame 40,observed/derived as indicated; single case
+274,rover,efficiency,40,percent,Initial disembark,J274 J274-R008 frame 40,observed/derived as indicated; single case
+274,rover,range,7,km,South route; ship north,J274 J274-R008 frame 52,observed/derived as indicated; single case
+274,rover,energy,98,percent,South route,J274 J274-R008 frame 52,observed/derived as indicated; single case
+274,rover,range,12,km,"South route, 31S125E",J274 J274-R008 frame 58,observed/derived as indicated; single case
+274,rover,energy,97,percent,South route,J274 J274-R008 frame 58,observed/derived as indicated; single case
+274,rover,efficiency,27,percent,South route,J274 J274-R008 frame 58,observed/derived as indicated; single case
+274,rover,range,1,km,Return,J274 J274-R008 frame 70,observed/derived as indicated; single case
+274,rover,range,0,km,Return before reboarding,J274 J274-R008 frame 77,observed/derived as indicated; single case
+274,rover,energy,94,percent,Return,J274 J274-R008 frame 77,observed/derived as indicated; single case
+274,crew,vitality,100,percent,Return,J274 J274-R008 frame 77,observed/derived as indicated; single case
+274,rover,cargo,0,percent,No mineral pickup,J274 J274-R008 frame 77,observed/derived as indicated; single case
+274,communication,topic,own race,category,Actual targeted follow-up transmission,J274 J274-R005 frame 170,observed/derived as indicated; single case
+274,communication,reply,received,category,Response asserted superiority and admiration; no verified factual revelation,J274 J274-R005 frame 176,observed/derived as indicated; single case
+274,travel,reserve,19.80,display units,No apparent debit after two replies,J274 J274-R005 frame 176,observed/derived as indicated; single case
+274,mining,ship cobalt,17.5,volume units,Fresh ship manifest after reboarding; inherited amount unchanged,J274 J274-R008 frame 87,observed/derived as indicated; single case
+274,mining,ship rhodium,2.7,volume units,Unchanged from starting inventory,J274 J274-R008 frame 87,observed/derived as indicated; single case
+274,mining,ship silver,7.5,volume units,Unchanged,J274 J274-R008 frame 87,observed/derived as indicated; single case
+274,travel,ship fuel,15.1,volume units,Unchanged initial and final manifest,J274 J274-R008 frame 87,observed/derived as indicated; single case
+274,economy,balance,6019,MU,Independently reopened normal save at bank,J274 J274-R009 frame 26,observed/derived as indicated; single case
+274,economy,transaction,-576,MU,Persisted bank entry; cargo not independently rechecked,J274 J274-R009 frame 26,observed/derived as indicated; single case
+274,exploration,latitude,87,degrees N,"Independent reopened landed state, launch confirmation not accepted",J274 J274-R010 frame 14,observed/derived as indicated; single case
+274,exploration,longitude,45,degrees W,Independent reopened landed location,J274 J274-R010 frame 14,observed/derived as indicated; single case

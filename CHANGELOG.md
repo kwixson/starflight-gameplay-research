@@ -1,5 +1,10 @@
 # Changelog
 
+## Journal 274 — 2026-12-26 Michigan time
+
+- One validated archive, 10 logged runs, 1135 capture rows (1135 matches, 0 mismatches, 0 missing), 672 attempted inputs, 82 curated observations.
+- Fresh communication, alternate polar landing, actual titanium purchase, medical training and a bounded southern surface survey.
+
 ## Journal 273 — 2026-12-26 Michigan time
 
 - One validated archive, six logged runs, 741 matching capture digests, 34 curated observations, no new exceptions. Two previous normal-save candidates reopened; new ending pairs not independently verified.
