@@ -1,0 +1,61 @@
+journal,category,metric,value,unit,context,source_reference,qualification
+293,navigation,confirmed_docking,0,boolean,Bounded docking attempt ended outside orbital range; recommendation adjudication not reached,J293 J293-R001 frame 36,observed/derived as indicated; single case
+293,trade,cobalt_sale_volume,0.1,cargo units,Actual sale quantity selected,J293 J293-R002 frame 13,observed/derived as indicated; single case
+293,trade,cobalt_sale_unit_quote,80,MU/unit,Depot display before sale,J293 J293-R002 frame 13,observed/derived as indicated; single case
+293,trade,balance_before,7793,MU,Pre-sale depot balance,J293 J293-R002 frame 13,observed/derived as indicated; single case
+293,trade,balance_after,7801,MU,Post-sale cobalt no longer listed,J293 J293-R002 frame 21,observed/derived as indicated; single case
+293,trade,sale_credit_derived,8,MU,Balance difference 7801 minus 7793,J293 J293-R002 frame 21,observed/derived as indicated; single case
+293,trade,fuel_after,14.0,cargo units,Same as before sale,J293 J293-R002 frame 21,observed/derived as indicated; single case
+293,trade,bank_sale_credit,8,MU,Independent transaction ledger credit,J293 J293-R002 frame 45,observed/derived as indicated; single case
+293,trade,bank_purchase_debit,16,MU,Preceding depot debit in same account,J293 J293-R002 frame 45,observed/derived as indicated; single case
+293,trade,roundtrip_net_derived,-8,MU,Preceding acquired 0.1 for 16 and sold for 8,J293 J293-R002 frame 45,observed/derived as indicated; single case
+293,trade,roundtrip_loss_derived,50,percent,8 MU loss divided by 16 MU acquisition,J293 J293-R002 frame 45,observed/derived as indicated; single case
+293,trade,bank_balance,7801,MU,Independent balance matches depot,J293 J293-R002 frame 45,observed/derived as indicated; single case
+293,crew,navigation_before,66,skill points,Human personnel file,J293 J293-R003 frame 12,observed/derived as indicated; single case
+293,crew,learning_rate,9,displayed units,Human personnel file,J293 J293-R003 frame 12,observed/derived as indicated; single case
+293,crew,maximum_offered_sessions,15,sessions,Navigation training prompt,J293 J293-R003 frame 18,observed/derived as indicated; single case
+293,crew,training_unit_cost,300,MU/session,Navigation quote,J293 J293-R003 frame 18,observed/derived as indicated; single case
+293,crew,balance_before,26329,MU,Training prompt,J293 J293-R003 frame 18,observed/derived as indicated; single case
+293,crew,navigation_after,200,skill points,After purchasing 15 sessions,J293 J293-R003 frame 25,observed/derived as indicated; single case
+293,crew,navigation_gain_derived,134,skill points,200 minus 66,J293 J293-R003 frame 25,observed/derived as indicated; single case
+293,crew,further_navigation_training_refused,1,boolean,Explicit attained maximum,J293 J293-R003 frame 31,observed/derived as indicated; single case
+293,crew,balance_after,21829,MU,Separate engineering quote,J293 J293-R003 frame 38,observed/derived as indicated; single case
+293,crew,training_debit_derived,4500,MU,26329 minus 21829,J293 J293-R003 frame 38,observed/derived as indicated; single case
+293,contact,same_topic_response_1_received,1,boolean,Substantive historical supply report matches deferential branch f36,J293 J293-R004 frame 34,observed/derived as indicated; single case
+293,contact,same_topic_response_1_received,1,boolean,Substantive historical supply report matches friendly branch f34,J293 J293-R005 frame 36,observed/derived as indicated; single case
+293,contact,same_topic_response_2_received,1,boolean,Substantive research facility report matches deferential branch f55,J293 J293-R004 frame 53,observed/derived as indicated; single case
+293,contact,same_topic_response_2_received,1,boolean,Substantive research facility report matches friendly branch f53,J293 J293-R005 frame 55,observed/derived as indicated; single case
+293,contact,fuel_after,15.40,cargo units,No damage displayed at this response,J293 J293-R004 frame 53,observed/derived as indicated; single case
+293,contact,fuel_after,15.40,cargo units,No damage displayed at this response,J293 J293-R005 frame 55,observed/derived as indicated; single case
+293,prospecting,rover_energy_initial,100,percent,Initial surface outing,J293 J293-R006 frame 13,observed/derived as indicated; single case
+293,prospecting,rover_efficiency_initial,40,percent,Initial surface outing,J293 J293-R006 frame 13,observed/derived as indicated; single case
+293,prospecting,ship_range,10,km,Northwestern route,J293 J293-R006 frame 39,observed/derived as indicated; single case
+293,prospecting,energy,98,percent,Northwestern route,J293 J293-R006 frame 39,observed/derived as indicated; single case
+293,prospecting,ship_range,17,km,Western extension,J293 J293-R006 frame 47,observed/derived as indicated; single case
+293,prospecting,energy,96,percent,Western extension,J293 J293-R006 frame 47,observed/derived as indicated; single case
+293,prospecting,rover_cargo,0,percent,No mineral transferred on sampled route,J293 J293-R006 frame 47,observed/derived as indicated; single case
+293,prospecting,energy_after_return,90,percent,Near ship one km away,J293 J293-R006 frame 57,observed/derived as indicated; single case
+293,prospecting,vitality_after_return,100,percent,Crew status,J293 J293-R006 frame 57,observed/derived as indicated; single case
+293,prospecting,reboarded,1,boolean,Landed ship interface,J293 J293-R006 frame 64,observed/derived as indicated; single case
+293,prospecting,cobalt_after,17.5,cargo units,Ship manifest unchanged from source,J293 J293-R006 frame 70,observed/derived as indicated; single case
+293,prospecting,silver_after,7.5,cargo units,Ship manifest unchanged from source,J293 J293-R006 frame 70,observed/derived as indicated; single case
+293,prospecting,rhodium_after,2.7,cargo units,Ship manifest unchanged from source,J293 J293-R006 frame 70,observed/derived as indicated; single case
+293,prospecting,fuel_after,15.1,cargo units,Ship manifest unchanged from source,J293 J293-R006 frame 70,observed/derived as indicated; single case
+293,exploration,landing_latitude,21,degrees N,New northern site,J293 J293-R007 frame 29,observed/derived as indicated; single case
+293,exploration,landing_longitude,43,degrees W,Same longitude as prior southern sample,J293 J293-R007 frame 29,observed/derived as indicated; single case
+293,exploration,rover_efficiency,14,percent,Initial field status,J293 J293-R007 frame 36,observed/derived as indicated; single case
+293,exploration,rover_energy,100,percent,Initial field status,J293 J293-R007 frame 36,observed/derived as indicated; single case
+293,exploration,crew_vitality,100,percent,Initial field status,J293 J293-R007 frame 36,observed/derived as indicated; single case
+293,exploration,surface_gravity,1.07,displayed gravity,Local report,J293 J293-R007 frame 41,observed/derived as indicated; single case
+293,exploration,reboarded,1,boolean,Return to landed ship,J293 J293-R007 frame 51,observed/derived as indicated; single case
+293,medical,vitality_initial,93,percent,Identical starting patient with treatment,J293 J293-R008 frame 10,observed/derived as indicated; single case
+293,medical,vitality_initial,93,percent,Identical starting patient with treatment,J293 J293-R009 frame 10,observed/derived as indicated; single case
+293,medical,vitality_after_continue,93,percent,Fresh active treatment examination,J293 J293-R008 frame 28,observed/derived as indicated; single case
+293,medical,cessation_acknowledged,1,boolean,Explicit cessation; not sustained,J293 J293-R009 frame 15,observed/derived as indicated; single case
+293,medical,treatment_restart,1,boolean,Active treatment restored,J293 J293-R009 frame 42,observed/derived as indicated; single case
+293,medical,vitality_after_restart,95,percent,Fresh active treatment examination; failed untreated control,J293 J293-R009 frame 51,observed/derived as indicated; single case
+293,exploration,ascent_to_orbit,1,boolean,Orbital view and land option after ascent,J293 J293-R007 frame 82,observed/derived as indicated; single case
+293,medical,vitality_after_wait,97,percent,Fresh active treatment assessment; not matched timing,J293 J293-R008 frame 46,observed/derived as indicated; single case
+293,crew,navigation_reopened,200,skill points,Independent fresh launch,J293 J293-R010 frame 6,observed/derived as indicated; single case
+293,trade,balance_reopened,7801,MU,Independent fresh launch bank,J293 J293-R011 frame 6,observed/derived as indicated; single case
+293,trade,sale_credit_reopened,8,MU,Independent fresh launch transaction ledger,J293 J293-R011 frame 6,observed/derived as indicated; single case

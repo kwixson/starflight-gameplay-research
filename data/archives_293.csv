@@ -1,0 +1,2 @@
+journal,archive_filename,research_title,archive_bytes,archive_sha256,zip_crc,run_logs,capture_records,hash_match,hash_mismatch,file_missing,key_attempts,first_utc,last_utc,archive_crc32
+293,Starflight_Journal_293.zip,"Docking, cobalt settlement, matched posture and orbital treatment, crew and prospecting",3150863,71078b34d359a8f95598940d9217d9b205c373876f88545a8635f8562cc9ab5c,pass,11,548,548,0,0,415,2026-12-27T20:26:42.542856+00:00,2026-12-27T20:35:44.511579+00:00,8f57feb2

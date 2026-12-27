@@ -1,5 +1,10 @@
 # Changelog
 
+## Journal 293 — 2026-12-27 Michigan time
+
+- One validated archive, 11 logged runs, 548 capture rows (548 matches, 0 mismatches, 0 missing), 415 attempted inputs, 60 curated observations.
+- Trade settlement, matched contact posture, training, resource exploration, and paired orbital care.
+
 ## Journal 292 — 2026-12-27 Michigan time
 
 - One validated archive, 13 logged runs, 736 capture rows (736 matches, 0 mismatches, 0 missing), 836 attempted inputs, 49 curated observations.
