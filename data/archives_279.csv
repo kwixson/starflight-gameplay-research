@@ -1,0 +1,2 @@
+journal,archive_filename,research_title,archive_bytes,archive_sha256,zip_crc,run_logs,capture_records,hash_match,hash_mismatch,file_missing,key_attempts,first_utc,last_utc,archive_crc32
+279,Starflight_Journal_279.zip,"Tungsten retrieval and transfer, docked defense, equipment resale, bounded transit",5130654,7a7195554d000c2ac1952c2ec6988a67693774dbe7095565f3582007859c6d89,pass,11,1024,1024,0,0,707,2026-12-27T06:25:34.887725+00:00,2026-12-27T06:37:09.124691+00:00,2dbd31f5

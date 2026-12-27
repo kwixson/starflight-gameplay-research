@@ -1,5 +1,10 @@
 # Changelog
 
+## Journal 279 — 2026-12-27 Michigan time
+
+- One validated archive, 11 logged runs, 1024 capture rows (1024 matches, 0 mismatches, 0 missing), 707 attempted inputs, 82 curated observations.
+- Tungsten retrieval and transfer, docked defense, equipment resale, bounded transit.
+
 ## Journal 278 — 2026-12-27 Michigan time
 
 - One validated archive, 9 logged runs, 958 capture rows (958 matches, 0 mismatches, 0 missing), 337 attempted inputs, 39 curated observations.

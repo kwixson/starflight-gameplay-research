@@ -1,0 +1,83 @@
+journal,category,metric,value,unit,context,source_reference,qualification
+279,equipment,installed_shield_class,2,class,Docked configuration,J279 J279-R001 frame 16,observed/derived as indicated; single case
+279,equipment,ship_mass,115,tons,Class2 installed,J279 J279-R001 frame 16,observed/derived as indicated; single case
+279,equipment,account_balance,16729,MU,Before operating trial,J279 J279-R001 frame 16,observed/derived as indicated; single case
+279,defense,shields_active,0,boolean,Docked bridge fresh display,J279 J279-R001 frame 88,observed/derived as indicated; single case
+279,defense,displayed_ship_energy,13.40,displayed units,Before activation,J279 J279-R001 frame 88,observed/derived as indicated; single case
+279,defense,shields_active,1,boolean,Docked class2 accepted,J279 J279-R001 frame 97,observed/derived as indicated; single case
+279,defense,displayed_ship_energy,13.40,displayed units,After activation; display only,J279 J279-R001 frame 97,observed/derived as indicated; single case
+279,defense,shields_active,1,boolean,Still up before lowering,J279 J279-R001 frame 102,observed/derived as indicated; single case
+279,defense,displayed_ship_energy,13.40,displayed units,May be cached; not consumption rate,J279 J279-R001 frame 102,observed/derived as indicated; single case
+279,defense,shields_active,0,boolean,Lowered at dock,J279 J279-R001 frame 108,observed/derived as indicated; single case
+279,defense,displayed_ship_energy,13.40,displayed units,After lowering; display only,J279 J279-R001 frame 108,observed/derived as indicated; single case
+279,crew,exam_vitality,100,percent,Healthy person examined by assigned doctor,J279 J279-R001 frame 162,observed/derived as indicated; single case
+279,crew,exam_durability,6,displayed units,Healthy person,J279 J279-R001 frame 162,observed/derived as indicated; single case
+279,transport,fuel_volume,12.3,cubic meters,Orbit source; previously verified specimen,J279 J279-R002 frame 16,observed/derived as indicated; single case
+279,exploration,system_x,118,coordinate,Left orbit,J279 J279-R002 frame 48,observed/derived as indicated; single case
+279,exploration,system_y,146,coordinate,Left orbit,J279 J279-R002 frame 48,observed/derived as indicated; single case
+279,exploration,ecosphere_low,4,orbit,F-class system,J279 J279-R002 frame 48,observed/derived as indicated; single case
+279,exploration,ecosphere_high,6,orbit,F-class system,J279 J279-R002 frame 48,observed/derived as indicated; single case
+279,transport,starmap_available,0,boolean,Local system rejection; bounded trial,J279 J279-R002 frame 59,observed/derived as indicated; single case
+279,transport,return_completed,0,boolean,Still local system after maneuvering,J279 J279-R002 frame 138,observed/derived as indicated; single case
+279,exploration,sensor_mass,2e20,tons,Fresh sensor display,J279 J279-R003 frame 33,observed/derived as indicated; single case
+279,exploration,biological_index,0,displayed index,Fresh sensor display,J279 J279-R003 frame 33,observed/derived as indicated; single case
+279,exploration,mineral_index,23,displayed index,Fresh sensor display,J279 J279-R003 frame 33,observed/derived as indicated; single case
+279,exploration,new_planet_orbit_achieved,0,boolean,Bounded failed approach,J279 J279-R003 frame 127,observed/derived as indicated; single case
+279,mining,legend_mineral_identified,1,boolean,Observed category label; no asset reproduced,J279 J279-R004 frame 52,observed/derived as indicated; single case
+279,mining,rover_energy,100,percent,Map survey,J279 J279-R004 frame 66,observed/derived as indicated; single case
+279,mining,rover_energy,93,percent,After attempted approach,J279 J279-R004 frame 125,observed/derived as indicated; single case
+279,mining,rover_efficiency,20,percent,Terrain context,J279 J279-R004 frame 125,observed/derived as indicated; single case
+279,mining,ship_distance,14,km,Southwest,J279 J279-R004 frame 125,observed/derived as indicated; single case
+279,mining,rover_cargo,0,percent,No pickup,J279 J279-R004 frame 125,observed/derived as indicated; single case
+279,mining,surface_collectibles_listed,0,count,Empty local cargo list; localization failed,J279 J279-R004 frame 130,observed/derived as indicated; single case
+279,communication,sector_x,156,coordinate,Bounded search,J279 J279-R005 frame 54,observed/derived as indicated; single case
+279,communication,sector_y,114,coordinate,Bounded search,J279 J279-R005 frame 54,observed/derived as indicated; single case
+279,communication,sector_x,157,coordinate,No identified party,J279 J279-R005 frame 76,observed/derived as indicated; single case
+279,communication,sector_y,117,coordinate,No identified party,J279 J279-R005 frame 76,observed/derived as indicated; single case
+279,communication,displayed_ship_energy,11.20,displayed units,No actual encounter,J279 J279-R005 frame 76,observed/derived as indicated; single case
+279,communication,identified_parties,0,count,Bounded branch; no probability inference,J279 J279-R005 frame 83,observed/derived as indicated; single case
+279,communication,displayed_ship_energy,11.10,displayed units,Final captured status,J279 J279-R005 frame 83,observed/derived as indicated; single case
+279,crew,exam_vitality,100,percent,Healthy ordinary doctor case,J279 J279-R006 frame 62,observed/derived as indicated; single case
+279,crew,exam_durability,6,displayed units,Healthy ordinary doctor case,J279 J279-R006 frame 62,observed/derived as indicated; single case
+279,crew,treatment_applied,0,boolean,Healthy-target refusal,J279 J279-R006 frame 71,observed/derived as indicated; single case
+279,trade,shield_resale_quote,11400,MU,Class2,J279 J279-R007 frame 43,observed/derived as indicated; single case
+279,trade,account_balance,16729,MU,Before sale,J279 J279-R007 frame 43,observed/derived as indicated; single case
+279,trade,account_balance,28129,MU,Immediately after sale,J279 J279-R007 frame 48,observed/derived as indicated; single case
+279,trade,shield_sale_realized,11400,MU,Derived account delta from f43,J279 J279-R007 frame 48,observed/derived as indicated; single case
+279,trade,recovery_rate,95,percent,Derived from J278 R006 f116 cost12000 and current sale,J279 J279-R007 frame 48,observed/derived as indicated; single case
+279,trade,roundtrip_loss,600,MU,Derived from J278 purchase and current sale,J279 J279-R007 frame 48,observed/derived as indicated; single case
+279,equipment,ship_mass,110,tons,After shield sale,J279 J279-R007 frame 48,observed/derived as indicated; single case
+279,equipment,mass_change,-5,tons,Derived from f43 and f48,J279 J279-R007 frame 48,observed/derived as indicated; single case
+279,equipment,acceleration,4,G,After shield sale,J279 J279-R007 frame 48,observed/derived as indicated; single case
+279,equipment,fuel_volume,13.4,cubic meters,Displayed after sale,J279 J279-R007 frame 48,observed/derived as indicated; single case
+279,mining,rover_energy,100,percent,Departed landed ship,J279 J279-R008 frame 35,observed/derived as indicated; single case
+279,mining,rover_efficiency,16,percent,Departure,J279 J279-R008 frame 35,observed/derived as indicated; single case
+279,mining,rover_cargo,0,percent,Departure,J279 J279-R008 frame 35,observed/derived as indicated; single case
+279,mining,rover_energy,95,percent,Approach,J279 J279-R008 frame 41,observed/derived as indicated; single case
+279,mining,tungsten_surface_volume,5.1,cubic meters,Actual local cargo list,J279 J279-R008 frame 58,observed/derived as indicated; single case
+279,mining,tungsten_displayed_value,340,displayed value,Not sale proceeds; basis unverified,J279 J279-R008 frame 58,observed/derived as indicated; single case
+279,mining,pickup_action_available,1,boolean,Selected mineral,J279 J279-R008 frame 66,observed/derived as indicated; single case
+279,mining,tungsten_rover_volume,5.1,cubic meters,Actual pickup,J279 J279-R008 frame 71,observed/derived as indicated; single case
+279,mining,rover_cargo,10,percent,After pickup,J279 J279-R008 frame 71,observed/derived as indicated; single case
+279,mining,rover_energy,91,percent,After pickup,J279 J279-R008 frame 71,observed/derived as indicated; single case
+279,mining,crew_vitality,100,percent,After pickup,J279 J279-R008 frame 71,observed/derived as indicated; single case
+279,mining,ship_distance,0,km,Returned to ship,J279 J279-R008 frame 93,observed/derived as indicated; single case
+279,mining,rover_energy,87,percent,Before embark/refuel,J279 J279-R008 frame 93,observed/derived as indicated; single case
+279,mining,rover_cargo,10,percent,Before transfer,J279 J279-R008 frame 93,observed/derived as indicated; single case
+279,mining,cargo_transfer_report,1,boolean,Boarding transfer observed,J279 J279-R008 frame 98,observed/derived as indicated; single case
+279,mining,tungsten_ship_volume,5.1,cubic meters,Fresh ship listing after transfer,J279 J279-R008 frame 106,observed/derived as indicated; single case
+279,mining,chromium_ship_volume,7.9,cubic meters,Inherited unchanged,J279 J279-R008 frame 106,observed/derived as indicated; single case
+279,mining,promethium_ship_volume,4.3,cubic meters,Inherited unchanged,J279 J279-R008 frame 106,observed/derived as indicated; single case
+279,mining,fuel_ship_volume,13.4,cubic meters,Displayed after transfer,J279 J279-R008 frame 106,observed/derived as indicated; single case
+279,equipment,installed_shield_class,0,class,Independent reopen no shielding,J279 J279-R009 frame 12,observed/derived as indicated; single case
+279,equipment,cargo_pod_count,2,count,Compound saved result; unintended additional purchase,J279 J279-R009 frame 12,observed/derived as indicated; single case
+279,equipment,ship_mass,120,tons,Compound saved result not pure resale,J279 J279-R009 frame 12,observed/derived as indicated; single case
+279,trade,account_balance,27629,MU,Independent reopen; 500 less than immediate sale,J279 J279-R009 frame 12,observed/derived as indicated; single case
+279,crew,assigned_doctor_reopened,1,boolean,Doctor role visible,J279 J279-R010 frame 12,observed/derived as indicated; single case
+279,defense,displayed_ship_energy,13.40,displayed units,Independent reopen,J279 J279-R010 frame 12,observed/derived as indicated; single case
+279,crew,exam_vitality,100,percent,Independently reopened and fresh healthy exam,J279 J279-R010 frame 17,observed/derived as indicated; single case
+279,crew,exam_durability,6,displayed units,Independent healthy exam,J279 J279-R010 frame 17,observed/derived as indicated; single case
+279,mining,tungsten_ship_volume,5.1,cubic meters,Independently reopened landed shipment,J279 J279-R011 frame 6,observed/derived as indicated; single case
+279,mining,chromium_ship_volume,7.9,cubic meters,Independently reopened,J279 J279-R011 frame 6,observed/derived as indicated; single case
+279,mining,promethium_ship_volume,4.3,cubic meters,Independently reopened,J279 J279-R011 frame 6,observed/derived as indicated; single case
+279,mining,fuel_ship_volume,13.4,cubic meters,Independently reopened,J279 J279-R011 frame 6,observed/derived as indicated; single case
