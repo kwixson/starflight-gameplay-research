@@ -1,0 +1,57 @@
+journal,category,metric,value,unit,context,source_reference,qualification
+281,mining logistics,ascent confirmed,1,boolean,Actual ascent from loaded surface checkpoint; no sale at this frame,J281 J281-R001 frame 34,observed/derived as indicated; single case
+281,navigation,home-system sector x,125,sector,System view,J281 J281-R001 frame 53,observed/derived as indicated; single case
+281,navigation,home-system sector y,100,sector,System view,J281 J281-R001 frame 53,observed/derived as indicated; single case
+281,navigation,station docking invitation,1,occurrence,Invitation observed then lost range; not successful docking,J281 J281-R001 frame 82,observed/derived as indicated; single case
+281,trade,starting bank balance,6715,MU,Trade balance at inherited settlement,J281 J281-R002 frame 36,observed/derived as indicated; single case
+281,trade,vendor artifact price,30000,MU,Unsold vendor item,J281 J281-R002 frame 36,observed/derived as indicated; single case
+281,trade,owned artifact value,3000,MU,Service quote for owned 0.2 cubic meter item,J281 J281-R002 frame 45,observed/derived as indicated; single case
+281,trade,vendor artifact analysis value,15000,MU,Service quote for vendor artifact,J281 J281-R002 frame 45,observed/derived as indicated; single case
+281,trade,balance after artifact sale,9715,MU,Actual whole-item sale,J281 J281-R002 frame 86,observed/derived as indicated; single case
+281,trade,realized proceeds,3000,MU,Derived 9715 minus 6715,J281 J281-R002 frame 86,observed/derived as indicated; single case
+281,trade,repurchase price,6000,MU,Previously sold item now offered for sale,J281 J281-R002 frame 93,observed/derived as indicated; single case
+281,trade,balance after repurchase,3715,MU,Actual purchase; item removed from vendor list,J281 J281-R002 frame 109,observed/derived as indicated; single case
+281,trade,reacquired artifact volume,0.2,cubic meter,Fresh sell manifest confirms reacquired item,J281 J281-R002 frame 116,observed/derived as indicated; single case
+281,trade,round-trip net cost,3000,MU,Derived 6715 minus 3715,J281 J281-R002 frame 116,observed/derived as indicated; single case
+281,communication,starting fuel,14.80,displayed units,Previously paid tribute checkpoint,J281 J281-R003 frame 6,observed/derived as indicated; single case
+281,navigation,fuel after outbound search,13.54,displayed units,Unidentified motion report not confirmed party,J281 J281-R003 frame 28,observed/derived as indicated; single case
+281,navigation,fuel after bounded search,10.80,displayed units,Refreshed status; no recipient identified,J281 J281-R003 frame 69,observed/derived as indicated; single case
+281,defense,starting fuel,10.60,displayed units,Same save as R005 shield down,J281 J281-R004 frame 6,observed/derived as indicated; single case
+281,defense,starting fuel,10.60,displayed units,Same save as R004 shield down,J281 J281-R005 frame 6,observed/derived as indicated; single case
+281,defense,shield state,1,boolean,Shield raised,J281 J281-R004 frame 25,observed/derived as indicated; single case
+281,defense,shield state,0,boolean,Shield remains down,J281 J281-R005 frame 25,observed/derived as indicated; single case
+281,defense,final fuel shield raised,7.40,displayed units,"Fresh status at sector 129,107 07.19",J281 J281-R004 frame 74,observed/derived as indicated; single case
+281,defense,final fuel shield down,9.00,displayed units,"Fresh status at sector 127,107 07.19",J281 J281-R005 frame 74,observed/derived as indicated; single case
+281,defense,fuel decline,3.20,displayed units,Derived 10.60 minus 7.40; different endpoints and unmeasured active timing,J281 J281-R004 frame 74,observed/derived as indicated; single case
+281,defense,fuel decline,1.60,displayed units,Derived 10.60 minus 9.00; different endpoints and unmeasured active timing,J281 J281-R005 frame 74,observed/derived as indicated; single case
+281,defense,additional depletion relative to control,1.60,displayed units,Derived contrast; different endpoint confounds shield effect; not isolated rate or protection result,J281 J281-R004 frame 74,observed/derived as indicated; single case
+281,persistence,reopened fuel,7.30,displayed units,"Raised shield; 129,107; date 07.20",J281 J281-R009 frame 6,observed/derived as indicated; single case
+281,persistence,reopened fuel,9.00,displayed units,"Shield down; 127,107; date 07.20",J281 J281-R010 frame 6,observed/derived as indicated; single case
+281,crew care,starting vitality,75,percent,Moderate wounds; treatment active; durability 6,J281 J281-R006 frame 12,observed/derived as indicated; single case
+281,crew care,post-ascent vitality,75,percent,Fresh examination in orbit,J281 J281-R006 frame 68,observed/derived as indicated; single case
+281,crew care,orbital fuel,11.90,displayed units,Fresh science status 06.06,J281 J281-R006 frame 84,observed/derived as indicated; single case
+281,crew care,orbital fuel after wait,11.90,displayed units,Fresh science status 06.13,J281 J281-R006 frame 89,observed/derived as indicated; single case
+281,crew care,vitality after wait,79,percent,Fresh examination; date 06.14; treatment remains active,J281 J281-R006 frame 105,observed/derived as indicated; single case
+281,crew care,vitality gain,4,percentage points,Derived 79 minus 75; mixed interval and navigation,J281 J281-R006 frame 105,observed/derived as indicated; single case
+281,persistence,reopened vitality,79,percent,Fresh doctor examination in orbit; treatment active,J281 J281-R011 frame 9,observed/derived as indicated; single case
+281,exploration,arrival fuel,18.00,displayed units,Inherited orbit around distinct world,J281 J281-R007 frame 6,observed/derived as indicated; single case
+281,exploration,selected latitude,37,degrees N,Landing selection,J281 J281-R007 frame 32,observed/derived as indicated; single case
+281,exploration,selected longitude,27,degrees E,Landing selection,J281 J281-R007 frame 32,observed/derived as indicated; single case
+281,exploration,gravity,1.07,G,Local rover report,J281 J281-R007 frame 73,observed/derived as indicated; single case
+281,exploration,vehicle efficiency clear,14,percent,Local overcast report before electrical storm,J281 J281-R007 frame 73,observed/derived as indicated; single case
+281,exploration,vehicle efficiency storm,7,percent,"Electrical storm, range display lost",J281 J281-R007 frame 81,observed/derived as indicated; single case
+281,exploration,crew vitality storm,100,percent,No injury indicated at this frame,J281 J281-R007 frame 81,observed/derived as indicated; single case
+281,exploration,vehicle energy during storm,98,percent,HUD still obscured,J281 J281-R007 frame 91,observed/derived as indicated; single case
+281,exploration,vehicle efficiency after storm,14,percent,Haze and range display restored,J281 J281-R007 frame 92,observed/derived as indicated; single case
+281,exploration,ship distance after storm,0,km,Display restored; no demonstrated separation,J281 J281-R007 frame 92,observed/derived as indicated; single case
+281,communication,starting fuel,17.80,displayed units,Same source as previous friendly reply; deferential tested here,J281 J281-R008 frame 6,observed/derived as indicated; single case
+281,communication,tribute requested,3,fuel units,Identified same party requested tribute,J281 J281-R008 frame 37,observed/derived as indicated; single case
+281,communication,post-payment fuel,14.80,displayed units,Actual payment after acceptance,J281 J281-R008 frame 43,observed/derived as indicated; single case
+281,communication,fuel decline,3,displayed units,Derived 17.80 minus 14.80,J281 J281-R008 frame 43,observed/derived as indicated; single case
+281,navigation,docking achieved,1,boolean,Docking bay closure and pressurized area displayed,J281 J281-R001 frame 104,observed/derived as indicated; single case
+281,trade,bank balance after round trip,3715,MU,Independent bank screen confirms balance and 6000 debit; not a reopen,J281 J281-R002 frame 151,observed/derived as indicated; single case
+281,navigation,endpoint x raised,129,sector,Full-size reread establishes unmatched endpoint,J281 J281-R004 frame 74,observed/derived as indicated; single case
+281,navigation,endpoint x down,127,sector,Full-size reread establishes unmatched endpoint,J281 J281-R005 frame 74,observed/derived as indicated; single case
+281,navigation,docked launch-ready state,1,boolean,Follow-up confirms station interior and standby for launch,J281 J281-R001 frame 127,observed/derived as indicated; single case
+281,persistence,reopened bank balance,3715,MU,Fresh independent normal-save reopen with 6000 debit,J281 J281-R012 frame 6,observed/derived as indicated; single case
+281,persistence,reopened docked state,1,boolean,"Independent reopen at 125,100 launch standby; cargo not remeasured",J281 J281-R013 frame 6,observed/derived as indicated; single case

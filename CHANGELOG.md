@@ -1,5 +1,10 @@
 # Changelog
 
+## Journal 281 — 2026-12-27 Michigan time
+
+- One validated archive, 13 logged runs, 924 capture rows (924 matches, 0 mismatches, 0 missing), 1056 attempted inputs, 56 curated observations.
+- Artifact round trip, paired shield transit, orbital crew recovery, storm and contact observations.
+
 ## Journal 280 — 2026-12-27 Michigan time
 
 - One validated archive, 10 logged runs, 771 capture rows (771 matches, 0 mismatches, 0 missing), 1439 attempted inputs, 46 curated observations.
