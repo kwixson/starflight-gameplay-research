@@ -1,0 +1,35 @@
+journal,category,metric,value,unit,context,source_reference,qualification
+273,contact,reserve before interaction,17.80,display units,Initial matched-source reserve,J273 J273-R001 frame 31,observed/derived as indicated; single case
+273,contact,tribute demanded,3,fuel units,Unsolicited demand interrupted question plan,J273 J273-R001 frame 69,observed/derived as indicated; single case
+273,contact,reserve after refusal,17.80,display units,No immediate fuel debit observed,J273 J273-R001 frame 74,observed/derived as indicated; single case
+273,combat,doctor vitality,95,percent,After refusal and weapons armed,J273 J273-R001 frame 105,observed/derived as indicated; single case
+273,combat,durability,6,display units,Fresh medical assessment,J273 J273-R001 frame 105,observed/derived as indicated; single case
+273,combat,sector x,133,coordinate,Attempted withdrawal failed engine malfunction,J273 J273-R001 frame 168,observed/derived as indicated; single case
+273,combat,sector y,116,coordinate,No successful withdrawal established,J273 J273-R001 frame 168,observed/derived as indicated; single case
+273,surface,rover energy,100,percent,Fresh disembark after prior return,J273 J273-R002 frame 37,observed/derived as indicated; single case
+273,surface,efficiency,14,percent,Starting rover,J273 J273-R002 frame 37,observed/derived as indicated; single case
+273,surface,energy,98,percent,33N79E,J273 J273-R002 frame 58,observed/derived as indicated; single case
+273,surface,range,5,km,Northeast return heading,J273 J273-R002 frame 58,observed/derived as indicated; single case
+273,surface,energy,97,percent,33N78E,J273 J273-R002 frame 67,observed/derived as indicated; single case
+273,surface,efficiency,59,percent,Westward progression,J273 J273-R002 frame 67,observed/derived as indicated; single case
+273,surface,efficiency,51,percent,Same displayed position as f67,J273 J273-R002 frame 77,observed/derived as indicated; single case
+273,surface,gravity,1.05,G,Local environment report,J273 J273-R002 frame 77,observed/derived as indicated; single case
+273,surface,efficiency,80,percent,Return 33N79E,J273 J273-R002 frame 131,observed/derived as indicated; single case
+273,surface,efficiency,99,percent,34N79E,J273 J273-R002 frame 142,observed/derived as indicated; single case
+273,surface,efficiency,75,percent,34N80E,J273 J273-R002 frame 145,observed/derived as indicated; single case
+273,surface,range,0,km,Returned to ship marker,J273 J273-R002 frame 150,observed/derived as indicated; single case
+273,surface,energy,94,percent,End rover traverse,J273 J273-R002 frame 150,observed/derived as indicated; single case
+273,surface,crew vitality,100,percent,End rover traverse,J273 J273-R002 frame 150,observed/derived as indicated; single case
+273,surface,cargo,0,display units,No pickup,J273 J273-R002 frame 150,observed/derived as indicated; single case
+273,cargo,fuel,12.5,volume units,Ship manifest after reboard,J273 J273-R002 frame 165,observed/derived as indicated; single case
+273,trade,bank balance,6595,MU,Reopened previous normal save,J273 J273-R003 frame 31,observed/derived as indicated; single case
+273,trade,prior transaction,56,MU,"Existing credit, not new sale",J273 J273-R003 frame 31,observed/derived as indicated; single case
+273,trade,interest rate,12,percent,"Displayed rate, not observed accrual",J273 J273-R003 frame 31,observed/derived as indicated; single case
+273,crew,science skill,203,display units,Single crew file,J273 J273-R003 frame 111,observed/derived as indicated; single case
+273,crew,vitality,100,percent,Existing crew,J273 J273-R003 frame 111,observed/derived as indicated; single case
+273,crew,assigned positions,6,positions,"Same file, no training",J273 J273-R003 frame 120,observed/derived as indicated; single case
+273,exploration,reserve,12,display units,Fresh checkpoint,J273 J273-R004 frame 30,observed/derived as indicated; single case
+273,exploration,reserve,12,display units,Independent same-source restart,J273 J273-R005 frame 31,observed/derived as indicated; single case
+273,exploration,visible orbital tracks,3,tracks,"System map, no confirmed orbit",J273 J273-R005 frame 76,observed/derived as indicated; single case
+273,story,fuel,11.6,volume units,Landed checkpoint,J273 J273-R006 frame 31,observed/derived as indicated; single case
+273,story,visible dated message,1,item,Inherited not newly acquired,J273 J273-R006 frame 31,observed/derived as indicated; single case

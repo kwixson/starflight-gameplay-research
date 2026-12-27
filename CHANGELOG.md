@@ -1,5 +1,10 @@
 # Changelog
 
+## Journal 273 — 2026-12-26 Michigan time
+
+- One validated archive, six logged runs, 741 matching capture digests, 34 curated observations, no new exceptions. Two previous normal-save candidates reopened; new ending pairs not independently verified.
+- Contact refusal outcome, rover return, crew and bounded story trials.
+
 ## Journal 272 — 2026-12-26
 
 - Added one archive, 6 runs, 754 unique captures (739 matching, 15 filename-reuse mismatches, zero missing), 764 attempted inputs and 66 measurements; three duplicate raw frame/digest rows excluded. R002 instrumentation failed; R003 fresh retry succeeded.

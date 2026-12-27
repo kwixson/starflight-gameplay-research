@@ -1,0 +1,2 @@
+journal,archive_filename,research_title,archive_bytes,archive_sha256,zip_crc,run_logs,capture_records,hash_match,hash_mismatch,file_missing,key_attempts,first_utc,last_utc,archive_crc32
+273,Starflight_Journal_273.zip,"Contact outcome, rover return, crew and message checks",3539469,5c94e5334f26bda7b63a4b756a1d15993aa4fb62e1d6074de93b40e0eff87d7c,pass,6,741,741,0,0,772,2026-12-27T00:30:20.267334+00:00,2026-12-27T00:39:00.000659+00:00,84906059
