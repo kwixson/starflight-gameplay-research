@@ -1,5 +1,10 @@
 # Changelog
 
+## Journal 276 — 2026-12-26 Michigan time
+
+- One validated archive, 9 logged runs, 885 capture rows (885 matches, 0 mismatches, 0 missing), 542 attempted inputs, 80 curated observations.
+- Stellar follow-up, planetary survey, trade settlement, defense and crew.
+
 ## Journal 275 — 2026-12-26 Michigan time
 
 - One validated archive, 7 logged runs, 766 capture rows (766 matches, 0 mismatches, 0 missing), 417 attempted inputs, 71 curated observations.

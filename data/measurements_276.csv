@@ -1,0 +1,81 @@
+journal,category,metric,value,unit,context,source_reference,qualification
+276,exploration,starting_energy,16.10,display units,"J269 sector 165,114 intact",J276 J276-R001 frame 28,observed/derived as indicated; single case
+276,exploration,approach_energy,16.04,display units,"Sector 165,115; transient",J276 J276-R001 frame 65,observed/derived as indicated; single case
+276,exploration,approach_energy,16.04,display units,"Sector 165,116; transient",J276 J276-R001 frame 72,observed/derived as indicated; single case
+276,exploration,approach_energy,14.84,display units,"Sector 165,117",J276 J276-R001 frame 87,observed/derived as indicated; single case
+276,exploration,settled_energy,14.40,display units,"Sector 165,117; motion alert remains unidentified",J276 J276-R001 frame 94,observed/derived as indicated; single case
+276,trade,opening_bank_balance,6019,MU,Fresh bank; latest -576 debit,J276 J276-R002 frame 28,observed/derived as indicated; single case
+276,trade,opening_bank_interest_quote,12,percent,Display quote not accrual,J276 J276-R002 frame 28,observed/derived as indicated; single case
+276,trade,initial_titanium,1.2,cargo volume,Fresh sell prompt,J276 J276-R002 frame 67,observed/derived as indicated; single case
+276,trade,unit_sell_quote,240,MU per volume,Titanium,J276 J276-R002 frame 67,observed/derived as indicated; single case
+276,trade,remaining_titanium,0.8,cargo volume,Actual partial sale,J276 J276-R002 frame 73,observed/derived as indicated; single case
+276,trade,post_sale_balance,6115,MU,Actual account display,J276 J276-R002 frame 73,observed/derived as indicated; single case
+276,trade,volume_sold,0.4,cargo volume,Derived 1.2 minus 0.8,J276 J276-R002 frame 73,observed/derived as indicated; single case
+276,trade,proceeds,96,MU,Derived balance difference,J276 J276-R002 frame 73,observed/derived as indicated; single case
+276,trade,chromium_remaining,3.3,cargo volume,Unchanged,J276 J276-R002 frame 73,observed/derived as indicated; single case
+276,trade,promethium_remaining,2,cargo volume,Unchanged,J276 J276-R002 frame 73,observed/derived as indicated; single case
+276,trade,fuel_remaining,13.7,cargo volume,Unchanged,J276 J276-R002 frame 73,observed/derived as indicated; single case
+276,trade,posted_bank_credit,96,MU,Fresh ledger after leaving depot,J276 J276-R002 frame 112,observed/derived as indicated; single case
+276,trade,bank_balance,6115,MU,Fresh ledger agrees with depot,J276 J276-R002 frame 112,observed/derived as indicated; single case
+276,mining,initial_promethium,9.2,cargo volume,Inherited in orbital manifest,J276 J276-R003 frame 28,observed/derived as indicated; single case
+276,mining,initial_fuel,13.4,cargo volume,Fresh orbital manifest,J276 J276-R003 frame 28,observed/derived as indicated; single case
+276,exploration,new_landing_latitude,-16,degrees,Actual selected 16S,J276 J276-R003 frame 73,observed/derived as indicated; single case
+276,exploration,new_landing_longitude,138,degrees,Actual selected 138E; safe landing message,J276 J276-R003 frame 73,observed/derived as indicated; single case
+276,combat,hull_efficiency,84,percent,"Fresh damage report slightly damaged, hostile contact",J276 J276-R004 frame 45,observed/derived as indicated; single case
+276,combat,estimate_complete_repair,19,hours,Hull display,J276 J276-R004 frame 45,observed/derived as indicated; single case
+276,combat,heavy_wound_observed,1,event,Actual hostile missile indications; crew heavily wounded,J276 J276-R004 frame 52,observed/derived as indicated; single case
+276,combat,hull_efficiency,36,percent,Fresh heavily damaged hull report,J276 J276-R004 frame 56,observed/derived as indicated; single case
+276,combat,hull_efficiency_change,-48,percentage points,"Derived 36 minus 84, uncontrolled hostile interval",J276 J276-R004 frame 56,observed/derived as indicated; single case
+276,communication,starting_energy,14.80,display units,"Sector 132,116; retained no-hail status",J276 J276-R005 frame 28,observed/derived as indicated; single case
+276,exploration,energy,14.74,display units,"Sector 133,116; transient",J276 J276-R005 frame 65,observed/derived as indicated; single case
+276,exploration,energy,14.10,display units,"Sector 134,116; motion alert no identified recipient",J276 J276-R005 frame 80,observed/derived as indicated; single case
+276,exploration,energy,14.04,display units,"Sector 135,116; transient",J276 J276-R005 frame 88,observed/derived as indicated; single case
+276,crew,human_medicine,30,skill,File1 initial,J276 J276-R006 frame 28,observed/derived as indicated; single case
+276,crew,specialist_medicine_initial,12,skill,File2,J276 J276-R006 frame 35,observed/derived as indicated; single case
+276,crew,training_unit_cost,300,MU per session,Medicine prompt,J276 J276-R006 frame 43,observed/derived as indicated; single case
+276,crew,training_limit,15,sessions,Balance 29929,J276 J276-R006 frame 43,observed/derived as indicated; single case
+276,crew,initial_balance,29929,MU,Medicine training prompt,J276 J276-R006 frame 43,observed/derived as indicated; single case
+276,crew,specialist_medicine_final,36,skill,Actual four sessions,J276 J276-R006 frame 49,observed/derived as indicated; single case
+276,crew,specialist_nav,68,skill,Unchanged,J276 J276-R006 frame 49,observed/derived as indicated; single case
+276,crew,specialist_engineering,62,skill,Unchanged,J276 J276-R006 frame 49,observed/derived as indicated; single case
+276,crew,specialist_communications,12,skill,Unchanged,J276 J276-R006 frame 49,observed/derived as indicated; single case
+276,crew,specialist_vitality,100,percent,No injury,J276 J276-R006 frame 49,observed/derived as indicated; single case
+276,crew,final_balance,28729,MU,Fresh medicine training quote,J276 J276-R006 frame 62,observed/derived as indicated; single case
+276,crew,training_limit,11,sessions,Fresh quote,J276 J276-R006 frame 62,observed/derived as indicated; single case
+276,crew,derived_cost,1200,MU,29929 minus 28729,J276 J276-R006 frame 62,observed/derived as indicated; single case
+276,crew,medicine_increment,24,skill points,Derived 36 minus 12,J276 J276-R006 frame 49,observed/derived as indicated; single case
+276,crew,medicine_skill_advantage,6,skill points,Derived 36 vs human 30; no field result,J276 J276-R006 frame 49,observed/derived as indicated; single case
+276,exploration,approach_energy,14.34,display units,"Sector 167,119 transient",J276 J276-R001 frame 105,observed/derived as indicated; single case
+276,exploration,settled_energy,12.50,display units,"167,119",J276 J276-R001 frame 116,observed/derived as indicated; single case
+276,exploration,approach_energy,12.26,display units,"166,119 transient",J276 J276-R001 frame 129,observed/derived as indicated; single case
+276,exploration,approach_energy,12.26,display units,"166,120; nearby blue star visibly ahead",J276 J276-R001 frame 136,observed/derived as indicated; single case
+276,exploration,approach_energy,11.24,display units,"165,121; star to right",J276 J276-R001 frame 146,observed/derived as indicated; single case
+276,exploration,stellar_class,F,category,"Fresh actual system entry 166,121",J276 J276-R001 frame 163,observed/derived as indicated; single case
+276,exploration,ecosphere,4–6,display range,Slight instability,J276 J276-R001 frame 163,observed/derived as indicated; single case
+276,exploration,confirmed_new_orbits,0,events,Bounded within-system approach not confirmed,J276 J276-R001 frame 171,observed/derived as indicated; single case
+276,mining,initial_rover_energy,100,percent,"New site, overcast",J276 J276-R003 frame 81,observed/derived as indicated; single case
+276,mining,initial_rover_efficiency,23,percent,New site,J276 J276-R003 frame 81,observed/derived as indicated; single case
+276,mining,initial_vitality,100,percent,Range 1 km north,J276 J276-R003 frame 81,observed/derived as indicated; single case
+276,mining,gray_patch_range,4,km,Rover over visible gray terrain patch; ship south,J276 J276-R003 frame 126,observed/derived as indicated; single case
+276,mining,gray_patch_energy,98,percent,Targeted sample,J276 J276-R003 frame 126,observed/derived as indicated; single case
+276,mining,gray_patch_efficiency,20,percent,Cargo empty; vitality 100,J276 J276-R003 frame 126,observed/derived as indicated; single case
+276,mining,gray_patch_surface_items,0,items,Local cargo list no collectible at patch,J276 J276-R003 frame 133,observed/derived as indicated; single case
+276,communication,identified_new_contacts,0,events,"Bounded east route; anonymous motion only, no fresh dialogue",J276 J276-R005 frame 101,observed/derived as indicated; single case
+276,exploration,settled_energy,13.50,display units,"Sector 135,116 intact",J276 J276-R005 frame 101,observed/derived as indicated; single case
+276,trade,reopened_bank_balance,6115,MU,Independent normal save reopening,J276 J276-R007 frame 18,observed/derived as indicated; single case
+276,trade,reopened_ledger_credit,96,MU,Independent fresh bank posting,J276 J276-R007 frame 18,observed/derived as indicated; single case
+276,trade,reopened_titanium,0.8,cargo volume,Independent fresh sell manifest,J276 J276-R007 frame 51,observed/derived as indicated; single case
+276,trade,reopened_balance,6115,MU,Independent fresh sell manifest,J276 J276-R007 frame 51,observed/derived as indicated; single case
+276,mining,return_range,0,km,Ship range zero,J276 J276-R003 frame 145,observed/derived as indicated; single case
+276,mining,return_energy,96,percent,"Cargo empty, vitality 100",J276 J276-R003 frame 145,observed/derived as indicated; single case
+276,mining,return_efficiency,22,percent,At ship,J276 J276-R003 frame 145,observed/derived as indicated; single case
+276,mining,reboard_confirmed,1,event,Landed view after return,J276 J276-R003 frame 151,observed/derived as indicated; single case
+276,mining,final_promethium,9.2,cargo volume,Fresh landed manifest unchanged,J276 J276-R003 frame 158,observed/derived as indicated; single case
+276,mining,final_fuel,13.4,cargo volume,Fresh landed manifest unchanged,J276 J276-R003 frame 158,observed/derived as indicated; single case
+276,crew,reopened_medicine,36,skill,Independent normal-save reopen fresh file2,J276 J276-R008 frame 42,observed/derived as indicated; single case
+276,crew,reopened_navigation,68,skill,Independent file2,J276 J276-R008 frame 42,observed/derived as indicated; single case
+276,crew,reopened_engineering,62,skill,Independent file2,J276 J276-R008 frame 42,observed/derived as indicated; single case
+276,crew,reopened_communications,12,skill,Independent file2,J276 J276-R008 frame 42,observed/derived as indicated; single case
+276,exploration,reopened_stellar_class,F,category,"Independent normal-save reopening 166,121",J276 J276-R009 frame 18,observed/derived as indicated; single case
+276,exploration,reopened_ecosphere,4–6,display range,Slight instability,J276 J276-R009 frame 18,observed/derived as indicated; single case
+276,exploration,visible_orbital_rings,1,ring,Not confirmed planet orbit,J276 J276-R009 frame 18,observed/derived as indicated; single case
