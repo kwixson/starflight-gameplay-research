@@ -1,0 +1,2 @@
+journal,archive_filename,research_title,archive_bytes,archive_sha256,zip_crc,run_logs,capture_records,hash_match,hash_mismatch,file_missing,key_attempts,first_utc,last_utc,archive_crc32
+283,Starflight_Journal_283.zip,"Specimen route estimate, contact timing, polar excursion, treatment, notices and armor purchase",4673577,1a97fedfdd624148bbe2d332544dd429fc394e81db4f5783be271fa0a0442966,pass,11,828,828,0,0,577,2026-12-27T10:28:53.619415+00:00,2026-12-27T10:37:26.503889+00:00,88f15d7e

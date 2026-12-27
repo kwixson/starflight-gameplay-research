@@ -1,0 +1,62 @@
+journal,category,metric,value,unit,context,source_reference,qualification
+283,cargo,fungoid_volume,16.3,volume units,inherited cargo manifest,J283 J283-R001 frame 12,observed/derived as indicated; single case
+283,cargo,fungoid_display_value,1017,MU,displayed quote not realized proceeds,J283 J283-R001 frame 12,observed/derived as indicated; single case
+283,cargo,fuel_volume,12.3,volume units,manifest,J283 J283-R001 frame 12,observed/derived as indicated; single case
+283,navigation,home_distance,45,map distance units,cursor at home coordinates 125 100,J283 J283-R001 frame 105,observed/derived as indicated; single case
+283,navigation,home_fuel_estimate,21,fuel units,map estimate not tested,J283 J283-R001 frame 105,observed/derived as indicated; single case
+283,navigation,estimated_fuel_shortfall,8.7,fuel units,derived 21 minus 12.3; no departure attempted,J283 J283-R001 frame 105,observed/derived as indicated; single case
+283,navigation,reserve_before,26.20,display units,source checkpoint,J283 J283-R002 frame 11,observed/derived as indicated; single case
+283,navigation,reserve_after_system_exit,25.84,display units,one observed system excursion,J283 J283-R002 frame 21,observed/derived as indicated; single case
+283,communication,hail_recipient_available,0,boolean,explicit no recipient at this time,J283 J283-R002 frame 72,observed/derived as indicated; single case
+283,communication,identified_inbound_greeting,1,event,later self-identified Mechans inbound message,J283 J283-R002 frame 89,observed/derived as indicated; single case
+283,navigation,reserve_at_greeting,25.44,display units,after brief motion and wait,J283 J283-R002 frame 89,observed/derived as indicated; single case
+283,surface,vehicle_energy_start,100,percent,fresh disembark,J283 J283-R003 frame 15,observed/derived as indicated; single case
+283,surface,vehicle_efficiency,16,display units,fresh disembark,J283 J283-R003 frame 15,observed/derived as indicated; single case
+283,surface,vehicle_cargo_inherited,1,percent,not new collection,J283 J283-R003 frame 15,observed/derived as indicated; single case
+283,surface,crew_vitality,100,percent,fresh disembark,J283 J283-R003 frame 15,observed/derived as indicated; single case
+283,surface,gravity,2.50,G,map report,J283 J283-R003 frame 23,observed/derived as indicated; single case
+283,surface,vehicle_energy_after_step,99,percent,one northward movement,J283 J283-R003 frame 50,observed/derived as indicated; single case
+283,surface,distance_to_ship,0,km,returned to ship location,J283 J283-R003 frame 50,observed/derived as indicated; single case
+283,surface,crew_vitality,100,percent,after movement,J283 J283-R003 frame 50,observed/derived as indicated; single case
+283,cargo,fuel_volume,12.3,volume units,ship cargo after boarding,J283 J283-R003 frame 62,observed/derived as indicated; single case
+283,cargo,artifact_volume,0.3,volume units,inherited artifact not collected this run,J283 J283-R003 frame 62,observed/derived as indicated; single case
+283,cargo,artifact_display_value,15000,MU,quote not realized,J283 J283-R003 frame 62,observed/derived as indicated; single case
+283,exploration,ascent_completed,1,boolean,orbit view after launch,J283 J283-R003 frame 83,observed/derived as indicated; single case
+283,crew,vitality,83,display units,fresh examination under active treatment,J283 J283-R004 frame 13,observed/derived as indicated; single case
+283,crew,durability,6,display units,same patient,J283 J283-R004 frame 13,observed/derived as indicated; single case
+283,crew,vitality,85,display units,fresh exam after first wait series,J283 J283-R004 frame 23,observed/derived as indicated; single case
+283,crew,vitality,87,display units,fresh exam after second wait series,J283 J283-R004 frame 33,observed/derived as indicated; single case
+283,crew,durability,6,display units,unchanged,J283 J283-R004 frame 33,observed/derived as indicated; single case
+283,crew,vitality_change,4,display units,derived from frames 13 and 33,J283 J283-R004 frame 33,observed/derived as indicated; single case
+283,navigation,reserve,11.90,display units,no change from initial,J283 J283-R004 frame 33,observed/derived as indicated; single case
+283,trade,bank_balance,33022,MU,post-settlement carried balance,J283 J283-R005 frame 9,observed/derived as indicated; single case
+283,story,historic_budget,12000,MU,historical agency notice not new payment,J283 J283-R005 frame 75,observed/derived as indicated; single case
+283,exploration,new_colony_recommendations,0,count,evaluation reported no new filing,J283 J283-R005 frame 132,observed/derived as indicated; single case
+283,mining,promethium_volume,9.2,volume units,inherited payload,J283 J283-R006 frame 10,observed/derived as indicated; single case
+283,mining,promethium_display_value,300,MU,quote not sale,J283 J283-R006 frame 10,observed/derived as indicated; single case
+283,exploration,orbit_number,1,index,fresh analysis,J283 J283-R006 frame 35,observed/derived as indicated; single case
+283,exploration,surface_gravity,0.04,G,fresh analysis,J283 J283-R006 frame 35,observed/derived as indicated; single case
+283,navigation,reserve,13.40,display units,orbital state,J283 J283-R006 frame 39,observed/derived as indicated; single case
+283,cargo,occupancy,22,percent,orbital state,J283 J283-R006 frame 39,observed/derived as indicated; single case
+283,combat,fully_filled_installed_status_bars,4,count,visual bar status not internal health,J283 J283-R006 frame 51,observed/derived as indicated; single case
+283,crew,vitality,100,display units,fresh examination,J283 J283-R006 frame 81,observed/derived as indicated; single case
+283,crew,durability,6,display units,fresh examination,J283 J283-R006 frame 81,observed/derived as indicated; single case
+283,trade,balance_before,33022,MU,before new purchase,J283 J283-R007 frame 108,observed/derived as indicated; single case
+283,equipment,mass_before,110,tons,no armor,J283 J283-R007 frame 108,observed/derived as indicated; single case
+283,equipment,acceleration_before,4,G,class 1 engines,J283 J283-R007 frame 108,observed/derived as indicated; single case
+283,equipment,armor_class2_quote,3100,MU,quoted before purchase,J283 J283-R007 frame 121,observed/derived as indicated; single case
+283,equipment,armor_class_after,2,class,actual purchase,J283 J283-R007 frame 128,observed/derived as indicated; single case
+283,trade,balance_after,29922,MU,purchase posted,J283 J283-R007 frame 128,observed/derived as indicated; single case
+283,equipment,mass_after,146,tons,actual displayed,J283 J283-R007 frame 128,observed/derived as indicated; single case
+283,equipment,acceleration_after,3,G,actual displayed,J283 J283-R007 frame 128,observed/derived as indicated; single case
+283,trade,purchase_cost,3100,MU,derived balance difference,J283 J283-R007 frame 128,observed/derived as indicated; single case
+283,equipment,mass_change,36,tons,derived difference,J283 J283-R007 frame 128,observed/derived as indicated; single case
+283,equipment,acceleration_change,-1,G,derived difference,J283 J283-R007 frame 128,observed/derived as indicated; single case
+283,equipment,fuel_volume,13.4,volume units,unchanged,J283 J283-R007 frame 128,observed/derived as indicated; single case
+283,communication,reply_to_other_races,1,event,new query elicited response; speaker claim,J283 J283-R008 frame 22,observed/derived as indicated; single case
+283,communication,reply_to_old_empire,1,event,different query elicited response; speaker claim,J283 J283-R008 frame 38,observed/derived as indicated; single case
+283,navigation,reserve,15.40,display units,unchanged across conversation,J283 J283-R008 frame 38,observed/derived as indicated; single case
+283,crew,reopened_vitality,87,display units,"independent normal-save reopen, active treatment",J283 J283-R009 frame 12,observed/derived as indicated; single case
+283,equipment,reopened_armor_class,2,class,independent reopen,J283 J283-R010 frame 6,observed/derived as indicated; single case
+283,trade,reopened_balance,29922,MU,independent reopen,J283 J283-R010 frame 6,observed/derived as indicated; single case
+283,exploration,reopened_orbit,1,boolean,independent reopen after ascent,J283 J283-R011 frame 13,observed/derived as indicated; single case

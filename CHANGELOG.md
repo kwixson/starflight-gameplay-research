@@ -1,5 +1,10 @@
 # Changelog
 
+## Journal 283 — 2026-12-27 Michigan time
+
+- One validated archive, 11 logged runs, 828 capture rows (828 matches, 0 mismatches, 0 missing), 577 attempted inputs, 61 curated observations.
+- Specimen route estimate, contact timing, polar excursion, treatment continuation, station evaluation, survey and armor purchase.
+
 ## Journal 282 — 2026-12-27 Michigan time
 
 - One validated archive, 11 logged runs, 815 capture rows (815 matches, 0 mismatches, 0 missing), 448 attempted inputs, 69 curated observations.
