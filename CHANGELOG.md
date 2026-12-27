@@ -1,5 +1,10 @@
 # Changelog
 
+## Journal 291 — 2026-12-27 Michigan time
+
+- One validated archive, 13 logged runs, 830 capture rows (830 matches, 0 mismatches, 0 missing), 481 attempted inputs, 57 curated observations.
+- Stationary defense comparison, fieldwork, crew, trade and communication.
+
 ## Journal 290 — 2026-12-27 Michigan time
 
 - One validated archive, 14 logged runs, 1049 capture rows (1049 matches, 0 mismatches, 0 missing), 601 attempted inputs, 89 curated observations.

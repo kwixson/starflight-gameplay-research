@@ -1,0 +1,58 @@
+journal,category,metric,value,unit,context,source_reference,qualification
+291,defense,matched_start_energy,8.90,displayed energy,Shields up and weapons unarmed at 127 by 107; date display 08.05-01-4620,J291 J291-R001 frame 22,observed/derived as indicated; single case
+291,defense,matched_start_energy,8.90,displayed energy,Shields down and weapons unarmed at same coordinates and date,J291 J291-R002 frame 27,observed/derived as indicated; single case
+291,defense,stationary_endpoint_energy_display,8.90,displayed energy,Shields up; 12 passive captures; date display 08.11-01-4620; status may be stale,J291 J291-R001 frame 34,observed/derived as indicated; single case
+291,defense,stationary_endpoint_energy_display,8.90,displayed energy,Shields down; same date and twelve passive captures,J291 J291-R002 frame 39,observed/derived as indicated; single case
+291,defense,stationary_displacement,0,sector units,Coordinates unchanged from frame 22; no damage,J291 J291-R001 frame 34,observed/derived as indicated; single case
+291,defense,stationary_displacement,0,sector units,Coordinates unchanged from frame 27; no damage,J291 J291-R002 frame 39,observed/derived as indicated; single case
+291,defense,reopened_energy,7.70,displayed energy,Normal save reopened shield down; status refresh or automatic drop could account for difference,J291 J291-R009 frame 6,observed/derived as indicated; single case
+291,defense,reopened_energy,8.90,displayed energy,Normal save reopened shield down; weapons unarmed,J291 J291-R010 frame 6,observed/derived as indicated; single case
+291,defense,derived_reopened_energy_difference,1.20,displayed energy,Control reopen R010 f6 minus raised reopen; entire branch including precontrol setup and saving; not a measured continuous drain rate,J291 J291-R009 frame 6,observed/derived as indicated; single case
+291,defense,reopened_shields_up,0,boolean,Shield had been up before saving,J291 J291-R009 frame 6,observed/derived as indicated; single case
+291,mining,initial_vehicle_energy,100,percent,Initial disembarked rover,J291 J291-R003 frame 14,observed/derived as indicated; single case
+291,mining,maximum_observed_ship_distance,8,km,Final prospecting inspection before return; no collectible listed nearby,J291 J291-R003 frame 68,observed/derived as indicated; single case
+291,mining,return_vehicle_energy,95,percent,One km east of ship; no cargo; vitality 100,J291 J291-R003 frame 81,observed/derived as indicated; single case
+291,mining,return_vitality,100,percent,Before reboarding,J291 J291-R003 frame 81,observed/derived as indicated; single case
+291,mining,cobalt_ship_volume,8.2,volume,Unchanged from f6; no transfer,J291 J291-R003 frame 94,observed/derived as indicated; single case
+291,mining,silver_ship_volume,7.5,volume,Unchanged from f6,J291 J291-R003 frame 94,observed/derived as indicated; single case
+291,mining,rhodium_ship_volume,2.7,volume,Unchanged from f6,J291 J291-R003 frame 94,observed/derived as indicated; single case
+291,mining,fuel_ship_volume,15.1,volume,Unchanged displayed; no new mining success,J291 J291-R003 frame 94,observed/derived as indicated; single case
+291,communication,initial_energy,19.80,displayed energy,No stationary hail target; 157 by 102,J291 J291-R004 frame 22,observed/derived as indicated; single case
+291,communication,contact_energy,18.90,displayed energy,Inbound identified contact after movement to 158 by 103,J291 J291-R004 frame 72,observed/derived as indicated; single case
+291,communication,old_empire_question_answered,1,boolean,Other party offered dismissive opinion rather than historical detail; attributed claim,J291 J291-R004 frame 126,observed/derived as indicated; single case
+291,communication,general_information_answered,1,boolean,Other party redirected inquiry to its own race; attributed response,J291 J291-R004 frame 158,observed/derived as indicated; single case
+291,communication,endpoint_energy,18.90,displayed energy,No damage; no firing,J291 J291-R004 frame 158,observed/derived as indicated; single case
+291,crew,engineering_before,62,skill points,Specialist file 2,J291 J291-R005 frame 46,observed/derived as indicated; single case
+291,crew,training_cost,300,MU per session,Engineering quote,J291 J291-R005 frame 46,observed/derived as indicated; single case
+291,crew,training_balance_before,27529,MU,Engineering quote,J291 J291-R005 frame 46,observed/derived as indicated; single case
+291,crew,training_maximum_before,32,sessions,Prompt limit,J291 J291-R005 frame 46,observed/derived as indicated; single case
+291,crew,engineering_after,74,skill points,Two sessions accepted,J291 J291-R005 frame 53,observed/derived as indicated; single case
+291,crew,engineering_gain,12,skill points,Derived 74 minus 62,J291 J291-R005 frame 53,observed/derived as indicated; single case
+291,crew,training_balance_after,26929,MU,Fresh quote,J291 J291-R005 frame 59,observed/derived as indicated; single case
+291,crew,training_cost_total,600,MU,Derived 27529 minus 26929,J291 J291-R005 frame 59,observed/derived as indicated; single case
+291,crew,training_maximum_after,30,sessions,Fresh quote,J291 J291-R005 frame 59,observed/derived as indicated; single case
+291,crew,specialist_roles_before_save,4,roles,Navigator engineer communications doctor unchanged in assignment screen,J291 J291-R005 frame 94,observed/derived as indicated; single case
+291,crew,specialist_roles_on_reopen,5,roles,Captain discrepancy versus f94; launch or save may have altered selection; not promoted as a verified clean pair,J291 J291-R013 frame 6,observed/derived as indicated; single case
+291,trade,chromium_available,3.2,volume,Listed before boundary attempt,J291 J291-R006 frame 59,observed/derived as indicated; single case
+291,trade,chromium_unit_value,260,MU per volume,Depot quote,J291 J291-R006 frame 59,observed/derived as indicated; single case
+291,trade,chromium_requested_sale,3.3,volume,Input displayed above 3.2 prompt maximum,J291 J291-R006 frame 62,observed/derived as indicated; single case
+291,trade,balance_before,6977,MU,Before sale,J291 J291-R006 frame 59,observed/derived as indicated; single case
+291,trade,balance_after,7809,MU,After oversell request,J291 J291-R006 frame 68,observed/derived as indicated; single case
+291,trade,sale_receipt,832,MU,Derived balance change equals 3.2 times 260; no excess payment,J291 J291-R006 frame 68,observed/derived as indicated; single case
+291,trade,chromium_remaining,0,volume,Absent from complete reopened manifest,J291 J291-R011 frame 12,observed/derived as indicated; single case
+291,trade,reopened_balance,7809,MU,Independent depot reopen,J291 J291-R011 frame 12,observed/derived as indicated; single case
+291,trade,fuel_remaining,14.0,volume,Preserved,J291 J291-R011 frame 12,observed/derived as indicated; single case
+291,navigation,initial_energy,15.20,displayed energy,175 by 94 system-local space,J291 J291-R007 frame 16,observed/derived as indicated; single case
+291,navigation,departure_energy,14.90,displayed energy,174 by 95 after leaving system,J291 J291-R007 frame 45,observed/derived as indicated; single case
+291,navigation,map_distance_to_previous_destination,1,displayed distance,Starmap now accessible after system exit,J291 J291-R007 frame 50,observed/derived as indicated; single case
+291,navigation,endpoint_energy,14.10,displayed energy,175 by 96; no new identified locale or story discovery,J291 J291-R007 frame 92,observed/derived as indicated; single case
+291,survey,mineral_indicator,23,displayed index,Fresh orbit-1 reading; index not necessarily percent,J291 J291-R008 frame 58,observed/derived as indicated; single case
+291,survey,biology_indicator,0,displayed index,Fresh reading,J291 J291-R008 frame 58,observed/derived as indicated; single case
+291,survey,mass,2e20,displayed tons,Fresh reading,J291 J291-R008 frame 58,observed/derived as indicated; single case
+291,survey,gravity,0.04,G,Orbit 1,J291 J291-R008 frame 65,observed/derived as indicated; single case
+291,survey,global_weather_present,0,boolean,No global weather reported; not local landing proof,J291 J291-R008 frame 65,observed/derived as indicated; single case
+291,survey,zinc_retained,9.0,volume,Fresh orbital cargo list; not newly extracted,J291 J291-R008 frame 79,observed/derived as indicated; single case
+291,survey,titanium_retained,1.1,volume,Visual reread corrects prior J289 transcription,J291 J291-R008 frame 79,observed/derived as indicated; single case
+291,survey,zinc_reopened,9.0,volume,Independent save reopen,J291 J291-R012 frame 6,observed/derived as indicated; single case
+291,survey,titanium_reopened,1.1,volume,Independent save reopen,J291 J291-R012 frame 6,observed/derived as indicated; single case
+291,survey,fuel_reopened,13.4,volume,Independent save reopen,J291 J291-R012 frame 6,observed/derived as indicated; single case
