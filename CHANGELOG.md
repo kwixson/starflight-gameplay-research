@@ -1,5 +1,10 @@
 # Changelog
 
+## Journal 284 — 2026-12-27 Michigan time
+
+- One validated archive, 14 logged runs, 955 capture rows (955 matches, 0 mismatches, 0 missing), 471 attempted inputs, 71 curated observations.
+- Weather navigation and new polar landing, treatment continuation, contact responses, fuel purchase, and blocked paired departure.
+
 ## Journal 283 — 2026-12-27 Michigan time
 
 - One validated archive, 11 logged runs, 828 capture rows (828 matches, 0 mismatches, 0 missing), 577 attempted inputs, 61 curated observations.

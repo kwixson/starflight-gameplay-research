@@ -1,0 +1,72 @@
+journal,category,metric,value,unit,context,source_reference,qualification
+284,crew,vitality,87,points,Fresh exam; treatment active.,J284 J284-R001 frame 13,observed/derived as indicated; single case
+284,crew,vitality,89,points,Fresh exam after passive waiting.,J284 J284-R001 frame 23,observed/derived as indicated; single case
+284,crew,vitality,91,points,Fresh examination.,J284 J284-R001 frame 33,observed/derived as indicated; single case
+284,crew,vitality,93,points,Fresh examination; still slightly wounded.,J284 J284-R001 frame 43,observed/derived as indicated; single case
+284,crew,vitality,93,points,Fresh examination; no change since previous exam.,J284 J284-R001 frame 53,observed/derived as indicated; single case
+284,crew,durability,6,points,Fresh examination.,J284 J284-R001 frame 43,observed/derived as indicated; single case
+284,crew,ship_energy,11.90,display units,Orbit during treatment.,J284 J284-R001 frame 43,observed/derived as indicated; single case
+284,exploration,latitude,84,degrees N,New landing.,J284 J284-R002 frame 37,observed/derived as indicated; single case
+284,exploration,longitude,6,degrees E,New landing.,J284 J284-R002 frame 37,observed/derived as indicated; single case
+284,exploration,vehicle_energy,100,percent,First exit in rain.,J284 J284-R002 frame 37,observed/derived as indicated; single case
+284,exploration,surface_efficiency,15,percent,First exit in rain.,J284 J284-R002 frame 37,observed/derived as indicated; single case
+284,exploration,crew_vitality,100,percent,First exit.,J284 J284-R002 frame 37,observed/derived as indicated; single case
+284,exploration,vehicle_energy,99,percent,After westward move.,J284 J284-R002 frame 44,observed/derived as indicated; single case
+284,exploration,surface_efficiency,16,percent,After westward move.,J284 J284-R002 frame 44,observed/derived as indicated; single case
+284,exploration,longitude,5,degrees E,Westward move.,J284 J284-R002 frame 44,observed/derived as indicated; single case
+284,exploration,vehicle_energy,98,percent,Return to ship.,J284 J284-R002 frame 58,observed/derived as indicated; single case
+284,exploration,ship_distance,0,km displayed,Return to ship.,J284 J284-R002 frame 58,observed/derived as indicated; single case
+284,exploration,crew_vitality,100,percent,Return to ship.,J284 J284-R002 frame 58,observed/derived as indicated; single case
+284,exploration,vehicle_energy,99,percent,Second excursion return.,J284 J284-R002 frame 81,observed/derived as indicated; single case
+284,exploration,crew_vitality,100,percent,Second excursion return.,J284 J284-R002 frame 81,observed/derived as indicated; single case
+284,exploration,fuel_manifest,10.5,volume,After ascent; inherited artifact only.,J284 J284-R002 frame 108,observed/derived as indicated; single case
+284,exploration,artifact_volume,0.3,volume,Inherited; no new pickup.,J284 J284-R002 frame 108,observed/derived as indicated; single case
+284,equipment,ship_mass,146,tons,Class-2 armor configuration.,J284 J284-R003 frame 10,observed/derived as indicated; single case
+284,equipment,acceleration,3,G,Class-2 armor configuration.,J284 J284-R003 frame 10,observed/derived as indicated; single case
+284,equipment,ship_energy,13.40,display units,Station before attempted departure.,J284 J284-R003 frame 82,observed/derived as indicated; single case
+284,equipment,departures_completed,0,count,Blocked by station authorization prompt; no code attempted.,J284 J284-R003 frame 96,observed/derived as indicated; single case
+284,equipment,ship_energy,13.40,display units,Unarmored paired source before departure.,J284 J284-R004 frame 45,observed/derived as indicated; single case
+284,equipment,departures_completed,0,count,Blocked by station authorization prompt; no code attempted.,J284 J284-R004 frame 59,observed/derived as indicated; single case
+284,exploration,vehicle_energy,100,percent,Surface attack initiated.,J284 J284-R005 frame 22,observed/derived as indicated; single case
+284,exploration,crew_vitality,100,percent,Attack message visible.,J284 J284-R005 frame 22,observed/derived as indicated; single case
+284,exploration,crew_vitality,90,percent,Retreat after attack; same ship location.,J284 J284-R005 frame 28,observed/derived as indicated; single case
+284,exploration,vehicle_energy,99,percent,Return to ship.,J284 J284-R005 frame 28,observed/derived as indicated; single case
+284,exploration,ship_distance,0,km displayed,Return to ship.,J284 J284-R005 frame 28,observed/derived as indicated; single case
+284,crew,vitality,91,points,Fresh exam after ascent.,J284 J284-R005 frame 76,observed/derived as indicated; single case
+284,crew,treatment_active,1,boolean,Fresh exam after initiating treatment.,J284 J284-R005 frame 90,observed/derived as indicated; single case
+284,crew,durability,6,points,Fresh exam.,J284 J284-R005 frame 90,observed/derived as indicated; single case
+284,communication,ship_energy,19.70,display units,First response to deferential posture.,J284 J284-R006 frame 80,observed/derived as indicated; single case
+284,communication,general_replies,1,count,General question received a response.,J284 J284-R006 frame 93,observed/derived as indicated; single case
+284,communication,self_topic_replies,1,count,Follow-up about their own people produced response.,J284 J284-R006 frame 103,observed/derived as indicated; single case
+284,communication,ship_energy,19.70,display units,After termination; no damage visible.,J284 J284-R006 frame 110,observed/derived as indicated; single case
+284,mining,surface_efficiency,7,percent,Windstorm; direction unavailable.,J284 J284-R007 frame 13,observed/derived as indicated; single case
+284,mining,vehicle_energy,100,percent,Windstorm.,J284 J284-R007 frame 13,observed/derived as indicated; single case
+284,mining,crew_vitality,100,percent,Windstorm.,J284 J284-R007 frame 13,observed/derived as indicated; single case
+284,mining,surface_efficiency,14,percent,Weather cleared.,J284 J284-R007 frame 19,observed/derived as indicated; single case
+284,mining,gravity,1.07,G,Environmental report.,J284 J284-R007 frame 22,observed/derived as indicated; single case
+284,mining,ship_distance,1,km displayed,Direction visible once clear.,J284 J284-R007 frame 22,observed/derived as indicated; single case
+284,mining,ship_distance,0,km displayed,Safe return.,J284 J284-R007 frame 56,observed/derived as indicated; single case
+284,mining,vehicle_energy,99,percent,Safe return.,J284 J284-R007 frame 56,observed/derived as indicated; single case
+284,mining,crew_vitality,100,percent,Safe return.,J284 J284-R007 frame 56,observed/derived as indicated; single case
+284,mining,fuel_manifest,17.6,volume,"After ascent; fuel only, no new extraction.",J284 J284-R007 frame 77,observed/derived as indicated; single case
+284,communication,ship_energy,25.60,display units,Response to friendly overture.,J284 J284-R008 frame 76,observed/derived as indicated; single case
+284,communication,followup_prompts,1,count,A verification question followed neutral statement; not answered.,J284 J284-R008 frame 82,observed/derived as indicated; single case
+284,communication,ship_energy,25.60,display units,"After termination, no damage visible.",J284 J284-R008 frame 92,observed/derived as indicated; single case
+284,trade,balance,6539,MU,Before purchase.,J284 J284-R009 frame 6,observed/derived as indicated; single case
+284,trade,fuel_volume,13.7,volume,Before purchase.,J284 J284-R009 frame 6,observed/derived as indicated; single case
+284,trade,fuel_unit_price,1000,MU/volume,Purchase quote.,J284 J284-R009 frame 43,observed/derived as indicated; single case
+284,trade,maximum_offered_volume,6.5,volume,Displayed permitted quantity at this balance.,J284 J284-R009 frame 47,observed/derived as indicated; single case
+284,trade,balance,3539,MU,After actual purchase.,J284 J284-R009 frame 58,observed/derived as indicated; single case
+284,trade,fuel_volume,16.7,volume,After actual purchase.,J284 J284-R009 frame 58,observed/derived as indicated; single case
+284,trade,fuel_purchased,3.0,volume,Derived difference 16.7 minus 13.7.,J284 J284-R009 frame 58,observed/derived as indicated; single case
+284,trade,balance_debit,3000,MU,Derived difference 6539 minus 3539.,J284 J284-R009 frame 58,observed/derived as indicated; single case
+284,trade,chromium_volume,3.5,volume,Unchanged.,J284 J284-R009 frame 58,observed/derived as indicated; single case
+284,trade,promethium_volume,2.2,volume,Unchanged.,J284 J284-R009 frame 58,observed/derived as indicated; single case
+284,trade,artifact_volume,0.2,volume,Unchanged.,J284 J284-R009 frame 58,observed/derived as indicated; single case
+284,validation,fuel_manifest,10.5,volume,Independent normal-save reopen.,J284 J284-R010 frame 7,observed/derived as indicated; single case
+284,validation,fuel_manifest,17.6,volume,Independent normal-save reopen.,J284 J284-R011 frame 7,observed/derived as indicated; single case
+284,validation,fuel_volume,16.7,volume,Independent normal-save reopen.,J284 J284-R013 frame 11,observed/derived as indicated; single case
+284,validation,balance,3539,MU,Independent normal-save reopen.,J284 J284-R013 frame 11,observed/derived as indicated; single case
+284,crew,vitality,95,points,Fresh examination; treatment remains active.,J284 J284-R001 frame 63,observed/derived as indicated; single case
+284,validation,vitality,91,points,Independent reopen shows treatment active and vitality 91.,J284 J284-R012 frame 16,observed/derived as indicated; single case
+284,validation,vitality,95,points,Independent reopen and fresh examination; ongoing treatment.,J284 J284-R014 frame 11,observed/derived as indicated; single case

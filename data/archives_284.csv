@@ -1,0 +1,2 @@
+journal,archive_filename,research_title,archive_bytes,archive_sha256,zip_crc,run_logs,capture_records,hash_match,hash_mismatch,file_missing,key_attempts,first_utc,last_utc,archive_crc32
+284,Starflight_Journal_284.zip,"Weather navigation, new polar landing, treatment, contact responses and fuel purchase",5342691,2c7aa2596ec1eabc0228e0784bbd49fa0ab4472684e130ac4bd2822c79685185,pass,14,955,955,0,0,471,2026-12-27T11:23:50.107135+00:00,2026-12-27T11:36:44.143544+00:00,e8136594
