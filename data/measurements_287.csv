@@ -1,0 +1,82 @@
+journal,category,metric,value,unit,context,source_reference,qualification
+287,cargo,initial_specimen_volume,16.3,display volume,Loaded remote system checkpoint,J287 J287-R001 frame 7,observed/derived as indicated; single case
+287,cargo,initial_fuel,12.3,display volume,Loaded remote system checkpoint,J287 J287-R001 frame 7,observed/derived as indicated; single case
+287,cargo,specimen_display_value,1017,MU,Listed specimen value before recovery,J287 J287-R001 frame 7,observed/derived as indicated; single case
+287,cargo,biodata_display_value,127,MU,Separate biological record with displayed volume zero,J287 J287-R001 frame 7,observed/derived as indicated; single case
+287,communication,retrieval_confirmation,1,event,Emergency request confirmation offered in remote system,J287 J287-R001 frame 38,observed/derived as indicated; single case
+287,exploration,recovery_home_x,125,sector,Retrieval complete at home,J287 J287-R001 frame 58,observed/derived as indicated; single case
+287,exploration,recovery_home_y,100,sector,Retrieval complete at home,J287 J287-R001 frame 58,observed/derived as indicated; single case
+287,cargo,recovered_specimen_volume,16.3,display volume,Fresh post retrieval manifest,J287 J287-R001 frame 71,observed/derived as indicated; single case
+287,cargo,recovered_fuel,12.3,display volume,Fresh post retrieval manifest,J287 J287-R001 frame 71,observed/derived as indicated; single case
+287,cargo,recovered_biodata_value,127,MU,Separate biological record preserved,J287 J287-R001 frame 71,observed/derived as indicated; single case
+287,trade,rescue_fine,88200,MU,Operations evaluation displayed fine,J287 J287-R001 frame 108,observed/derived as indicated; single case
+287,trade,presale_balance,-88127,MU,Actual depot account balance after rescue evaluation,J287 J287-R001 frame 138,observed/derived as indicated; single case
+287,trade,specimen_sale_credit,1017,MU,Derived difference between 149 and 138 after whole listed specimen sale,J287 J287-R001 frame 149,observed/derived as indicated; single case
+287,trade,post_specimen_balance,-87110,MU,Actual displayed account balance,J287 J287-R001 frame 149,observed/derived as indicated; single case
+287,cargo,specimen_lots_remaining,0,count,Fresh sell manifest no specimen line,J287 J287-R001 frame 158,observed/derived as indicated; single case
+287,cargo,biodata_lots_remaining,1,count,Separate record still available,J287 J287-R001 frame 158,observed/derived as indicated; single case
+287,trade,biodata_sale_credit,127,MU,Derived difference between 162 and 158,J287 J287-R001 frame 162,observed/derived as indicated; single case
+287,trade,post_biodata_balance,-86983,MU,Actual account balance,J287 J287-R001 frame 162,observed/derived as indicated; single case
+287,cargo,remaining_fuel,12.3,display volume,After both sales,J287 J287-R001 frame 166,observed/derived as indicated; single case
+287,trade,combined_credit,1144,MU,Derived 1017 plus 127; not a profitable recovery strategy,J287 J287-R001 frame 162,observed/derived as indicated; single case
+287,communication,initial_energy,26.10,display units,Prior recontact checkpoint,J287 J287-R002 frame 6,observed/derived as indicated; single case
+287,communication,hail_answer,0,count,No recipient reported despite earlier detection; no identified contact,J287 J287-R002 frame 72,observed/derived as indicated; single case
+287,communication,ending_energy,25.10,display units,Bounded attempted navigation and hail; no damage indicated,J287 J287-R002 frame 72,observed/derived as indicated; single case
+287,exploration,landing_latitude,85,degrees S,New southern polar site,J287 J287-R003 frame 21,observed/derived as indicated; single case
+287,exploration,landing_longitude,127,degrees E,New southern polar site,J287 J287-R003 frame 21,observed/derived as indicated; single case
+287,exploration,initial_vehicle_energy,100,percent,Disembarked during electrical storm,J287 J287-R003 frame 34,observed/derived as indicated; single case
+287,exploration,initial_crew_vitality,100,percent,Disembarked during electrical storm,J287 J287-R003 frame 34,observed/derived as indicated; single case
+287,exploration,initial_efficiency,20,percent,Disembarked during electrical storm; displayed ship direction lost,J287 J287-R003 frame 34,observed/derived as indicated; single case
+287,exploration,return_vehicle_energy,99,percent,Short return despite lost direction indication,J287 J287-R003 frame 41,observed/derived as indicated; single case
+287,exploration,return_crew_vitality,92,percent,Crew harmed during storm,J287 J287-R003 frame 41,observed/derived as indicated; single case
+287,crew,fresh_exam_vitality,93,percent,Treatment active following retreat,J287 J287-R003 frame 83,observed/derived as indicated; single case
+287,crew,durability,6,rating,Fresh medical exam,J287 J287-R003 frame 83,observed/derived as indicated; single case
+287,cargo,initial_rhodium,8.7,display volume,Inherited mineral cargo,J287 J287-R004 frame 6,observed/derived as indicated; single case
+287,cargo,initial_silver,7.5,display volume,Inherited mineral cargo,J287 J287-R004 frame 6,observed/derived as indicated; single case
+287,cargo,initial_cobalt,8.2,display volume,Inherited mineral cargo,J287 J287-R004 frame 6,observed/derived as indicated; single case
+287,mining,initial_vehicle_energy,100,percent,Overcast surface start,J287 J287-R004 frame 11,observed/derived as indicated; single case
+287,exploration,gravity,0.40,G,Environmental report on subfreezing world,J287 J287-R004 frame 96,observed/derived as indicated; single case
+287,mining,ending_vehicle_energy,98,percent,No new extraction; navigation and map inspection only,J287 J287-R004 frame 105,observed/derived as indicated; single case
+287,mining,ending_vitality,100,percent,No wound shown,J287 J287-R004 frame 105,observed/derived as indicated; single case
+287,mining,new_pickup,0,count,No new cargo verified,J287 J287-R004 frame 105,observed/derived as indicated; single case
+287,trade,initial_balance,1771,MU,Bank before reserve purchase,J287 J287-R005 frame 14,observed/derived as indicated; single case
+287,trade,fuel_purchase_limit,1.7,display volume,Budget-limited quoted amount,J287 J287-R005 frame 54,observed/derived as indicated; single case
+287,trade,fuel_unit_cost,1000,MU/volume,Displayed quote,J287 J287-R005 frame 54,observed/derived as indicated; single case
+287,trade,initial_fuel,16.7,display volume,Depot,J287 J287-R005 frame 54,observed/derived as indicated; single case
+287,trade,final_fuel,18.4,display volume,Actual purchase,J287 J287-R005 frame 62,observed/derived as indicated; single case
+287,trade,final_balance,71,MU,Actual account balance,J287 J287-R005 frame 62,observed/derived as indicated; single case
+287,trade,settled_purchase_cost,1700,MU,Derived from initial and final balances,J287 J287-R005 frame 62,observed/derived as indicated; single case
+287,trade,additional_purchase_refused,1,event,Insufficient funds at 71 MU,J287 J287-R005 frame 68,observed/derived as indicated; single case
+287,crew,initial_science,59,rating,Human file 1,J287 J287-R006 frame 28,observed/derived as indicated; single case
+287,crew,learning_rating,9,rating,Human file 1,J287 J287-R006 frame 28,observed/derived as indicated; single case
+287,crew,initial_balance,24229,MU,Personnel quote,J287 J287-R006 frame 28,observed/derived as indicated; single case
+287,crew,sessions_offered,22,sessions,Initial science quote,J287 J287-R006 frame 28,observed/derived as indicated; single case
+287,crew,unit_training_cost,300,MU/session,Personnel quote,J287 J287-R006 frame 28,observed/derived as indicated; single case
+287,crew,science_after_5,104,rating,5 sessions settled,J287 J287-R006 frame 38,observed/derived as indicated; single case
+287,crew,balance_after_5,22729,MU,Personnel quote,J287 J287-R006 frame 38,observed/derived as indicated; single case
+287,crew,science_after_6,113,rating,1 additional session settled,J287 J287-R006 frame 56,observed/derived as indicated; single case
+287,crew,balance_after_6,22429,MU,Personnel quote,J287 J287-R006 frame 56,observed/derived as indicated; single case
+287,crew,science_after_7,122,rating,1 additional session settled,J287 J287-R006 frame 67,observed/derived as indicated; single case
+287,crew,balance_after_7,22129,MU,Personnel quote,J287 J287-R006 frame 67,observed/derived as indicated; single case
+287,crew,remaining_sessions_offered,15,sessions,At science rating 122,J287 J287-R006 frame 67,observed/derived as indicated; single case
+287,crew,science_cap_observed,250,rating,After 15 more sessions,J287 J287-R006 frame 71,observed/derived as indicated; single case
+287,crew,science_gain,191,rating points,Derived from initial 59 to 250,J287 J287-R006 frame 71,observed/derived as indicated; single case
+287,crew,navigation_unchanged,30,rating,Same human file,J287 J287-R006 frame 71,observed/derived as indicated; single case
+287,crew,engineering_unchanged,30,rating,Same human file,J287 J287-R006 frame 71,observed/derived as indicated; single case
+287,crew,communications_unchanged,30,rating,Same human file,J287 J287-R006 frame 71,observed/derived as indicated; single case
+287,crew,medicine_unchanged,30,rating,Same human file,J287 J287-R006 frame 71,observed/derived as indicated; single case
+287,crew,further_training_refused,1,event,Training ceiling confirmed; compare J286 result for another skill and individual,J287 J287-R006 frame 79,observed/derived as indicated; single case
+287,crew,bank_training_debit,6600,MU,Actual consolidated debit for four purchases totaling 22 sessions,J287 J287-R006 frame 106,observed/derived as indicated; single case
+287,crew,bank_final_balance,17629,MU,Actual bank balance,J287 J287-R006 frame 106,observed/derived as indicated; single case
+287,trade,reopened_fuel,18.4,display volume,Independent normal-save reopen at depot,J287 J287-R008 frame 15,observed/derived as indicated; single case
+287,trade,reopened_balance,71,MU,Independent normal-save reopen,J287 J287-R008 frame 15,observed/derived as indicated; single case
+287,trade,bank_fine_debit,88200,MU,Bank confirms actual evaluation settlement,J287 J287-R001 frame 194,observed/derived as indicated; single case
+287,trade,bank_combined_sales_credit,1144,MU,Consolidated depot credit after two sales,J287 J287-R001 frame 194,observed/derived as indicated; single case
+287,trade,bank_final_balance,-86983,MU,Verified account balance,J287 J287-R001 frame 194,observed/derived as indicated; single case
+287,crew,reopened_treatment_vitality,93,percent,Fresh independent exam with treatment active,J287 J287-R007 frame 15,observed/derived as indicated; single case
+287,crew,reopened_training_debit,6600,MU,Independent bank verification,J287 J287-R009 frame 6,observed/derived as indicated; single case
+287,crew,reopened_balance,17629,MU,Independent bank verification,J287 J287-R009 frame 6,observed/derived as indicated; single case
+287,crew,reopened_science,250,rating,Independently reopened personnel file,J287 J287-R009 frame 23,observed/derived as indicated; single case
+287,trade,reopened_fine_debit,88200,MU,Independently reopened bank ledger,J287 J287-R010 frame 6,observed/derived as indicated; single case
+287,trade,reopened_sales_credit,1144,MU,Independently reopened aggregate credit,J287 J287-R010 frame 6,observed/derived as indicated; single case
+287,trade,reopened_balance,-86983,MU,Independently reopened indebted branch,J287 J287-R010 frame 6,observed/derived as indicated; single case

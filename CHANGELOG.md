@@ -1,5 +1,10 @@
 # Changelog
 
+## Journal 287 — 2026-12-27 Michigan time
+
+- One validated archive, 10 logged runs, 805 capture rows (805 matches, 0 mismatches, 0 missing), 766 attempted inputs, 81 curated observations.
+- Loaded emergency rescue and specimen sales, science training ceiling, fuel budget, storm exposure and failed hail/prospecting.
+
 ## Journal 286 — 2026-12-27 Michigan time
 
 - One validated archive, 17 logged runs, 1227 capture rows (1227 matches, 0 mismatches, 0 missing), 1031 attempted inputs, 99 curated observations.

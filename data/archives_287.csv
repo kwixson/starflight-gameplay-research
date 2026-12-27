@@ -1,0 +1,2 @@
+journal,archive_filename,research_title,archive_bytes,archive_sha256,zip_crc,run_logs,capture_records,hash_match,hash_mismatch,file_missing,key_attempts,first_utc,last_utc,archive_crc32
+287,Starflight_Journal_287.zip,"Loaded specimen rescue and settlement, skill ceiling contrast, fuel budget and southern weather",4476781,7cd948d6b51bb6586d3607de26d3f0f29e8174f46d6295061c4017cfb81c52b5,pass,10,805,805,0,0,766,2026-12-27T14:27:42.473405+00:00,2026-12-27T14:38:12.222035+00:00,c628c5d2
