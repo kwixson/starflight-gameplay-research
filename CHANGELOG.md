@@ -1,5 +1,10 @@
 # Changelog
 
+## Journal 289 — 2026-12-27 Michigan time
+
+- One validated archive, 11 logged runs, 890 capture rows (890 matches, 0 mismatches, 0 missing), 384 attempted inputs, 75 curated observations.
+- Fractional mineral sales, orbital cargo persistence, two site surveys, orbital treatment and bounded contact and withdrawal trials.
+
 ## Journal 288 — 2026-12-27 Michigan time
 
 - One validated archive, 10 logged runs, 950 capture rows (950 matches, 0 mismatches, 0 missing), 407 attempted inputs, 70 curated observations.

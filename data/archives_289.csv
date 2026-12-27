@@ -1,0 +1,2 @@
+journal,archive_filename,research_title,archive_bytes,archive_sha256,zip_crc,run_logs,capture_records,hash_match,hash_mismatch,file_missing,key_attempts,first_utc,last_utc,archive_crc32
+289,Starflight_Journal_289.zip,"Local exploration, cargo ascent, crew care, withdrawal and fractional trade",4771980,c324eb5bbb00f2a60c8bb4baf0fd2ca962bb6d1a95218e63556d82d012038bf8,pass,11,890,890,0,0,384,2026-12-27T16:29:48.899626+00:00,2026-12-27T16:39:30.179381+00:00,83692acd

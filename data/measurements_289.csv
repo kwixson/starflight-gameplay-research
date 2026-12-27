@@ -1,0 +1,76 @@
+journal,category,metric,value,unit,context,source_reference,qualification
+289,exploration,orbital_bio,25,display rating,Previously recommended orbit 5 in reopened state,J289 J289-R001 frame 11,observed/derived as indicated; single case
+289,exploration,orbital_mineral,20,display rating,Previously recommended orbit 5,J289 J289-R001 frame 11,observed/derived as indicated; single case
+289,exploration,landing_latitude,19,degrees north,Safe descent at longitude 0,J289 J289-R001 frame 41,observed/derived as indicated; single case
+289,crew,vehicle_efficiency_initial,26,percent,Immediately after disembark,J289 J289-R001 frame 48,observed/derived as indicated; single case
+289,crew,vitality_initial,100,percent,Injury message seen; display still 100,J289 J289-R001 frame 48,observed/derived as indicated; single case
+289,crew,vitality_after_surface_exposure,80,percent,Ship location indication unavailable; no movement confirmed,J289 J289-R001 frame 56,observed/derived as indicated; single case
+289,exploration,vehicle_efficiency_after_exposure,13,percent,"Half initial readout, cause not isolated",J289 J289-R001 frame 56,observed/derived as indicated; single case
+289,exploration,weather,electrical storm,category,Local hazard during stationary trial,J289 J289-R001 frame 66,observed/derived as indicated; single case
+289,crew,vitality_during_storm,81,percent,Slight increase before later attack,J289 J289-R001 frame 66,observed/derived as indicated; single case
+289,exploration,lifeform_attack_detected,1,event,"Observed separate attack notification, injury attribution uncertain",J289 J289-R001 frame 73,observed/derived as indicated; single case
+289,mining,zinc_before_ascent,9.0,volume,In ship cargo on surface,J289 J289-R002 frame 11,observed/derived as indicated; single case
+289,mining,titanium_before_ascent,1.6,volume,In ship cargo on surface,J289 J289-R002 frame 11,observed/derived as indicated; single case
+289,navigation,fuel_before_ascent,13.4,volume,In ship cargo on surface,J289 J289-R002 frame 11,observed/derived as indicated; single case
+289,mining,zinc_after_ascent,9.0,volume,Orbital manifest following launch,J289 J289-R002 frame 39,observed/derived as indicated; single case
+289,navigation,fuel_after_ascent,13.4,volume,Displayed unchanged; finer precision not established,J289 J289-R002 frame 39,observed/derived as indicated; single case
+289,mining,zinc_second_orbital_check,9.0,volume,Second cargo check after bridge exit,J289 J289-R002 frame 61,observed/derived as indicated; single case
+289,crew,initial_fresh_vitality,95,rating,Patient under active treatment,J289 J289-R003 frame 18,observed/derived as indicated; single case
+289,crew,durability,6,rating,Doctor exam,J289 J289-R003 frame 18,observed/derived as indicated; single case
+289,crew,followup_fresh_vitality,97,rating,"Patient still under treatment, fresh exam",J289 J289-R003 frame 63,observed/derived as indicated; single case
+289,navigation,initial_energy,14.80,display units,Sector 132 116 and no damage,J289 J289-R004 frame 11,observed/derived as indicated; single case
+289,communication,hail_available,0,boolean,First failed hail after prior contact ended,J289 J289-R004 frame 16,observed/derived as indicated; single case
+289,navigation,energy_after_short_move,14.74,display units,Sector 133 116 motion indication,J289 J289-R004 frame 29,observed/derived as indicated; single case
+289,navigation,energy_after_second_move,14.20,display units,Sector 133 115,J289 J289-R004 frame 37,observed/derived as indicated; single case
+289,combat,shield_available,0,boolean,Attempt refused due to absent equipment,J289 J289-R004 frame 47,observed/derived as indicated; single case
+289,communication,hail_available_after_move,0,boolean,Second failed hail in 133 115 despite motion indications; no contact identification,J289 J289-R004 frame 65,observed/derived as indicated; single case
+289,combat,hull_efficiency,84,percent,Pre-withdrawal damage assessment,J289 J289-R005 frame 15,observed/derived as indicated; single case
+289,combat,estimated_hull_repair,19,hours,Repair estimate only,J289 J289-R005 frame 15,observed/derived as indicated; single case
+289,combat,repair_switch_confirmation,1,boolean,Game requested confirmation before changing existing engine repair,J289 J289-R005 frame 18,observed/derived as indicated; single case
+289,combat,engine_repairs_continued,1,boolean,Declined switch; no repair completion shown,J289 J289-R005 frame 24,observed/derived as indicated; single case
+289,combat,withdrawal_completed,0,boolean,"Same sector, attack continued, engine and sensor bars reduced; failed trial",J289 J289-R005 frame 72,observed/derived as indicated; single case
+289,crew,heavy_wound_notification,1,event,Adverse outcome during brief defensive maneuver,J289 J289-R005 frame 72,observed/derived as indicated; single case
+289,exploration,orbital_gravity,1.80,g,Orbit 3 at sector 175 94,J289 J289-R006 frame 11,observed/derived as indicated; single case
+289,exploration,orbital_atmosphere_density,thin,category,Prior sensor analysis available at reopened checkpoint,J289 J289-R006 frame 11,observed/derived as indicated; single case
+289,exploration,orbital_weather,calm,category,"Global readout, not exact site observation",J289 J289-R006 frame 11,observed/derived as indicated; single case
+289,exploration,site_latitude,9,degrees south,Chosen longitude 0,J289 J289-R006 frame 44,observed/derived as indicated; single case
+289,exploration,surface_energy_initial,100,percent,After landing and disembark,J289 J289-R006 frame 44,observed/derived as indicated; single case
+289,exploration,surface_efficiency_initial,15,percent,Vehicle readout,J289 J289-R006 frame 44,observed/derived as indicated; single case
+289,crew,surface_vitality_initial,100,percent,First vehicle status,J289 J289-R006 frame 44,observed/derived as indicated; single case
+289,exploration,surface_gravity,1.80,g,Local environmental readout matches orbit value,J289 J289-R006 frame 68,observed/derived as indicated; single case
+289,exploration,surface_temperature,temperate,category,Local assessment consistent with broad orbital range,J289 J289-R006 frame 68,observed/derived as indicated; single case
+289,exploration,surface_weather,hazy,category,Local haze versus orbital calm not necessarily contradictory,J289 J289-R006 frame 68,observed/derived as indicated; single case
+289,exploration,surface_ship_distance,6,km,Ship direction NW,J289 J289-R006 frame 68,observed/derived as indicated; single case
+289,crew,surface_vitality_after_short_transect,100,percent,No observed wound,J289 J289-R006 frame 68,observed/derived as indicated; single case
+289,exploration,surface_energy_after_short_transect,98,percent,Display reads 98,J289 J289-R006 frame 68,observed/derived as indicated; single case
+289,trade,initial_balance,6539,MU,Before fractional sale,J289 J289-R007 frame 14,observed/derived as indicated; single case
+289,trade,initial_promethium,2.2,volume,Unit quote 300,J289 J289-R007 frame 31,observed/derived as indicated; single case
+289,trade,promethium_unit_quote,300,MU per volume,Displayed quote,J289 J289-R007 frame 31,observed/derived as indicated; single case
+289,trade,remaining_promethium,1.5,volume,After actual 0.7 sale,J289 J289-R007 frame 39,observed/derived as indicated; single case
+289,trade,balance_after_first_sale,6749,MU,Observed,J289 J289-R007 frame 39,observed/derived as indicated; single case
+289,trade,first_sale_proceeds,210,MU,Derived balance delta; 0.7 times 300,J289 J289-R007 frame 39,observed/derived as indicated; single case
+289,trade,balance_after_remainder,7199,MU,Promethium removed from displayed manifest,J289 J289-R007 frame 48,observed/derived as indicated; single case
+289,trade,second_sale_proceeds,450,MU,Derived balance delta; 1.5 times 300,J289 J289-R007 frame 48,observed/derived as indicated; single case
+289,trade,total_sale_proceeds,660,MU,Derived from total 2.2 volume and balance delta; exact in this case,J289 J289-R007 frame 48,observed/derived as indicated; single case
+289,trade,fuel_after_sales,13.7,volume,Unchanged on display,J289 J289-R007 frame 48,observed/derived as indicated; single case
+289,exploration,reboarded_after_storm,1,boolean,Cockpit returned despite lost ship indication and reported creature attack,J289 J289-R001 frame 85,observed/derived as indicated; single case
+289,exploration,returned_to_orbit,1,boolean,Confirmed launch and orbital view,J289 J289-R001 frame 114,observed/derived as indicated; single case
+289,exploration,return_to_ship_verified,0,boolean,Bounded return attempts did not reach the ship; replay-only,J289 J289-R006 frame 106,observed/derived as indicated; single case
+289,mining,zinc_after_save_reopen,9.0,volume,Independent fresh normal-save reopening in orbit,J289 J289-R008 frame 11,observed/derived as indicated; single case
+289,mining,titanium_after_save_reopen,1.6,volume,Independent orbital manifest,J289 J289-R008 frame 11,observed/derived as indicated; single case
+289,navigation,fuel_after_save_reopen,13.4,volume,Independent orbital manifest,J289 J289-R008 frame 11,observed/derived as indicated; single case
+289,trade,balance_after_save_reopen,7199,MU,Independent reopened depot with promethium absent,J289 J289-R009 frame 17,observed/derived as indicated; single case
+289,trade,remaining_chromium,3.5,volume,Unchanged other commodity,J289 J289-R009 frame 17,observed/derived as indicated; single case
+289,trade,remaining_fuel,13.7,volume,Unchanged fuel,J289 J289-R009 frame 17,observed/derived as indicated; single case
+289,crew,fresh_orbital_vitality,82,rating,Moderately wounded after reboarding and ascent,J289 J289-R001 frame 135,observed/derived as indicated; single case
+289,crew,durability_after_ascent,6,rating,Fresh doctor exam,J289 J289-R001 frame 135,observed/derived as indicated; single case
+289,crew,treatment_initiated,1,boolean,Treatment begun in orbital state,J289 J289-R001 frame 141,observed/derived as indicated; single case
+289,crew,followup_vitality,99,rating,"Fresh exam, still under care",J289 J289-R003 frame 174,observed/derived as indicated; single case
+289,crew,active_treatment_confirmed,1,boolean,Fresh orbital examination reports ongoing treatment at vitality 82,J289 J289-R001 frame 149,observed/derived as indicated; single case
+289,crew,healing_completed_notification,1,event,Observed during passive bridge interval; fresh exam follows,J289 J289-R003 frame 205,observed/derived as indicated; single case
+289,crew,healed_vitality,100,rating,Fresh examination reports no wound,J289 J289-R003 frame 222,observed/derived as indicated; single case
+289,crew,healed_wound_present,0,boolean,Fresh doctor examination,J289 J289-R003 frame 222,observed/derived as indicated; single case
+289,crew,reopened_vitality,82,rating,Fresh exam after save and independent reload,J289 J289-R010 frame 9,observed/derived as indicated; single case
+289,crew,reopened_active_treatment,1,boolean,Fresh exam confirms active treatment in orbit,J289 J289-R010 frame 9,observed/derived as indicated; single case
+289,crew,reopened_healed_vitality,100,rating,"Independent fresh orbital exam, no wound",J289 J289-R011 frame 9,observed/derived as indicated; single case
+289,crew,reopened_wound_present,0,boolean,Independent fresh orbital exam,J289 J289-R011 frame 9,observed/derived as indicated; single case
