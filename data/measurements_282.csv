@@ -1,0 +1,70 @@
+journal,category,metric,value,unit,context,source_reference,qualification
+282,trade,mineral_volume_tungsten,5.1,m³,Pre-sale cargo,J282 J282-R001 frame 33,observed/derived as indicated; single case
+282,trade,mineral_volume_chromium,8.9,m³,Pre-sale cargo,J282 J282-R001 frame 33,observed/derived as indicated; single case
+282,trade,mineral_volume_promethium,4.3,m³,Pre-sale cargo,J282 J282-R001 frame 33,observed/derived as indicated; single case
+282,trade,balance,27684,MU,Before transactions,J282 J282-R001 frame 90,observed/derived as indicated; single case
+282,trade,tungsten_quote,340,MU/m³,Displayed quote,J282 J282-R001 frame 90,observed/derived as indicated; single case
+282,trade,chromium_quote,260,MU/m³,Displayed quote,J282 J282-R001 frame 90,observed/derived as indicated; single case
+282,trade,promethium_quote,300,MU/m³,Displayed quote,J282 J282-R001 frame 90,observed/derived as indicated; single case
+282,trade,balance,29418,MU,After tungsten sale,J282 J282-R001 frame 109,observed/derived as indicated; single case
+282,trade,sale_credit,1734,MU,Derived balance difference,J282 J282-R001 frame 109,observed/derived as indicated; single case
+282,trade,balance,31732,MU,After chromium sale,J282 J282-R001 frame 119,observed/derived as indicated; single case
+282,trade,sale_credit,2314,MU,Derived balance difference,J282 J282-R001 frame 119,observed/derived as indicated; single case
+282,trade,balance,33022,MU,After promethium sale,J282 J282-R001 frame 129,observed/derived as indicated; single case
+282,trade,sale_credit,1290,MU,Derived balance difference,J282 J282-R001 frame 129,observed/derived as indicated; single case
+282,trade,remaining_fuel_lot,13.4,m³,Fuel not sold,J282 J282-R001 frame 129,observed/derived as indicated; single case
+282,trade,total_mineral_volume_sold,18.3,m³,Derived sum of three lots,J282 J282-R001 frame 129,observed/derived as indicated; single case
+282,trade,bank_balance,33022,MU,Independent bank view,J282 J282-R001 frame 164,observed/derived as indicated; single case
+282,trade,trade_depot_credit,5338,MU,Displayed aggregate matching three sale credits,J282 J282-R001 frame 164,observed/derived as indicated; single case
+282,medical,vitality,79,percent,Fresh exam moderate wound active treatment,J282 J282-R002 frame 9,observed/derived as indicated; single case
+282,medical,durability,6,display units,Fresh exam,J282 J282-R002 frame 9,observed/derived as indicated; single case
+282,medical,vitality,79,percent,Fresh exam continuing treatment,J282 J282-R002 frame 24,observed/derived as indicated; single case
+282,medical,vitality,81,percent,Fresh exam slight wound,J282 J282-R002 frame 35,observed/derived as indicated; single case
+282,medical,vitality,83,percent,Fresh exam slight wound,J282 J282-R002 frame 46,observed/derived as indicated; single case
+282,medical,durability,6,display units,Fresh exam,J282 J282-R002 frame 46,observed/derived as indicated; single case
+282,medical,vitality_change,4,percentage points,Derived from frames 9 and 46,J282 J282-R002 frame 46,observed/derived as indicated; single case
+282,medical,vitality,83,percent,Fresh independent reopen,J282 J282-R009 frame 9,observed/derived as indicated; single case
+282,medical,durability,6,display units,Fresh independent reopen,J282 J282-R009 frame 9,observed/derived as indicated; single case
+282,medical,vitality,79,percent,Baseline fresh exam,J282 J282-R003 frame 9,observed/derived as indicated; single case
+282,medical,passive_wait_batches,5,count,No visible prompt change frames 40 to 45,J282 J282-R003 frame 45,observed/derived as indicated; single case
+282,medical,planned_passive_wait,60,seconds,Five 12-second waits while selection pending; not simulation time,J282 J282-R003 frame 45,observed/derived as indicated; single case
+282,medical,vitality,81,percent,Fresh exam after treatment restart; invalid untreated comparator,J282 J282-R003 frame 61,observed/derived as indicated; single case
+282,contact,fuel_reserve,17.80,display units,Before greeting,J282 J282-R004 frame 11,observed/derived as indicated; single case
+282,contact,fuel_demand,3,units,Displayed request,J282 J282-R004 frame 44,observed/derived as indicated; single case
+282,contact,fuel_reserve,17.80,display units,At refusal; not post-attack,J282 J282-R004 frame 56,observed/derived as indicated; single case
+282,combat,hull_green_visible,144,px,Visible bar of 160 px after refusal; not health points,J282 J282-R004 frame 61,observed/derived as indicated; single case
+282,combat,sensor_green_visible,152,px,Visible bar of 160 px after refusal,J282 J282-R004 frame 61,observed/derived as indicated; single case
+282,combat,fuel_reserve,8.70,display units,Damaged source,J282 J282-R005 frame 6,observed/derived as indicated; single case
+282,combat,hull_green_visible,132,px,Baseline visual bar,J282 J282-R005 frame 10,observed/derived as indicated; single case
+282,combat,engine_green_visible,128,px,Baseline visual bar,J282 J282-R005 frame 10,observed/derived as indicated; single case
+282,combat,sensor_green_visible,100,px,Baseline visual bar,J282 J282-R005 frame 10,observed/derived as indicated; single case
+282,combat,communications_green_visible,76,px,Baseline visual bar,J282 J282-R005 frame 10,observed/derived as indicated; single case
+282,combat,hull_green_visible,68,px,Following additional weapon report,J282 J282-R005 frame 41,observed/derived as indicated; single case
+282,combat,engine_green_visible,128,px,Following additional weapon report,J282 J282-R005 frame 41,observed/derived as indicated; single case
+282,combat,sensor_green_visible,84,px,Following additional weapon report,J282 J282-R005 frame 41,observed/derived as indicated; single case
+282,combat,communications_green_visible,72,px,Following additional weapon report,J282 J282-R005 frame 41,observed/derived as indicated; single case
+282,combat,hull_green_visible,128,px,After crew injury report,J282 J282-R006 frame 32,observed/derived as indicated; single case
+282,combat,hull_green_visible,36,px,Failed departure,J282 J282-R006 frame 51,observed/derived as indicated; single case
+282,combat,engine_green_visible,120,px,Failed departure,J282 J282-R006 frame 51,observed/derived as indicated; single case
+282,combat,sensor_green_visible,100,px,Failed departure,J282 J282-R006 frame 51,observed/derived as indicated; single case
+282,combat,communications_green_visible,0,px,No visible green bar,J282 J282-R006 frame 51,observed/derived as indicated; single case
+282,exploration,fuel_reserve,12.30,display units,Before new landing,J282 J282-R007 frame 6,observed/derived as indicated; single case
+282,exploration,vitality,99,percent,Storm,J282 J282-R007 frame 57,observed/derived as indicated; single case
+282,exploration,efficiency,58,percent,Storm,J282 J282-R007 frame 57,observed/derived as indicated; single case
+282,exploration,vehicle_energy,100,percent,Storm,J282 J282-R007 frame 57,observed/derived as indicated; single case
+282,exploration,vitality,34,percent,Creature encounter,J282 J282-R007 frame 62,observed/derived as indicated; single case
+282,exploration,efficiency,29,percent,Creature encounter,J282 J282-R007 frame 62,observed/derived as indicated; single case
+282,exploration,vitality,0,percent,Failed return; formal game-over unverified,J282 J282-R007 frame 69,observed/derived as indicated; single case
+282,exploration,vehicle_energy,100,percent,Failed return,J282 J282-R007 frame 69,observed/derived as indicated; single case
+282,crew,fuel_reserve,13.40,display units,Intact ship,J282 J282-R008 frame 137,observed/derived as indicated; single case
+282,crew,fully_green_component_bars,4,count,No visible red in four bars,J282 J282-R008 frame 150,observed/derived as indicated; single case
+282,crew,vitality,100,percent,Specialist fresh self-exam,J282 J282-R008 frame 175,observed/derived as indicated; single case
+282,crew,durability,8,display units,Specialist,J282 J282-R008 frame 175,observed/derived as indicated; single case
+282,crew,vitality,100,percent,Human fresh exam,J282 J282-R008 frame 182,observed/derived as indicated; single case
+282,crew,durability,6,display units,Human,J282 J282-R008 frame 182,observed/derived as indicated; single case
+282,trade,bank_balance,33022,MU,Independent fresh reopen,J282 J282-R010 frame 6,observed/derived as indicated; single case
+282,trade,trade_depot_credit,5338,MU,Independent fresh reopen,J282 J282-R010 frame 6,observed/derived as indicated; single case
+282,trade,remaining_fuel_lot,13.4,m³,Independent fresh reopen fuel-only manifest,J282 J282-R010 frame 36,observed/derived as indicated; single case
+282,trade,balance,33022,MU,Independent fresh reopen manifest,J282 J282-R010 frame 36,observed/derived as indicated; single case
+282,crew,vitality,100,percent,Independent fresh self-exam,J282 J282-R011 frame 12,observed/derived as indicated; single case
+282,crew,durability,8,display units,Independent fresh self-exam,J282 J282-R011 frame 12,observed/derived as indicated; single case

@@ -1,0 +1,2 @@
+journal,archive_filename,research_title,archive_bytes,archive_sha256,zip_crc,run_logs,capture_records,hash_match,hash_mismatch,file_missing,key_attempts,first_utc,last_utc,archive_crc32
+282,Starflight_Journal_282.zip,"Mineral sale settlement, treatment continuation, contact refusal, hazardous transit and crew exams",4808767,a1f65fea92432c1e6ed6952a484b8e91234444418ce11567bf2393c41ddca46c,pass,11,815,815,0,0,448,2026-12-27T09:24:04.430861+00:00,2026-12-27T09:35:43.784351+00:00,9ba0e188

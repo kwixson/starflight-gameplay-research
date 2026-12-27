@@ -1,5 +1,10 @@
 # Changelog
 
+## Journal 282 — 2026-12-27 Michigan time
+
+- One validated archive, 11 logged runs, 815 capture rows (815 matches, 0 mismatches, 0 missing), 448 attempted inputs, 69 curated observations.
+- Mineral settlement, treatment continuation, adverse contact and hazardous transit, surface excursion and further crew examinations.
+
 ## Journal 281 — 2026-12-27 Michigan time
 
 - One validated archive, 13 logged runs, 924 capture rows (924 matches, 0 mismatches, 0 missing), 1056 attempted inputs, 56 curated observations.
