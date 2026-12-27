@@ -1,5 +1,10 @@
 # Changelog
 
+## Journal 290 — 2026-12-27 Michigan time
+
+- One validated archive, 14 logged runs, 1049 capture rows (1049 matches, 0 mismatches, 0 missing), 601 attempted inputs, 89 curated observations.
+- Fractional fuel trade, site surveys, bounded navigation, historical inquiry and defensive readiness.
+
 ## Journal 289 — 2026-12-27 Michigan time
 
 - One validated archive, 11 logged runs, 890 capture rows (890 matches, 0 mismatches, 0 missing), 384 attempted inputs, 75 curated observations.

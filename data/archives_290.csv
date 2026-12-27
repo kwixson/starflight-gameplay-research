@@ -1,0 +1,2 @@
+journal,archive_filename,research_title,archive_bytes,archive_sha256,zip_crc,run_logs,capture_records,hash_match,hash_mismatch,file_missing,key_attempts,first_utc,last_utc,archive_crc32
+290,Starflight_Journal_290.zip,"Fieldwork, local surveys, contact, defensive readiness and trade",6015346,d00a3d96280033d42a0732ccec3154cd6a78382c9a721294466936045d86c2d2,pass,14,1049,1049,0,0,601,2026-12-27T17:27:50.588719+00:00,2026-12-27T17:39:45.798554+00:00,65c75275

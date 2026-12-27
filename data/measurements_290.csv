@@ -1,0 +1,90 @@
+journal,category,metric,value,unit,context,source_reference,qualification
+290,trade,initial_balance,7199,MU,depot sell manifest,J290 J290-R001 frame 17,observed/derived as indicated; single case
+290,trade,initial_chromium,3.5,volume,inherited cargo,J290 J290-R001 frame 17,observed/derived as indicated; single case
+290,trade,chromium_sell_quote,260,MU per volume,displayed quote,J290 J290-R001 frame 17,observed/derived as indicated; single case
+290,trade,initial_fuel,13.7,volume,inherited cargo,J290 J290-R001 frame 17,observed/derived as indicated; single case
+290,trade,fuel_sell_quote,1000,MU per volume,displayed quote,J290 J290-R001 frame 17,observed/derived as indicated; single case
+290,trade,fuel_after_sale,13.6,volume,actual fractional sale,J290 J290-R001 frame 29,observed/derived as indicated; single case
+290,trade,balance_after_fuel_sale,7299,MU,actual sale,J290 J290-R001 frame 29,observed/derived as indicated; single case
+290,trade,fuel_sale_receipt,100,MU,derived from f17 balance,J290 J290-R001 frame 29,observed/derived as indicated; single case
+290,trade,fuel_buy_quote,1000,MU per volume,displayed quote,J290 J290-R001 frame 43,observed/derived as indicated; single case
+290,trade,fuel_after_purchase,14.0,volume,actual purchase,J290 J290-R001 frame 50,observed/derived as indicated; single case
+290,trade,balance_after_fuel_purchase,6899,MU,actual purchase,J290 J290-R001 frame 50,observed/derived as indicated; single case
+290,trade,fuel_purchase_debit,400,MU,derived from f29 balance,J290 J290-R001 frame 50,observed/derived as indicated; single case
+290,trade,fuel_buy_sell_unit_spread,0,MU per volume,derived from displayed quotes and actual receipts f17 f29 f43 f50,J290 J290-R001 frame 50,observed/derived as indicated; single case
+290,trade,chromium_before_sale,3.5,volume,fuel purchase did not change chromium,J290 J290-R001 frame 67,observed/derived as indicated; single case
+290,trade,chromium_after_first_sale,3.4,volume,actual 0.1 sale,J290 J290-R001 frame 74,observed/derived as indicated; single case
+290,trade,balance_after_first_chromium_sale,6925,MU,actual sale,J290 J290-R001 frame 74,observed/derived as indicated; single case
+290,trade,chromium_first_receipt,26,MU,derived from f67,J290 J290-R001 frame 74,observed/derived as indicated; single case
+290,trade,chromium_after_second_sale,3.2,volume,actual 0.2 sale,J290 J290-R001 frame 87,observed/derived as indicated; single case
+290,trade,balance_after_second_chromium_sale,6977,MU,actual sale,J290 J290-R001 frame 87,observed/derived as indicated; single case
+290,trade,chromium_second_receipt,52,MU,derived from f74,J290 J290-R001 frame 87,observed/derived as indicated; single case
+290,trade,net_session_balance_change,-222,MU,derived from f17,J290 J290-R001 frame 87,observed/derived as indicated; single case
+290,crew,initial_vitality,100,percent,fresh examination no wound,J290 J290-R002 frame 12,observed/derived as indicated; single case
+290,crew,durability,6,rating,fresh examination,J290 J290-R002 frame 12,observed/derived as indicated; single case
+290,exploration,site_latitude,-81,degrees,different southern site,J290 J290-R002 frame 87,observed/derived as indicated; single case
+290,exploration,site_longitude,98,degrees east,different southern site,J290 J290-R002 frame 87,observed/derived as indicated; single case
+290,crew,surface_vitality_initial,100,percent,thunderstorm present,J290 J290-R002 frame 92,observed/derived as indicated; single case
+290,exploration,vehicle_efficiency_initial,34,percent,storm,J290 J290-R002 frame 92,observed/derived as indicated; single case
+290,exploration,site_gravity,2.50,g,map report,J290 J290-R002 frame 96,observed/derived as indicated; single case
+290,crew,storm_vitality,92,percent,associated injury; causality not isolated,J290 J290-R002 frame 96,observed/derived as indicated; single case
+290,crew,followup_vitality,93,percent,still on surface,J290 J290-R002 frame 111,observed/derived as indicated; single case
+290,exploration,vehicle_efficiency_rain,52,percent,rain replaced thunderstorm,J290 J290-R002 frame 119,observed/derived as indicated; single case
+290,crew,return_vitality,92,percent,rain and movement; no controlled attribution,J290 J290-R002 frame 130,observed/derived as indicated; single case
+290,exploration,return_vehicle_energy,99,percent,at ship,J290 J290-R002 frame 130,observed/derived as indicated; single case
+290,exploration,return_ship_distance,0,km,reboarded subsequently f141,J290 J290-R002 frame 130,observed/derived as indicated; single case
+290,exploration,return_vehicle_efficiency,44,percent,"same rain report, variability",J290 J290-R002 frame 130,observed/derived as indicated; single case
+290,mining,initial_fuel,17.6,volume,inherited cargo,J290 J290-R003 frame 6,observed/derived as indicated; single case
+290,exploration,site_latitude,-39,degrees,new safe landing,J290 J290-R003 frame 31,observed/derived as indicated; single case
+290,exploration,site_longitude,-43,degrees east,new safe landing,J290 J290-R003 frame 31,observed/derived as indicated; single case
+290,mining,initial_vehicle_efficiency,14,percent,"haze, no cargo",J290 J290-R003 frame 36,observed/derived as indicated; single case
+290,crew,initial_vitality,100,percent,surface status,J290 J290-R003 frame 36,observed/derived as indicated; single case
+290,exploration,site_gravity,1.07,g,"temperate site, coarse sand, different from apparent blue rendering",J290 J290-R003 frame 41,observed/derived as indicated; single case
+290,mining,transect_distance,5,km,distance to ship northwest,J290 J290-R003 frame 73,observed/derived as indicated; single case
+290,mining,transect_vehicle_energy,97,percent,short field transect,J290 J290-R003 frame 73,observed/derived as indicated; single case
+290,crew,transect_vitality,100,percent,remained full,J290 J290-R003 frame 73,observed/derived as indicated; single case
+290,mining,surface_items_visible,0,count,"cargo listing empty at sampled point, no acquisition",J290 J290-R003 frame 78,observed/derived as indicated; single case
+290,mining,final_fuel,17.2,volume,fresh orbital manifest,J290 J290-R003 frame 119,observed/derived as indicated; single case
+290,mining,net_fuel_change,-0.4,volume,"derived from f6, includes ascent and descent",J290 J290-R003 frame 119,observed/derived as indicated; single case
+290,navigation,initial_energy,13.70,displayed units,"sector 155,114",J290 J290-R004 frame 6,observed/derived as indicated; single case
+290,navigation,map_destination_distance,8,displayed units,map preview not actual transit,J290 J290-R004 frame 39,observed/derived as indicated; single case
+290,navigation,map_predicted_fuel,3,displayed units,"selected destination 159,123; not realized",J290 J290-R004 frame 39,observed/derived as indicated; single case
+290,navigation,final_energy,12.60,displayed units,"sector 156,116",J290 J290-R004 frame 97,observed/derived as indicated; single case
+290,navigation,energy_change,-1.10,displayed units,derived from f6,J290 J290-R004 frame 97,observed/derived as indicated; single case
+290,communication,identified_contact,0,count,hails at start and endpoint found none,J290 J290-R004 frame 97,observed/derived as indicated; single case
+290,crew,surface_vitality,83,percent,inherited wound checkpoint,J290 J290-R005 frame 11,observed/derived as indicated; single case
+290,exploration,vehicle_efficiency,34,percent,fog,J290 J290-R005 frame 11,observed/derived as indicated; single case
+290,exploration,vehicle_energy,99,percent,one kilometer return,J290 J290-R005 frame 17,observed/derived as indicated; single case
+290,exploration,vehicle_efficiency_return,36,percent,fog,J290 J290-R005 frame 17,observed/derived as indicated; single case
+290,combat,ship_energy,11.70,displayed units,undamaged orbit after ascent,J290 J290-R005 frame 96,observed/derived as indicated; single case
+290,combat,shield_activation_success,0,binary,explicit equipment absence,J290 J290-R005 frame 96,observed/derived as indicated; single case
+290,combat,weapon_arming_success,0,binary,explicit equipment absence,J290 J290-R005 frame 96,observed/derived as indicated; single case
+290,story,sector_x,175,coordinate,recorded transmission source,J290 J290-R006 frame 6,observed/derived as indicated; single case
+290,story,sector_y,94,coordinate,recorded transmission source,J290 J290-R006 frame 6,observed/derived as indicated; single case
+290,exploration,orbit_number,3,number,not the stated first planet,J290 J290-R006 frame 73,observed/derived as indicated; single case
+290,exploration,gravity,1.80,g,frozen world,J290 J290-R006 frame 73,observed/derived as indicated; single case
+290,exploration,biosphere_indicator,14,displayed index,sensor reading,J290 J290-R006 frame 73,observed/derived as indicated; single case
+290,exploration,mineral_indicator,14,displayed index,sensor reading,J290 J290-R006 frame 73,observed/derived as indicated; single case
+290,exploration,ecosphere_inner,1,orbit,M-class slightly unstable star,J290 J290-R006 frame 85,observed/derived as indicated; single case
+290,exploration,ecosphere_outer,3,orbit,M-class slightly unstable star,J290 J290-R006 frame 85,observed/derived as indicated; single case
+290,exploration,biosphere_indicator,34,displayed index,"sector 123,101",J290 J290-R007 frame 10,observed/derived as indicated; single case
+290,exploration,mineral_indicator,20,displayed index,"sector 123,101",J290 J290-R007 frame 10,observed/derived as indicated; single case
+290,exploration,orbit_number,2,number,predominantly liquid,J290 J290-R007 frame 15,observed/derived as indicated; single case
+290,exploration,gravity,2.50,g,"moderate weather, temperate to searing",J290 J290-R007 frame 15,observed/derived as indicated; single case
+290,navigation,ship_energy,12.90,displayed units,damage none,J290 J290-R007 frame 20,observed/derived as indicated; single case
+290,exploration,ecosphere_inner,2,orbit,K-class slightly unstable star,J290 J290-R007 frame 35,observed/derived as indicated; single case
+290,exploration,ecosphere_outer,4,orbit,K-class slightly unstable star,J290 J290-R007 frame 35,observed/derived as indicated; single case
+290,exploration,new_orbit_confirmed,0,binary,"bounded departure, no new planet confirmed",J290 J290-R007 frame 72,observed/derived as indicated; single case
+290,navigation,reopened_energy,12.60,displayed units,"verified fresh recovery sector 156,116",J290 J290-R008 frame 6,observed/derived as indicated; single case
+290,combat,reopened_energy,11.70,displayed units,"verified fresh orbital recovery, weapons unarmed and shields down",J290 J290-R009 frame 6,observed/derived as indicated; single case
+290,crew,orbital_vitality,93,percent,fresh slightly wounded exam following return,J290 J290-R002 frame 183,observed/derived as indicated; single case
+290,crew,treatment_initiated,1,binary,doctor initiated treatment,J290 J290-R002 frame 188,observed/derived as indicated; single case
+290,crew,treatment_confirmed,1,binary,"fresh examination 93 vitality, active treatment",J290 J290-R002 frame 194,observed/derived as indicated; single case
+290,trade,reopened_balance,6977,MU,fresh depot manifest,J290 J290-R010 frame 17,observed/derived as indicated; single case
+290,trade,reopened_fuel,14.0,volume,fresh depot manifest,J290 J290-R010 frame 17,observed/derived as indicated; single case
+290,trade,reopened_chromium,3.2,volume,fresh depot manifest,J290 J290-R010 frame 17,observed/derived as indicated; single case
+290,exploration,reopened_ecosphere_outer,3,orbit,"fresh M-class sector 175,94",J290 J290-R011 frame 6,observed/derived as indicated; single case
+290,exploration,reopened_ecosphere_outer,4,orbit,"fresh K-class sector 123,101",J290 J290-R012 frame 6,observed/derived as indicated; single case
+290,mining,reopened_fuel,17.2,volume,"fresh orbital manifest, no new mineral",J290 J290-R013 frame 12,observed/derived as indicated; single case
+290,crew,reopened_vitality,93,percent,fresh orbital exam,J290 J290-R014 frame 10,observed/derived as indicated; single case
+290,crew,reopened_treatment,1,binary,active treatment confirmed,J290 J290-R014 frame 10,observed/derived as indicated; single case
