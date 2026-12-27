@@ -1,0 +1,2 @@
+journal,archive_filename,research_title,archive_bytes,archive_sha256,zip_crc,run_logs,capture_records,hash_match,hash_mismatch,file_missing,key_attempts,first_utc,last_utc,archive_crc32
+294,Starflight_Journal_294.zip,"Crew, commodity settlement, contact, readiness, exploration and station fieldwork",3952497,a82bb0f7e77acddfa3433ec5808855f96963d45f15dda04d9f05e6dd1ba0abfe,pass,12,705,705,0,0,554,2026-12-27T21:28:11.825041+00:00,2026-12-27T21:37:08.731829+00:00,b7f39fb9

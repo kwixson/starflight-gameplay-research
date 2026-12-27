@@ -1,0 +1,68 @@
+journal,category,metric,value,unit,context,source_reference,qualification
+294,crew,navigation_before,200,skill,Human file 1 baseline,J294 J294-R001 frame 6,observed/derived as indicated; single case
+294,crew,engineering_before,30,skill,Human file 1 baseline,J294 J294-R001 frame 6,observed/derived as indicated; single case
+294,crew,learning_rate,9,display units,Same personnel file,J294 J294-R001 frame 6,observed/derived as indicated; single case
+294,crew,engineering_training_unit_cost,300,MU/session,Quoted per session,J294 J294-R001 frame 13,observed/derived as indicated; single case
+294,crew,engineering_training_limit,19,sessions,Quoted maximum,J294 J294-R001 frame 13,observed/derived as indicated; single case
+294,crew,balance_before_training,21829,MU,Before purchase,J294 J294-R001 frame 13,observed/derived as indicated; single case
+294,crew,engineering_after,200,skill,Completed purchase of 19 sessions,J294 J294-R001 frame 20,observed/derived as indicated; single case
+294,crew,engineering_gain,170,skill,Derived 200 minus 30; not 171,J294 J294-R001 frame 20,observed/derived as indicated; single case
+294,crew,navigation_after,200,skill,Second skill remained at cap,J294 J294-R001 frame 20,observed/derived as indicated; single case
+294,crew,additional_engineering_allowed,0,sessions,Maximum attained refusal,J294 J294-R001 frame 27,observed/derived as indicated; single case
+294,crew,balance_after_training,16129,MU,Medicine quote after purchase,J294 J294-R001 frame 39,observed/derived as indicated; single case
+294,crew,training_debit,5700,MU,Derived from balance difference and 19 times 300,J294 J294-R001 frame 39,observed/derived as indicated; single case
+294,crew,medicine_training_limit,19,sessions,Quote only not purchased,J294 J294-R001 frame 39,observed/derived as indicated; single case
+294,trade,chromium_before,3.5,cargo units,Depot sale inventory,J294 J294-R002 frame 12,observed/derived as indicated; single case
+294,trade,chromium_sale_price,260,MU/unit,Displayed,J294 J294-R002 frame 12,observed/derived as indicated; single case
+294,trade,balance_before,7199,MU,Displayed,J294 J294-R002 frame 12,observed/derived as indicated; single case
+294,trade,chromium_sale_quantity,2.0,cargo units,Derived from 3.5 minus 1.5; prompt f26,J294 J294-R002 frame 32,observed/derived as indicated; single case
+294,trade,chromium_after,1.5,cargo units,Sale completed,J294 J294-R002 frame 32,observed/derived as indicated; single case
+294,trade,balance_after,7719,MU,Sale completed,J294 J294-R002 frame 32,observed/derived as indicated; single case
+294,trade,bank_sale_credit,520,MU,Bank entry corroborates derived 2 times 260,J294 J294-R002 frame 55,observed/derived as indicated; single case
+294,field,fuel_before_walk,12.5,cargo units,Older landed checkpoint,J294 J294-R003 frame 6,observed/derived as indicated; single case
+294,field,rover_vitality,98,percent,Thunderstorm on disembark; no causal estimate,J294 J294-R003 frame 13,observed/derived as indicated; single case
+294,field,rover_energy,100,percent,Observed during thunderstorm,J294 J294-R003 frame 13,observed/derived as indicated; single case
+294,field,rover_efficiency,11,display units,Observed during thunderstorm,J294 J294-R003 frame 13,observed/derived as indicated; single case
+294,readiness,energy_baseline,9.00,energy units,Same-source paired trial shields down,J294 J294-R004 frame 6,observed/derived as indicated; single case
+294,readiness,energy_armed,9.00,energy units,After weapons armed,J294 J294-R004 frame 19,observed/derived as indicated; single case
+294,readiness,energy_after_idle_armed,9.00,energy units,No opponent or shot; 10 passive intervals,J294 J294-R004 frame 29,observed/derived as indicated; single case
+294,readiness,energy_after_disarm,9.00,energy units,No damage displayed,J294 J294-R004 frame 41,observed/derived as indicated; single case
+294,readiness,energy_fresh_status,9.00,energy units,Fresh role status after disarm,J294 J294-R004 frame 59,observed/derived as indicated; single case
+294,exploration,ecosphere_inner,4,displayed orbit index,F-class star analysis,J294 J294-R005 frame 6,observed/derived as indicated; single case
+294,exploration,ecosphere_outer,6,displayed orbit index,F-class star analysis,J294 J294-R005 frame 6,observed/derived as indicated; single case
+294,exploration,sensor_target_acquired,0,boolean,Attempted candidate position,J294 J294-R005 frame 25,observed/derived as indicated; single case
+294,exploration,sensor_target_acquired,0,boolean,Different candidate position,J294 J294-R005 frame 31,observed/derived as indicated; single case
+294,exploration,sensor_target_acquired,0,boolean,Failed bounded attempt,J294 J294-R005 frame 46,observed/derived as indicated; single case
+294,mining,chromium_before,8.9,cargo units,Ship manifest,J294 J294-R006 frame 6,observed/derived as indicated; single case
+294,mining,tungsten_before,5.1,cargo units,Ship manifest,J294 J294-R006 frame 6,observed/derived as indicated; single case
+294,mining,promethium_before,4.3,cargo units,Ship manifest,J294 J294-R006 frame 6,observed/derived as indicated; single case
+294,mining,rover_start_energy,100,percent,Hazy conditions,J294 J294-R006 frame 13,observed/derived as indicated; single case
+294,mining,rover_outbound_energy,94,percent,45 N 17 W,J294 J294-R006 frame 29,observed/derived as indicated; single case
+294,mining,distance_to_ship,13,km,Ship southwest,J294 J294-R006 frame 29,observed/derived as indicated; single case
+294,mining,rover_return_energy,88,percent,43 N 19 W,J294 J294-R006 frame 35,observed/derived as indicated; single case
+294,mining,rover_return_vitality,100,percent,No observed injury,J294 J294-R006 frame 35,observed/derived as indicated; single case
+294,mining,rover_return_cargo,0,cargo units,No material collected,J294 J294-R006 frame 35,observed/derived as indicated; single case
+294,mining,chromium_after,8.9,cargo units,Boarded; manifest unchanged,J294 J294-R006 frame 47,observed/derived as indicated; single case
+294,station,new_colony_recommendations,0,displayed count,This docked checkpoint only; not J292 adjudication,J294 J294-R007 frame 88,observed/derived as indicated; single case
+294,story,initial_mission_funding,12000,MU,Historical notice describes starting funds and suggested use; not current balance,J294 J294-R007 frame 101,observed/derived as indicated; single case
+294,communication,tribute_requested,3,energy crystals,Fresh yes/no demand during reopened contact,J294 J294-R008 frame 63,observed/derived as indicated; single case
+294,communication,energy_before_tribute,17.80,energy units,Before yes,J294 J294-R008 frame 63,observed/derived as indicated; single case
+294,communication,energy_after_tribute,14.80,energy units,After yes; derived difference 3.00,J294 J294-R008 frame 65,observed/derived as indicated; single case
+294,communication,cargo_after_tribute,14,percent,Previously 17 percent,J294 J294-R008 frame 65,observed/derived as indicated; single case
+294,communication,damage_after_reply,0,displayed damage,No damage after negative answer to affiliation question,J294 J294-R008 frame 76,observed/derived as indicated; single case
+294,readiness,energy_baseline,9.00,energy units,Same source unarmed control,J294 J294-R009 frame 6,observed/derived as indicated; single case
+294,readiness,energy_after_idle_unarmed,9.00,energy units,Shields down; no shots,J294 J294-R009 frame 41,observed/derived as indicated; single case
+294,readiness,energy_fresh_status,9.00,energy units,Fresh scan at date 08.01,J294 J294-R009 frame 47,observed/derived as indicated; single case
+294,exploration,fuel_before_site_attempt,10.5,cargo units,Polar orbital checkpoint,J294 J294-R010 frame 6,observed/derived as indicated; single case
+294,persistence,engineering_reopen,200,skill,Normal save independent process,J294 J294-R011 frame 6,observed/derived as indicated; single case
+294,persistence,navigation_reopen,200,skill,Normal save independent process,J294 J294-R011 frame 6,observed/derived as indicated; single case
+294,persistence,balance_reopen,7719,MU,Independent bank display,J294 J294-R012 frame 6,observed/derived as indicated; single case
+294,persistence,sale_credit_reopen,520,MU,Independent bank transaction,J294 J294-R012 frame 6,observed/derived as indicated; single case
+294,exploration,orbital_initial_latitude,84,degrees north,Checkpoint display,J294 J294-R010 frame 6,observed/derived as indicated; single case
+294,exploration,landing_latitude,49,degrees north,New safe descent completed,J294 J294-R010 frame 74,observed/derived as indicated; single case
+294,exploration,landing_longitude,6,degrees east,New safe descent completed,J294 J294-R010 frame 74,observed/derived as indicated; single case
+294,field,rover_energy,100,percent,Electrical storm on disembark,J294 J294-R010 frame 81,observed/derived as indicated; single case
+294,field,rover_efficiency,20,percent,Electrical storm on disembark,J294 J294-R010 frame 81,observed/derived as indicated; single case
+294,field,crew_vitality,89,percent,No before-condition medical control,J294 J294-R010 frame 81,observed/derived as indicated; single case
+294,field,rover_cargo,1,percent full,Initial display; no collection attempted,J294 J294-R010 frame 81,observed/derived as indicated; single case
+294,communication,energy_after_ending,14.80,energy units,Encounter terminated no shot or damage displayed,J294 J294-R008 frame 97,observed/derived as indicated; single case

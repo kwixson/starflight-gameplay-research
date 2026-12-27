@@ -1,5 +1,10 @@
 # Changelog
 
+## Journal 294 — 2026-12-27 Michigan time
+
+- One validated archive, 12 logged runs, 705 capture rows (705 matches, 0 mismatches, 0 missing), 554 attempted inputs, 67 curated observations.
+- Trade settlement, crew, contact, readiness, exploration and station fieldwork.
+
 ## Journal 293 — 2026-12-27 Michigan time
 
 - One validated archive, 11 logged runs, 548 capture rows (548 matches, 0 mismatches, 0 missing), 415 attempted inputs, 60 curated observations.
