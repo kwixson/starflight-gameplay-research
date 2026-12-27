@@ -1,0 +1,2 @@
+journal,archive_filename,research_title,archive_bytes,archive_sha256,zip_crc,run_logs,capture_records,hash_match,hash_mismatch,file_missing,key_attempts,first_utc,last_utc,archive_crc32
+292,Starflight_Journal_292.zip,"Fresh status defensive comparison, mining, communication, training, trade and exploration",4549989,e577ae161ebb5631f5278139e0087eed995be5e2cb202ad20f322ffd9b527654,pass,13,736,736,0,0,836,2026-12-27T19:26:04.855663+00:00,2026-12-27T19:36:57.686373+00:00,0bd3a843

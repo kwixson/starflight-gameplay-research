@@ -1,0 +1,50 @@
+journal,category,metric,value,unit,context,source_reference,qualification
+292,defense,starting fuel,8.90,displayed units,matched stationary checkpoint before shields raised; unarmed and undamaged,J292 J292-R001 frame 11,observed/derived as indicated; single case
+292,defense,starting fuel,8.90,displayed units,same source and date; unarmed and undamaged,J292 J292-R002 frame 11,observed/derived as indicated; single case
+292,defense,status before explicit refresh,8.90,displayed units,shields up at date 08.00,J292 J292-R001 frame 23,observed/derived as indicated; single case
+292,defense,status before explicit refresh,8.90,displayed units,shields down at date 08.00,J292 J292-R002 frame 23,observed/derived as indicated; single case
+292,defense,fresh shield-up fuel,8.80,displayed units,fresh Science Status at date 08.00,J292 J292-R001 frame 27,observed/derived as indicated; single case
+292,defense,fresh shield-down fuel,8.90,displayed units,matched date and sector,J292 J292-R002 frame 27,observed/derived as indicated; single case
+292,defense,refreshed shield-up fuel,8.20,displayed units,after matched passive waits at date 08.06,J292 J292-R001 frame 47,observed/derived as indicated; single case
+292,defense,refreshed shield-down fuel,8.90,displayed units,same displayed date and sector,J292 J292-R002 frame 47,observed/derived as indicated; single case
+292,defense,additional decline during passive interval,0.60,displayed units,derived from 8.80 minus 8.20; control f27 and f47 unchanged,J292 J292-R001 frame 47,observed/derived as indicated; single case
+292,defense,fuel after lowering shield,8.10,displayed units,date 08.07; post-interval elapsed time confounds any drop-specific cost,J292 J292-R001 frame 58,observed/derived as indicated; single case
+292,defense,control fuel,8.90,displayed units,date 08.07,J292 J292-R002 frame 58,observed/derived as indicated; single case
+292,defense,reopened fuel,8.10,displayed units,both shields down; no damage; sector 127 107,J292 J292-R010 frame 6,observed/derived as indicated; single case
+292,defense,reopened fuel,8.90,displayed units,matched date 08.08,J292 J292-R011 frame 6,observed/derived as indicated; single case
+292,mining,rover energy at departure,100,percent,cargo empty; vitality 100,J292 J292-R003 frame 14,observed/derived as indicated; single case
+292,exploration,gravity,0.04,G,resumed previously sampled planet,J292 J292-R003 frame 26,observed/derived as indicated; single case
+292,mining,first empty position distance,5,km,43 N 18 W; energy 97%; surface cargo list empty,J292 J292-R003 frame 43,observed/derived as indicated; single case
+292,mining,second empty position distance,8,km,42 N 18 W; energy 94%; no accessible mineral item listed,J292 J292-R003 frame 53,observed/derived as indicated; single case
+292,mining,third empty position distance,1,km,43 N 19 W; energy 91%; surface cargo list empty,J292 J292-R003 frame 63,observed/derived as indicated; single case
+292,mining,return distance,0,km,automatic transfer and rover refueling,J292 J292-R003 frame 70,observed/derived as indicated; single case
+292,mining,retained tungsten volume,5.1,cubic meters,matches starting ship inventory,J292 J292-R003 frame 80,observed/derived as indicated; single case
+292,mining,retained chromium volume,8.9,cubic meters,matches starting ship inventory,J292 J292-R003 frame 80,observed/derived as indicated; single case
+292,mining,retained promethium volume,4.3,cubic meters,matches starting ship inventory,J292 J292-R003 frame 80,observed/derived as indicated; single case
+292,mining,retained fuel volume,13.4,cubic meters,same displayed ship fuel; no new mineral,J292 J292-R003 frame 80,observed/derived as indicated; single case
+292,communication,response ordinal,1,reply,self-topic initial deferential wording; historical origin information,J292 J292-R004 frame 23,observed/derived as indicated; single case
+292,communication,response ordinal,2,reply,same topic after friendly selection; assigned duty information,J292 J292-R004 frame 36,observed/derived as indicated; single case
+292,communication,response ordinal,3,reply,same topic after restoring deferential wording; environmental history information,J292 J292-R004 frame 60,observed/derived as indicated; single case
+292,communication,fuel after three replies,15.40,displayed units,unchanged displayed fuel; no damage; conversation still active,J292 J292-R004 frame 60,observed/derived as indicated; single case
+292,crew,human navigation starting skill,30,skill points,file 1; learning rating 9,J292 J292-R005 frame 24,observed/derived as indicated; single case
+292,crew,training starting balance,27529,MU,session price 300,J292 J292-R005 frame 29,observed/derived as indicated; single case
+292,crew,skill after two sessions,48,skill points,gain 18,J292 J292-R005 frame 34,observed/derived as indicated; single case
+292,crew,balance after first two sessions,26929,MU,600 debit compared with initial quote,J292 J292-R005 frame 38,observed/derived as indicated; single case
+292,crew,skill after four sessions,66,skill points,gain 36 total; science remains 59,J292 J292-R005 frame 43,observed/derived as indicated; single case
+292,crew,reopened navigation skill,66,skill points,independent normal-save verification,J292 J292-R009 frame 12,observed/derived as indicated; single case
+292,crew,reopened balance,26329,MU,1200 total debit for four sessions,J292 J292-R009 frame 17,observed/derived as indicated; single case
+292,trade,requested cobalt volume first trial,0.05,cubic meters,numeric entry visible before submission; starting balance 7809,J292 J292-R006 frame 22,observed/derived as indicated; single case
+292,trade,volume after first trial,0.0,cubic meters,balance 7809; no purchase observed,J292 J292-R006 frame 27,observed/derived as indicated; single case
+292,trade,requested cobalt volume second trial,0.15,cubic meters,numeric entry visible before submission; unit price 160,J292 J292-R006 frame 34,observed/derived as indicated; single case
+292,trade,volume after second trial,0.1,cubic meters,purchase net debit 16 MU,J292 J292-R006 frame 38,observed/derived as indicated; single case
+292,trade,balance after second trial,7793,MU,independent sell manifest shows owned volume 0.1,J292 J292-R006 frame 45,observed/derived as indicated; single case
+292,trade,reopened cobalt volume,0.1,cubic meters,balance 7793; no sale performed,J292 J292-R012 frame 11,observed/derived as indicated; single case
+292,exploration,recommendation confirmation prompt,1,prompt,existing severely hot low-gravity planet,J292 J292-R007 frame 14,observed/derived as indicated; single case
+292,exploration,recommendation logged,1,submission,player-created trial label; no qualification or station decision yet,J292 J292-R007 frame 31,observed/derived as indicated; single case
+292,exploration,home system reached,1,transition,125 100; after leaving orbit,J292 J292-R007 frame 45,observed/derived as indicated; single case
+292,exploration,visible orbital tracks,3,tracks,M-class star at 175 94; no new contact,J292 J292-R008 frame 12,observed/derived as indicated; single case
+292,exploration,sensor target acquired,0,target,empty result,J292 J292-R008 frame 31,observed/derived as indicated; single case
+292,exploration,new orbit acquired,0,orbit,bounded in-system movement; no new historical site reached,J292 J292-R008 frame 70,observed/derived as indicated; single case
+292,exploration,station approach prompt,1,prompt,docking opportunity appeared followed by range-loss notice,J292 J292-R007 frame 84,observed/derived as indicated; single case
+292,exploration,successful docking,0,dock,bounded approach ended outside docking range; no station assessment,J292 J292-R007 frame 114,observed/derived as indicated; single case
+292,exploration,reopened home approach,1,checkpoint,home sector 125 100 and range messages visible; recommendation persistence not independently established,J292 J292-R013 frame 6,observed/derived as indicated; single case
