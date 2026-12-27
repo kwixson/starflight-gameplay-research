@@ -1,5 +1,10 @@
 # Changelog
 
+## Journal 286 — 2026-12-27 Michigan time
+
+- One validated archive, 17 logged runs, 1227 capture rows (1227 matches, 0 mismatches, 0 missing), 1031 attempted inputs, 99 curated observations.
+- Training ceiling, resale recovery, ore reversibility, storm exposure, defensive state and persistent player log.
+
 ## Journal 285 — 2026-12-27 Michigan time
 
 - One validated archive, 15 logged runs, 1123 capture rows (1123 matches, 0 mismatches, 0 missing), 871 attempted inputs, 94 curated observations.

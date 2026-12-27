@@ -1,0 +1,2 @@
+journal,archive_filename,research_title,archive_bytes,archive_sha256,zip_crc,run_logs,capture_records,hash_match,hash_mismatch,file_missing,key_attempts,first_utc,last_utc,archive_crc32
+286,Starflight_Journal_286.zip,"Training ceiling, resale recovery, ore reversibility, weather injury and personal log persistence",7291275,d3c19df635d9d4ec3a1e830a35d26a9e18ff5818c817d8d159893186eed05496,pass,17,1227,1227,0,0,1031,2026-12-27T13:20:59.963452+00:00,2026-12-27T13:35:37.267297+00:00,bae4ca10

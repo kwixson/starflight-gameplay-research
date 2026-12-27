@@ -1,0 +1,100 @@
+journal,category,metric,value,unit,context,source_reference,qualification
+286,trade,starting_balance,3,MU,Before actual resale,J286 J286-R001 frame 34,observed/derived as indicated; single case
+286,trade,molybdenum_volume,11.0,m3,Entire lot acquired in J285,J286 J286-R001 frame 34,observed/derived as indicated; single case
+286,trade,molybdenum_sell_quote,160,MU/m3,Offered price before resale,J286 J286-R001 frame 34,observed/derived as indicated; single case
+286,trade,cobalt_volume,0.1,m3,Entire lot acquired in J285,J286 J286-R001 frame 34,observed/derived as indicated; single case
+286,trade,cobalt_sell_quote,80,MU/m3,Offered price before resale,J286 J286-R001 frame 34,observed/derived as indicated; single case
+286,trade,post_molybdenum_sale_balance,1763,MU,Actual settlement,J286 J286-R001 frame 55,observed/derived as indicated; single case
+286,trade,molybdenum_sale_proceeds,1760,MU,Derived 1763 minus 3 actual balance delta,J286 J286-R001 frame 55,observed/derived as indicated; single case
+286,trade,post_cobalt_sale_balance,1771,MU,Actual settlement,J286 J286-R001 frame 68,observed/derived as indicated; single case
+286,trade,cobalt_sale_proceeds,8,MU,Derived 1771 minus 1763 actual balance delta,J286 J286-R001 frame 68,observed/derived as indicated; single case
+286,trade,aggregate_resale_credit,1768,MU,Bank entry independent of depot list,J286 J286-R001 frame 97,observed/derived as indicated; single case
+286,trade,prior_purchase_debit,3536,MU,Bank entry from preceding acquisition,J286 J286-R001 frame 97,observed/derived as indicated; single case
+286,trade,realized_round_trip_net,-1768,MU,Derived 1768 credit minus 3536 debit,J286 J286-R001 frame 97,observed/derived as indicated; single case
+286,trade,cost_recovered,50,percent,Derived from actual bank credit and debit for these two lots,J286 J286-R001 frame 97,observed/derived as indicated; single case
+286,trade,reopened_balance,1771,MU,Independent normal-save reopening bank,J286 J286-R010 frame 10,observed/derived as indicated; single case
+286,trade,reopened_resale_credit,1768,MU,Bank entry persisted,J286 J286-R010 frame 10,observed/derived as indicated; single case
+286,crew,communications_initial,36,rating,Specialist file 2,J286 J286-R002 frame 47,observed/derived as indicated; single case
+286,crew,training_balance_initial,27529,MU,Before training,J286 J286-R002 frame 47,observed/derived as indicated; single case
+286,crew,training_sessions_offered,11,sessions,Maximum offered for current skill,J286 J286-R002 frame 47,observed/derived as indicated; single case
+286,crew,training_unit_cost,300,MU/session,Displayed quote,J286 J286-R002 frame 47,observed/derived as indicated; single case
+286,crew,learning_rating,6,rating,Reported learning rate,J286 J286-R002 frame 47,observed/derived as indicated; single case
+286,crew,communications_final,100,rating,After 11 sessions requested and settled,J286 J286-R002 frame 54,observed/derived as indicated; single case
+286,crew,navigation_final,68,rating,Other skill unchanged,J286 J286-R002 frame 54,observed/derived as indicated; single case
+286,crew,engineering_final,62,rating,Other skill unchanged,J286 J286-R002 frame 54,observed/derived as indicated; single case
+286,crew,medicine_final,36,rating,Other skill unchanged,J286 J286-R002 frame 54,observed/derived as indicated; single case
+286,crew,science_final,30,rating,Other skill unchanged,J286 J286-R002 frame 54,observed/derived as indicated; single case
+286,crew,further_training_refused,1,event,Maximum reached notice for communications,J286 J286-R002 frame 73,observed/derived as indicated; single case
+286,crew,training_cost_realized,3300,MU,Bank debit,J286 J286-R002 frame 108,observed/derived as indicated; single case
+286,crew,training_balance_final,24229,MU,Actual balance,J286 J286-R002 frame 108,observed/derived as indicated; single case
+286,crew,training_skill_gain,64,rating points,Derived 100 minus 36; simple 11 times 6 would be 66,J286 J286-R002 frame 108,observed/derived as indicated; single case
+286,crew,reopened_balance,24229,MU,Independent normal-save reopening,J286 J286-R011 frame 6,observed/derived as indicated; single case
+286,crew,reopened_communications,100,rating,Independent file 2 inspection,J286 J286-R011 frame 39,observed/derived as indicated; single case
+286,mining,vehicle_energy_initial,100,percent,At disembark,J286 J286-R003 frame 12,observed/derived as indicated; single case
+286,mining,surface_tungsten_initial,5.1,m3,Located surface lot at 44N 17W,J286 J286-R003 frame 40,observed/derived as indicated; single case
+286,mining,vehicle_cargo_initial,0,percent,Before pickup,J286 J286-R003 frame 40,observed/derived as indicated; single case
+286,mining,vehicle_energy_at_deposit,91,percent,Before pickup,J286 J286-R003 frame 40,observed/derived as indicated; single case
+286,mining,vehicle_tungsten_pickup,5.1,m3,Whole visible lot transferred without quantity prompt,J286 J286-R003 frame 51,observed/derived as indicated; single case
+286,mining,vehicle_cargo_after_pickup,10,percent,Vehicle full fraction display,J286 J286-R003 frame 51,observed/derived as indicated; single case
+286,mining,surface_tungsten_after_drop,5.1,m3,Whole visible lot dropped without quantity prompt,J286 J286-R003 frame 69,observed/derived as indicated; single case
+286,mining,vehicle_cargo_after_drop,0,percent,Vehicle display after drop,J286 J286-R003 frame 69,observed/derived as indicated; single case
+286,mining,vehicle_tungsten_after_repickup,5.1,m3,Same lot recovered,J286 J286-R003 frame 78,observed/derived as indicated; single case
+286,mining,vehicle_cargo_after_repickup,10,percent,Vehicle display,J286 J286-R003 frame 78,observed/derived as indicated; single case
+286,mining,vehicle_energy_after_repickup,91,percent,Unchanged across the sampled transfer operations,J286 J286-R003 frame 78,observed/derived as indicated; single case
+286,mining,vehicle_energy_at_ship,81,percent,Zero range after route correction,J286 J286-R003 frame 113,observed/derived as indicated; single case
+286,mining,crew_vitality_at_ship,100,percent,No decline observed in excursion,J286 J286-R003 frame 113,observed/derived as indicated; single case
+286,mining,ship_tungsten_after_transfer,5.1,m3,Actual fresh landed manifest,J286 J286-R003 frame 126,observed/derived as indicated; single case
+286,mining,ship_fuel_after_transfer,13.4,m3,Same inherited fuel as source,J286 J286-R003 frame 126,observed/derived as indicated; single case
+286,mining,reopened_ship_tungsten,5.1,m3,Independent landed cargo reopening,J286 J286-R012 frame 6,observed/derived as indicated; single case
+286,medicine,vitality_before_new_landing,100,percent,Fresh orbital examination following previous completed treatment,J286 J286-R004 frame 19,observed/derived as indicated; single case
+286,exploration,landing_latitude,29,degrees N,New landing,J286 J286-R004 frame 52,observed/derived as indicated; single case
+286,exploration,landing_longitude,38,degrees W,New landing,J286 J286-R004 frame 52,observed/derived as indicated; single case
+286,medicine,vitality_during_storm,97,percent,Unexpected thunderstorm at immediate exit,J286 J286-R004 frame 58,observed/derived as indicated; single case
+286,exploration,vehicle_energy_at_reboarding,99,percent,Immediate return while ship direction unavailable,J286 J286-R004 frame 64,observed/derived as indicated; single case
+286,medicine,vitality_at_reboarding,97,percent,Visible vehicle display,J286 J286-R004 frame 64,observed/derived as indicated; single case
+286,medicine,orbital_vitality,98,percent,New examination after launch,J286 J286-R004 frame 129,observed/derived as indicated; single case
+286,medicine,durability,6,rating,Fresh exam,J286 J286-R004 frame 129,observed/derived as indicated; single case
+286,medicine,treatment_restarted,1,event,Treatment was initiated after unexpected injury,J286 J286-R004 frame 137,observed/derived as indicated; single case
+286,exploration,loaded_system_x,118,sector,Initial system,J286 J286-R005 frame 9,observed/derived as indicated; single case
+286,exploration,loaded_system_y,146,sector,Initial system,J286 J286-R005 frame 9,observed/derived as indicated; single case
+286,cargo,initial_fuel,12.3,m3,Fresh manifest,J286 J286-R005 frame 9,observed/derived as indicated; single case
+286,exploration,verified_sector_departure,0,event,Grouped cardinal and individual diagonal attempts; same sector display,J286 J286-R005 frame 126,observed/derived as indicated; single case
+286,cargo,final_fuel,12.3,m3,Fresh manifest,J286 J286-R005 frame 126,observed/derived as indicated; single case
+286,cargo,final_specimen_volume,16.3,m3,Same inherited specimen lot as J285,J286 J286-R005 frame 126,observed/derived as indicated; single case
+286,exploration,starting_x,164,sector,Initial quiet interstellar position,J286 J286-R006 frame 6,observed/derived as indicated; single case
+286,exploration,starting_y,104,sector,Initial quiet interstellar position,J286 J286-R006 frame 6,observed/derived as indicated; single case
+286,exploration,starting_energy,14.60,display units,Initial status,J286 J286-R006 frame 6,observed/derived as indicated; single case
+286,exploration,ending_x,166,sector,After travel,J286 J286-R006 frame 21,observed/derived as indicated; single case
+286,exploration,ending_y,103,sector,After travel,J286 J286-R006 frame 21,observed/derived as indicated; single case
+286,exploration,ending_energy,13.90,display units,Settled status after attempted route,J286 J286-R006 frame 21,observed/derived as indicated; single case
+286,communication,identified_recipient,0,event,Two hails found none after anonymous motion indication,J286 J286-R006 frame 38,observed/derived as indicated; single case
+286,exploration,reopened_energy,13.90,display units,Ending location and status persisted,J286 J286-R014 frame 6,observed/derived as indicated; single case
+286,story,initial_log_text_present,0,boolean,Blank personal ship log on this checkpoint,J286 J286-R007 frame 46,observed/derived as indicated; single case
+286,story,player_note_written,1,event,Original researcher-authored note entered; not acquired narrative evidence,J286 J286-R007 frame 65,observed/derived as indicated; single case
+286,story,player_note_persisted,1,event,Same note visible on independent normal-save reopening,J286 J286-R015 frame 6,observed/derived as indicated; single case
+286,defense,initial_energy,9.00,display units,Shields down and unarmed,J286 J286-R008 frame 6,observed/derived as indicated; single case
+286,defense,weapons_armed,1,boolean,Arming verified with shields down,J286 J286-R008 frame 20,observed/derived as indicated; single case
+286,defense,combat_engagement_confirmed,0,event,Combat selection without visible opponent; no shots claimed,J286 J286-R008 frame 32,observed/derived as indicated; single case
+286,defense,shield_up_weapon_unarmed,1,boolean,Shield raised after disarming,J286 J286-R008 frame 41,observed/derived as indicated; single case
+286,defense,shield_up_weapon_armed,1,boolean,Independent state toggles produced simultaneous readiness,J286 J286-R008 frame 47,observed/derived as indicated; single case
+286,defense,final_energy,8.90,display units,Restored shields down and weapons unarmed; no damage,J286 J286-R008 frame 56,observed/derived as indicated; single case
+286,defense,reopened_energy,8.90,display units,Independent reopening undamaged and unarmed,J286 J286-R016 frame 6,observed/derived as indicated; single case
+286,communication,distress_start_x,166,sector,Quiet space from independently reopened J286 contact save,J286 J286-R009 frame 6,observed/derived as indicated; single case
+286,communication,distress_start_y,103,sector,Quiet space from independently reopened J286 contact save,J286 J286-R009 frame 6,observed/derived as indicated; single case
+286,communication,distress_start_energy,13.90,display units,No displayed damage,J286 J286-R009 frame 6,observed/derived as indicated; single case
+286,communication,distress_confirmation,1,event,Actual emergency retrieval request offered,J286 J286-R009 frame 17,observed/derived as indicated; single case
+286,communication,retrieval_completed,1,event,Crew revived and home dock reached after confirmation,J286 J286-R009 frame 34,observed/derived as indicated; single case
+286,exploration,retrieval_destination_x,125,sector,Docked location,J286 J286-R009 frame 34,observed/derived as indicated; single case
+286,exploration,retrieval_destination_y,100,sector,Docked location,J286 J286-R009 frame 34,observed/derived as indicated; single case
+286,communication,retrieval_energy,13.90,display units,Fresh status at dock,J286 J286-R009 frame 48,observed/derived as indicated; single case
+286,communication,retrieval_cargo,13,percent,Same starting and ending cargo percentage,J286 J286-R009 frame 48,observed/derived as indicated; single case
+286,cargo,retrieval_fuel,13.9,m3,Fresh fuel-only manifest,J286 J286-R009 frame 62,observed/derived as indicated; single case
+286,story,operations_evaluation_requested,1,event,Disembark reports need for evaluation,J286 J286-R009 frame 66,observed/derived as indicated; single case
+286,medicine,reopened_treatment_active,1,boolean,Treatment choice asks whether to stop current treatment,J286 J286-R013 frame 6,observed/derived as indicated; single case
+286,medicine,reopened_recovery_notice,1,event,Unsolicited healing notice after reopening,J286 J286-R013 frame 16,observed/derived as indicated; single case
+286,medicine,reopened_fresh_vitality,100,percent,New examination no wound,J286 J286-R013 frame 23,observed/derived as indicated; single case
+286,trade,retrieval_evaluation_fine,78000,MU,Operations evaluation attributes a towing-related fine to this rescue; bank settlement checked separately,J286 J286-R009 frame 107,observed/derived as indicated; single case
+286,trade,retrieval_fine_debit,78000,MU,Actual latest bank debit after evaluation,J286 J286-R009 frame 149,observed/derived as indicated; single case
+286,trade,retrieval_post_fine_balance,-77972,MU,Actual bank value; negative balance accepted in this case,J286 J286-R009 frame 149,observed/derived as indicated; single case
+286,trade,reopened_retrieval_fine_debit,78000,MU,Actual persisted debit,J286 J286-R017 frame 15,observed/derived as indicated; single case
+286,trade,reopened_post_fine_balance,-77972,MU,Independent normal-save reopening,J286 J286-R017 frame 15,observed/derived as indicated; single case
