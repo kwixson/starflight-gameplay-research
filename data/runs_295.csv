@@ -1,0 +1,4 @@
+journal,run_id,source_folder,first_utc,last_utc,capture_records,passive_captures,key_attempts,hash_match,hash_mismatch,file_missing,utc_nondecreasing
+295,J295-R001,campaign,2026-12-27T22:24:26.258824+00:00,2026-12-27T22:28:52.155644+00:00,84,42,46,84,0,0,true
+295,J295-R002,route,2026-12-27T22:29:02.526091+00:00,2026-12-27T22:38:36.818562+00:00,350,206,875,350,0,0,true
+295,J295-R003,verify,2026-12-27T22:38:40.936490+00:00,2026-12-27T22:39:48.024180+00:00,48,24,28,48,0,0,true

@@ -1,0 +1,2 @@
+journal,archive_filename,research_title,archive_bytes,archive_sha256,zip_crc,run_logs,capture_records,hash_match,hash_mismatch,file_missing,key_attempts,first_utc,last_utc,archive_crc32
+295,Starflight_Journal_295.zip,Campaign investigation of Mechan reports,2755084,8923464decf5b5cb447928e52a8b0c74c56388ae34bd4563a112e7f038933b28,pass,3,482,482,0,0,949,2026-12-27T22:24:26.258824+00:00,2026-12-27T22:39:48.024180+00:00,65ccb92a

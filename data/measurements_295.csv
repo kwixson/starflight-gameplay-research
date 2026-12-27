@@ -1,0 +1,32 @@
+journal,category,metric,value,unit,context,source_reference,qualification
+295,campaign,initial_energy,15.40,display units,Active Mechan conversation at 150 by 98 and no damage on restore,J295 J295-R001 frame 6,observed/derived as indicated; single case
+295,campaign,initial_cargo,15,percent,Status before the new questions,J295 J295-R001 frame 6,observed/derived as indicated; single case
+295,communication,systems_named_in_location_reply,2,systems,Reported common constellation for Sol and a mining destination. No coordinates verified,J295 J295-R001 frame 19,observed/derived as indicated; single case
+295,communication,reported_departure_year,3479,year,Contact account of departure from Earth. Historical claim only,J295 J295-R001 frame 25,observed/derived as indicated; single case
+295,communication,reported_patrol_radius,8,sectors,Reported assignment around Heaven. No boundary tested,J295 J295-R001 frame 33,observed/derived as indicated; single case
+295,communication,reported_mars_research_sites,1,site mentioned,North polar lead only. No surface corroboration,J295 J295-R001 frame 44,observed/derived as indicated; single case
+295,communication,reported_failed_mission_number,1,mission ordinal,Contact attributed the failure to a drive limitation. No hardware test,J295 J295-R001 frame 56,observed/derived as indicated; single case
+295,communication,old_empire_actionable_answers,0,answers in this trial,No usable result from this question,J295 J295-R001 frame 65,observed/derived as indicated; single case
+295,campaign,reopened_energy,15.40,display units,Independently restored conversation before departure,J295 J295-R002 frame 6,observed/derived as indicated; single case
+295,communication,distress_confirmations,0,confirmed calls,Unintended prompt canceled before navigation,J295 J295-R002 frame 45,observed/derived as indicated; single case
+295,navigation,initial_cursor_x,123,sector coordinate,Cursor separate from position 150 by 98,J295 J295-R002 frame 60,observed/derived as indicated; single case
+295,navigation,initial_cursor_y,107,sector coordinate,Default cursor at chart opening,J295 J295-R002 frame 60,observed/derived as indicated; single case
+295,navigation,moved_cursor_x,122,sector coordinate,Ship still at 150 by 98,J295 J295-R002 frame 62,observed/derived as indicated; single case
+295,navigation,first_leg_x,148,sector coordinate,Northwest movement to 148 by 100,J295 J295-R002 frame 72,observed/derived as indicated; single case
+295,navigation,first_leg_y,100,sector coordinate,Northwest movement from 150 by 98,J295 J295-R002 frame 72,observed/derived as indicated; single case
+295,navigation,approach_energy,10.80,display units,At 144 by 114 before system entry. This is a sampled reading,J295 J295-R002 frame 78,observed/derived as indicated; single case
+295,navigation,approach_cargo,10,percent,At 144 by 114 before system entry,J295 J295-R002 frame 78,observed/derived as indicated; single case
+295,navigation,sampled_energy_drop,4.60,display units,Derived from R002 f6 and f78. Includes elapsed activity and excludes final approach,J295 J295-R002 frame 78,observed/derived as indicated; single case
+295,exploration,system_x,143,sector coordinate,Class G candidate. Identity unconfirmed,J295 J295-R002 frame 90,observed/derived as indicated; single case
+295,exploration,system_y,115,sector coordinate,Class G candidate. Identity unconfirmed,J295 J295-R002 frame 90,observed/derived as indicated; single case
+295,exploration,displayed_orbit_tracks,2,tracks,Visible rings only. No inference of actual planet count or numbering,J295 J295-R002 frame 93,observed/derived as indicated; single case
+295,exploration,ecosphere_lower,3,orbit index,Class G and slight instability indicated,J295 J295-R002 frame 93,observed/derived as indicated; single case
+295,exploration,ecosphere_upper,5,orbit index,Class G and slight instability indicated,J295 J295-R002 frame 93,observed/derived as indicated; single case
+295,exploration,orbit_success_after_late_input,0,successful orbits,Out of range after crossing the prompt at f200,J295 J295-R002 frame 206,observed/derived as indicated; single case
+295,exploration,orbit_success_before_interruption,0,confirmed orbits,Attempt from f240 interrupted by detection,J295 J295-R002 frame 242,observed/derived as indicated; single case
+295,communication,binary_reply_choices,2,choices excluding termination,Short query after friendly introduction. Meaning unresolved,J295 J295-R002 frame 274,observed/derived as indicated; single case
+295,communication,orbit_authorizations,0,grants,Affirmative reply followed by refusal and hostile readiness,J295 J295-R002 frame 280,observed/derived as indicated; single case
+295,combat,shield_installation_present,0,installed,Shield attempt failed for lack of equipment,J295 J295-R002 frame 290,observed/derived as indicated; single case
+295,combat,confirmed_withdrawals,1,encounter,East then northeast movement after denial. No destruction claimed,J295 J295-R002 frame 308,observed/derived as indicated; single case
+295,survival,full_green_bars_after_exit,4,bars,Hull engines sensors and communications. No inference about crew,J295 J295-R002 frame 331,observed/derived as indicated; single case
+295,survival,full_green_bars_reopened,4,bars,Independent reload at 143 by 115 after escape,J295 J295-R003 frame 6,observed/derived as indicated; single case

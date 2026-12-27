@@ -1,5 +1,10 @@
 # Changelog
 
+## Journal 295 — 2026-12-27 Michigan time
+
+- One validated archive, 3 logged runs, 482 capture rows (482 matches, 0 mismatches, 0 missing), 949 attempted inputs, 31 curated observations.
+- Began a continuous campaign. Recorded a polar research lead, a G-star approach, denied access, missing shields and a verified withdrawal.
+
 ## Journal 294 — 2026-12-27 Michigan time
 
 - One validated archive, 12 logged runs, 705 capture rows (705 matches, 0 mismatches, 0 missing), 554 attempted inputs, 67 curated observations.
