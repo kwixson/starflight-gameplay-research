@@ -1,0 +1,73 @@
+journal,category,metric,value,unit,context,source_reference,qualification
+302,crew,vitality,73,percent,Reopened before departure under treatment,J302 J302-R001 frame 6,observed/derived as indicated; single case
+302,navigation,energy,18.10,display units,Northbound exit at 217 88,J302 J302-R001 frame 63,observed/derived as indicated; single case
+302,navigation,position_x,217,chart units,Reentry K system,J302 J302-R001 frame 67,observed/derived as indicated; single case
+302,navigation,position_y,88,chart units,Reentry K system,J302 J302-R001 frame 67,observed/derived as indicated; single case
+302,crew,vitality,77,percent,Orbital examination under treatment,J302 J302-R001 frame 114,observed/derived as indicated; single case
+302,exploration,landing_latitude,60,degrees north,Selected site,J302 J302-R001 frame 163,observed/derived as indicated; single case
+302,exploration,landing_longitude,13,degrees west,Selected site,J302 J302-R001 frame 163,observed/derived as indicated; single case
+302,crew,vitality,60,percent,Surface injury displayed,J302 J302-R001 frame 188,observed/derived as indicated; single case
+302,exploration,surface_fuel,7.3,m³,Second local excursion in continuous campaign,J302 J302-R001 frame 205,observed/derived as indicated; single case
+302,exploration,surface_box,0.1,m³,Already left a box on prior visit,J302 J302-R001 frame 205,observed/derived as indicated; single case
+302,exploration,ship_distance,8,km,59 N 12 W,J302 J302-R001 frame 205,observed/derived as indicated; single case
+302,cargo,rover_load,14,percent,Fuel collected and box left behind,J302 J302-R001 frame 213,observed/derived as indicated; single case
+302,cargo,fuel,23.4,m³,After launch,J302 J302-R001 frame 247,observed/derived as indicated; single case
+302,cargo,net_gain,5.3,m³,Derived relative to J301 R005 f21,J302 J302-R001 frame 247,observed/derived as indicated; single case
+302,cargo,fuel,23.4,m³,Reopened orbital save,J302 J302-R002 frame 6,observed/derived as indicated; single case
+302,cargo,artifact_entries,5,entries,Across f6 and f11 with two boxes,J302 J302-R002 frame 11,observed/derived as indicated; single case
+302,navigation,energy,23.40,display units,Southbound at 217 85,J302 J302-R002 frame 46,observed/derived as indicated; single case
+302,navigation,position_x,176,chart units,Chart after first link,J302 J302-R002 frame 65,observed/derived as indicated; single case
+302,navigation,position_y,122,chart units,Chart after first link,J302 J302-R002 frame 65,observed/derived as indicated; single case
+302,navigation,energy,20.35,display units,At 171 105,J302 J302-R002 frame 76,observed/derived as indicated; single case
+302,navigation,energy,13.70,display units,At 170 95,J302 J302-R002 frame 80,observed/derived as indicated; single case
+302,navigation,position_y,93,chart units,At x 170 before second transition,J302 J302-R002 frame 83,observed/derived as indicated; single case
+302,navigation,position_x,147,chart units,First exit display,J302 J302-R002 frame 84,observed/derived as indicated; single case
+302,navigation,position_y,166,chart units,First exit display,J302 J302-R002 frame 84,observed/derived as indicated; single case
+302,navigation,energy,8.75,display units,Intervening readings before chart,J302 J302-R002 frame 87,observed/derived as indicated; single case
+302,navigation,position_x,147,chart units,Chart after second link,J302 J302-R002 frame 102,observed/derived as indicated; single case
+302,navigation,position_y,166,chart units,One higher than J301 R005 f160,J302 J302-R002 frame 102,observed/derived as indicated; single case
+302,navigation,energy,7.50,display units,Westbound 138 165,J302 J302-R002 frame 112,observed/derived as indicated; single case
+302,navigation,energy,3.75,display units,Westbound 133 165,J302 J302-R002 frame 115,observed/derived as indicated; single case
+302,navigation,position_x,132,chart units,System entry,J302 J302-R002 frame 119,observed/derived as indicated; single case
+302,navigation,position_y,165,chart units,System entry,J302 J302-R002 frame 119,observed/derived as indicated; single case
+302,communication,questions_answered,6,prompts,Count from f189 f195 f201 f206 f212 f218 before orbital permission,J302 J302-R002 frame 224,observed/derived as indicated; single case
+302,navigation,energy,2.60,display units,Orbit established,J302 J302-R002 frame 228,observed/derived as indicated; single case
+302,navigation,energy_difference,20.8,display units,Derived decrease from f46,J302 J302-R002 frame 228,observed/derived as indicated; single case
+302,science,biological,100,reading,First orbit,J302 J302-R002 frame 241,observed/derived as indicated; single case
+302,science,mineral,72,reading,First orbit,J302 J302-R002 frame 241,observed/derived as indicated; single case
+302,science,mass,7e21,tons,Sensor estimate,J302 J302-R002 frame 241,observed/derived as indicated; single case
+302,science,orbit_number,1,orbit,Planet analysis,J302 J302-R002 frame 246,observed/derived as indicated; single case
+302,science,gravity,1.25,G,Planet analysis,J302 J302-R002 frame 246,observed/derived as indicated; single case
+302,science,gravity,1.25,G,Analysis retained on reopening,J302 J302-R003 frame 6,observed/derived as indicated; single case
+302,exploration,landing_latitude,46,degrees north,Selected site,J302 J302-R003 frame 34,observed/derived as indicated; single case
+302,exploration,landing_longitude,14,degrees east,Selected site,J302 J302-R003 frame 34,observed/derived as indicated; single case
+302,crew,vitality,72,percent,Before driving,J302 J302-R003 frame 53,observed/derived as indicated; single case
+302,exploration,surface_fuel,1.6,m³,First pickup location,J302 J302-R003 frame 67,observed/derived as indicated; single case
+302,exploration,ship_distance,4,km,Orb site,J302 J302-R003 frame 89,observed/derived as indicated; single case
+302,exploration,orb_volume,0.2,m³,Surface listing,J302 J302-R003 frame 89,observed/derived as indicated; single case
+302,exploration,surface_fuel,8.5,m³,At Orb,J302 J302-R003 frame 89,observed/derived as indicated; single case
+302,cargo,orb_volume,0.2,m³,Vehicle listing,J302 J302-R003 frame 108,observed/derived as indicated; single case
+302,exploration,surface_fuel_first,7.7,m³,Two entries at same stop,J302 J302-R003 frame 132,observed/derived as indicated; single case
+302,exploration,surface_fuel_second,4.6,m³,Two entries at same stop,J302 J302-R003 frame 132,observed/derived as indicated; single case
+302,exploration,surface_fuel,8.0,m³,After moving northwest,J302 J302-R003 frame 161,observed/derived as indicated; single case
+302,exploration,surface_fuel,1.8,m³,Final stop before boarding,J302 J302-R003 frame 241,observed/derived as indicated; single case
+302,cargo,rover_load,65,percent,At ship,J302 J302-R003 frame 257,observed/derived as indicated; single case
+302,exploration,ship_distance,0,km,At ship,J302 J302-R003 frame 257,observed/derived as indicated; single case
+302,cargo,gross_surface_fuel,32.2,m³,Sum of six pickups from f67 f89 f132 f161 f241,J302 J302-R003 frame 268,observed/derived as indicated; single case
+302,cargo,fuel,34.5,m³,Before launch,J302 J302-R003 frame 268,observed/derived as indicated; single case
+302,cargo,fuel,34.2,m³,After launch,J302 J302-R003 frame 290,observed/derived as indicated; single case
+302,cargo,launch_difference,0.3,m³,Calculated f268 less f290,J302 J302-R003 frame 290,observed/derived as indicated; single case
+302,cargo,fuel,34.2,m³,Reopened after relaunch,J302 J302-R004 frame 6,observed/derived as indicated; single case
+302,cargo,orb_volume,0.2,m³,With Black Egg,J302 J302-R004 frame 6,observed/derived as indicated; single case
+302,cargo,artifact_entries,6,entries,Combined with f6 counting both boxes,J302 J302-R004 frame 23,observed/derived as indicated; single case
+302,crew,vitality,74,percent,Disposable examination under treatment,J302 J302-R004 frame 69,observed/derived as indicated; single case
+302,cargo,fuel,34.2,m³,Independent reopening for homeward leg,J302 J302-R005 frame 6,observed/derived as indicated; single case
+302,navigation,energy,34.20,display units,Southbound after system exit,J302 J302-R005 frame 38,observed/derived as indicated; single case
+302,navigation,position_x,130,chart units,Unexplained reception,J302 J302-R005 frame 44,observed/derived as indicated; single case
+302,navigation,position_y,162,chart units,Unexplained reception,J302 J302-R005 frame 44,observed/derived as indicated; single case
+302,navigation,position_x,125,chart units,Home system,J302 J302-R005 frame 99,observed/derived as indicated; single case
+302,navigation,position_y,100,chart units,Home system,J302 J302-R005 frame 99,observed/derived as indicated; single case
+302,cargo,fuel,8.8,m³,Docked with Orb and Egg,J302 J302-R005 frame 166,observed/derived as indicated; single case
+302,cargo,fuel_decrease,25.4,m³,Derived from f6 and f166 across the entire return including shield changes,J302 J302-R005 frame 166,observed/derived as indicated; single case
+302,cargo,fuel,8.8,m³,Independent reopening in port,J302 J302-R006 frame 6,observed/derived as indicated; single case
+302,cargo,artifact_entries,6,entries,Combined with f6 counting both boxes,J302 J302-R006 frame 12,observed/derived as indicated; single case

@@ -1,0 +1,2 @@
+journal,archive_filename,research_title,archive_bytes,archive_sha256,zip_crc,run_logs,capture_records,hash_match,hash_mismatch,file_missing,key_attempts,first_utc,last_utc,archive_crc32
+302,Starflight_Journal_302.zip,Mission fuel and the Crystal Orb route,6021209,30c197d33113d4b4ffefd79f1c61e1fcc5e4db28c5090b47b62092b0b1c3386a,pass,6,1128,1128,0,0,4020,2026-12-28T05:26:28.859947+00:00,2026-12-28T05:51:39.699684+00:00,ae383029

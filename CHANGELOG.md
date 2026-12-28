@@ -1,5 +1,10 @@
 # Changelog
 
+## Journal 302 — 2026-12-28 Michigan time
+
+- One validated archive, 6 logged runs, 1128 capture rows (1128 matches, 0 mismatches, 0 missing), 4020 attempted inputs, 72 curated observations.
+- Recovered the Crystal Orb and returned to port with all six artifact entries.
+
 ## Journal 301 — 2026-12-27 Michigan time
 
 - One validated archive, 5 logged runs, 929 capture rows (929 matches, 0 mismatches, 0 missing), 2906 attempted inputs, 56 curated observations.
