@@ -1,0 +1,81 @@
+journal,category,metric,value,unit,context,source_reference,qualification
+303,cargo,fuel,8.8,m³,Reopened docked at 125 100,J303 J303-R001 frame 6,observed/derived as indicated; single case
+303,cargo,artifacts,6,entries,Across f6 and f10 including two boxes,J303 J303-R001 frame 10,observed/derived as indicated; single case
+303,exploration,recommendation,3,number,Evaluation from the current campaign,J303 J303-R001 frame 48,observed/derived as indicated; single case
+303,exploration,orbit,3,orbit,At 215 86,J303 J303-R001 frame 48,observed/derived as indicated; single case
+303,exploration,award,35000,MU,Operations evaluation,J303 J303-R001 frame 48,observed/derived as indicated; single case
+303,story,notice_day,14,day,Report points beyond local star and suggests outside testimony,J303 J303-R001 frame 117,observed/derived as indicated; single case
+303,trade,balance,35084,MU,Before appraisal,J303 J303-R001 frame 137,observed/derived as indicated; single case
+303,trade,analysis_fee,500,MU,Per object,J303 J303-R001 frame 141,observed/derived as indicated; single case
+303,trade,orb,24000,MU,Appraisal no specific function,J303 J303-R001 frame 145,observed/derived as indicated; single case
+303,trade,balance,34584,MU,After Orb,J303 J303-R001 frame 148,observed/derived as indicated; single case
+303,trade,box,500,MU,First box only,J303 J303-R001 frame 154,observed/derived as indicated; single case
+303,trade,balance,34084,MU,After box,J303 J303-R001 frame 157,observed/derived as indicated; single case
+303,trade,cube,15000,MU,Hypercube,J303 J303-R001 frame 163,observed/derived as indicated; single case
+303,trade,balance,33584,MU,After cube,J303 J303-R001 frame 166,observed/derived as indicated; single case
+303,trade,ring,12000,MU,Reported role in flux identification untested,J303 J303-R001 frame 172,observed/derived as indicated; single case
+303,trade,balance,33084,MU,After ring,J303 J303-R001 frame 176,observed/derived as indicated; single case
+303,trade,analysis_cost,2000,MU,Derived across four appraisals,J303 J303-R001 frame 176,observed/derived as indicated; single case
+303,trade,unvalued,1,entries,Second box still unidentified by price,J303 J303-R001 frame 176,observed/derived as indicated; single case
+303,trade,fuel,8.8,m³,Before buying matches f6,J303 J303-R001 frame 183,observed/derived as indicated; single case
+303,trade,unit_cost,1000,MU per m³,Fuel,J303 J303-R001 frame 184,observed/derived as indicated; single case
+303,trade,fuel,41.8,m³,After purchase,J303 J303-R001 frame 191,observed/derived as indicated; single case
+303,trade,fuel_added,33,m³,Derived difference from f183,J303 J303-R001 frame 191,observed/derived as indicated; single case
+303,trade,balance,84,MU,After purchase,J303 J303-R001 frame 191,observed/derived as indicated; single case
+303,equipment,cargo_usage,42,percent,Unarmed shields down,J303 J303-R001 frame 216,observed/derived as indicated; single case
+303,crew,vitality,76,percent,Under treatment before launch,J303 J303-R001 frame 230,observed/derived as indicated; single case
+303,navigation,energy,41.80,display units,Home departure,J303 J303-R001 frame 269,observed/derived as indicated; single case
+303,navigation,energy,41.80,display units,Restart at 125 100,J303 J303-R002 frame 6,observed/derived as indicated; single case
+303,cargo,valued_boxes,2,entries,Both now have values on ship,J303 J303-R002 frame 15,observed/derived as indicated; single case
+303,cargo,per_box,500,MU,Both listed alike unlike R001 f176,J303 J303-R002 frame 15,observed/derived as indicated; single case
+303,navigation,energy,37.70,display units,Mechan contact near 137 106,J303 J303-R002 frame 49,observed/derived as indicated; single case
+303,navigation,energy,28.80,display units,At 168 138,J303 J303-R002 frame 52,observed/derived as indicated; single case
+303,navigation,energy,19.90,display units,At 188 152,J303 J303-R002 frame 55,observed/derived as indicated; single case
+303,navigation,position_x,192,chart units,System entry,J303 J303-R002 frame 57,observed/derived as indicated; single case
+303,navigation,position_y,152,chart units,System entry,J303 J303-R002 frame 57,observed/derived as indicated; single case
+303,navigation,flare_estimate,19,Arth days,Warning only,J303 J303-R002 frame 58,observed/derived as indicated; single case
+303,science,biological,0,reading,After orbit,J303 J303-R002 frame 102,observed/derived as indicated; single case
+303,science,mineral,29,reading,After orbit,J303 J303-R002 frame 102,observed/derived as indicated; single case
+303,science,fuel_lines,3,entries,All lithosphere rows,J303 J303-R002 frame 102,observed/derived as indicated; single case
+303,science,orbit_number,5,orbit,Single displayed orbital track,J303 J303-R002 frame 107,observed/derived as indicated; single case
+303,science,gravity,1.01,G,Unknown surface type,J303 J303-R002 frame 107,observed/derived as indicated; single case
+303,navigation,energy,15.70,display units,In orbit,J303 J303-R002 frame 112,observed/derived as indicated; single case
+303,navigation,energy_difference,26.10,display units,Derived decrease since f6,J303 J303-R002 frame 112,observed/derived as indicated; single case
+303,navigation,energy,15.70,display units,Independent orbital restart,J303 J303-R003 frame 6,observed/derived as indicated; single case
+303,exploration,landing_latitude,46,degrees north,Selected site,J303 J303-R003 frame 61,observed/derived as indicated; single case
+303,exploration,landing_longitude,44,degrees east,Selected site,J303 J303-R003 frame 61,observed/derived as indicated; single case
+303,crew,vitality,83,percent,Initial rover reading,J303 J303-R003 frame 91,observed/derived as indicated; single case
+303,exploration,distance,1,km,Ship north,J303 J303-R003 frame 91,observed/derived as indicated; single case
+303,exploration,latitude,47,degrees north,Surface report site,J303 J303-R003 frame 107,observed/derived as indicated; single case
+303,exploration,longitude,45,degrees east,Surface report site,J303 J303-R003 frame 107,observed/derived as indicated; single case
+303,exploration,distance,4,km,Ship southwest,J303 J303-R003 frame 107,observed/derived as indicated; single case
+303,cargo,egg_volume,0.1,m³,Rover at message site,J303 J303-R003 frame 107,observed/derived as indicated; single case
+303,cargo,egg_value,12500,MU,Drop option present and canceled,J303 J303-R003 frame 196,observed/derived as indicated; single case
+303,crew,vitality,84,percent,At site on reopening,J303 J303-R004 frame 6,observed/derived as indicated; single case
+303,exploration,distance,4,km,Egg still aboard rover,J303 J303-R004 frame 6,observed/derived as indicated; single case
+303,exploration,ruin,1,reported object,Inspection from the rover at the message site,J303 J303-R004 frame 17,observed/derived as indicated; single case
+303,exploration,distance,0,km,Return rehearsal without deploying the Egg,J303 J303-R004 frame 37,observed/derived as indicated; single case
+303,cargo,artifact_entries,5,entries,Orb jettisoned after orbital arrival on discarded copy,J303 J303-R005 frame 36,observed/derived as indicated; single case
+303,exploration,landing_latitude,46,degrees north,Selected site,J303 J303-R005 frame 84,observed/derived as indicated; single case
+303,exploration,landing_longitude,46,degrees east,Two degrees east of R003,J303 J303-R005 frame 84,observed/derived as indicated; single case
+303,crew,vitality,83,percent,Rover deployed despite removal,J303 J303-R005 frame 116,observed/derived as indicated; single case
+303,exploration,latitude,47,degrees north,Return to report site,J303 J303-R005 frame 145,observed/derived as indicated; single case
+303,exploration,longitude,45,degrees east,Return to report site,J303 J303-R005 frame 145,observed/derived as indicated; single case
+303,exploration,distance,8,km,Ship southeast,J303 J303-R005 frame 145,observed/derived as indicated; single case
+303,exploration,distance,4,km,Restart on site with ship southwest,J303 J303-R006 frame 6,observed/derived as indicated; single case
+303,crew,vitality,84,percent,Before deployment,J303 J303-R006 frame 6,observed/derived as indicated; single case
+303,artifacts,egg_deployed,1,object,After separate arming decision at 47 N 45 E,J303 J303-R006 frame 14,observed/derived as indicated; single case
+303,exploration,distance,0,km,Rover returned to ship,J303 J303-R006 frame 23,observed/derived as indicated; single case
+303,crew,vitality,84,percent,At ship,J303 J303-R006 frame 23,observed/derived as indicated; single case
+303,exploration,vehicle_energy,95,percent,At ship,J303 J303-R006 frame 23,observed/derived as indicated; single case
+303,story,blast_seen,0,events,Still waiting after launch,J303 J303-R006 frame 66,observed/derived as indicated; single case
+303,story,countdown,1,sequence,After engaging maneuver,J303 J303-R006 frame 86,observed/derived as indicated; single case
+303,story,planet_destroyed,1,confirmation,High priority notice,J303 J303-R006 frame 93,observed/derived as indicated; single case
+303,story,medal,1,award,Victory sequence,J303 J303-R006 frame 97,observed/derived as indicated; single case
+303,story,bonus_promised,500000,MU,On return to port. No credit verified,J303 J303-R006 frame 117,observed/derived as indicated; single case
+303,science,stable,1,state,Same system after victory,J303 J303-R006 frame 124,observed/derived as indicated; single case
+303,navigation,visible_orbital_tracks,0,tracks,Compared with R002 f107,J303 J303-R006 frame 124,observed/derived as indicated; single case
+303,navigation,position_x,192,chart units,Independent restart after victory,J303 J303-R007 frame 6,observed/derived as indicated; single case
+303,navigation,position_y,152,chart units,Independent restart after victory,J303 J303-R007 frame 6,observed/derived as indicated; single case
+303,science,stable,1,state,Ship survived and navigation available,J303 J303-R007 frame 6,observed/derived as indicated; single case
+303,navigation,visible_orbital_tracks,0,tracks,No visible orbit on reload,J303 J303-R007 frame 6,observed/derived as indicated; single case

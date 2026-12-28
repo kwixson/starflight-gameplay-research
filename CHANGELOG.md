@@ -1,5 +1,10 @@
 # Changelog
 
+## Journal 303 — 2026-12-28 Michigan time
+
+- One validated archive, 7 logged runs, 964 capture rows (964 matches, 0 mismatches, 0 missing), 2291 attempted inputs, 80 curated observations.
+- Verified the campaign ending and reopened the changed system. Added a [topic reference](docs/research-reference.md) with the retained route, separate experiments, corrections and limits.
+
 ## Journal 302 — 2026-12-28 Michigan time
 
 - One validated archive, 6 logged runs, 1128 capture rows (1128 matches, 0 mismatches, 0 missing), 4020 attempted inputs, 72 curated observations.

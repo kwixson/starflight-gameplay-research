@@ -1,0 +1,2 @@
+journal,archive_filename,research_title,archive_bytes,archive_sha256,zip_crc,run_logs,capture_records,hash_match,hash_mismatch,file_missing,key_attempts,first_utc,last_utc,archive_crc32
+303,Starflight_Journal_303.zip,Crystal Planet victory and independent reopening,5268709,85c88d22b519f2ea0e2f6b36c4a2788c566d8581ed8eda8eb3bc5b5fd2db77c7,pass,7,964,964,0,0,2291,2026-12-28T05:58:22.234153+00:00,2026-12-28T06:33:31.104850+00:00,89484e06
