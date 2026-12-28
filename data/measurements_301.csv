@@ -1,0 +1,57 @@
+journal,category,metric,value,unit,context,source_reference,qualification
+301,cargo,fuel,12.8,m³,Starting orbit on discarded long excursion,J301 J301-R001 frame 20,observed/derived as indicated; single case
+301,navigation,position_y,93,chart units,North of system at x 217,J301 J301-R001 frame 56,observed/derived as indicated; single case
+301,navigation,energy,12.80,display units,Early reading on northward leg,J301 J301-R001 frame 56,observed/derived as indicated; single case
+301,navigation,position_y,102,chart units,Overshoot at x 217,J301 J301-R001 frame 58,observed/derived as indicated; single case
+301,navigation,energy,7.50,display units,Low supply warning,J301 J301-R001 frame 58,observed/derived as indicated; single case
+301,navigation,energy,3.75,display units,Southbound return at 217 89,J301 J301-R001 frame 71,observed/derived as indicated; single case
+301,navigation,position_x,240,chart units,Failed approach after reentry,J301 J301-R003 frame 58,observed/derived as indicated; single case
+301,navigation,position_y,111,chart units,Failed approach after reentry,J301 J301-R003 frame 58,observed/derived as indicated; single case
+301,navigation,energy,7.50,display units,Discarded northeast excursion,J301 J301-R003 frame 58,observed/derived as indicated; single case
+301,navigation,energy,12.80,display units,Outside system at displayed 217 88,J301 J301-R004 frame 50,observed/derived as indicated; single case
+301,navigation,position_x,217,chart units,Back in K system,J301 J301-R004 frame 55,observed/derived as indicated; single case
+301,navigation,position_y,88,chart units,Back in K system,J301 J301-R004 frame 55,observed/derived as indicated; single case
+301,cargo,fuel,12.8,m³,Orbit after short excursion before landing,J301 J301-R004 frame 249,observed/derived as indicated; single case
+301,exploration,landing_latitude,60,degrees north,Selected site,J301 J301-R004 frame 285,observed/derived as indicated; single case
+301,exploration,landing_longitude,13,degrees west,Selected site,J301 J301-R004 frame 285,observed/derived as indicated; single case
+301,crew,vitality,83,percent,Injury indication before driving,J301 J301-R004 frame 317,observed/derived as indicated; single case
+301,crew,vitality,71,percent,Subsequent injury indication before driving,J301 J301-R004 frame 322,observed/derived as indicated; single case
+301,exploration,latitude,59,degrees north,Surface inventory position,J301 J301-R004 frame 340,observed/derived as indicated; single case
+301,exploration,longitude,12,degrees west,Surface inventory position,J301 J301-R004 frame 340,observed/derived as indicated; single case
+301,exploration,ship_distance,8,km,At loaded marker,J301 J301-R004 frame 340,observed/derived as indicated; single case
+301,exploration,rover_energy,96,percent,At loaded marker,J301 J301-R004 frame 340,observed/derived as indicated; single case
+301,exploration,surface_fuel,7.3,m³,Short excursion then return,J301 J301-R004 frame 340,observed/derived as indicated; single case
+301,exploration,surface_box,0.1,m³,Left behind,J301 J301-R004 frame 340,observed/derived as indicated; single case
+301,cargo,rover_load,14,percent,After collecting fuel,J301 J301-R004 frame 349,observed/derived as indicated; single case
+301,exploration,ship_distance,0,km,Return drive,J301 J301-R004 frame 360,observed/derived as indicated; single case
+301,cargo,fuel,18.1,m³,Orbit after launch,J301 J301-R004 frame 391,observed/derived as indicated; single case
+301,cargo,net_fuel_gain,5.3,m³,Calculated relative to f249,J301 J301-R004 frame 391,observed/derived as indicated; single case
+301,cargo,gross_less_net,2.0,m³,Calculated from f249 f340 f391 without cost attribution,J301 J301-R004 frame 391,observed/derived as indicated; single case
+301,crew,vitality,73,percent,Under treatment in orbit,J301 J301-R004 frame 510,observed/derived as indicated; single case
+301,crew,durability,6,display units,Medical assessment,J301 J301-R004 frame 510,observed/derived as indicated; single case
+301,crew,vitality,73,percent,Reopened medical report,J301 J301-R005 frame 6,observed/derived as indicated; single case
+301,cargo,fuel,18.1,m³,Reopened before speculative flight,J301 J301-R005 frame 21,observed/derived as indicated; single case
+301,cargo,artifact_entries,5,entries,Across f21 and f26 counting two boxes separately,J301 J301-R005 frame 26,observed/derived as indicated; single case
+301,navigation,energy,18.10,display units,Southbound at 217 86,J301 J301-R005 frame 71,observed/derived as indicated; single case
+301,navigation,position_x,217,chart units,Before first discontinuity,J301 J301-R005 frame 81,observed/derived as indicated; single case
+301,navigation,position_y,80,chart units,Before first discontinuity,J301 J301-R005 frame 81,observed/derived as indicated; single case
+301,navigation,position_x,176,chart units,First transition corroborated by chart f106,J301 J301-R005 frame 82,observed/derived as indicated; single case
+301,navigation,position_y,122,chart units,First transition corroborated by chart f106,J301 J301-R005 frame 82,observed/derived as indicated; single case
+301,navigation,position_x,2,display units,Unreliable intermediate reading during loss of bearings,J301 J301-R005 frame 86,observed/derived as indicated; single case
+301,navigation,position_y,131,display units,Unreliable intermediate reading during loss of bearings,J301 J301-R005 frame 86,observed/derived as indicated; single case
+301,navigation,energy,15.20,display units,After first transition,J301 J301-R005 frame 86,observed/derived as indicated; single case
+301,navigation,energy,8.60,display units,At 171 106,J301 J301-R005 frame 120,observed/derived as indicated; single case
+301,navigation,energy,7.50,display units,At 170 96,J301 J301-R005 frame 124,observed/derived as indicated; single case
+301,navigation,energy,3.75,display units,At 170 94,J301 J301-R005 frame 132,observed/derived as indicated; single case
+301,navigation,position_x,170,chart units,Before second discontinuity,J301 J301-R005 frame 134,observed/derived as indicated; single case
+301,navigation,position_y,93,chart units,Before second discontinuity,J301 J301-R005 frame 134,observed/derived as indicated; single case
+301,navigation,position_x,147,chart units,Second transition corroborated by chart f160,J301 J301-R005 frame 135,observed/derived as indicated; single case
+301,navigation,position_y,165,chart units,Second transition corroborated by chart f160,J301 J301-R005 frame 135,observed/derived as indicated; single case
+301,navigation,position_x,180,display units,Unreliable intermediate reading,J301 J301-R005 frame 138,observed/derived as indicated; single case
+301,navigation,position_y,108,display units,Unreliable intermediate reading,J301 J301-R005 frame 138,observed/derived as indicated; single case
+301,navigation,energy,3.40,display units,Unable to obtain chart yet,J301 J301-R005 frame 146,observed/derived as indicated; single case
+301,navigation,energy,3.35,display units,Westbound at 143 165,J301 J301-R005 frame 167,observed/derived as indicated; single case
+301,navigation,energy,0.00,display units,Fuel exhaustion,J301 J301-R005 frame 172,observed/derived as indicated; single case
+301,navigation,position_x,139,chart units,Stranded disposable copy,J301 J301-R005 frame 172,observed/derived as indicated; single case
+301,navigation,position_y,165,chart units,Stranded disposable copy,J301 J301-R005 frame 172,observed/derived as indicated; single case
+301,navigation,remaining_x_separation,7,chart units,Calculated to proposed 132 165 destination,J301 J301-R005 frame 172,observed/derived as indicated; single case

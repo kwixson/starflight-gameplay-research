@@ -1,0 +1,2 @@
+journal,archive_filename,research_title,archive_bytes,archive_sha256,zip_crc,run_logs,capture_records,hash_match,hash_mismatch,file_missing,key_attempts,first_utc,last_utc,archive_crc32
+301,Starflight_Journal_301.zip,Fuel recovery and two interstellar transits,4469155,11b223632477f6d3c3c6106e94b6775d03c80e2bbea9da2db37368efc4e68c53,pass,5,929,929,0,0,2906,2026-12-28T04:24:33.576009+00:00,2026-12-28T04:40:57.434482+00:00,d042ec83
