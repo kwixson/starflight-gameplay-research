@@ -1,0 +1,49 @@
+journal,category,metric,value,unit,context,source_reference,qualification
+297,navigation,orbit_x,143,sector,Starting system after reload,J297 J297-R001 frame 6,observed/derived as indicated; single case
+297,navigation,orbit_y,115,sector,Starting system after reload,J297 J297-R001 frame 6,observed/derived as indicated; single case
+297,fuel,orbital_manifest,8.5,m3,Cargo prior to return,J297 J297-R001 frame 18,observed/derived as indicated; single case
+297,artifact,egg_volume,0.1,m3,Before analysis,J297 J297-R001 frame 18,observed/derived as indicated; single case
+297,exploration,recommendation_logged,1,event,Acknowledgment of player named planet,J297 J297-R001 frame 39,observed/derived as indicated; single case
+297,navigation,low_sample_x,134,sector,In motion,J297 J297-R001 frame 65,observed/derived as indicated; single case
+297,navigation,low_sample_y,106,sector,In motion,J297 J297-R001 frame 65,observed/derived as indicated; single case
+297,fuel,energy_with_low_warning,7.5,display units,Sample only. Threshold unknown,J297 J297-R001 frame 65,observed/derived as indicated; single case
+297,navigation,critical_sample_x,130,sector,In motion,J297 J297-R001 frame 67,observed/derived as indicated; single case
+297,navigation,critical_sample_y,102,sector,In motion,J297 J297-R001 frame 67,observed/derived as indicated; single case
+297,fuel,energy_with_critical_warning,3.75,display units,Sample only. Threshold unknown,J297 J297-R001 frame 67,observed/derived as indicated; single case
+297,navigation,home_x,125,sector,Arrival,J297 J297-R001 frame 79,observed/derived as indicated; single case
+297,navigation,home_y,100,sector,Arrival,J297 J297-R001 frame 79,observed/derived as indicated; single case
+297,docking,lost_range,1,event,Failed initial approach,J297 J297-R001 frame 95,observed/derived as indicated; single case
+297,docking,invitation_recovered,1,event,After adjustment,J297 J297-R001 frame 108,observed/derived as indicated; single case
+297,docking,docked,1,event,Bay closing,J297 J297-R001 frame 115,observed/derived as indicated; single case
+297,fuel,docked_manifest,0.7,m3,Prior to disembarking,J297 J297-R001 frame 141,observed/derived as indicated; single case
+297,fuel,manifest_decline,7.8,m3,Derived from same cargo view at f18 minus f141,J297 J297-R001 frame 141,observed/derived as indicated; single case
+297,artifact,docked_egg_volume,0.1,m3,Valuation still unknown,J297 J297-R001 frame 141,observed/derived as indicated; single case
+297,bank,bonus,35000,MU,Credit in bank history,J297 J297-R001 frame 164,observed/derived as indicated; single case
+297,bank,balance,35028,MU,Before depot services,J297 J297-R001 frame 164,observed/derived as indicated; single case
+297,artifact,analysis_quote,500,MU,Selected Black Egg,J297 J297-R001 frame 200,observed/derived as indicated; single case
+297,artifact,appraisal,12500,MU,Value only. No sale,J297 J297-R001 frame 210,observed/derived as indicated; single case
+297,bank,balance_after_analysis,34528,MU,After closing result,J297 J297-R001 frame 213,observed/derived as indicated; single case
+297,artifact,analysis_charge,500,MU,Derived difference from f200,J297 J297-R001 frame 213,observed/derived as indicated; single case
+297,fuel,depot_before,1.7,m3,Different screen from f141,J297 J297-R001 frame 222,observed/derived as indicated; single case
+297,fuel,cross_screen_difference,1,m3,Derived f222 minus f141. Cause unknown,J297 J297-R001 frame 222,observed/derived as indicated; single case
+297,fuel,unit_cost,1000,MU per m3,Depot quote,J297 J297-R001 frame 222,observed/derived as indicated; single case
+297,fuel,depot_after,21.7,m3,Post purchase,J297 J297-R001 frame 230,observed/derived as indicated; single case
+297,fuel,volume_added,20,m3,Derived from f222 and f230,J297 J297-R001 frame 230,observed/derived as indicated; single case
+297,bank,balance_after_fuel,14528,MU,Before fitting,J297 J297-R001 frame 230,observed/derived as indicated; single case
+297,fuel,purchase_cost,20000,MU,Derived from f213 and f230,J297 J297-R001 frame 230,observed/derived as indicated; single case
+297,artifact,egg_volume,0.1,m3,Still owned after refueling,J297 J297-R001 frame 236,observed/derived as indicated; single case
+297,exploration,recommendation_number,2,ordinal,Accepted for settlement,J297 J297-R001 frame 267,observed/derived as indicated; single case
+297,exploration,accepted_orbit,5,orbit number,System 143 by 115,J297 J297-R001 frame 267,observed/derived as indicated; single case
+297,exploration,evaluation_award,35000,MU,Same bonus as f164. Count once,J297 J297-R001 frame 267,observed/derived as indicated; single case
+297,finance,reopened_balance,14528,MU,Independent reload,J297 J297-R002 frame 6,observed/derived as indicated; single case
+297,equipment,starting_mass,110,tons,No shield,J297 J297-R002 frame 6,observed/derived as indicated; single case
+297,equipment,shield_price,12000,MU,Class 2 selected,J297 J297-R002 frame 15,observed/derived as indicated; single case
+297,equipment,fitted_mass,115,tons,After installation,J297 J297-R002 frame 19,observed/derived as indicated; single case
+297,equipment,added_mass,5,tons,Derived from f6,J297 J297-R002 frame 19,observed/derived as indicated; single case
+297,finance,post_installation_balance,2528,MU,After shielding,J297 J297-R002 frame 19,observed/derived as indicated; single case
+297,equipment,shield_class,2,class,Reopened installed equipment. Activation untested,J297 J297-R003 frame 6,observed/derived as indicated; single case
+297,equipment,mass,115,tons,Independent reload,J297 J297-R003 frame 6,observed/derived as indicated; single case
+297,finance,final_balance,2528,MU,Independent reload,J297 J297-R003 frame 6,observed/derived as indicated; single case
+297,fuel,depot_volume,21.7,m3,Reopened inventory,J297 J297-R003 frame 26,observed/derived as indicated; single case
+297,artifact,egg_volume,0.1,m3,Item retained,J297 J297-R003 frame 26,observed/derived as indicated; single case
+297,artifact,egg_value,12500,MU,Reopened inventory. No sale,J297 J297-R003 frame 26,observed/derived as indicated; single case

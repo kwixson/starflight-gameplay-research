@@ -1,5 +1,10 @@
 # Changelog
 
+## Journal 297 — 2026-12-27 Michigan time
+
+- One validated archive, 3 logged runs, 365 capture rows (365 matches, 0 mismatches, 0 missing), 880 attempted inputs, 48 curated observations.
+- Returned from orbit five, traced an award to its evaluation and obtained an activation lead.
+
 ## Journal 296 — 2026-12-27 Michigan time
 
 - One validated archive, 7 logged runs, 917 capture rows (917 matches, 0 mismatches, 0 missing), 669 attempted inputs, 49 curated observations.

@@ -1,0 +1,2 @@
+journal,archive_filename,research_title,archive_bytes,archive_sha256,zip_crc,run_logs,capture_records,hash_match,hash_mismatch,file_missing,key_attempts,first_utc,last_utc,archive_crc32
+297,Starflight_Journal_297.zip,Black Egg recovery voyage and colony award,2192945,16e7dd5b839fd21d788334fc200e69faa66fbbabfd4f3bbe3ce825ece3a94d6b,pass,3,365,365,0,0,880,2026-12-28T00:21:19.290180+00:00,2026-12-28T00:31:41.539315+00:00,6eeacbc3
