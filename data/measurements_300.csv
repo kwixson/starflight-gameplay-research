@@ -1,0 +1,52 @@
+journal,category,metric,value,unit,context,source_reference,qualification
+300,cargo,initial_fuel,7.9,m3,Prior to the branch decision,J300 J300-R001 frame 20,observed/derived as indicated; single case
+300,cargo,prior_devices,4,entries,Count across f20 and f25 with overlap excluded,J300 J300-R001 frame 25,observed/derived as indicated; single case
+300,navigation,distress_leg_x,212,chart units,Outbound status before calling,J300 J300-R001 frame 81,observed/derived as indicated; single case
+300,navigation,distress_leg_y,86,chart units,Outbound status before calling,J300 J300-R001 frame 81,observed/derived as indicated; single case
+300,navigation,energy,6.90,display units,Low fuel indication with shields down,J300 J300-R001 frame 81,observed/derived as indicated; single case
+300,navigation,retrieval_x,125,chart units,Retrieval complete,J300 J300-R001 frame 118,observed/derived as indicated; single case
+300,navigation,retrieval_y,100,chart units,Retrieval complete,J300 J300-R001 frame 118,observed/derived as indicated; single case
+300,cargo,retrieved_fuel,6.9,m3,At dock before evaluation,J300 J300-R001 frame 136,observed/derived as indicated; single case
+300,cargo,retrieved_devices,4,entries,Count across f136 and f141,J300 J300-R001 frame 141,observed/derived as indicated; single case
+300,trade,tow_charge,139400,MU,Assessed at Operations on rejected route,J300 J300-R001 frame 203,observed/derived as indicated; single case
+300,exploration,recommendation,3,index,Accepted on tow branch,J300 J300-R001 frame 208,observed/derived as indicated; single case
+300,exploration,planet_x,215,chart units,Accepted recommendation,J300 J300-R001 frame 208,observed/derived as indicated; single case
+300,exploration,planet_y,86,chart units,Accepted recommendation,J300 J300-R001 frame 208,observed/derived as indicated; single case
+300,exploration,orbit,3,index,Accepted recommendation,J300 J300-R001 frame 208,observed/derived as indicated; single case
+300,trade,award,35000,MU,Tow branch only,J300 J300-R001 frame 208,observed/derived as indicated; single case
+300,trade,bank_balance,-104372,MU,After both postings,J300 J300-R001 frame 256,observed/derived as indicated; single case
+300,trade,net_postings,-104400,MU,Derived from the last two ledger rows,J300 J300-R001 frame 256,observed/derived as indicated; single case
+300,exploration,logged_planet,1,recommendation,Independent departure with no evaluation observed,J300 J300-R002 frame 33,observed/derived as indicated; single case
+300,navigation,target_system_x,217,chart units,Post-flare K star,J300 J300-R002 frame 67,observed/derived as indicated; single case
+300,navigation,target_system_y,88,chart units,Post-flare K star,J300 J300-R002 frame 67,observed/derived as indicated; single case
+300,exploration,ecosphere_min,2,orbit index,Stellar report,J300 J300-R002 frame 67,observed/derived as indicated; single case
+300,exploration,ecosphere_max,4,orbit index,Stellar report,J300 J300-R002 frame 67,observed/derived as indicated; single case
+300,cargo,before_descent,7.5,m3,Following orbital recapture,J300 J300-R003 frame 74,observed/derived as indicated; single case
+300,exploration,selected_latitude,60,degrees N,Return to previously searched region,J300 J300-R003 frame 122,observed/derived as indicated; single case
+300,exploration,selected_longitude,13,degrees W,Return to previously searched region,J300 J300-R003 frame 122,observed/derived as indicated; single case
+300,crew,vitality,95,percent,Injury displayed at deployment,J300 J300-R003 frame 152,observed/derived as indicated; single case
+300,crew,vitality,83,percent,Before driving,J300 J300-R003 frame 157,observed/derived as indicated; single case
+300,exploration,surface_entries,0,entries,Offset from marker,J300 J300-R003 frame 178,observed/derived as indicated; single case
+300,exploration,ruin_latitude,59,degrees N,Surface inventory open,J300 J300-R003 frame 191,observed/derived as indicated; single case
+300,exploration,ruin_longitude,12,degrees W,Surface inventory open,J300 J300-R003 frame 191,observed/derived as indicated; single case
+300,exploration,ship_distance,7,km,At recovered deposit,J300 J300-R003 frame 191,observed/derived as indicated; single case
+300,cargo,available_fuel,7.3,m3,At marker before transfer,J300 J300-R003 frame 191,observed/derived as indicated; single case
+300,cargo,available_box,0.1,m3,Second encounter with box at site,J300 J300-R003 frame 191,observed/derived as indicated; single case
+300,exploration,ship_distance,0,km,Rover return,J300 J300-R003 frame 236,observed/derived as indicated; single case
+300,exploration,rover_energy,75,percent,Rover return,J300 J300-R003 frame 236,observed/derived as indicated; single case
+300,crew,vitality,83,percent,Rover return,J300 J300-R003 frame 236,observed/derived as indicated; single case
+300,cargo,prelaunch_fuel,13.8,m3,Back aboard,J300 J300-R003 frame 249,observed/derived as indicated; single case
+300,cargo,box_entries,2,entries,Simultaneous rows,J300 J300-R003 frame 254,observed/derived as indicated; single case
+300,cargo,orbital_fuel,12.8,m3,Independent reopening,J300 J300-R004 frame 20,observed/derived as indicated; single case
+300,cargo,net_site_gain,5.3,m3,Derived relative to R003 f74 including landing and launch,J300 J300-R004 frame 20,observed/derived as indicated; single case
+300,cargo,net_route_gain,4.9,m3,Derived relative to J299 R004 f20,J300 J300-R004 frame 20,observed/derived as indicated; single case
+300,cargo,box_entries,2,entries,Independent reopening,J300 J300-R004 frame 25,observed/derived as indicated; single case
+300,cargo,total_devices,5,entries,Combined f20 and f25,J300 J300-R004 frame 25,observed/derived as indicated; single case
+300,exploration,wrong_latitude,50,degrees N,Failed site selection excluded from persistence test,J300 J300-R004 frame 59,observed/derived as indicated; single case
+300,exploration,selected_latitude,60,degrees N,Corrected trial,J300 J300-R005 frame 23,observed/derived as indicated; single case
+300,exploration,selected_longitude,13,degrees W,Corrected trial,J300 J300-R005 frame 23,observed/derived as indicated; single case
+300,exploration,ruin_latitude,59,degrees N,Marker aligned with vehicle,J300 J300-R005 frame 97,observed/derived as indicated; single case
+300,exploration,ruin_longitude,12,degrees W,Marker aligned with vehicle,J300 J300-R005 frame 97,observed/derived as indicated; single case
+300,exploration,ship_distance,8,km,One more displayed km than R003 f191,J300 J300-R005 frame 97,observed/derived as indicated; single case
+300,exploration,surface_entries,0,entries,Empty at marker after immediate return from orbital save,J300 J300-R005 frame 97,observed/derived as indicated; single case
+300,crew,vitality,79,percent,Disposable return to site,J300 J300-R005 frame 97,observed/derived as indicated; single case

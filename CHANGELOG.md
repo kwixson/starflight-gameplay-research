@@ -1,5 +1,10 @@
 # Changelog
 
+## Journal 300 — 2026-12-27 Michigan time
+
+- One validated archive, 5 logged runs, 919 capture rows (919 matches, 0 mismatches, 0 missing), 1918 attempted inputs, 51 curated observations.
+- Compared an emergency return with local fuel prospecting.
+
 ## Journal 299 — 2026-12-27 Michigan time
 
 - One validated archive, 4 logged runs, 998 capture rows (998 matches, 0 mismatches, 0 missing), 1562 attempted inputs, 52 curated observations.
