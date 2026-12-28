@@ -1,0 +1,2 @@
+journal,archive_filename,research_title,archive_bytes,archive_sha256,zip_crc,run_logs,capture_records,hash_match,hash_mismatch,file_missing,key_attempts,first_utc,last_utc,archive_crc32
+299,Starflight_Journal_299.zip,The polar station lead at 215-86,5327934,6f0a3c9d238a966c098954002d9d6b1666c11c2ad251bee217563721490a7212,pass,4,998,998,0,0,1562,2026-12-28T02:21:44.068416+00:00,2026-12-28T02:37:40.607874+00:00,8475fcad

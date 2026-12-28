@@ -1,5 +1,10 @@
 # Changelog
 
+## Journal 299 — 2026-12-27 Michigan time
+
+- One validated archive, 4 logged runs, 998 capture rows (998 matches, 0 mismatches, 0 missing), 1562 attempted inputs, 52 curated observations.
+- Followed the polar lead to orbit four.
+
 ## Journal 298 — 2026-12-27 Michigan time
 
 - One validated archive, 7 logged runs, 1337 capture rows (1337 matches, 0 mismatches, 0 missing), 3409 attempted inputs, 58 curated observations.

@@ -1,0 +1,53 @@
+journal,category,metric,value,unit,context,source_reference,qualification
+299,inventory,departure_fuel,8.9,m3,After opening prior orbital save,J299 J299-R001 frame 19,observed/derived as indicated; single case
+299,inventory,black_egg,0.1,m3,Before travel,J299 J299-R001 frame 19,observed/derived as indicated; single case
+299,inventory,buttoned_box,0.1,m3,Only description and disposal offered here,J299 J299-R001 frame 29,observed/derived as indicated; single case
+299,crew,vitality,98,percent,Medical exam before treatment,J299 J299-R001 frame 100,observed/derived as indicated; single case
+299,crew,durability,6,points,Medical exam,J299 J299-R001 frame 100,observed/derived as indicated; single case
+299,exploration,system_x,215,sector,G star after southwest travel,J299 J299-R001 frame 159,observed/derived as indicated; single case
+299,exploration,system_y,86,sector,G star after southwest travel,J299 J299-R001 frame 159,observed/derived as indicated; single case
+299,exploration,ecosphere_inner,3,orbit,Stellar reading,J299 J299-R001 frame 159,observed/derived as indicated; single case
+299,exploration,ecosphere_outer,5,orbit,Stellar reading,J299 J299-R001 frame 159,observed/derived as indicated; single case
+299,exploration,orbit,5,ordinal,First approach overshot intended orbit number,J299 J299-R001 frame 221,observed/derived as indicated; single case
+299,exploration,gravity,16.90,G,Gas world rejected,J299 J299-R001 frame 221,observed/derived as indicated; single case
+299,exploration,mineral,1,sensor reading,Gas world,J299 J299-R001 frame 221,observed/derived as indicated; single case
+299,navigation,energy,8.50,display units,Before leaving orbit five,J299 J299-R001 frame 244,observed/derived as indicated; single case
+299,exploration,orbit,4,ordinal,Rocky world,J299 J299-R001 frame 299,observed/derived as indicated; single case
+299,exploration,gravity,0.65,G,Rocky world,J299 J299-R001 frame 299,observed/derived as indicated; single case
+299,exploration,mineral,32,sensor reading,Rocky world,J299 J299-R001 frame 299,observed/derived as indicated; single case
+299,exploration,bio,0,sensor reading,Rocky world,J299 J299-R001 frame 299,observed/derived as indicated; single case
+299,navigation,energy,8.50,display units,After restart in fourth orbit,J299 J299-R002 frame 13,observed/derived as indicated; single case
+299,exploration,target_latitude,90,degrees north,Polar target,J299 J299-R002 frame 44,observed/derived as indicated; single case
+299,exploration,target_longitude,0,degrees,Polar target,J299 J299-R002 frame 44,observed/derived as indicated; single case
+299,crew,vitality,100,percent,Later surface reading after treatment started in R001,J299 J299-R002 frame 100,observed/derived as indicated; single case
+299,surface,ship_distance,1,km,Immediately after deployment,J299 J299-R002 frame 100,observed/derived as indicated; single case
+299,inventory,ring_volume,0.2,m3,Available in first surface inventory,J299 J299-R002 frame 105,observed/derived as indicated; single case
+299,surface,ship_distance,0,km,Back at ship,J299 J299-R002 frame 159,observed/derived as indicated; single case
+299,inventory,fuel,8.4,m3,Before ascent from fourth planet,J299 J299-R002 frame 172,observed/derived as indicated; single case
+299,inventory,fuel,8.3,m3,Reloaded after launch,J299 J299-R003 frame 20,observed/derived as indicated; single case
+299,inventory,ring_volume,0.2,m3,Retained,J299 J299-R003 frame 20,observed/derived as indicated; single case
+299,exploration,orbit,3,ordinal,Predominantly liquid surface,J299 J299-R003 frame 111,observed/derived as indicated; single case
+299,exploration,gravity,1.00,G,Third planet,J299 J299-R003 frame 111,observed/derived as indicated; single case
+299,exploration,mineral,5,sensor reading,Third planet,J299 J299-R003 frame 111,observed/derived as indicated; single case
+299,exploration,bio,0,sensor reading,Third planet,J299 J299-R003 frame 111,observed/derived as indicated; single case
+299,navigation,energy,8.30,display units,Third orbit before descent,J299 J299-R003 frame 118,observed/derived as indicated; single case
+299,exploration,target_latitude,10,degrees north,Landing selection near guide position,J299 J299-R003 frame 197,observed/derived as indicated; single case
+299,exploration,target_longitude,104,degrees west,Landing selection,J299 J299-R003 frame 197,observed/derived as indicated; single case
+299,crew,vitality,100,percent,After second deployment,J299 J299-R003 frame 226,observed/derived as indicated; single case
+299,surface,visible_surface_items,0,items,First pass at 11 N 104 W,J299 J299-R003 frame 248,observed/derived as indicated; single case
+299,surface,cache_latitude,11,degrees north,Successful second pass,J299 J299-R003 frame 283,observed/derived as indicated; single case
+299,surface,cache_longitude,104,degrees west,Successful second pass,J299 J299-R003 frame 283,observed/derived as indicated; single case
+299,surface,ship_distance,6,km,At occupied cache vicinity,J299 J299-R003 frame 283,observed/derived as indicated; single case
+299,surface,vehicle_energy,98,percent,At cache,J299 J299-R003 frame 283,observed/derived as indicated; single case
+299,inventory,hypercube_volume,0.4,m3,Available at cache,J299 J299-R003 frame 283,observed/derived as indicated; single case
+299,story,message_entries,2,entries,Listed with artifact,J299 J299-R003 frame 283,observed/derived as indicated; single case
+299,story,reported_latitude,56,degrees north,Shipment destination in report only,J299 J299-R003 frame 294,observed/derived as indicated; single case
+299,story,reported_longitude,16,degrees west,Shipment destination in report only,J299 J299-R003 frame 294,observed/derived as indicated; single case
+299,story,reported_temperature,150,degrees C,Historical report only,J299 J299-R003 frame 308,observed/derived as indicated; single case
+299,inventory,fuel,8.1,m3,Before third planet ascent,J299 J299-R003 frame 373,observed/derived as indicated; single case
+299,inventory,fuel,7.9,m3,After ascent and reloading,J299 J299-R004 frame 20,observed/derived as indicated; single case
+299,inventory,black_egg,0.1,m3,Retained,J299 J299-R004 frame 20,observed/derived as indicated; single case
+299,inventory,hypercube,0.4,m3,Retained,J299 J299-R004 frame 25,observed/derived as indicated; single case
+299,inventory,ring_device,0.2,m3,Retained,J299 J299-R004 frame 25,observed/derived as indicated; single case
+299,inventory,buttoned_box,0.1,m3,Retained,J299 J299-R004 frame 25,observed/derived as indicated; single case
+299,inventory,artifact_volume_total,0.8,m3,Sum across frames 20 and 25,J299 J299-R004 frame 25,observed/derived as indicated; single case
