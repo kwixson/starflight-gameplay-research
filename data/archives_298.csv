@@ -1,0 +1,2 @@
+journal,archive_filename,research_title,archive_bytes,archive_sha256,zip_crc,run_logs,capture_records,hash_match,hash_mismatch,file_missing,key_attempts,first_utc,last_utc,archive_crc32
+298,Starflight_Journal_298.zip,Navigation recovery and a surface cache at the Mardan candidate,7614139,93c8e666bf2acd3e8c160192928dc8314102654fcfa4fc15712c70520f3042e0,pass,7,1337,1337,0,0,3409,2026-12-28T01:25:25.265103+00:00,2026-12-28T01:53:51.857413+00:00,5e6d1725

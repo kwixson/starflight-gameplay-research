@@ -1,5 +1,10 @@
 # Changelog
 
+## Journal 298 — 2026-12-27 Michigan time
+
+- One validated archive, 7 logged runs, 1337 capture rows (1337 matches, 0 mismatches, 0 missing), 3409 attempted inputs, 58 curated observations.
+- Tested a second route after losing navigational bearings.
+
 ## Journal 297 — 2026-12-27 Michigan time
 
 - One validated archive, 3 logged runs, 365 capture rows (365 matches, 0 mismatches, 0 missing), 880 attempted inputs, 48 curated observations.

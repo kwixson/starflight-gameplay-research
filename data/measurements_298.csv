@@ -1,0 +1,59 @@
+journal,category,metric,value,unit,context,source_reference,qualification
+298,inventory,fuel,21.7,m3,Discarded class 2 voyage,J298 J298-R001 frame 63,observed/derived as indicated; single case
+298,navigation,energy,7.50,display units,Discarded after loss of bearings,J298 J298-R001 frame 180,observed/derived as indicated; single case
+298,trade,balance,14528,MU,Restart from earlier port save,J298 J298-R002 frame 6,observed/derived as indicated; single case
+298,crew,vitality,100,percent,Before training,J298 J298-R002 frame 28,observed/derived as indicated; single case
+298,crew,learning_rate,9,points,Personnel file 1,J298 J298-R002 frame 28,observed/derived as indicated; single case
+298,crew,navigation,30,points,Before training,J298 J298-R002 frame 28,observed/derived as indicated; single case
+298,crew,session_price,300,MU,Quoted,J298 J298-R002 frame 31,observed/derived as indicated; single case
+298,crew,sessions_entered,19,sessions,Navigation,J298 J298-R002 frame 33,observed/derived as indicated; single case
+298,crew,navigation,200,points,After training,J298 J298-R002 frame 37,observed/derived as indicated; single case
+298,trade,balance,8828,MU,After training,J298 J298-R002 frame 57,observed/derived as indicated; single case
+298,trade,training_cost,5700,MU,Derived from f6 and f57,J298 J298-R002 frame 57,observed/derived as indicated; single case
+298,equipment,shields,1,class,Unarmed loadout,J298 J298-R002 frame 64,observed/derived as indicated; single case
+298,equipment,mass,115,tons,After fitting,J298 J298-R002 frame 64,observed/derived as indicated; single case
+298,equipment,acceleration,8,G,After fitting,J298 J298-R002 frame 64,observed/derived as indicated; single case
+298,trade,balance,4828,MU,After fitting,J298 J298-R002 frame 64,observed/derived as indicated; single case
+298,trade,shield_cost,4000,MU,Derived from f57 and f64,J298 J298-R002 frame 64,observed/derived as indicated; single case
+298,trade,balance,28,MU,After refueling,J298 J298-R002 frame 91,observed/derived as indicated; single case
+298,trade,fuel,26.5,m3,After refueling,J298 J298-R002 frame 91,observed/derived as indicated; single case
+298,trade,fuel_added,4.8,m3,Derived from f64 and f91,J298 J298-R002 frame 91,observed/derived as indicated; single case
+298,navigation,energy,26.50,display units,Departure,J298 J298-R002 frame 152,observed/derived as indicated; single case
+298,inventory,egg_volume,0.1,m3,After first reopen,J298 J298-R003 frame 12,observed/derived as indicated; single case
+298,navigation,energy,24.70,display units,No chart fix despite training,J298 J298-R003 frame 104,observed/derived as indicated; single case
+298,navigation,chart_x,177,sector,Chart restored,J298 J298-R003 frame 147,observed/derived as indicated; single case
+298,navigation,chart_y,111,sector,Chart restored,J298 J298-R003 frame 147,observed/derived as indicated; single case
+298,navigation,energy,12.30,display units,Before second displacement,J298 J298-R003 frame 163,observed/derived as indicated; single case
+298,navigation,chart_x,217,sector,After waiting and retrying chart,J298 J298-R003 frame 202,observed/derived as indicated; single case
+298,navigation,chart_y,89,sector,After waiting and retrying chart,J298 J298-R003 frame 202,observed/derived as indicated; single case
+298,navigation,energy,3.75,display units,Critical warning,J298 J298-R003 frame 223,observed/derived as indicated; single case
+298,communication,energy,3.70,display units,Contact ended,J298 J298-R003 frame 320,observed/derived as indicated; single case
+298,navigation,chart_x,217,sector,After contact,J298 J298-R003 frame 346,observed/derived as indicated; single case
+298,navigation,chart_y,87,sector,After contact,J298 J298-R003 frame 346,observed/derived as indicated; single case
+298,exploration,system_x,217,sector,K star,J298 J298-R003 frame 365,observed/derived as indicated; single case
+298,exploration,system_y,88,sector,K star,J298 J298-R003 frame 365,observed/derived as indicated; single case
+298,navigation,chart_x,173,sector,Separate southern branch,J298 J298-R004 frame 77,observed/derived as indicated; single case
+298,navigation,chart_y,87,sector,Separate southern branch,J298 J298-R004 frame 77,observed/derived as indicated; single case
+298,navigation,energy,21.60,display units,Separate branch before contact,J298 J298-R004 frame 87,observed/derived as indicated; single case
+298,communication,energy,21.30,display units,Separate branch during exchange,J298 J298-R004 frame 185,observed/derived as indicated; single case
+298,exploration,bio,0,sensor reading,Second orbit,J298 J298-R005 frame 74,observed/derived as indicated; single case
+298,exploration,mineral,20,sensor reading,Second orbit,J298 J298-R005 frame 74,observed/derived as indicated; single case
+298,exploration,orbit,2,ordinal,Mardan candidate,J298 J298-R005 frame 82,observed/derived as indicated; single case
+298,exploration,gravity,4.15,G,Analysis,J298 J298-R005 frame 82,observed/derived as indicated; single case
+298,navigation,energy,3.60,display units,Undamaged in orbit,J298 J298-R005 frame 89,observed/derived as indicated; single case
+298,exploration,target_latitude,56,degrees north,Selected site,J298 J298-R006 frame 67,observed/derived as indicated; single case
+298,exploration,target_longitude,16,degrees west,Selected site,J298 J298-R006 frame 67,observed/derived as indicated; single case
+298,crew,vitality,97,percent,Injury displayed on surface,J298 J298-R006 frame 104,observed/derived as indicated; single case
+298,surface,vehicle_energy,100,percent,Initial reading,J298 J298-R006 frame 104,observed/derived as indicated; single case
+298,surface,cache_latitude,59,degrees north,At surface inventory,J298 J298-R006 frame 186,observed/derived as indicated; single case
+298,surface,cache_longitude,12,degrees west,At surface inventory,J298 J298-R006 frame 186,observed/derived as indicated; single case
+298,surface,ship_distance,34,km,At surface inventory,J298 J298-R006 frame 186,observed/derived as indicated; single case
+298,surface,fuel_available,7.3,m3,Before pickup,J298 J298-R006 frame 186,observed/derived as indicated; single case
+298,surface,box_volume,0.1,m3,Before pickup,J298 J298-R006 frame 186,observed/derived as indicated; single case
+298,surface,ship_distance,0,km,Return,J298 J298-R006 frame 260,observed/derived as indicated; single case
+298,surface,vehicle_energy,58,percent,Return,J298 J298-R006 frame 260,observed/derived as indicated; single case
+298,crew,vitality,97,percent,Return,J298 J298-R006 frame 260,observed/derived as indicated; single case
+298,inventory,fuel,9.9,m3,Before liftoff,J298 J298-R006 frame 273,observed/derived as indicated; single case
+298,inventory,fuel,8.9,m3,After liftoff and reload,J298 J298-R007 frame 23,observed/derived as indicated; single case
+298,inventory,egg_volume,0.1,m3,Retained after reload,J298 J298-R007 frame 23,observed/derived as indicated; single case
+298,inventory,box_volume,0.1,m3,Retained after reload,J298 J298-R007 frame 23,observed/derived as indicated; single case
