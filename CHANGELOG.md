@@ -1,5 +1,9 @@
 # Changelog
 
+## Journal 304 — 2026-12-30 Michigan time
+
+- Verified bonus settlement after retrieval and compared three landing approaches. Added one archive, three runs, 260 verified captures and 18 observations.
+
 ## Journal 303 — 2026-12-28 Michigan time
 
 - One validated archive, 7 logged runs, 964 capture rows (964 matches, 0 mismatches, 0 missing), 2291 attempted inputs, 80 curated observations.
@@ -1244,4 +1248,3 @@
 - Added findings for zinc collection, ship/vehicle cargo separation, checkpoint persistence, and a two-route vehicle-energy comparison.
 - Documented append-only incremental CSV partitions and reconciled combined snapshot totals.
 - No screenshots, game files, save binaries, literal input sequences, copied dialogue, or private links were published.
-

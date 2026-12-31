@@ -1,0 +1,2 @@
+journal,archive_filename,research_title,archive_bytes,archive_sha256,zip_crc,run_logs,capture_records,hash_match,hash_mismatch,file_missing,key_attempts,first_utc,last_utc,archive_crc32
+304,Starflight_Journal_304.zip,Postgame settlement and surface position,1481522,323600aa2106f8b7184d2b716fcd4b1e28236093b3a4b5239cc4b4756cdab7f3,pass,3,260,260,0,0,388,2026-12-31T02:53:59.221781+00:00,2026-12-31T03:01:09.661954+00:00,28c9cff9

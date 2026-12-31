@@ -1,0 +1,19 @@
+journal,category,metric,value,unit,context,source_reference,qualification
+304,economy,tow_charge,107200,MU,Operations,J304 J304-R001 frame 85,observed or derived as marked
+304,economy,mission_completion,1,report,After recovery,J304 J304-R001 frame 87,observed or derived as marked
+304,economy,bonus_posted,500000,MU,Bank credit,J304 J304-R001 frame 115,observed or derived as marked
+304,economy,interest_later,200,MU,Bank credit,J304 J304-R001 frame 115,observed or derived as marked
+304,economy,interest_earlier,56,MU,Reconciles previous gap,J304 J304-R001 frame 115,observed or derived as marked
+304,economy,interest_rate,12,percent,Display only,J304 J304-R001 frame 115,observed or derived as marked
+304,economy,balance,393084,MU,After tow,J304 J304-R001 frame 115,observed or derived as marked
+304,economy,balance,393084,MU,Reopened,J304 J304-R002 frame 11,observed or derived as marked
+304,surface,latitude,48,degN,Selected,J304 J304-R003 frame 62,observed or derived as marked
+304,surface,longitude,44,degE,Selected,J304 J304-R003 frame 62,observed or derived as marked
+304,surface,ship_distance,5,km,Marker southwest,J304 J304-R003 frame 104,observed or derived as marked
+304,surface,record_present,0,indicator,Surface inventory,J304 J304-R003 frame 104,observed or derived as marked
+304,surface,terrain_count,4288,pixels,Derived color mask,J304 J304-R003 frame 104,observed or derived as marked
+304,surface,terrain_difference,9760,pixels,Derived versus J303 R003 f107,J304 J304-R003 frame 104,observed or derived as marked
+304,surface,ship_distance,8,km,After movement,J304 J304-R003 frame 114,observed or derived as marked
+304,surface,record_present,1,indicator,Surface inventory,J304 J304-R003 frame 114,observed or derived as marked
+304,surface,terrain_count,6368,pixels,Derived color mask,J304 J304-R003 frame 114,observed or derived as marked
+304,surface,terrain_difference,0,pixels,Derived versus J303 R003 f107,J304 J304-R003 frame 114,observed or derived as marked

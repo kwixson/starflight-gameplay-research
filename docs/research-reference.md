@@ -4,6 +4,8 @@
 
 This guide brings together a continuous campaign and selected controlled trials from the wider archive. It contains ending spoilers. It covers practical decisions and evidence limits, without attempting an exhaustive map or a reconstruction of the game.
 
+**Follow-up.** [Journal 304](findings-304.md) now confirms the 500,000 MU credit after retrieval and explains the earlier 56 MU discrepancy. The original campaign observations below retain their Journal 303 scope.
+
 ## What counts as evidence
 
 **High confidence** means a directly readable outcome, with independent reopening or a second display noted where available. **Moderate** indicates a pattern supported by a comparison with uncontrolled differences. **Report** means a character, appraisal or record made a claim. **Open** marks an explanation or counterfactual the trials cannot settle. A displayed number is a reading at that instant. A change between two readings is arithmetic, with all intervening actions included.
