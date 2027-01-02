@@ -1,0 +1,13 @@
+journal,category,metric,value,unit,context,source_reference,qualification
+305,surface,landing_N,60,degrees,Selected,J305 J305-R001 frame 21,observed or derived as marked
+305,surface,vitality,79,percent,Initial,J305 J305-R001 frame 53,observed or derived as marked
+305,surface,ship_distance,8,km,Northwest,J305 J305-R001 frame 72,observed or derived as marked
+305,surface,supplies,0,entries,Empty,J305 J305-R001 frame 72,observed or derived as marked
+305,surface,ruin,1,object,Inspection,J305 J305-R001 frame 79,observed or derived as marked
+305,surface,added_wait,120,seconds,Nominal passive delay,J305 J305-R002 frame 19,observed or derived as marked
+305,surface,landing_N,59,degrees,Selected,J305 J305-R002 frame 34,observed or derived as marked
+305,surface,vitality,89,percent,Initial,J305 J305-R002 frame 66,observed or derived as marked
+305,surface,ship_distance,7,km,Southwest,J305 J305-R002 frame 79,observed or derived as marked
+305,surface,supplies,0,entries,Empty,J305 J305-R002 frame 79,observed or derived as marked
+305,surface,map_differences,0,pixels,Derived versus R001 f72,J305 J305-R002 frame 79,observed or derived as marked
+305,surface,ruin,1,object,Inspection,J305 J305-R002 frame 86,observed or derived as marked

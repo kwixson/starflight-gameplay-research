@@ -1,5 +1,9 @@
 # Changelog
 
+## Journal 305 — 2027-01-02 Michigan time
+
+- Tested a two-minute orbital wait against immediate return. Both inventories were empty at the same ruin.
+
 ## Journal 304 — 2026-12-30 Michigan time
 
 - Verified bonus settlement after retrieval and compared three landing approaches. Added one archive, three runs, 260 verified captures and 18 observations.

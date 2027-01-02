@@ -1,0 +1,3 @@
+journal,run_id,source_folder,first_utc,last_utc,capture_records,passive_captures,key_attempts,hash_match,hash_mismatch,file_missing,utc_nondecreasing
+305,J305-R001,fast,2027-01-02T06:44:06.111657+00:00,2027-01-02T06:45:42.279911+00:00,79,38,96,79,0,0,true
+305,J305-R002,sf_resume,2027-01-02T06:43:28.570366+00:00,2027-01-02T06:46:56.257209+00:00,86,50,90,86,0,0,true

@@ -1,0 +1,2 @@
+journal,archive_filename,research_title,archive_bytes,archive_sha256,zip_crc,run_logs,capture_records,hash_match,hash_mismatch,file_missing,key_attempts,first_utc,last_utc,archive_crc32
+305,Starflight_Journal_305.zip,Supply renewal and waiting in orbit,657012,d152f265e44691be55a9437d5ddc202f7a33ac2326c7d18141f7774b4db3da49,pass,2,165,165,0,0,186,2027-01-02T06:43:28.570366+00:00,2027-01-02T06:46:56.257209+00:00,4c7833b8
