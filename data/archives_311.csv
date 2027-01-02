@@ -1,0 +1,2 @@
+journal,archive_filename,research_title,archive_bytes,archive_sha256,zip_crc,run_logs,capture_records,hash_match,hash_mismatch,file_missing,key_attempts,first_utc,last_utc,archive_crc32
+311,Starflight_Journal_311.zip,Crystal Orb and orbital heating,3335292,50a01fcda3cb59566e12630cc6a0fac831ee5959485c8808a4f8be0a3218f93a,pass,4,722,722,0,0,3658,2027-01-02T12:21:47.190383+00:00,2027-01-02T12:32:24.831690+00:00,a9b8409b

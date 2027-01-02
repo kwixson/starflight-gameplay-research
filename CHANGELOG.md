@@ -1,5 +1,9 @@
 # Changelog
 
+## Journal 311 — 2027-01-02 Michigan time
+
+- Both approaches without the Crystal Orb triggered warnings. Staying led to ship loss. Immediate withdrawal preserved the ship with four damaged systems. Both controls remained undamaged.
+
 ## Journal 310 — 2027-01-02 Michigan time
 
 - Recorded a successful unshielded escape, three stationary losses and one paid exit from the same demand. Enemy timing varied.

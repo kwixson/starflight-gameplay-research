@@ -1,0 +1,93 @@
+journal,category,metric,value,unit,context,source_reference,qualification
+311,artifacts,orb_value,24000,displayed,Inventory before decision,J311 J311-R001 frame 16,observed or derived as marked
+311,artifacts,orb_volume,0.2,displayed,Inventory before decision,J311 J311-R001 frame 16,observed or derived as marked
+311,artifacts,fuel,41.8,displayed,After inventory decision,J311 J311-R001 frame 23,observed or derived as marked
+311,artifacts,flare_estimate,19,days,System entry at 192 152,J311 J311-R001 frame 72,observed or derived as marked
+311,artifacts,active_elapsed,39.088,s,Derived host time frames 90 through 193 inclusive,J311 J311-R001 frame 193,observed or derived as marked
+311,artifacts,bio,0,displayed,Orbital scan,J311 J311-R001 frame 211,observed or derived as marked
+311,artifacts,mineral,29,displayed,Orbital scan,J311 J311-R001 frame 211,observed or derived as marked
+311,artifacts,orbit_number,5,index,Planetary analysis,J311 J311-R001 frame 216,observed or derived as marked
+311,artifacts,gravity,1.01,G,Planetary analysis,J311 J311-R001 frame 216,observed or derived as marked
+311,artifacts,energy,15.7,displayed,Undamaged after stay,J311 J311-R001 frame 221,observed or derived as marked
+311,artifacts,orb_retained,1,binary,Decision confirmed in inventory,J311 J311-R001 frame 23,observed or derived as marked
+311,artifacts,orbit_prompt,1,binary,Invitation on approach,J311 J311-R001 frame 89,observed or derived as marked
+311,artifacts,vibration_warning,0,binary,Visible on orbit confirmation,J311 J311-R001 frame 95,observed or derived as marked
+311,artifacts,ship_lost,0,binary,By observation endpoint,J311 J311-R001 frame 193,observed or derived as marked
+311,artifacts,orb_value,24000,displayed,Inventory before decision,J311 J311-R002 frame 16,observed or derived as marked
+311,artifacts,orb_volume,0.2,displayed,Inventory before decision,J311 J311-R002 frame 16,observed or derived as marked
+311,artifacts,fuel,41.8,displayed,After inventory decision,J311 J311-R002 frame 23,observed or derived as marked
+311,artifacts,flare_estimate,19,days,System entry at 192 152,J311 J311-R002 frame 72,observed or derived as marked
+311,artifacts,active_elapsed,39.079,s,Derived host time frames 90 through 193 inclusive,J311 J311-R002 frame 193,observed or derived as marked
+311,artifacts,active_elapsed,31.515,s,Derived host time frames 90 through 179 inclusive,J311 J311-R002 frame 179,observed or derived as marked
+311,artifacts,hull_green,160,pixels,Derived green span of 160,J311 J311-R002 frame 96,observed or derived as marked
+311,artifacts,engines_green,128,pixels,Derived green span of 160,J311 J311-R002 frame 96,observed or derived as marked
+311,artifacts,sensors_green,140,pixels,Derived green span of 160,J311 J311-R002 frame 96,observed or derived as marked
+311,artifacts,communications_green,136,pixels,Derived green span of 160,J311 J311-R002 frame 96,observed or derived as marked
+311,artifacts,shields_green,128,pixels,Derived green span of 160,J311 J311-R002 frame 96,observed or derived as marked
+311,artifacts,hull_green,80,pixels,Derived green span of 160,J311 J311-R002 frame 118,observed or derived as marked
+311,artifacts,engines_green,68,pixels,Derived green span of 160,J311 J311-R002 frame 118,observed or derived as marked
+311,artifacts,sensors_green,96,pixels,Derived green span of 160,J311 J311-R002 frame 118,observed or derived as marked
+311,artifacts,communications_green,48,pixels,Derived green span of 160,J311 J311-R002 frame 118,observed or derived as marked
+311,artifacts,shields_green,88,pixels,Derived green span of 160,J311 J311-R002 frame 118,observed or derived as marked
+311,artifacts,hull_green,40,pixels,Derived green span of 160,J311 J311-R002 frame 144,observed or derived as marked
+311,artifacts,engines_green,8,pixels,Derived green span of 160,J311 J311-R002 frame 144,observed or derived as marked
+311,artifacts,sensors_green,68,pixels,Derived green span of 160,J311 J311-R002 frame 144,observed or derived as marked
+311,artifacts,communications_green,0,pixels,Derived green span of 160,J311 J311-R002 frame 144,observed or derived as marked
+311,artifacts,shields_green,8,pixels,Derived green span of 160,J311 J311-R002 frame 144,observed or derived as marked
+311,artifacts,hull_green,16,pixels,Derived green span of 160,J311 J311-R002 frame 164,observed or derived as marked
+311,artifacts,engines_green,0,pixels,Derived green span of 160,J311 J311-R002 frame 164,observed or derived as marked
+311,artifacts,sensors_green,24,pixels,Derived green span of 160,J311 J311-R002 frame 164,observed or derived as marked
+311,artifacts,communications_green,0,pixels,Derived green span of 160,J311 J311-R002 frame 164,observed or derived as marked
+311,artifacts,shields_green,0,pixels,Derived green span of 160,J311 J311-R002 frame 164,observed or derived as marked
+311,artifacts,hull_green,16,pixels,Derived green span of 160,J311 J311-R002 frame 179,observed or derived as marked
+311,artifacts,engines_green,0,pixels,Derived green span of 160,J311 J311-R002 frame 179,observed or derived as marked
+311,artifacts,sensors_green,4,pixels,Derived green span of 160,J311 J311-R002 frame 179,observed or derived as marked
+311,artifacts,communications_green,0,pixels,Derived green span of 160,J311 J311-R002 frame 179,observed or derived as marked
+311,artifacts,shields_green,0,pixels,Derived green span of 160,J311 J311-R002 frame 179,observed or derived as marked
+311,artifacts,orb_retained,0,binary,Decision confirmed in inventory,J311 J311-R002 frame 23,observed or derived as marked
+311,artifacts,orbit_prompt,1,binary,Invitation on approach,J311 J311-R002 frame 89,observed or derived as marked
+311,artifacts,vibration_warning,1,binary,Visible on orbit confirmation,J311 J311-R002 frame 95,observed or derived as marked
+311,artifacts,ship_lost,1,binary,By observation endpoint,J311 J311-R002 frame 193,observed or derived as marked
+311,artifacts,fuel,15.7,displayed,Before local approach,J311 J311-R003 frame 17,observed or derived as marked
+311,artifacts,active_elapsed,3.393,s,Derived host time frames 56 through 61 inclusive,J311 J311-R003 frame 61,observed or derived as marked
+311,artifacts,active_elapsed,44.537,s,Derived host time frames 63 through 107 inclusive,J311 J311-R003 frame 107,observed or derived as marked
+311,artifacts,hull_green,160,pixels,Derived green span of 160,J311 J311-R003 frame 107,observed or derived as marked
+311,artifacts,engines_green,160,pixels,Derived green span of 160,J311 J311-R003 frame 107,observed or derived as marked
+311,artifacts,sensors_green,160,pixels,Derived green span of 160,J311 J311-R003 frame 107,observed or derived as marked
+311,artifacts,communications_green,160,pixels,Derived green span of 160,J311 J311-R003 frame 107,observed or derived as marked
+311,artifacts,shields_green,160,pixels,Derived green span of 160,J311 J311-R003 frame 107,observed or derived as marked
+311,artifacts,hull_efficiency,100,percent,Engineering report after departure,J311 J311-R003 frame 112,observed or derived as marked
+311,artifacts,engines_efficiency,100,percent,Engineering report after departure,J311 J311-R003 frame 115,observed or derived as marked
+311,artifacts,sensors_efficiency,100,percent,Engineering report after departure,J311 J311-R003 frame 118,observed or derived as marked
+311,artifacts,communications_efficiency,100,percent,Engineering report after departure,J311 J311-R003 frame 121,observed or derived as marked
+311,artifacts,shields_efficiency,100,percent,Engineering report after departure,J311 J311-R003 frame 124,observed or derived as marked
+311,artifacts,orb_retained,1,binary,Decision confirmed in inventory,J311 J311-R003 frame 17,observed or derived as marked
+311,artifacts,orbit_prompt,1,binary,Invitation on approach,J311 J311-R003 frame 55,observed or derived as marked
+311,artifacts,vibration_warning,0,binary,Visible on orbit confirmation,J311 J311-R003 frame 61,observed or derived as marked
+311,artifacts,ship_lost,0,binary,By observation endpoint,J311 J311-R003 frame 124,observed or derived as marked
+311,artifacts,fuel,15.7,displayed,Before local approach,J311 J311-R004 frame 17,observed or derived as marked
+311,artifacts,active_elapsed,3.393,s,Derived host time frames 56 through 61 inclusive,J311 J311-R004 frame 61,observed or derived as marked
+311,artifacts,active_elapsed,44.539,s,Derived host time frames 63 through 107 inclusive,J311 J311-R004 frame 107,observed or derived as marked
+311,artifacts,hull_green,160,pixels,Derived green span of 160,J311 J311-R004 frame 62,observed or derived as marked
+311,artifacts,engines_green,128,pixels,Derived green span of 160,J311 J311-R004 frame 62,observed or derived as marked
+311,artifacts,sensors_green,140,pixels,Derived green span of 160,J311 J311-R004 frame 62,observed or derived as marked
+311,artifacts,communications_green,144,pixels,Derived green span of 160,J311 J311-R004 frame 62,observed or derived as marked
+311,artifacts,shields_green,136,pixels,Derived green span of 160,J311 J311-R004 frame 62,observed or derived as marked
+311,artifacts,hull_green,160,pixels,Derived green span of 160,J311 J311-R004 frame 107,observed or derived as marked
+311,artifacts,engines_green,128,pixels,Derived green span of 160,J311 J311-R004 frame 107,observed or derived as marked
+311,artifacts,sensors_green,140,pixels,Derived green span of 160,J311 J311-R004 frame 107,observed or derived as marked
+311,artifacts,communications_green,144,pixels,Derived green span of 160,J311 J311-R004 frame 107,observed or derived as marked
+311,artifacts,shields_green,136,pixels,Derived green span of 160,J311 J311-R004 frame 107,observed or derived as marked
+311,artifacts,hull_efficiency,100,percent,Engineering report after departure,J311 J311-R004 frame 112,observed or derived as marked
+311,artifacts,engines_efficiency,82,percent,Engineering report after departure,J311 J311-R004 frame 115,observed or derived as marked
+311,artifacts,engines_repair_estimate,22,hours,Estimate only,J311 J311-R004 frame 115,observed or derived as marked
+311,artifacts,sensors_efficiency,88,percent,Engineering report after departure,J311 J311-R004 frame 118,observed or derived as marked
+311,artifacts,sensors_repair_estimate,15,hours,Estimate only,J311 J311-R004 frame 118,observed or derived as marked
+311,artifacts,communications_efficiency,91,percent,Engineering report after departure,J311 J311-R004 frame 121,observed or derived as marked
+311,artifacts,communications_repair_estimate,11,hours,Estimate only,J311 J311-R004 frame 121,observed or derived as marked
+311,artifacts,shields_efficiency,85,percent,Engineering report after departure,J311 J311-R004 frame 124,observed or derived as marked
+311,artifacts,shields_repair_estimate,18,hours,Estimate only,J311 J311-R004 frame 124,observed or derived as marked
+311,artifacts,orb_retained,0,binary,Decision confirmed in inventory,J311 J311-R004 frame 17,observed or derived as marked
+311,artifacts,orbit_prompt,1,binary,Invitation on approach,J311 J311-R004 frame 55,observed or derived as marked
+311,artifacts,vibration_warning,1,binary,Visible on orbit confirmation,J311 J311-R004 frame 61,observed or derived as marked
+311,artifacts,ship_lost,0,binary,By observation endpoint,J311 J311-R004 frame 124,observed or derived as marked
