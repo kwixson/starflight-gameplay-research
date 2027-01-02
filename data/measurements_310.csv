@@ -1,0 +1,96 @@
+journal,category,metric,value,unit,context,source_reference,qualification
+310,encounter,demand,3,fuel,Veloxi encounter at 133 116,J310 J310-R001 frame 31,observed or derived as marked
+310,encounter,energy,17.80,displayed,Before reply,J310 J310-R001 frame 31,observed or derived as marked
+310,encounter,cargo,17,percent,Before reply,J310 J310-R001 frame 31,observed or derived as marked
+310,encounter,energy,17.80,displayed,After reply,J310 J310-R001 frame 39,observed or derived as marked
+310,encounter,cargo,17,percent,After reply,J310 J310-R001 frame 39,observed or derived as marked
+310,encounter,hull_green,160,pixels,Derived green span of 160,J310 J310-R001 frame 57,observed or derived as marked
+310,encounter,engines_green,156,pixels,Derived green span of 160,J310 J310-R001 frame 57,observed or derived as marked
+310,encounter,sensors_green,156,pixels,Derived green span of 160,J310 J310-R001 frame 57,observed or derived as marked
+310,encounter,communications_green,160,pixels,Derived green span of 160,J310 J310-R001 frame 57,observed or derived as marked
+310,encounter,hull_green,132,pixels,Derived green span of 160,J310 J310-R001 frame 63,observed or derived as marked
+310,encounter,engines_green,156,pixels,Derived green span of 160,J310 J310-R001 frame 63,observed or derived as marked
+310,encounter,sensors_green,156,pixels,Derived green span of 160,J310 J310-R001 frame 63,observed or derived as marked
+310,encounter,communications_green,112,pixels,Derived green span of 160,J310 J310-R001 frame 63,observed or derived as marked
+310,encounter,hull_green,80,pixels,Derived green span of 160,J310 J310-R001 frame 78,observed or derived as marked
+310,encounter,engines_green,84,pixels,Derived green span of 160,J310 J310-R001 frame 78,observed or derived as marked
+310,encounter,sensors_green,0,pixels,Derived green span of 160,J310 J310-R001 frame 78,observed or derived as marked
+310,encounter,communications_green,40,pixels,Derived green span of 160,J310 J310-R001 frame 78,observed or derived as marked
+310,encounter,hull_green,0,pixels,Derived green span of 160,J310 J310-R001 frame 80,observed or derived as marked
+310,encounter,engines_green,64,pixels,Derived green span of 160,J310 J310-R001 frame 80,observed or derived as marked
+310,encounter,sensors_green,0,pixels,Derived green span of 160,J310 J310-R001 frame 80,observed or derived as marked
+310,encounter,communications_green,0,pixels,Derived green span of 160,J310 J310-R001 frame 80,observed or derived as marked
+310,encounter,hull_destroyed,1,indicator,First sampled game over,J310 J310-R001 frame 80,observed or derived as marked
+310,encounter,reply_to_loss,20.397,host_seconds,Derived sum including reply and first loss sample,J310 J310-R001 frame 80,observed or derived as marked
+310,encounter,demand,3,fuel,Veloxi encounter at 133 116,J310 J310-R002 frame 31,observed or derived as marked
+310,encounter,energy,17.80,displayed,Before reply,J310 J310-R002 frame 31,observed or derived as marked
+310,encounter,cargo,17,percent,Before reply,J310 J310-R002 frame 31,observed or derived as marked
+310,encounter,energy,17.80,displayed,After reply,J310 J310-R002 frame 39,observed or derived as marked
+310,encounter,cargo,17,percent,After reply,J310 J310-R002 frame 39,observed or derived as marked
+310,encounter,hull_green,160,pixels,Derived green span of 160,J310 J310-R002 frame 57,observed or derived as marked
+310,encounter,engines_green,156,pixels,Derived green span of 160,J310 J310-R002 frame 57,observed or derived as marked
+310,encounter,sensors_green,156,pixels,Derived green span of 160,J310 J310-R002 frame 57,observed or derived as marked
+310,encounter,communications_green,160,pixels,Derived green span of 160,J310 J310-R002 frame 57,observed or derived as marked
+310,encounter,hull_green,132,pixels,Derived green span of 160,J310 J310-R002 frame 63,observed or derived as marked
+310,encounter,engines_green,120,pixels,Derived green span of 160,J310 J310-R002 frame 63,observed or derived as marked
+310,encounter,sensors_green,156,pixels,Derived green span of 160,J310 J310-R002 frame 63,observed or derived as marked
+310,encounter,communications_green,80,pixels,Derived green span of 160,J310 J310-R002 frame 63,observed or derived as marked
+310,encounter,hull_green,8,pixels,Derived green span of 160,J310 J310-R002 frame 74,observed or derived as marked
+310,encounter,engines_green,0,pixels,Derived green span of 160,J310 J310-R002 frame 74,observed or derived as marked
+310,encounter,sensors_green,0,pixels,Derived green span of 160,J310 J310-R002 frame 74,observed or derived as marked
+310,encounter,communications_green,0,pixels,Derived green span of 160,J310 J310-R002 frame 74,observed or derived as marked
+310,encounter,hull_green,0,pixels,Derived green span of 160,J310 J310-R002 frame 75,observed or derived as marked
+310,encounter,engines_green,0,pixels,Derived green span of 160,J310 J310-R002 frame 75,observed or derived as marked
+310,encounter,sensors_green,0,pixels,Derived green span of 160,J310 J310-R002 frame 75,observed or derived as marked
+310,encounter,communications_green,0,pixels,Derived green span of 160,J310 J310-R002 frame 75,observed or derived as marked
+310,encounter,hull_destroyed,1,indicator,First sampled game over,J310 J310-R002 frame 75,observed or derived as marked
+310,encounter,reply_to_loss,17.552,host_seconds,Derived sum including reply and first loss sample,J310 J310-R002 frame 75,observed or derived as marked
+310,encounter,demand,3,fuel,Veloxi encounter at 133 116,J310 J310-R003 frame 31,observed or derived as marked
+310,encounter,energy,17.80,displayed,Before reply,J310 J310-R003 frame 31,observed or derived as marked
+310,encounter,cargo,17,percent,Before reply,J310 J310-R003 frame 31,observed or derived as marked
+310,encounter,energy,14.80,displayed,After reply,J310 J310-R003 frame 39,observed or derived as marked
+310,encounter,cargo,14,percent,After reply,J310 J310-R003 frame 39,observed or derived as marked
+310,encounter,energy,14.80,displayed,After encounter,J310 J310-R003 frame 99,observed or derived as marked
+310,encounter,sector_x,132,coordinate,After encounter,J310 J310-R003 frame 99,observed or derived as marked
+310,encounter,sector_y,116,coordinate,After encounter,J310 J310-R003 frame 99,observed or derived as marked
+310,encounter,damage_reported,0,indicator,After encounter,J310 J310-R003 frame 99,observed or derived as marked
+310,encounter,energy_decrease,3.00,displayed,Derived from frame 31 to exit sample,J310 J310-R003 frame 99,observed or derived as marked
+310,encounter,demand,3,fuel,Veloxi encounter at 133 116,J310 J310-R004 frame 31,observed or derived as marked
+310,encounter,energy,17.80,displayed,Before reply,J310 J310-R004 frame 31,observed or derived as marked
+310,encounter,cargo,17,percent,Before reply,J310 J310-R004 frame 31,observed or derived as marked
+310,encounter,energy,17.80,displayed,After reply,J310 J310-R004 frame 39,observed or derived as marked
+310,encounter,cargo,17,percent,After reply,J310 J310-R004 frame 39,observed or derived as marked
+310,encounter,observation_window,17.137,host_seconds,Derived sum frames 50 through 113 including terminal display if present,J310 J310-R004 frame 113,observed or derived as marked
+310,encounter,west_attempts,56,count,Derived attempts frames 50 through 113,J310 J310-R004 frame 113,observed or derived as marked
+310,encounter,energy,17.40,displayed,After encounter,J310 J310-R004 frame 117,observed or derived as marked
+310,encounter,sector_x,132,coordinate,After encounter,J310 J310-R004 frame 117,observed or derived as marked
+310,encounter,sector_y,116,coordinate,After encounter,J310 J310-R004 frame 117,observed or derived as marked
+310,encounter,damage_reported,0,indicator,After encounter,J310 J310-R004 frame 117,observed or derived as marked
+310,encounter,energy_decrease,0.40,displayed,Derived from frame 31 to exit sample,J310 J310-R004 frame 117,observed or derived as marked
+310,encounter,shield_installed,0,indicator,Explicit equipment rejection,J310 J310-R004 frame 130,observed or derived as marked
+310,encounter,demand,3,fuel,Veloxi encounter at 133 116,J310 J310-R005 frame 31,observed or derived as marked
+310,encounter,energy,17.80,displayed,Before reply,J310 J310-R005 frame 31,observed or derived as marked
+310,encounter,cargo,17,percent,Before reply,J310 J310-R005 frame 31,observed or derived as marked
+310,encounter,energy,17.80,displayed,After reply,J310 J310-R005 frame 39,observed or derived as marked
+310,encounter,cargo,17,percent,After reply,J310 J310-R005 frame 39,observed or derived as marked
+310,encounter,hull_green,156,pixels,Derived green span of 160,J310 J310-R005 frame 53,observed or derived as marked
+310,encounter,engines_green,160,pixels,Derived green span of 160,J310 J310-R005 frame 53,observed or derived as marked
+310,encounter,sensors_green,160,pixels,Derived green span of 160,J310 J310-R005 frame 53,observed or derived as marked
+310,encounter,communications_green,140,pixels,Derived green span of 160,J310 J310-R005 frame 53,observed or derived as marked
+310,encounter,hull_green,148,pixels,Derived green span of 160,J310 J310-R005 frame 63,observed or derived as marked
+310,encounter,engines_green,144,pixels,Derived green span of 160,J310 J310-R005 frame 63,observed or derived as marked
+310,encounter,sensors_green,144,pixels,Derived green span of 160,J310 J310-R005 frame 63,observed or derived as marked
+310,encounter,communications_green,56,pixels,Derived green span of 160,J310 J310-R005 frame 63,observed or derived as marked
+310,encounter,hull_green,80,pixels,Derived green span of 160,J310 J310-R005 frame 77,observed or derived as marked
+310,encounter,engines_green,88,pixels,Derived green span of 160,J310 J310-R005 frame 77,observed or derived as marked
+310,encounter,sensors_green,0,pixels,Derived green span of 160,J310 J310-R005 frame 77,observed or derived as marked
+310,encounter,communications_green,48,pixels,Derived green span of 160,J310 J310-R005 frame 77,observed or derived as marked
+310,encounter,hull_green,0,pixels,Derived green span of 160,J310 J310-R005 frame 80,observed or derived as marked
+310,encounter,engines_green,88,pixels,Derived green span of 160,J310 J310-R005 frame 80,observed or derived as marked
+310,encounter,sensors_green,0,pixels,Derived green span of 160,J310 J310-R005 frame 80,observed or derived as marked
+310,encounter,communications_green,48,pixels,Derived green span of 160,J310 J310-R005 frame 80,observed or derived as marked
+310,encounter,hull_destroyed,1,indicator,First sampled game over,J310 J310-R005 frame 80,observed or derived as marked
+310,encounter,reply_to_loss,13.633,host_seconds,Derived sum including reply and first loss sample,J310 J310-R005 frame 80,observed or derived as marked
+310,encounter,observation_window,17.162,host_seconds,Derived sum frames 50 through 113 including terminal display if present,J310 J310-R005 frame 113,observed or derived as marked
+310,encounter,west_attempts,0,count,Derived attempts frames 50 through 113,J310 J310-R005 frame 113,observed or derived as marked
+310,encounter,vitality,95,displayed,Medical examination under fire,J310 J310-R002 frame 68,observed or derived as marked

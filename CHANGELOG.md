@@ -1,5 +1,9 @@
 # Changelog
 
+## Journal 310 — 2027-01-02 Michigan time
+
+- Recorded a successful unshielded escape, three stationary losses and one paid exit from the same demand. Enemy timing varied.
+
 ## Journal 309 — 2027-01-02 Michigan time
 
 - Compared recording and capture at the same encounter. Confirmed separate transfers of a specimen and its biological record to the ship.
