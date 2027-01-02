@@ -1,5 +1,9 @@
 # Changelog
 
+## Journal 308 — 2027-01-02 Michigan time
+
+- Recorded injuries without driving and efficiency changes on stationary terrain. Weather and landing differences limit comparisons of risk.
+
 ## Journal 307 — 2027-01-02 Michigan time
 
 - Tested access to original and relocated tungsten. Both pickups succeeded diagonally. One more step south hid each listing until the rover returned.

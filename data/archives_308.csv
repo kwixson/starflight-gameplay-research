@@ -1,0 +1,2 @@
+journal,archive_filename,research_title,archive_bytes,archive_sha256,zip_crc,run_logs,capture_records,hash_match,hash_mismatch,file_missing,key_attempts,first_utc,last_utc,archive_crc32
+308,Starflight_Journal_308.zip,Weather and injury with and without rover movement,1866523,03eeff18ba01a28d571e1657021dc7dd8ce2cde2c23eeb57a846a59e992c505a,pass,3,531,531,0,0,355,2027-01-02T09:25:58.164740+00:00,2027-01-02T09:29:24.327163+00:00,b6c01a55

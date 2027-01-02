@@ -1,0 +1,42 @@
+journal,category,metric,value,unit,context,source_reference,qualification
+308,surface,latitude_N,60,degrees,Selected,J308 J308-R001 frame 51,observed or derived as marked
+308,surface,vitality,85,percent,Stationary,J308 J308-R001 frame 69,observed or derived as marked
+308,surface,vitality,73,percent,Following injury,J308 J308-R001 frame 71,observed or derived as marked
+308,surface,efficiency,32,percent,Fog,J308 J308-R001 frame 86,observed or derived as marked
+308,surface,efficiency,43,percent,Clear,J308 J308-R001 frame 96,observed or derived as marked
+308,surface,rover_energy,100,percent,Before driving,J308 J308-R001 frame 108,observed or derived as marked
+308,surface,rover_energy,96,percent,After driving,J308 J308-R001 frame 128,observed or derived as marked
+308,surface,terrain_changes,20,transitions,Derived f109–128 vs preceding captures,J308 J308-R001 frame 128,observed or derived as marked
+308,surface,efficiency,43,percent,Clear stationary,J308 J308-R001 frame 153,observed or derived as marked
+308,surface,efficiency,32,percent,Rain stationary,J308 J308-R001 frame 157,observed or derived as marked
+308,surface,efficiency,21,percent,Thunderstorm stationary,J308 J308-R001 frame 177,observed or derived as marked
+308,surface,vitality,74,percent,Final,J308 J308-R001 frame 177,observed or derived as marked
+308,surface,exposure,101.23,seconds,Derived approximate active time after f69,J308 J308-R001 frame 177,observed or derived as marked
+308,surface,latitude_N,60,degrees,Selected,J308 J308-R002 frame 51,observed or derived as marked
+308,surface,vitality,85,percent,Stationary start,J308 J308-R002 frame 69,observed or derived as marked
+308,surface,vitality,82,percent,After first notice,J308 J308-R002 frame 71,observed or derived as marked
+308,surface,efficiency,19,percent,Electrical storm,J308 J308-R002 frame 71,observed or derived as marked
+308,surface,vitality,79,percent,Stationary injury,J308 J308-R002 frame 87,observed or derived as marked
+308,surface,efficiency,29,percent,Fog,J308 J308-R002 frame 96,observed or derived as marked
+308,surface,efficiency,29,percent,At electrical storm notice,J308 J308-R002 frame 126,observed or derived as marked
+308,surface,vitality,79,percent,Before next injury,J308 J308-R002 frame 126,observed or derived as marked
+308,surface,vitality,76,percent,After injury notice,J308 J308-R002 frame 128,observed or derived as marked
+308,surface,vitality,64,percent,Stationary,J308 J308-R002 frame 130,observed or derived as marked
+308,surface,vitality,65,percent,One point increase,J308 J308-R002 frame 132,observed or derived as marked
+308,surface,efficiency,19,percent,Electrical storm,J308 J308-R002 frame 137,observed or derived as marked
+308,surface,vitality,59,percent,After injury notice,J308 J308-R002 frame 158,observed or derived as marked
+308,surface,vitality,59,percent,Final,J308 J308-R002 frame 177,observed or derived as marked
+308,surface,rover_energy,100,percent,Final,J308 J308-R002 frame 177,observed or derived as marked
+308,surface,terrain_changes,0,transitions,Derived f70–177 vs preceding captures,J308 J308-R002 frame 177,observed or derived as marked
+308,surface,net_vitality_loss,26,percentage_points,Derived f69 minus f177,J308 J308-R002 frame 177,observed or derived as marked
+308,surface,exposure,101.19,seconds,Derived approximate active time after f69,J308 J308-R002 frame 177,observed or derived as marked
+308,surface,latitude_N,61,degrees,Selected,J308 J308-R003 frame 51,observed or derived as marked
+308,surface,vitality,85,percent,Stationary start,J308 J308-R003 frame 69,observed or derived as marked
+308,surface,rover_energy,100,percent,Before driving,J308 J308-R003 frame 85,observed or derived as marked
+308,surface,vitality,85,percent,During drive,J308 J308-R003 frame 96,observed or derived as marked
+308,surface,vitality,73,percent,Injury during drive,J308 J308-R003 frame 97,observed or derived as marked
+308,surface,rover_energy,92,percent,After driving,J308 J308-R003 frame 105,observed or derived as marked
+308,surface,terrain_changes,19,transitions,Derived f86–105 vs preceding captures,J308 J308-R003 frame 105,observed or derived as marked
+308,surface,vitality,74,percent,One point increase,J308 J308-R003 frame 133,observed or derived as marked
+308,surface,vitality,74,percent,Final,J308 J308-R003 frame 177,observed or derived as marked
+308,surface,exposure,101.22,seconds,Derived approximate active time after f69,J308 J308-R003 frame 177,observed or derived as marked

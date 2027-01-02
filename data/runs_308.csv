@@ -1,0 +1,4 @@
+journal,run_id,source_folder,first_utc,last_utc,capture_records,passive_captures,key_attempts,hash_match,hash_mismatch,file_missing,utc_nondecreasing
+308,J308-R001,park,2027-01-02T09:25:58.164740+00:00,2027-01-02T09:29:24.327163+00:00,177,103,125,177,0,0,true
+308,J308-R002,idle,2027-01-02T09:25:58.168585+00:00,2027-01-02T09:29:24.242200+00:00,177,123,105,177,0,0,true
+308,J308-R003,drive,2027-01-02T09:25:58.167794+00:00,2027-01-02T09:29:24.226329+00:00,177,103,125,177,0,0,true
