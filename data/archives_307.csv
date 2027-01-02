@@ -1,0 +1,2 @@
+journal,archive_filename,research_title,archive_bytes,archive_sha256,zip_crc,run_logs,capture_records,hash_match,hash_mismatch,file_missing,key_attempts,first_utc,last_utc,archive_crc32
+307,Starflight_Journal_307.zip,Tungsten access before and after relocation,930040,91a8fbe3affa1fb58818d4faddc5eb044483ff05288a9fc7dc694ef9b896f016,pass,2,276,276,0,0,191,2027-01-02T08:21:37.248346+00:00,2027-01-02T08:24:01.344693+00:00,9d8a2f99

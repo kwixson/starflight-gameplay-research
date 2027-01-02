@@ -1,5 +1,9 @@
 # Changelog
 
+## Journal 307 — 2027-01-02 Michigan time
+
+- Tested access to original and relocated tungsten. Both pickups succeeded diagonally. One more step south hid each listing until the rover returned.
+
 ## Journal 306 — 2027-01-02 Michigan time
 
 - Both within-system returns restored the fuel and box listing. One branch confirmed a pickup. The trigger remains open.

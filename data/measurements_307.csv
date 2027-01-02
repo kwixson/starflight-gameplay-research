@@ -1,0 +1,31 @@
+journal,category,metric,value,unit,context,source_reference,qualification
+307,surface,surface_tungsten,5.1,m3,Original one east,J307 J307-R001 frame 32,observed or derived as marked
+307,surface,quoted_unit_value,340,MU/m3,Before collection,J307 J307-R001 frame 32,observed or derived as marked
+307,surface,cargo_fill,0,percent,Before pickup,J307 J307-R001 frame 32,observed or derived as marked
+307,surface,cargo_fill,10,percent,After pickup,J307 J307-R001 frame 39,observed or derived as marked
+307,surface,rover_tungsten,5.1,m3,Collected one east,J307 J307-R001 frame 39,observed or derived as marked
+307,surface,surface_tungsten,0,entries,Original center after pickup,J307 J307-R001 frame 50,observed or derived as marked
+307,surface,rover_tungsten,5.1,m3,Two east before drop,J307 J307-R001 frame 62,observed or derived as marked
+307,surface,surface_tungsten,5.1,m3,Two east after drop,J307 J307-R001 frame 74,observed or derived as marked
+307,surface,cargo_fill,0,percent,After drop,J307 J307-R001 frame 74,observed or derived as marked
+307,surface,surface_tungsten,5.1,m3,One east of origin,J307 J307-R001 frame 85,observed or derived as marked
+307,surface,surface_tungsten,0,entries,Origin after relocation,J307 J307-R001 frame 96,observed or derived as marked
+307,surface,surface_tungsten,5.1,m3,One east one south,J307 J307-R001 frame 107,observed or derived as marked
+307,surface,surface_tungsten,0,entries,One east two south,J307 J307-R001 frame 118,observed or derived as marked
+307,surface,surface_tungsten,5.1,m3,Return one east one south,J307 J307-R001 frame 129,observed or derived as marked
+307,surface,rover_tungsten,5.1,m3,Diagonal recovery,J307 J307-R001 frame 136,observed or derived as marked
+307,surface,cargo_fill,10,percent,Diagonal recovery,J307 J307-R001 frame 136,observed or derived as marked
+307,surface,surface_tungsten,5.1,m3,One east one south,J307 J307-R002 frame 33,observed or derived as marked
+307,surface,surface_tungsten,0,entries,Two east,J307 J307-R002 frame 44,observed or derived as marked
+307,surface,surface_tungsten,5.1,m3,One east,J307 J307-R002 frame 55,observed or derived as marked
+307,surface,surface_tungsten,5.1,m3,Center,J307 J307-R002 frame 66,observed or derived as marked
+307,surface,surface_tungsten,0,entries,Two east repeat,J307 J307-R002 frame 78,observed or derived as marked
+307,surface,surface_tungsten,5.1,m3,One east repeat,J307 J307-R002 frame 89,observed or derived as marked
+307,surface,surface_tungsten,5.1,m3,Center revisit,J307 J307-R002 frame 100,observed or derived as marked
+307,surface,surface_tungsten,5.1,m3,One east one south,J307 J307-R002 frame 111,observed or derived as marked
+307,surface,surface_tungsten,0,entries,One east two south,J307 J307-R002 frame 122,observed or derived as marked
+307,surface,surface_tungsten,5.1,m3,Return one east one south,J307 J307-R002 frame 133,observed or derived as marked
+307,surface,rover_tungsten,5.1,m3,Diagonal collection,J307 J307-R002 frame 140,observed or derived as marked
+307,surface,cargo_fill,10,percent,Diagonal collection,J307 J307-R002 frame 140,observed or derived as marked
+307,surface,quoted_unit_value,340,MU/m3,After collection,J307 J307-R002 frame 140,observed or derived as marked
+307,surface,map_difference,0,pixels,Derived RGB difference against J307-R001 f136,J307 J307-R002 frame 140,observed or derived as marked
