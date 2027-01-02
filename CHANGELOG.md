@@ -1,5 +1,9 @@
 # Changelog
 
+## Journal 314 — 2027-01-02 Michigan time
+
+- Compared Veloxi contact onset on three paired routes. Two apparently silent locations produced greetings after extending the observation window.
+
 ## Journal 313 — 2027-01-02 Michigan time
 
 - Compared paid reports with direct sales for two boxes and a Hypercube. Gross receipts matched. Bank statements confirmed the fee difference. Reviewed exploration sessions 1–10.

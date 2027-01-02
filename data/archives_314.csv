@@ -1,0 +1,2 @@
+journal,archive_filename,research_title,archive_bytes,archive_sha256,zip_crc,run_logs,capture_records,hash_match,hash_mismatch,file_missing,key_attempts,first_utc,last_utc,archive_crc32
+314,Starflight_Journal_314.zip,Veloxi contact across three approaches,3245561,2f035b53ab6c943913d336177929d388a548d14b43f126061931a5e8fcfb9b5b,pass,6,723,723,0,0,543,2027-01-02T15:21:30.410974+00:00,2027-01-02T15:29:57.433229+00:00,6bef0da5

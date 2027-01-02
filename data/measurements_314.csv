@@ -1,0 +1,196 @@
+journal,category,metric,value,unit,context,source_reference,qualification
+314,encounters,sector_x,139,displayed,Pre-contact start,J314 J314-R001 frame 6,observed or derived as marked
+314,encounters,sector_y,114,displayed,Pre-contact start,J314 J314-R001 frame 6,observed or derived as marked
+314,encounters,sector_x,137,displayed,Before courses diverge,J314 J314-R001 frame 33,observed or derived as marked
+314,encounters,sector_y,114,displayed,Before courses diverge,J314 J314-R001 frame 33,observed or derived as marked
+314,encounters,sector_x,133,displayed,First new motion report after course split,J314 J314-R001 frame 50,observed or derived as marked
+314,encounters,sector_y,116,displayed,First new motion report after course split,J314 J314-R001 frame 50,observed or derived as marked
+314,encounters,sector_x,132,displayed,Second new motion report,J314 J314-R001 frame 62,observed or derived as marked
+314,encounters,sector_y,116,displayed,Second new motion report,J314 J314-R001 frame 62,observed or derived as marked
+314,encounters,sector_x,132,displayed,Before movement comparison,J314 J314-R001 frame 68,observed or derived as marked
+314,encounters,sector_y,116,displayed,Before movement comparison,J314 J314-R001 frame 68,observed or derived as marked
+314,encounters,motion_first_x,3,displayed,Order in latest report only,J314 J314-R001 frame 50,observed or derived as marked
+314,encounters,motion_first_y,-2,displayed,Order in latest report only,J314 J314-R001 frame 50,observed or derived as marked
+314,encounters,motion_second_x,-1,displayed,Order in latest report only,J314 J314-R001 frame 50,observed or derived as marked
+314,encounters,motion_second_y,1,displayed,Order in latest report only,J314 J314-R001 frame 50,observed or derived as marked
+314,encounters,motion_first_x,2,displayed,Order in latest report only,J314 J314-R001 frame 62,observed or derived as marked
+314,encounters,motion_first_y,-1,displayed,Order in latest report only,J314 J314-R001 frame 62,observed or derived as marked
+314,encounters,motion_second_x,0,displayed,Order in latest report only,J314 J314-R001 frame 62,observed or derived as marked
+314,encounters,motion_second_y,1,displayed,Order in latest report only,J314 J314-R001 frame 62,observed or derived as marked
+314,encounters,window,20.007,seconds,Derived passive window f46 through f55,J314 J314-R001 frame 55,observed or derived as marked
+314,encounters,window,20.008,seconds,Derived passive window f59 through f68,J314 J314-R001 frame 68,observed or derived as marked
+314,encounters,north_attempts,7,attempts,Derived from event count,J314 J314-R001 frame 69,observed or derived as marked
+314,encounters,window,22.563,seconds,Derived f69 through f81 including intervention,J314 J314-R001 frame 81,observed or derived as marked
+314,encounters,sector_x,132,displayed,After north attempts,J314 J314-R001 frame 69,observed or derived as marked
+314,encounters,sector_y,116,displayed,After north attempts,J314 J314-R001 frame 69,observed or derived as marked
+314,encounters,sector_x,132,displayed,First sampled unidentified alert,J314 J314-R001 frame 73,observed or derived as marked
+314,encounters,sector_y,116,displayed,First sampled unidentified alert,J314 J314-R001 frame 73,observed or derived as marked
+314,encounters,alert_elapsed,6.56,seconds,Derived elapsed since f68,J314 J314-R001 frame 73,observed or derived as marked
+314,encounters,veloxi,1,indicator,Self-identification visible,J314 J314-R001 frame 76,observed or derived as marked
+314,encounters,tribute,3,fuel,Requested amount,J314 J314-R001 frame 123,observed or derived as marked
+314,encounters,old_empire_question,0,indicator,Incoming question visible in this sample,J314 J314-R001 frame 128,observed or derived as marked
+314,encounters,energy,14.3,displayed,After termination,J314 J314-R001 frame 152,observed or derived as marked
+314,encounters,cargo,14,percent,After termination,J314 J314-R001 frame 152,observed or derived as marked
+314,encounters,damage,0,indicator,After termination,J314 J314-R001 frame 152,observed or derived as marked
+314,encounters,greeting_elapsed,10.56,seconds,Derived elapsed since f68,J314 J314-R001 frame 75,observed or derived as marked
+314,encounters,sector_x,139,displayed,Pre-contact start,J314 J314-R002 frame 6,observed or derived as marked
+314,encounters,sector_y,114,displayed,Pre-contact start,J314 J314-R002 frame 6,observed or derived as marked
+314,encounters,sector_x,137,displayed,Before courses diverge,J314 J314-R002 frame 33,observed or derived as marked
+314,encounters,sector_y,114,displayed,Before courses diverge,J314 J314-R002 frame 33,observed or derived as marked
+314,encounters,sector_x,133,displayed,First new motion report after course split,J314 J314-R002 frame 50,observed or derived as marked
+314,encounters,sector_y,114,displayed,First new motion report after course split,J314 J314-R002 frame 50,observed or derived as marked
+314,encounters,sector_x,132,displayed,Second new motion report,J314 J314-R002 frame 62,observed or derived as marked
+314,encounters,sector_y,114,displayed,Second new motion report,J314 J314-R002 frame 62,observed or derived as marked
+314,encounters,sector_x,132,displayed,Before movement comparison,J314 J314-R002 frame 68,observed or derived as marked
+314,encounters,sector_y,114,displayed,Before movement comparison,J314 J314-R002 frame 68,observed or derived as marked
+314,encounters,motion_first_x,3,displayed,Order in latest report only,J314 J314-R002 frame 50,observed or derived as marked
+314,encounters,motion_first_y,-1,displayed,Order in latest report only,J314 J314-R002 frame 50,observed or derived as marked
+314,encounters,motion_second_x,-1,displayed,Order in latest report only,J314 J314-R002 frame 50,observed or derived as marked
+314,encounters,motion_second_y,2,displayed,Order in latest report only,J314 J314-R002 frame 50,observed or derived as marked
+314,encounters,motion_first_x,2,displayed,Order in latest report only,J314 J314-R002 frame 62,observed or derived as marked
+314,encounters,motion_first_y,-1,displayed,Order in latest report only,J314 J314-R002 frame 62,observed or derived as marked
+314,encounters,motion_second_x,0,displayed,Order in latest report only,J314 J314-R002 frame 62,observed or derived as marked
+314,encounters,motion_second_y,1,displayed,Order in latest report only,J314 J314-R002 frame 62,observed or derived as marked
+314,encounters,window,20.008,seconds,Derived passive window f46 through f55,J314 J314-R002 frame 55,observed or derived as marked
+314,encounters,window,20.031,seconds,Derived passive window f59 through f68,J314 J314-R002 frame 68,observed or derived as marked
+314,encounters,north_attempts,7,attempts,Derived from event count,J314 J314-R002 frame 69,observed or derived as marked
+314,encounters,window,22.563,seconds,Derived f69 through f81 including intervention,J314 J314-R002 frame 81,observed or derived as marked
+314,encounters,sector_x,132,displayed,After north attempts,J314 J314-R002 frame 69,observed or derived as marked
+314,encounters,sector_y,115,displayed,After north attempts,J314 J314-R002 frame 69,observed or derived as marked
+314,encounters,sector_x,132,displayed,First sampled unidentified alert,J314 J314-R002 frame 74,observed or derived as marked
+314,encounters,sector_y,115,displayed,First sampled unidentified alert,J314 J314-R002 frame 74,observed or derived as marked
+314,encounters,alert_elapsed,8.562,seconds,Derived elapsed since f68,J314 J314-R002 frame 74,observed or derived as marked
+314,encounters,veloxi,1,indicator,Self-identification visible,J314 J314-R002 frame 76,observed or derived as marked
+314,encounters,tribute,3,fuel,Requested amount,J314 J314-R002 frame 123,observed or derived as marked
+314,encounters,old_empire_question,0,indicator,Incoming question visible in this sample,J314 J314-R002 frame 128,observed or derived as marked
+314,encounters,energy,14.3,displayed,After termination,J314 J314-R002 frame 152,observed or derived as marked
+314,encounters,cargo,14,percent,After termination,J314 J314-R002 frame 152,observed or derived as marked
+314,encounters,damage,0,indicator,After termination,J314 J314-R002 frame 152,observed or derived as marked
+314,encounters,greeting_elapsed,12.562,seconds,Derived elapsed since f68,J314 J314-R002 frame 76,observed or derived as marked
+314,encounters,sector_x,139,displayed,Pre-contact start,J314 J314-R003 frame 6,observed or derived as marked
+314,encounters,sector_y,114,displayed,Pre-contact start,J314 J314-R003 frame 6,observed or derived as marked
+314,encounters,sector_x,137,displayed,Before courses diverge,J314 J314-R003 frame 33,observed or derived as marked
+314,encounters,sector_y,114,displayed,Before courses diverge,J314 J314-R003 frame 33,observed or derived as marked
+314,encounters,sector_x,133,displayed,First new motion report after course split,J314 J314-R003 frame 50,observed or derived as marked
+314,encounters,sector_y,112,displayed,First new motion report after course split,J314 J314-R003 frame 50,observed or derived as marked
+314,encounters,sector_x,132,displayed,Second new motion report,J314 J314-R003 frame 62,observed or derived as marked
+314,encounters,sector_y,112,displayed,Second new motion report,J314 J314-R003 frame 62,observed or derived as marked
+314,encounters,sector_x,132,displayed,Before movement comparison,J314 J314-R003 frame 68,observed or derived as marked
+314,encounters,sector_y,112,displayed,Before movement comparison,J314 J314-R003 frame 68,observed or derived as marked
+314,encounters,motion_first_x,3,displayed,Order in latest report only,J314 J314-R003 frame 50,observed or derived as marked
+314,encounters,motion_first_y,-1,displayed,Order in latest report only,J314 J314-R003 frame 50,observed or derived as marked
+314,encounters,motion_second_x,-1,displayed,Order in latest report only,J314 J314-R003 frame 50,observed or derived as marked
+314,encounters,motion_second_y,3,displayed,Order in latest report only,J314 J314-R003 frame 50,observed or derived as marked
+314,encounters,motion_first_x,2,displayed,Order in latest report only,J314 J314-R003 frame 62,observed or derived as marked
+314,encounters,motion_first_y,0,displayed,Order in latest report only,J314 J314-R003 frame 62,observed or derived as marked
+314,encounters,motion_second_x,0,displayed,Order in latest report only,J314 J314-R003 frame 62,observed or derived as marked
+314,encounters,motion_second_y,1,displayed,Order in latest report only,J314 J314-R003 frame 62,observed or derived as marked
+314,encounters,window,20.007,seconds,Derived passive window f46 through f55,J314 J314-R003 frame 55,observed or derived as marked
+314,encounters,window,20.035,seconds,Derived passive window f59 through f68,J314 J314-R003 frame 68,observed or derived as marked
+314,encounters,north_attempts,7,attempts,Derived from event count,J314 J314-R003 frame 69,observed or derived as marked
+314,encounters,window,22.573,seconds,Derived f69 through f81 including intervention,J314 J314-R003 frame 81,observed or derived as marked
+314,encounters,sector_x,132,displayed,After north attempts,J314 J314-R003 frame 69,observed or derived as marked
+314,encounters,sector_y,113,displayed,After north attempts,J314 J314-R003 frame 69,observed or derived as marked
+314,encounters,sector_x,132,displayed,First sampled unidentified alert,J314 J314-R003 frame 74,observed or derived as marked
+314,encounters,sector_y,113,displayed,First sampled unidentified alert,J314 J314-R003 frame 74,observed or derived as marked
+314,encounters,alert_elapsed,8.564,seconds,Derived elapsed since f68,J314 J314-R003 frame 74,observed or derived as marked
+314,encounters,veloxi,1,indicator,Self-identification visible,J314 J314-R003 frame 76,observed or derived as marked
+314,encounters,tribute,3,fuel,Requested amount,J314 J314-R003 frame 123,observed or derived as marked
+314,encounters,old_empire_question,1,indicator,Incoming question visible in this sample,J314 J314-R003 frame 128,observed or derived as marked
+314,encounters,energy,14.3,displayed,After termination,J314 J314-R003 frame 152,observed or derived as marked
+314,encounters,cargo,14,percent,After termination,J314 J314-R003 frame 152,observed or derived as marked
+314,encounters,damage,0,indicator,After termination,J314 J314-R003 frame 152,observed or derived as marked
+314,encounters,greeting_elapsed,10.571,seconds,Derived elapsed since f68,J314 J314-R003 frame 75,observed or derived as marked
+314,encounters,sector_x,139,displayed,Pre-contact start,J314 J314-R004 frame 6,observed or derived as marked
+314,encounters,sector_y,114,displayed,Pre-contact start,J314 J314-R004 frame 6,observed or derived as marked
+314,encounters,sector_x,137,displayed,Before courses diverge,J314 J314-R004 frame 33,observed or derived as marked
+314,encounters,sector_y,114,displayed,Before courses diverge,J314 J314-R004 frame 33,observed or derived as marked
+314,encounters,sector_x,133,displayed,First new motion report after course split,J314 J314-R004 frame 50,observed or derived as marked
+314,encounters,sector_y,116,displayed,First new motion report after course split,J314 J314-R004 frame 50,observed or derived as marked
+314,encounters,sector_x,132,displayed,Second new motion report,J314 J314-R004 frame 62,observed or derived as marked
+314,encounters,sector_y,116,displayed,Second new motion report,J314 J314-R004 frame 62,observed or derived as marked
+314,encounters,sector_x,132,displayed,Before movement comparison,J314 J314-R004 frame 68,observed or derived as marked
+314,encounters,sector_y,116,displayed,Before movement comparison,J314 J314-R004 frame 68,observed or derived as marked
+314,encounters,motion_first_x,3,displayed,Order in latest report only,J314 J314-R004 frame 50,observed or derived as marked
+314,encounters,motion_first_y,-2,displayed,Order in latest report only,J314 J314-R004 frame 50,observed or derived as marked
+314,encounters,motion_second_x,-1,displayed,Order in latest report only,J314 J314-R004 frame 50,observed or derived as marked
+314,encounters,motion_second_y,1,displayed,Order in latest report only,J314 J314-R004 frame 50,observed or derived as marked
+314,encounters,motion_first_x,2,displayed,Order in latest report only,J314 J314-R004 frame 62,observed or derived as marked
+314,encounters,motion_first_y,-1,displayed,Order in latest report only,J314 J314-R004 frame 62,observed or derived as marked
+314,encounters,motion_second_x,0,displayed,Order in latest report only,J314 J314-R004 frame 62,observed or derived as marked
+314,encounters,motion_second_y,1,displayed,Order in latest report only,J314 J314-R004 frame 62,observed or derived as marked
+314,encounters,window,20.008,seconds,Derived passive window f46 through f55,J314 J314-R004 frame 55,observed or derived as marked
+314,encounters,window,20.005,seconds,Derived passive window f59 through f68,J314 J314-R004 frame 68,observed or derived as marked
+314,encounters,north_attempts,0,attempts,Derived from event count,J314 J314-R004 frame 69,observed or derived as marked
+314,encounters,window,22.565,seconds,Derived f69 through f81 including intervention,J314 J314-R004 frame 81,observed or derived as marked
+314,encounters,sector_x,132,displayed,End of matched passive window,J314 J314-R004 frame 81,observed or derived as marked
+314,encounters,sector_y,116,displayed,End of matched passive window,J314 J314-R004 frame 81,observed or derived as marked
+314,encounters,veloxi,1,indicator,Self-identification observed through f81,J314 J314-R004 frame 81,observed or derived as marked
+314,encounters,alert_elapsed,6.56,seconds,Derived elapsed since f68,J314 J314-R004 frame 73,observed or derived as marked
+314,encounters,greeting_elapsed,10.561,seconds,Derived elapsed since f68,J314 J314-R004 frame 75,observed or derived as marked
+314,encounters,sector_x,139,displayed,Pre-contact start,J314 J314-R005 frame 6,observed or derived as marked
+314,encounters,sector_y,114,displayed,Pre-contact start,J314 J314-R005 frame 6,observed or derived as marked
+314,encounters,sector_x,137,displayed,Before courses diverge,J314 J314-R005 frame 33,observed or derived as marked
+314,encounters,sector_y,114,displayed,Before courses diverge,J314 J314-R005 frame 33,observed or derived as marked
+314,encounters,sector_x,133,displayed,First new motion report after course split,J314 J314-R005 frame 50,observed or derived as marked
+314,encounters,sector_y,114,displayed,First new motion report after course split,J314 J314-R005 frame 50,observed or derived as marked
+314,encounters,sector_x,132,displayed,Second new motion report,J314 J314-R005 frame 62,observed or derived as marked
+314,encounters,sector_y,114,displayed,Second new motion report,J314 J314-R005 frame 62,observed or derived as marked
+314,encounters,sector_x,132,displayed,Before movement comparison,J314 J314-R005 frame 68,observed or derived as marked
+314,encounters,sector_y,114,displayed,Before movement comparison,J314 J314-R005 frame 68,observed or derived as marked
+314,encounters,motion_first_x,3,displayed,Order in latest report only,J314 J314-R005 frame 50,observed or derived as marked
+314,encounters,motion_first_y,-1,displayed,Order in latest report only,J314 J314-R005 frame 50,observed or derived as marked
+314,encounters,motion_second_x,-1,displayed,Order in latest report only,J314 J314-R005 frame 50,observed or derived as marked
+314,encounters,motion_second_y,2,displayed,Order in latest report only,J314 J314-R005 frame 50,observed or derived as marked
+314,encounters,motion_first_x,2,displayed,Order in latest report only,J314 J314-R005 frame 62,observed or derived as marked
+314,encounters,motion_first_y,-1,displayed,Order in latest report only,J314 J314-R005 frame 62,observed or derived as marked
+314,encounters,motion_second_x,0,displayed,Order in latest report only,J314 J314-R005 frame 62,observed or derived as marked
+314,encounters,motion_second_y,1,displayed,Order in latest report only,J314 J314-R005 frame 62,observed or derived as marked
+314,encounters,window,20.005,seconds,Derived passive window f46 through f55,J314 J314-R005 frame 55,observed or derived as marked
+314,encounters,window,20.005,seconds,Derived passive window f59 through f68,J314 J314-R005 frame 68,observed or derived as marked
+314,encounters,north_attempts,0,attempts,Derived from event count,J314 J314-R005 frame 69,observed or derived as marked
+314,encounters,window,22.567,seconds,Derived f69 through f81 including intervention,J314 J314-R005 frame 81,observed or derived as marked
+314,encounters,sector_x,132,displayed,End of matched passive window,J314 J314-R005 frame 81,observed or derived as marked
+314,encounters,sector_y,114,displayed,End of matched passive window,J314 J314-R005 frame 81,observed or derived as marked
+314,encounters,veloxi,0,indicator,Self-identification observed through f81,J314 J314-R005 frame 81,observed or derived as marked
+314,encounters,motion_second_x,0,displayed,Last pair of latest report,J314 J314-R005 frame 73,observed or derived as marked
+314,encounters,motion_second_y,1,displayed,Last pair of latest report,J314 J314-R005 frame 73,observed or derived as marked
+314,encounters,sector_x,132,displayed,First sampled unidentified alert on extended wait,J314 J314-R005 frame 83,observed or derived as marked
+314,encounters,sector_y,114,displayed,First sampled unidentified alert on extended wait,J314 J314-R005 frame 83,observed or derived as marked
+314,encounters,alert_elapsed,26.568,seconds,Derived elapsed since f68,J314 J314-R005 frame 83,observed or derived as marked
+314,encounters,veloxi,1,indicator,Self-identification visible after extended wait,J314 J314-R005 frame 85,observed or derived as marked
+314,encounters,greeting_elapsed,30.568,seconds,Derived elapsed since f68,J314 J314-R005 frame 85,observed or derived as marked
+314,encounters,window,46.576,seconds,Derived extended window f69 through f93,J314 J314-R005 frame 93,observed or derived as marked
+314,encounters,sector_x,139,displayed,Pre-contact start,J314 J314-R006 frame 6,observed or derived as marked
+314,encounters,sector_y,114,displayed,Pre-contact start,J314 J314-R006 frame 6,observed or derived as marked
+314,encounters,sector_x,137,displayed,Before courses diverge,J314 J314-R006 frame 33,observed or derived as marked
+314,encounters,sector_y,114,displayed,Before courses diverge,J314 J314-R006 frame 33,observed or derived as marked
+314,encounters,sector_x,133,displayed,First new motion report after course split,J314 J314-R006 frame 50,observed or derived as marked
+314,encounters,sector_y,112,displayed,First new motion report after course split,J314 J314-R006 frame 50,observed or derived as marked
+314,encounters,sector_x,132,displayed,Second new motion report,J314 J314-R006 frame 62,observed or derived as marked
+314,encounters,sector_y,112,displayed,Second new motion report,J314 J314-R006 frame 62,observed or derived as marked
+314,encounters,sector_x,132,displayed,Before movement comparison,J314 J314-R006 frame 68,observed or derived as marked
+314,encounters,sector_y,112,displayed,Before movement comparison,J314 J314-R006 frame 68,observed or derived as marked
+314,encounters,motion_first_x,3,displayed,Order in latest report only,J314 J314-R006 frame 50,observed or derived as marked
+314,encounters,motion_first_y,-1,displayed,Order in latest report only,J314 J314-R006 frame 50,observed or derived as marked
+314,encounters,motion_second_x,-1,displayed,Order in latest report only,J314 J314-R006 frame 50,observed or derived as marked
+314,encounters,motion_second_y,3,displayed,Order in latest report only,J314 J314-R006 frame 50,observed or derived as marked
+314,encounters,motion_first_x,2,displayed,Order in latest report only,J314 J314-R006 frame 62,observed or derived as marked
+314,encounters,motion_first_y,0,displayed,Order in latest report only,J314 J314-R006 frame 62,observed or derived as marked
+314,encounters,motion_second_x,0,displayed,Order in latest report only,J314 J314-R006 frame 62,observed or derived as marked
+314,encounters,motion_second_y,1,displayed,Order in latest report only,J314 J314-R006 frame 62,observed or derived as marked
+314,encounters,window,20.005,seconds,Derived passive window f46 through f55,J314 J314-R006 frame 55,observed or derived as marked
+314,encounters,window,20.005,seconds,Derived passive window f59 through f68,J314 J314-R006 frame 68,observed or derived as marked
+314,encounters,north_attempts,0,attempts,Derived from event count,J314 J314-R006 frame 69,observed or derived as marked
+314,encounters,window,22.684,seconds,Derived f69 through f81 including intervention,J314 J314-R006 frame 81,observed or derived as marked
+314,encounters,sector_x,132,displayed,End of matched passive window,J314 J314-R006 frame 81,observed or derived as marked
+314,encounters,sector_y,112,displayed,End of matched passive window,J314 J314-R006 frame 81,observed or derived as marked
+314,encounters,veloxi,0,indicator,Self-identification observed through f81,J314 J314-R006 frame 81,observed or derived as marked
+314,encounters,motion_second_x,0,displayed,Last pair of latest report,J314 J314-R006 frame 73,observed or derived as marked
+314,encounters,motion_second_y,1,displayed,Last pair of latest report,J314 J314-R006 frame 73,observed or derived as marked
+314,encounters,sector_x,132,displayed,First sampled unidentified alert on extended wait,J314 J314-R006 frame 83,observed or derived as marked
+314,encounters,sector_y,112,displayed,First sampled unidentified alert on extended wait,J314 J314-R006 frame 83,observed or derived as marked
+314,encounters,alert_elapsed,26.686,seconds,Derived elapsed since f68,J314 J314-R006 frame 83,observed or derived as marked
+314,encounters,veloxi,1,indicator,Self-identification visible after extended wait,J314 J314-R006 frame 85,observed or derived as marked
+314,encounters,greeting_elapsed,30.686,seconds,Derived elapsed since f68,J314 J314-R006 frame 85,observed or derived as marked
+314,encounters,window,46.69,seconds,Derived extended window f69 through f93,J314 J314-R006 frame 93,observed or derived as marked
