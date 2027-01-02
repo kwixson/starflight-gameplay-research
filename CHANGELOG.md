@@ -1,5 +1,9 @@
 # Changelog
 
+## Journal 313 — 2027-01-02 Michigan time
+
+- Compared paid reports with direct sales for two boxes and a Hypercube. Gross receipts matched. Bank statements confirmed the fee difference. Reviewed exploration sessions 1–10.
+
 ## Journal 312 — 2027-01-02 Michigan time
 
 - Compared a repeated approach to a flux with and without the Ring Device. The local view differed, the initial chart matched and both ships crossed.

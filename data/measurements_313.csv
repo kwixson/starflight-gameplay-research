@@ -1,0 +1,87 @@
+journal,category,metric,value,unit,context,source_reference,qualification
+313,economy,award,35000,MU,Operations award,J313 J313-R001 frame 34,observed or derived as marked
+313,economy,balance,35084,MU,Before trade,J313 J313-R001 frame 50,observed or derived as marked
+313,economy,artifacts,6,items,Opening sale list,J313 J313-R001 frame 50,observed or derived as marked
+313,economy,boxes,2,items,Opening sale list,J313 J313-R001 frame 50,observed or derived as marked
+313,economy,box_volume,0.1,m3,Opening sale list,J313 J313-R001 frame 50,observed or derived as marked
+313,economy,cube_volume,0.4,m3,Opening sale list,J313 J313-R001 frame 50,observed or derived as marked
+313,economy,fuel,8.8,m3,Opening sale list,J313 J313-R001 frame 50,observed or derived as marked
+313,economy,priced_boxes,0,items,Opening sale list,J313 J313-R001 frame 50,observed or derived as marked
+313,economy,balance,35584,MU,First box sale,J313 J313-R001 frame 60,observed or derived as marked
+313,economy,transaction_change,500,MU,Derived from adjacent balances excluding fees. First box sale,J313 J313-R001 frame 60,observed or derived as marked
+313,economy,balance,36084,MU,Second box sale,J313 J313-R001 frame 70,observed or derived as marked
+313,economy,transaction_change,500,MU,Derived from adjacent balances excluding fees. Second box sale,J313 J313-R001 frame 70,observed or derived as marked
+313,economy,balance,51084,MU,Cube sale,J313 J313-R001 frame 85,observed or derived as marked
+313,economy,transaction_change,15000,MU,Derived from adjacent balances excluding fees. Cube sale,J313 J313-R001 frame 85,observed or derived as marked
+313,economy,balance,21084,MU,Cube purchase,J313 J313-R001 frame 111,observed or derived as marked
+313,economy,transaction_change,-30000,MU,Derived from adjacent balances excluding fees. Cube purchase,J313 J313-R001 frame 111,observed or derived as marked
+313,economy,balance,20084,MU,First box purchase,J313 J313-R001 frame 114,observed or derived as marked
+313,economy,transaction_change,-1000,MU,Derived from adjacent balances excluding fees. First box purchase,J313 J313-R001 frame 114,observed or derived as marked
+313,economy,balance,19084,MU,Second box purchase,J313 J313-R001 frame 138,observed or derived as marked
+313,economy,transaction_change,-1000,MU,Derived from adjacent balances excluding fees. Second box purchase,J313 J313-R001 frame 138,observed or derived as marked
+313,economy,cube_ask,30000,MU,Depot inventory,J313 J313-R001 frame 96,observed or derived as marked
+313,economy,box_ask,1000,MU,Each of two boxes,J313 J313-R001 frame 96,observed or derived as marked
+313,economy,boxes_offered,2,items,Depot after sales,J313 J313-R001 frame 96,observed or derived as marked
+313,economy,gross_sales,16000,MU,Derived sum of credits,J313 J313-R001 frame 96,observed or derived as marked
+313,economy,net_sales,16000,MU,Derived credits less report costs,J313 J313-R001 frame 96,observed or derived as marked
+313,economy,boxes,1,items,Refreshed sale list,J313 J313-R001 frame 120,observed or derived as marked
+313,economy,priced_boxes,0,items,Refreshed sale list,J313 J313-R001 frame 120,observed or derived as marked
+313,economy,priced_cubes,0,items,Refreshed sale list,J313 J313-R001 frame 120,observed or derived as marked
+313,economy,artifacts,5,items,Refreshed sale list,J313 J313-R001 frame 120,observed or derived as marked
+313,economy,boxes,2,items,Refreshed sale list,J313 J313-R001 frame 144,observed or derived as marked
+313,economy,priced_boxes,0,items,Refreshed sale list,J313 J313-R001 frame 144,observed or derived as marked
+313,economy,priced_cubes,0,items,Refreshed sale list,J313 J313-R001 frame 144,observed or derived as marked
+313,economy,artifacts,6,items,Refreshed sale list,J313 J313-R001 frame 144,observed or derived as marked
+313,economy,fuel,8.8,m3,Closing sale list,J313 J313-R001 frame 144,observed or derived as marked
+313,economy,repurchases,32000,MU,Derived total outlay on three purchases,J313 J313-R001 frame 144,observed or derived as marked
+313,economy,bank_balance,19084,MU,After leaving depot,J313 J313-R001 frame 162,observed or derived as marked
+313,economy,depot_net_debit,16000,MU,Debit magnitude on statement,J313 J313-R001 frame 162,observed or derived as marked
+313,economy,prior_interest,56,MU,Statement credit before trade,J313 J313-R001 frame 162,observed or derived as marked
+313,economy,award,35000,MU,Operations award,J313 J313-R002 frame 34,observed or derived as marked
+313,economy,balance,35084,MU,Before trade,J313 J313-R002 frame 50,observed or derived as marked
+313,economy,artifacts,6,items,Opening sale list,J313 J313-R002 frame 50,observed or derived as marked
+313,economy,boxes,2,items,Opening sale list,J313 J313-R002 frame 50,observed or derived as marked
+313,economy,box_volume,0.1,m3,Opening sale list,J313 J313-R002 frame 50,observed or derived as marked
+313,economy,cube_volume,0.4,m3,Opening sale list,J313 J313-R002 frame 50,observed or derived as marked
+313,economy,fuel,8.8,m3,Opening sale list,J313 J313-R002 frame 50,observed or derived as marked
+313,economy,priced_boxes,0,items,Opening sale list,J313 J313-R002 frame 50,observed or derived as marked
+313,economy,balance,35084,MU,box report open,J313 J313-R002 frame 67,observed or derived as marked
+313,economy,appraisal_value,500,MU,box report,J313 J313-R002 frame 67,observed or derived as marked
+313,economy,balance,34584,MU,box report closed,J313 J313-R002 frame 70,observed or derived as marked
+313,economy,report_cost,500,MU,Derived from balance change since frame 67,J313 J313-R002 frame 70,observed or derived as marked
+313,economy,balance,35584,MU,cube report open,J313 J313-R002 frame 111,observed or derived as marked
+313,economy,appraisal_value,15000,MU,cube report,J313 J313-R002 frame 111,observed or derived as marked
+313,economy,balance,35084,MU,cube report closed,J313 J313-R002 frame 114,observed or derived as marked
+313,economy,report_cost,500,MU,Derived from balance change since frame 111,J313 J313-R002 frame 114,observed or derived as marked
+313,economy,priced_boxes,1,items,Analysis list immediately after one report,J313 J313-R002 frame 70,observed or derived as marked
+313,economy,priced_boxes,2,items,Sale list before either sale,J313 J313-R002 frame 76,observed or derived as marked
+313,economy,balance,35084,MU,First box sale,J313 J313-R002 frame 85,observed or derived as marked
+313,economy,transaction_change,500,MU,Derived from adjacent balances excluding fees. First box sale,J313 J313-R002 frame 85,observed or derived as marked
+313,economy,balance,35584,MU,Second box sale,J313 J313-R002 frame 90,observed or derived as marked
+313,economy,transaction_change,500,MU,Derived from adjacent balances excluding fees. Second box sale,J313 J313-R002 frame 90,observed or derived as marked
+313,economy,balance,50084,MU,Cube sale,J313 J313-R002 frame 129,observed or derived as marked
+313,economy,transaction_change,15000,MU,Derived from adjacent balances excluding fees. Cube sale,J313 J313-R002 frame 129,observed or derived as marked
+313,economy,balance,20084,MU,Cube purchase,J313 J313-R002 frame 147,observed or derived as marked
+313,economy,transaction_change,-30000,MU,Derived from adjacent balances excluding fees. Cube purchase,J313 J313-R002 frame 147,observed or derived as marked
+313,economy,balance,19084,MU,First box purchase,J313 J313-R002 frame 150,observed or derived as marked
+313,economy,transaction_change,-1000,MU,Derived from adjacent balances excluding fees. First box purchase,J313 J313-R002 frame 150,observed or derived as marked
+313,economy,balance,18084,MU,Second box purchase,J313 J313-R002 frame 174,observed or derived as marked
+313,economy,transaction_change,-1000,MU,Derived from adjacent balances excluding fees. Second box purchase,J313 J313-R002 frame 174,observed or derived as marked
+313,economy,cube_ask,30000,MU,Depot inventory,J313 J313-R002 frame 135,observed or derived as marked
+313,economy,box_ask,1000,MU,Each of two boxes,J313 J313-R002 frame 135,observed or derived as marked
+313,economy,boxes_offered,2,items,Depot after sales,J313 J313-R002 frame 135,observed or derived as marked
+313,economy,gross_sales,16000,MU,Derived sum of credits,J313 J313-R002 frame 135,observed or derived as marked
+313,economy,net_sales,15000,MU,Derived credits less report costs,J313 J313-R002 frame 135,observed or derived as marked
+313,economy,boxes,1,items,Refreshed sale list,J313 J313-R002 frame 156,observed or derived as marked
+313,economy,priced_boxes,1,items,Refreshed sale list,J313 J313-R002 frame 156,observed or derived as marked
+313,economy,priced_cubes,1,items,Refreshed sale list,J313 J313-R002 frame 156,observed or derived as marked
+313,economy,artifacts,5,items,Refreshed sale list,J313 J313-R002 frame 156,observed or derived as marked
+313,economy,boxes,2,items,Refreshed sale list,J313 J313-R002 frame 180,observed or derived as marked
+313,economy,priced_boxes,2,items,Refreshed sale list,J313 J313-R002 frame 180,observed or derived as marked
+313,economy,priced_cubes,1,items,Refreshed sale list,J313 J313-R002 frame 180,observed or derived as marked
+313,economy,artifacts,6,items,Refreshed sale list,J313 J313-R002 frame 180,observed or derived as marked
+313,economy,fuel,8.8,m3,Closing sale list,J313 J313-R002 frame 180,observed or derived as marked
+313,economy,repurchases,32000,MU,Derived total outlay on three purchases,J313 J313-R002 frame 180,observed or derived as marked
+313,economy,bank_balance,18084,MU,After leaving depot,J313 J313-R002 frame 198,observed or derived as marked
+313,economy,depot_net_debit,17000,MU,Debit magnitude on statement,J313 J313-R002 frame 198,observed or derived as marked
+313,economy,prior_interest,56,MU,Statement credit before trade,J313 J313-R002 frame 198,observed or derived as marked

@@ -1,0 +1,2 @@
+journal,archive_filename,research_title,archive_bytes,archive_sha256,zip_crc,run_logs,capture_records,hash_match,hash_mismatch,file_missing,key_attempts,first_utc,last_utc,archive_crc32
+313,Starflight_Journal_313.zip,Artifact appraisal and repurchase,1466444,3174bfd3cd87c2defcfa20ed74399e307ef5601f382cfa170535d5730c45788f,pass,2,360,360,0,0,318,2027-01-02T14:24:08.255111+00:00,2027-01-02T14:28:00.703270+00:00,978b4fb4
