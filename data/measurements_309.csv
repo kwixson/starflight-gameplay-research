@@ -1,0 +1,42 @@
+journal,category,metric,value,unit,context,source_reference,qualification
+309,surface,rover_fill,0,percent,Before capture,J309 J309-R001 frame 53,observed or derived as marked
+309,surface,ship_distance,12,km,Ship north,J309 J309-R001 frame 53,observed or derived as marked
+309,surface,vitality,100,percent,Before capture,J309 J309-R001 frame 53,observed or derived as marked
+309,surface,organism_options,3,count,Wild fungoid,J309 J309-R001 frame 58,observed or derived as marked
+309,surface,rover_fill,32,percent,Captured first,J309 J309-R001 frame 65,observed or derived as marked
+309,surface,specimen_volume,16.3,displayed,Captured first,J309 J309-R001 frame 65,observed or derived as marked
+309,surface,specimen_value,1017,displayed,Captured first,J309 J309-R001 frame 65,observed or derived as marked
+309,surface,data_rows,0,count,No visible data after capture,J309 J309-R001 frame 65,observed or derived as marked
+309,surface,specimen_options,2,count,Carried specimen,J309 J309-R001 frame 75,observed or derived as marked
+309,surface,rover_fill,0,percent,Dropped specimen,J309 J309-R001 frame 80,observed or derived as marked
+309,surface,surface_specimen_volume,16.3,displayed,After drop,J309 J309-R001 frame 80,observed or derived as marked
+309,surface,specimen_options,1,count,Ground specimen,J309 J309-R001 frame 86,observed or derived as marked
+309,surface,rover_fill,32,percent,Recovered specimen,J309 J309-R001 frame 90,observed or derived as marked
+309,surface,ship_distance,0,km,On return,J309 J309-R001 frame 111,observed or derived as marked
+309,surface,vitality,100,percent,On return,J309 J309-R001 frame 111,observed or derived as marked
+309,surface,ship_data_rows,0,count,Complete cargo list,J309 J309-R001 frame 130,observed or derived as marked
+309,surface,ship_specimen_volume,16.3,displayed,After transfer,J309 J309-R001 frame 130,observed or derived as marked
+309,surface,ship_specimen_value,1017,displayed,After transfer,J309 J309-R001 frame 130,observed or derived as marked
+309,surface,ship_fuel_volume,12.5,displayed,After transfer,J309 J309-R001 frame 130,observed or derived as marked
+309,surface,rover_fill,0,percent,Before recording,J309 J309-R002 frame 53,observed or derived as marked
+309,surface,ship_distance,12,km,Ship north,J309 J309-R002 frame 53,observed or derived as marked
+309,surface,vitality,100,percent,Before recording,J309 J309-R002 frame 53,observed or derived as marked
+309,surface,organism_options,3,count,Wild fungoid,J309 J309-R002 frame 58,observed or derived as marked
+309,surface,rover_fill,0,percent,After recording,J309 J309-R002 frame 66,observed or derived as marked
+309,surface,data_volume,0.0,displayed,After recording,J309 J309-R002 frame 66,observed or derived as marked
+309,surface,data_value,127,displayed,After recording,J309 J309-R002 frame 66,observed or derived as marked
+309,surface,surface_organisms,1,count,Fungoid remains,J309 J309-R002 frame 66,observed or derived as marked
+309,surface,rover_fill,32,percent,Recording followed by capture,J309 J309-R002 frame 99,observed or derived as marked
+309,surface,specimen_volume,16.3,displayed,Both entries held,J309 J309-R002 frame 99,observed or derived as marked
+309,surface,specimen_value,1017,displayed,Both entries held,J309 J309-R002 frame 99,observed or derived as marked
+309,surface,data_value,127,displayed,Both entries held,J309 J309-R002 frame 99,observed or derived as marked
+309,surface,specimen_options,2,count,Carried specimen,J309 J309-R002 frame 103,observed or derived as marked
+309,surface,rover_fill,0,percent,Data retained after specimen drop,J309 J309-R002 frame 107,observed or derived as marked
+309,surface,data_value,127,displayed,Data retained after specimen drop,J309 J309-R002 frame 107,observed or derived as marked
+309,surface,specimen_options,1,count,Ground specimen,J309 J309-R002 frame 112,observed or derived as marked
+309,surface,ship_distance,0,km,On return,J309 J309-R002 frame 135,observed or derived as marked
+309,surface,vitality,100,percent,On return,J309 J309-R002 frame 135,observed or derived as marked
+309,surface,ship_specimen_rows,0,count,Complete cargo list,J309 J309-R002 frame 154,observed or derived as marked
+309,surface,ship_data_volume,0.0,displayed,After transfer,J309 J309-R002 frame 154,observed or derived as marked
+309,surface,ship_data_value,127,displayed,After transfer,J309 J309-R002 frame 154,observed or derived as marked
+309,surface,ship_fuel_volume,12.5,displayed,After transfer,J309 J309-R002 frame 154,observed or derived as marked

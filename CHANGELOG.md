@@ -1,5 +1,9 @@
 # Changelog
 
+## Journal 309 — 2027-01-02 Michigan time
+
+- Compared recording and capture at the same encounter. Confirmed separate transfers of a specimen and its biological record to the ship.
+
 ## Journal 308 — 2027-01-02 Michigan time
 
 - Recorded injuries without driving and efficiency changes on stationary terrain. Weather and landing differences limit comparisons of risk.

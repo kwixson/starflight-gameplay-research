@@ -1,0 +1,2 @@
+journal,archive_filename,research_title,archive_bytes,archive_sha256,zip_crc,run_logs,capture_records,hash_match,hash_mismatch,file_missing,key_attempts,first_utc,last_utc,archive_crc32
+309,Starflight_Journal_309.zip,Biological records and specimen collection order,1128052,e26e8714ea00a2819b418d95153c8f9e1ae2807f4126153e49988439ac3a08f0,pass,2,292,292,0,0,162,2027-01-02T10:29:02.114967+00:00,2027-01-02T10:33:52.846454+00:00,088a22ac

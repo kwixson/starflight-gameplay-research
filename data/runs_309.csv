@@ -1,0 +1,3 @@
+journal,run_id,source_folder,first_utc,last_utc,capture_records,passive_captures,key_attempts,hash_match,hash_mismatch,file_missing,utc_nondecreasing
+309,J309-R001,captureFirst,2027-01-02T10:29:02.114967+00:00,2027-01-02T10:33:52.846454+00:00,134,64,74,134,0,0,true
+309,J309-R002,recordFirst,2027-01-02T10:29:02.121649+00:00,2027-01-02T10:33:52.828871+00:00,158,74,88,158,0,0,true
