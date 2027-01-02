@@ -1,0 +1,109 @@
+journal,category,metric,value,unit,context,source_reference,qualification
+312,artifacts,energy,18.1,displayed,Inventory fuel at 35 and status thereafter,J312 J312-R001 frame 35,observed or derived as marked
+312,artifacts,energy,18.1,displayed,Inventory fuel at 35 and status thereafter,J312 J312-R001 frame 83,observed or derived as marked
+312,artifacts,energy,15.5,displayed,Inventory fuel at 35 and status thereafter,J312 J312-R001 frame 116,observed or derived as marked
+312,artifacts,energy,14.85,displayed,Inventory fuel at 35 and status thereafter,J312 J312-R001 frame 144,observed or derived as marked
+312,artifacts,energy,14.4,displayed,Inventory fuel at 35 and status thereafter,J312 J312-R001 frame 157,observed or derived as marked
+312,artifacts,energy,14.3,displayed,Inventory fuel at 35 and status thereafter,J312 J312-R001 frame 213,observed or derived as marked
+312,artifacts,ring_volume,0.2,m3,Before choice,J312 J312-R001 frame 28,observed or derived as marked
+312,artifacts,ring_retained,1,binary,Inventory after choice,J312 J312-R001 frame 40,observed or derived as marked
+312,artifacts,position_x,217,coordinate,Navigation display,J312 J312-R001 frame 83,observed or derived as marked
+312,artifacts,position_y,87,coordinate,Navigation display,J312 J312-R001 frame 83,observed or derived as marked
+312,artifacts,position_x,217,coordinate,Navigation display,J312 J312-R001 frame 99,observed or derived as marked
+312,artifacts,position_y,82,coordinate,Navigation display,J312 J312-R001 frame 99,observed or derived as marked
+312,artifacts,position_x,217,coordinate,Starmap,J312 J312-R001 frame 121,observed or derived as marked
+312,artifacts,position_y,81,coordinate,Starmap,J312 J312-R001 frame 121,observed or derived as marked
+312,artifacts,position_x,217,coordinate,Navigation display,J312 J312-R001 frame 138,observed or derived as marked
+312,artifacts,position_y,82,coordinate,Navigation display,J312 J312-R001 frame 138,observed or derived as marked
+312,artifacts,position_x,217,coordinate,Navigation display,J312 J312-R001 frame 143,observed or derived as marked
+312,artifacts,position_y,81,coordinate,Navigation display,J312 J312-R001 frame 143,observed or derived as marked
+312,artifacts,position_x,217,coordinate,Navigation display,J312 J312-R001 frame 144,observed or derived as marked
+312,artifacts,position_y,81,coordinate,Navigation display,J312 J312-R001 frame 144,observed or derived as marked
+312,artifacts,position_x,217,coordinate,Navigation display,J312 J312-R001 frame 151,observed or derived as marked
+312,artifacts,position_y,80,coordinate,Navigation display,J312 J312-R001 frame 151,observed or derived as marked
+312,artifacts,position_x,176,coordinate,Navigation display,J312 J312-R001 frame 152,observed or derived as marked
+312,artifacts,position_y,123,coordinate,Navigation display,J312 J312-R001 frame 152,observed or derived as marked
+312,artifacts,position_x,158,coordinate,Unreliable interim reading,J312 J312-R001 frame 157,observed or derived as marked
+312,artifacts,position_y,93,coordinate,Unreliable interim reading,J312 J312-R001 frame 157,observed or derived as marked
+312,artifacts,position_x,176,coordinate,Starmap,J312 J312-R001 frame 190,observed or derived as marked
+312,artifacts,position_y,123,coordinate,Starmap,J312 J312-R001 frame 190,observed or derived as marked
+312,artifacts,chart_available,1,binary,Visible chart after request,J312 J312-R001 frame 121,observed or derived as marked
+312,artifacts,chart_available,0,binary,Visible chart after request,J312 J312-R001 frame 168,observed or derived as marked
+312,artifacts,chart_available,0,binary,Visible chart after request,J312 J312-R001 frame 179,observed or derived as marked
+312,artifacts,chart_available,1,binary,Visible chart after request,J312 J312-R001 frame 190,observed or derived as marked
+312,artifacts,lower_field_nonblack,0,pixels,Derived nonblack pixel count below ship in sample window,J312 J312-R001 frame 99,observed or derived as marked
+312,artifacts,lower_field_nonblack,56,pixels,Derived nonblack pixel count below ship in sample window,J312 J312-R001 frame 112,observed or derived as marked
+312,artifacts,lower_field_nonblack,88,pixels,Derived nonblack pixel count below ship in sample window,J312 J312-R001 frame 116,observed or derived as marked
+312,artifacts,lower_field_nonblack,0,pixels,Derived nonblack pixel count below ship in sample window,J312 J312-R001 frame 131,observed or derived as marked
+312,artifacts,lower_field_nonblack,0,pixels,Derived nonblack pixel count below ship in sample window,J312 J312-R001 frame 138,observed or derived as marked
+312,artifacts,lower_field_nonblack,0,pixels,Derived nonblack pixel count below ship in sample window,J312 J312-R001 frame 143,observed or derived as marked
+312,artifacts,lower_field_nonblack,56,pixels,Derived nonblack pixel count below ship in sample window,J312 J312-R001 frame 144,observed or derived as marked
+312,artifacts,lower_field_nonblack,80,pixels,Derived nonblack pixel count below ship in sample window,J312 J312-R001 frame 145,observed or derived as marked
+312,artifacts,lower_field_nonblack,128,pixels,Derived nonblack pixel count below ship in sample window,J312 J312-R001 frame 146,observed or derived as marked
+312,artifacts,lower_field_nonblack,120,pixels,Derived nonblack pixel count below ship in sample window,J312 J312-R001 frame 147,observed or derived as marked
+312,artifacts,lower_field_nonblack,128,pixels,Derived nonblack pixel count below ship in sample window,J312 J312-R001 frame 148,observed or derived as marked
+312,artifacts,lower_field_nonblack,112,pixels,Derived nonblack pixel count below ship in sample window,J312 J312-R001 frame 149,observed or derived as marked
+312,artifacts,lower_field_nonblack,112,pixels,Derived nonblack pixel count below ship in sample window,J312 J312-R001 frame 151,observed or derived as marked
+312,artifacts,energy,18.1,displayed,Inventory fuel at 35 and status thereafter,J312 J312-R002 frame 35,observed or derived as marked
+312,artifacts,energy,18.1,displayed,Inventory fuel at 35 and status thereafter,J312 J312-R002 frame 83,observed or derived as marked
+312,artifacts,energy,15.5,displayed,Inventory fuel at 35 and status thereafter,J312 J312-R002 frame 116,observed or derived as marked
+312,artifacts,energy,14.85,displayed,Inventory fuel at 35 and status thereafter,J312 J312-R002 frame 144,observed or derived as marked
+312,artifacts,energy,14.4,displayed,Inventory fuel at 35 and status thereafter,J312 J312-R002 frame 157,observed or derived as marked
+312,artifacts,energy,14.3,displayed,Inventory fuel at 35 and status thereafter,J312 J312-R002 frame 213,observed or derived as marked
+312,artifacts,ring_volume,0.2,m3,Before choice,J312 J312-R002 frame 28,observed or derived as marked
+312,artifacts,ring_retained,0,binary,Inventory after choice,J312 J312-R002 frame 40,observed or derived as marked
+312,artifacts,position_x,217,coordinate,Navigation display,J312 J312-R002 frame 83,observed or derived as marked
+312,artifacts,position_y,87,coordinate,Navigation display,J312 J312-R002 frame 83,observed or derived as marked
+312,artifacts,position_x,217,coordinate,Navigation display,J312 J312-R002 frame 99,observed or derived as marked
+312,artifacts,position_y,82,coordinate,Navigation display,J312 J312-R002 frame 99,observed or derived as marked
+312,artifacts,position_x,217,coordinate,Starmap,J312 J312-R002 frame 121,observed or derived as marked
+312,artifacts,position_y,81,coordinate,Starmap,J312 J312-R002 frame 121,observed or derived as marked
+312,artifacts,position_x,217,coordinate,Navigation display,J312 J312-R002 frame 138,observed or derived as marked
+312,artifacts,position_y,82,coordinate,Navigation display,J312 J312-R002 frame 138,observed or derived as marked
+312,artifacts,position_x,217,coordinate,Navigation display,J312 J312-R002 frame 143,observed or derived as marked
+312,artifacts,position_y,81,coordinate,Navigation display,J312 J312-R002 frame 143,observed or derived as marked
+312,artifacts,position_x,217,coordinate,Navigation display,J312 J312-R002 frame 144,observed or derived as marked
+312,artifacts,position_y,81,coordinate,Navigation display,J312 J312-R002 frame 144,observed or derived as marked
+312,artifacts,position_x,217,coordinate,Navigation display,J312 J312-R002 frame 151,observed or derived as marked
+312,artifacts,position_y,80,coordinate,Navigation display,J312 J312-R002 frame 151,observed or derived as marked
+312,artifacts,position_x,175,coordinate,Navigation display,J312 J312-R002 frame 152,observed or derived as marked
+312,artifacts,position_y,122,coordinate,Navigation display,J312 J312-R002 frame 152,observed or derived as marked
+312,artifacts,position_x,194,coordinate,Unreliable interim reading,J312 J312-R002 frame 157,observed or derived as marked
+312,artifacts,position_y,95,coordinate,Unreliable interim reading,J312 J312-R002 frame 157,observed or derived as marked
+312,artifacts,position_x,175,coordinate,Starmap,J312 J312-R002 frame 190,observed or derived as marked
+312,artifacts,position_y,122,coordinate,Starmap,J312 J312-R002 frame 190,observed or derived as marked
+312,artifacts,chart_available,1,binary,Visible chart after request,J312 J312-R002 frame 121,observed or derived as marked
+312,artifacts,chart_available,0,binary,Visible chart after request,J312 J312-R002 frame 168,observed or derived as marked
+312,artifacts,chart_available,0,binary,Visible chart after request,J312 J312-R002 frame 179,observed or derived as marked
+312,artifacts,chart_available,1,binary,Visible chart after request,J312 J312-R002 frame 190,observed or derived as marked
+312,artifacts,lower_field_nonblack,0,pixels,Derived nonblack pixel count below ship in sample window,J312 J312-R002 frame 99,observed or derived as marked
+312,artifacts,lower_field_nonblack,24,pixels,Derived nonblack pixel count below ship in sample window,J312 J312-R002 frame 112,observed or derived as marked
+312,artifacts,lower_field_nonblack,8,pixels,Derived nonblack pixel count below ship in sample window,J312 J312-R002 frame 116,observed or derived as marked
+312,artifacts,lower_field_nonblack,0,pixels,Derived nonblack pixel count below ship in sample window,J312 J312-R002 frame 131,observed or derived as marked
+312,artifacts,lower_field_nonblack,0,pixels,Derived nonblack pixel count below ship in sample window,J312 J312-R002 frame 138,observed or derived as marked
+312,artifacts,lower_field_nonblack,0,pixels,Derived nonblack pixel count below ship in sample window,J312 J312-R002 frame 143,observed or derived as marked
+312,artifacts,lower_field_nonblack,24,pixels,Derived nonblack pixel count below ship in sample window,J312 J312-R002 frame 144,observed or derived as marked
+312,artifacts,lower_field_nonblack,24,pixels,Derived nonblack pixel count below ship in sample window,J312 J312-R002 frame 145,observed or derived as marked
+312,artifacts,lower_field_nonblack,16,pixels,Derived nonblack pixel count below ship in sample window,J312 J312-R002 frame 146,observed or derived as marked
+312,artifacts,lower_field_nonblack,24,pixels,Derived nonblack pixel count below ship in sample window,J312 J312-R002 frame 147,observed or derived as marked
+312,artifacts,lower_field_nonblack,32,pixels,Derived nonblack pixel count below ship in sample window,J312 J312-R002 frame 148,observed or derived as marked
+312,artifacts,lower_field_nonblack,24,pixels,Derived nonblack pixel count below ship in sample window,J312 J312-R002 frame 149,observed or derived as marked
+312,artifacts,lower_field_nonblack,24,pixels,Derived nonblack pixel count below ship in sample window,J312 J312-R002 frame 151,observed or derived as marked
+312,artifacts,paired_view_difference,0,pixels,Derived unequal RGB positions against J312-R002 same frame in local view,J312 J312-R001 frame 99,observed or derived as marked
+312,artifacts,paired_view_difference,32,pixels,Derived unequal RGB positions against J312-R002 same frame in local view,J312 J312-R001 frame 112,observed or derived as marked
+312,artifacts,paired_view_difference,96,pixels,Derived unequal RGB positions against J312-R002 same frame in local view,J312 J312-R001 frame 116,observed or derived as marked
+312,artifacts,paired_view_difference,0,pixels,Derived unequal RGB positions against J312-R002 same frame in local view,J312 J312-R001 frame 131,observed or derived as marked
+312,artifacts,paired_view_difference,0,pixels,Derived unequal RGB positions against J312-R002 same frame in local view,J312 J312-R001 frame 138,observed or derived as marked
+312,artifacts,paired_view_difference,0,pixels,Derived unequal RGB positions against J312-R002 same frame in local view,J312 J312-R001 frame 139,observed or derived as marked
+312,artifacts,paired_view_difference,0,pixels,Derived unequal RGB positions against J312-R002 same frame in local view,J312 J312-R001 frame 140,observed or derived as marked
+312,artifacts,paired_view_difference,0,pixels,Derived unequal RGB positions against J312-R002 same frame in local view,J312 J312-R001 frame 141,observed or derived as marked
+312,artifacts,paired_view_difference,0,pixels,Derived unequal RGB positions against J312-R002 same frame in local view,J312 J312-R001 frame 142,observed or derived as marked
+312,artifacts,paired_view_difference,0,pixels,Derived unequal RGB positions against J312-R002 same frame in local view,J312 J312-R001 frame 143,observed or derived as marked
+312,artifacts,paired_view_difference,80,pixels,Derived unequal RGB positions against J312-R002 same frame in local view,J312 J312-R001 frame 144,observed or derived as marked
+312,artifacts,paired_view_difference,104,pixels,Derived unequal RGB positions against J312-R002 same frame in local view,J312 J312-R001 frame 145,observed or derived as marked
+312,artifacts,paired_view_difference,144,pixels,Derived unequal RGB positions against J312-R002 same frame in local view,J312 J312-R001 frame 146,observed or derived as marked
+312,artifacts,paired_view_difference,144,pixels,Derived unequal RGB positions against J312-R002 same frame in local view,J312 J312-R001 frame 147,observed or derived as marked
+312,artifacts,paired_view_difference,160,pixels,Derived unequal RGB positions against J312-R002 same frame in local view,J312 J312-R001 frame 148,observed or derived as marked
+312,artifacts,paired_view_difference,160,pixels,Derived unequal RGB positions against J312-R002 same frame in local view,J312 J312-R001 frame 149,observed or derived as marked
+312,artifacts,paired_view_difference,160,pixels,Derived unequal RGB positions against J312-R002 same frame in local view,J312 J312-R001 frame 150,observed or derived as marked
+312,artifacts,paired_view_difference,160,pixels,Derived unequal RGB positions against J312-R002 same frame in local view,J312 J312-R001 frame 151,observed or derived as marked

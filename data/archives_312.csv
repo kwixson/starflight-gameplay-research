@@ -1,0 +1,2 @@
+journal,archive_filename,research_title,archive_bytes,archive_sha256,zip_crc,run_logs,capture_records,hash_match,hash_mismatch,file_missing,key_attempts,first_utc,last_utc,archive_crc32
+312,Starflight_Journal_312.zip,Ring Device near a continuum flux,2437530,ce668f5638036a8cfbffb25ccf86da90967d10cf781f69ed4f3a4a481ce1c885,pass,2,536,536,0,0,1140,2027-01-02T13:23:57.854318+00:00,2027-01-02T13:28:41.084894+00:00,8a43aac9

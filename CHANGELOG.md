@@ -1,5 +1,9 @@
 # Changelog
 
+## Journal 312 — 2027-01-02 Michigan time
+
+- Compared a repeated approach to a flux with and without the Ring Device. The local view differed, the initial chart matched and both ships crossed.
+
 ## Journal 311 — 2027-01-02 Michigan time
 
 - Both approaches without the Crystal Orb triggered warnings. Staying led to ship loss. Immediate withdrawal preserved the ship with four damaged systems. Both controls remained undamaged.
