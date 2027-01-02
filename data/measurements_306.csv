@@ -1,0 +1,25 @@
+journal,category,metric,value,unit,context,source_reference,qualification
+306,surface,landing_N,60,degrees,Selected latitude,J306 J306-R001 frame 145,observed or derived as marked
+306,surface,landing_W,14,degrees,Selected longitude,J306 J306-R001 frame 145,observed or derived as marked
+306,surface,vitality,87,percent,After landing,J306 J306-R001 frame 177,observed or derived as marked
+306,surface,ship_distance,17,km,Northwest,J306 J306-R001 frame 190,observed or derived as marked
+306,surface,surface_fuel,7.3,m3,After two orbit approaches,J306 J306-R001 frame 190,observed or derived as marked
+306,surface,surface_box,0.1,m3,Before transfer,J306 J306-R001 frame 190,observed or derived as marked
+306,surface,cargo_fill,1,percent,Before transfer,J306 J306-R001 frame 190,observed or derived as marked
+306,surface,ruin,1,object,Inspected,J306 J306-R001 frame 205,observed or derived as marked
+306,surface,cargo_fill,14,percent,After fuel pickup,J306 J306-R001 frame 222,observed or derived as marked
+306,surface,surface_fuel,0,entries,Fuel absent from surface list after pickup,J306 J306-R001 frame 222,observed or derived as marked
+306,surface,surface_box,0.1,m3,Remained after fuel pickup,J306 J306-R001 frame 222,observed or derived as marked
+306,surface,landing_N,60,degrees,Selected latitude,J306 J306-R002 frame 99,observed or derived as marked
+306,surface,landing_W,14,degrees,Selected longitude,J306 J306-R002 frame 99,observed or derived as marked
+306,surface,vitality,87,percent,After landing,J306 J306-R002 frame 131,observed or derived as marked
+306,surface,ship_distance,19,km,Northwest,J306 J306-R002 frame 148,observed or derived as marked
+306,surface,surface_fuel,7.3,m3,After one orbit approach,J306 J306-R002 frame 148,observed or derived as marked
+306,surface,surface_box,0.1,m3,No transfer,J306 J306-R002 frame 148,observed or derived as marked
+306,surface,map_difference,0,pixels,Derived upper left 320 by 264 RGB compared with J301-R004 f340,J306 J306-R002 frame 148,observed or derived as marked
+306,surface,map_difference,144,pixels,Derived upper left 320 by 264 RGB compared with J305-R001 f72,J306 J306-R002 frame 148,observed or derived as marked
+306,surface,ruin,1,object,Inspected,J306 J306-R002 frame 163,observed or derived as marked
+306,surface,vitality,88,percent,Before injury,J306 J306-R002 frame 163,observed or derived as marked
+306,surface,vitality,58,percent,After injury,J306 J306-R002 frame 175,observed or derived as marked
+306,surface,surface_fuel,7.3,m3,One diagonal step southwest of ruin,J306 J306-R002 frame 181,observed or derived as marked
+306,surface,surface_box,0.1,m3,One diagonal step southwest of ruin,J306 J306-R002 frame 181,observed or derived as marked

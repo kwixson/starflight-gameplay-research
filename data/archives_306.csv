@@ -1,0 +1,2 @@
+journal,archive_filename,research_title,archive_bytes,archive_sha256,zip_crc,run_logs,capture_records,hash_match,hash_mismatch,file_missing,key_attempts,first_utc,last_utc,archive_crc32
+306,Starflight_Journal_306.zip,Supply renewal after leaving planetary orbit,1956229,955e3ba770d1eaf0c4642a491a913bfa40a4682513c4e61ee4b78910a63208c2,pass,2,441,441,0,0,601,2027-01-02T07:21:32.516260+00:00,2027-01-02T07:30:17.011547+00:00,d2959f0b

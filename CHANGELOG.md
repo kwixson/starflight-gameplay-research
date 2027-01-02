@@ -1,5 +1,9 @@
 # Changelog
 
+## Journal 306 — 2027-01-02 Michigan time
+
+- Both within-system returns restored the fuel and box listing. One branch confirmed a pickup. The trigger remains open.
+
 ## Journal 305 — 2027-01-02 Michigan time
 
 - Tested a two-minute orbital wait against immediate return. Both inventories were empty at the same ruin.
