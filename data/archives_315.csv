@@ -1,0 +1,2 @@
+journal,archive_filename,research_title,archive_bytes,archive_sha256,zip_crc,run_logs,capture_records,hash_match,hash_mismatch,file_missing,key_attempts,first_utc,last_utc,archive_crc32
+315,Starflight_Journal_315.zip,Latitude and local temperature,4830437,2b5fbdc0e3fcc00e63bdca2da6976335c87fb3bfc9cce67d4281a3166054421e,pass,16,1116,1116,0,0,872,2027-01-02T16:20:20.570652+00:00,2027-01-02T16:28:23.842703+00:00,49b80d80

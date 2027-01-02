@@ -1,0 +1,129 @@
+journal,category,metric,value,unit,context,source_reference,qualification
+315,environment,latitude,24,degrees,North positive,J315 J315-R001 frame 46,observed or derived as marked
+315,environment,longitude,-180,degrees,East positive,J315 J315-R001 frame 46,observed or derived as marked
+315,environment,gravity,1.05,g,Local report,J315 J315-R001 frame 66,observed or derived as marked
+315,environment,tropical,1,indicator,Tropical,J315 J315-R001 frame 66,observed or derived as marked
+315,environment,storm,1,indicator,Electrical storm,J315 J315-R001 frame 66,observed or derived as marked
+315,environment,ship_lost,1,indicator,Ship locator status,J315 J315-R001 frame 66,observed or derived as marked
+315,environment,vitality,83,percent,Single crew display,J315 J315-R001 frame 66,observed or derived as marked
+315,environment,energy,100,percent,Surface vehicle,J315 J315-R001 frame 66,observed or derived as marked
+315,environment,latitude,-24,degrees,North positive,J315 J315-R002 frame 46,observed or derived as marked
+315,environment,longitude,-180,degrees,East positive,J315 J315-R002 frame 46,observed or derived as marked
+315,environment,gravity,1.05,g,Local report,J315 J315-R002 frame 66,observed or derived as marked
+315,environment,tropical,1,indicator,Tropical,J315 J315-R002 frame 66,observed or derived as marked
+315,environment,storm,1,indicator,Electrical storm,J315 J315-R002 frame 66,observed or derived as marked
+315,environment,ship_lost,1,indicator,Ship locator status,J315 J315-R002 frame 66,observed or derived as marked
+315,environment,vitality,79,percent,Single crew display,J315 J315-R002 frame 66,observed or derived as marked
+315,environment,energy,100,percent,Surface vehicle,J315 J315-R002 frame 66,observed or derived as marked
+315,environment,latitude,50,degrees,North positive,J315 J315-R003 frame 46,observed or derived as marked
+315,environment,longitude,-180,degrees,East positive,J315 J315-R003 frame 46,observed or derived as marked
+315,environment,gravity,1.05,g,Local report,J315 J315-R003 frame 66,observed or derived as marked
+315,environment,tropical,0,indicator,Temperate,J315 J315-R003 frame 66,observed or derived as marked
+315,environment,storm,0,indicator,Haze,J315 J315-R003 frame 66,observed or derived as marked
+315,environment,ship_lost,0,indicator,Ship locator status,J315 J315-R003 frame 66,observed or derived as marked
+315,environment,vitality,100,percent,Single crew display,J315 J315-R003 frame 66,observed or derived as marked
+315,environment,energy,100,percent,Surface vehicle,J315 J315-R003 frame 66,observed or derived as marked
+315,environment,latitude,-50,degrees,North positive,J315 J315-R004 frame 46,observed or derived as marked
+315,environment,longitude,-180,degrees,East positive,J315 J315-R004 frame 46,observed or derived as marked
+315,environment,gravity,1.05,g,Local report,J315 J315-R004 frame 66,observed or derived as marked
+315,environment,tropical,0,indicator,Temperate,J315 J315-R004 frame 66,observed or derived as marked
+315,environment,storm,1,indicator,Windstorm,J315 J315-R004 frame 66,observed or derived as marked
+315,environment,ship_lost,1,indicator,Ship locator status,J315 J315-R004 frame 66,observed or derived as marked
+315,environment,vitality,100,percent,Single crew display,J315 J315-R004 frame 66,observed or derived as marked
+315,environment,energy,100,percent,Surface vehicle,J315 J315-R004 frame 66,observed or derived as marked
+315,environment,latitude,30,degrees,North positive,J315 J315-R005 frame 46,observed or derived as marked
+315,environment,longitude,-180,degrees,East positive,J315 J315-R005 frame 46,observed or derived as marked
+315,environment,gravity,1.05,g,Local report,J315 J315-R005 frame 64,observed or derived as marked
+315,environment,tropical,0,indicator,Temperate,J315 J315-R005 frame 64,observed or derived as marked
+315,environment,storm,0,indicator,Haze,J315 J315-R005 frame 64,observed or derived as marked
+315,environment,ship_lost,0,indicator,Ship locator status,J315 J315-R005 frame 66,observed or derived as marked
+315,environment,vitality,90,percent,Single crew display,J315 J315-R005 frame 66,observed or derived as marked
+315,environment,energy,100,percent,Surface vehicle,J315 J315-R005 frame 66,observed or derived as marked
+315,environment,latitude,-30,degrees,North positive,J315 J315-R006 frame 46,observed or derived as marked
+315,environment,longitude,-180,degrees,East positive,J315 J315-R006 frame 46,observed or derived as marked
+315,environment,gravity,1.05,g,Local report,J315 J315-R006 frame 66,observed or derived as marked
+315,environment,tropical,0,indicator,Temperate,J315 J315-R006 frame 66,observed or derived as marked
+315,environment,storm,1,indicator,Windstorm,J315 J315-R006 frame 66,observed or derived as marked
+315,environment,ship_lost,1,indicator,Ship locator status,J315 J315-R006 frame 66,observed or derived as marked
+315,environment,vitality,100,percent,Single crew display,J315 J315-R006 frame 66,observed or derived as marked
+315,environment,energy,100,percent,Surface vehicle,J315 J315-R006 frame 66,observed or derived as marked
+315,environment,latitude,31,degrees,North positive,J315 J315-R007 frame 46,observed or derived as marked
+315,environment,longitude,-180,degrees,East positive,J315 J315-R007 frame 46,observed or derived as marked
+315,environment,gravity,1.05,g,Local report,J315 J315-R007 frame 73,observed or derived as marked
+315,environment,tropical,0,indicator,Temperate,J315 J315-R007 frame 73,observed or derived as marked
+315,environment,storm,0,indicator,Haze,J315 J315-R007 frame 73,observed or derived as marked
+315,environment,ship_lost,0,indicator,Ship locator status,J315 J315-R007 frame 66,observed or derived as marked
+315,environment,vitality,81,percent,Single crew display,J315 J315-R007 frame 66,observed or derived as marked
+315,environment,energy,100,percent,Surface vehicle,J315 J315-R007 frame 66,observed or derived as marked
+315,environment,latitude,-31,degrees,North positive,J315 J315-R008 frame 46,observed or derived as marked
+315,environment,longitude,-180,degrees,East positive,J315 J315-R008 frame 46,observed or derived as marked
+315,environment,gravity,1.05,g,Local report,J315 J315-R008 frame 66,observed or derived as marked
+315,environment,tropical,0,indicator,Temperate,J315 J315-R008 frame 66,observed or derived as marked
+315,environment,storm,1,indicator,Windstorm,J315 J315-R008 frame 66,observed or derived as marked
+315,environment,ship_lost,1,indicator,Ship locator status,J315 J315-R008 frame 66,observed or derived as marked
+315,environment,vitality,100,percent,Single crew display,J315 J315-R008 frame 66,observed or derived as marked
+315,environment,energy,100,percent,Surface vehicle,J315 J315-R008 frame 66,observed or derived as marked
+315,environment,latitude,28,degrees,North positive,J315 J315-R009 frame 46,observed or derived as marked
+315,environment,longitude,-180,degrees,East positive,J315 J315-R009 frame 46,observed or derived as marked
+315,environment,gravity,1.05,g,Local report,J315 J315-R009 frame 66,observed or derived as marked
+315,environment,tropical,1,indicator,Tropical,J315 J315-R009 frame 66,observed or derived as marked
+315,environment,storm,1,indicator,Electrical storm,J315 J315-R009 frame 66,observed or derived as marked
+315,environment,ship_lost,1,indicator,Ship locator status,J315 J315-R009 frame 66,observed or derived as marked
+315,environment,vitality,93,percent,Single crew display,J315 J315-R009 frame 66,observed or derived as marked
+315,environment,energy,100,percent,Surface vehicle,J315 J315-R009 frame 66,observed or derived as marked
+315,environment,latitude,-28,degrees,North positive,J315 J315-R010 frame 46,observed or derived as marked
+315,environment,longitude,-180,degrees,East positive,J315 J315-R010 frame 46,observed or derived as marked
+315,environment,gravity,1.05,g,Local report,J315 J315-R010 frame 66,observed or derived as marked
+315,environment,tropical,1,indicator,Tropical,J315 J315-R010 frame 66,observed or derived as marked
+315,environment,storm,1,indicator,Electrical storm,J315 J315-R010 frame 66,observed or derived as marked
+315,environment,ship_lost,1,indicator,Ship locator status,J315 J315-R010 frame 66,observed or derived as marked
+315,environment,vitality,82,percent,Single crew display,J315 J315-R010 frame 66,observed or derived as marked
+315,environment,energy,100,percent,Surface vehicle,J315 J315-R010 frame 66,observed or derived as marked
+315,environment,latitude,29,degrees,North positive,J315 J315-R011 frame 46,observed or derived as marked
+315,environment,longitude,-180,degrees,East positive,J315 J315-R011 frame 46,observed or derived as marked
+315,environment,gravity,1.05,g,Local report,J315 J315-R011 frame 66,observed or derived as marked
+315,environment,tropical,1,indicator,Tropical,J315 J315-R011 frame 66,observed or derived as marked
+315,environment,storm,1,indicator,Electrical storm,J315 J315-R011 frame 66,observed or derived as marked
+315,environment,ship_lost,1,indicator,Ship locator status,J315 J315-R011 frame 66,observed or derived as marked
+315,environment,vitality,89,percent,Single crew display,J315 J315-R011 frame 66,observed or derived as marked
+315,environment,energy,100,percent,Surface vehicle,J315 J315-R011 frame 66,observed or derived as marked
+315,environment,latitude,-29,degrees,North positive,J315 J315-R012 frame 46,observed or derived as marked
+315,environment,longitude,-180,degrees,East positive,J315 J315-R012 frame 46,observed or derived as marked
+315,environment,gravity,1.05,g,Local report,J315 J315-R012 frame 66,observed or derived as marked
+315,environment,tropical,1,indicator,Tropical,J315 J315-R012 frame 66,observed or derived as marked
+315,environment,storm,1,indicator,Electrical storm,J315 J315-R012 frame 66,observed or derived as marked
+315,environment,ship_lost,1,indicator,Ship locator status,J315 J315-R012 frame 66,observed or derived as marked
+315,environment,vitality,82,percent,Single crew display,J315 J315-R012 frame 66,observed or derived as marked
+315,environment,energy,100,percent,Surface vehicle,J315 J315-R012 frame 66,observed or derived as marked
+315,environment,latitude,29,degrees,North positive,J315 J315-R013 frame 46,observed or derived as marked
+315,environment,longitude,-42,degrees,East positive,J315 J315-R013 frame 46,observed or derived as marked
+315,environment,gravity,1.05,g,Local report,J315 J315-R013 frame 66,observed or derived as marked
+315,environment,tropical,1,indicator,Tropical,J315 J315-R013 frame 66,observed or derived as marked
+315,environment,storm,0,indicator,Haze,J315 J315-R013 frame 66,observed or derived as marked
+315,environment,ship_lost,0,indicator,Ship locator status,J315 J315-R013 frame 66,observed or derived as marked
+315,environment,vitality,100,percent,Single crew display,J315 J315-R013 frame 66,observed or derived as marked
+315,environment,energy,100,percent,Surface vehicle,J315 J315-R013 frame 66,observed or derived as marked
+315,environment,latitude,-29,degrees,North positive,J315 J315-R014 frame 46,observed or derived as marked
+315,environment,longitude,-42,degrees,East positive,J315 J315-R014 frame 46,observed or derived as marked
+315,environment,gravity,1.05,g,Local report,J315 J315-R014 frame 66,observed or derived as marked
+315,environment,tropical,1,indicator,Tropical,J315 J315-R014 frame 66,observed or derived as marked
+315,environment,storm,1,indicator,Electrical storm,J315 J315-R014 frame 66,observed or derived as marked
+315,environment,ship_lost,1,indicator,Ship locator status,J315 J315-R014 frame 66,observed or derived as marked
+315,environment,vitality,41,percent,Single crew display,J315 J315-R014 frame 66,observed or derived as marked
+315,environment,energy,100,percent,Surface vehicle,J315 J315-R014 frame 66,observed or derived as marked
+315,environment,latitude,30,degrees,North positive,J315 J315-R015 frame 46,observed or derived as marked
+315,environment,longitude,-42,degrees,East positive,J315 J315-R015 frame 46,observed or derived as marked
+315,environment,gravity,1.05,g,Local report,J315 J315-R015 frame 66,observed or derived as marked
+315,environment,tropical,0,indicator,Temperate,J315 J315-R015 frame 66,observed or derived as marked
+315,environment,storm,0,indicator,Overcast,J315 J315-R015 frame 66,observed or derived as marked
+315,environment,ship_lost,0,indicator,Ship locator status,J315 J315-R015 frame 66,observed or derived as marked
+315,environment,vitality,100,percent,Single crew display,J315 J315-R015 frame 66,observed or derived as marked
+315,environment,energy,100,percent,Surface vehicle,J315 J315-R015 frame 66,observed or derived as marked
+315,environment,latitude,-30,degrees,North positive,J315 J315-R016 frame 46,observed or derived as marked
+315,environment,longitude,-42,degrees,East positive,J315 J315-R016 frame 46,observed or derived as marked
+315,environment,gravity,1.05,g,Local report,J315 J315-R016 frame 66,observed or derived as marked
+315,environment,tropical,0,indicator,Temperate,J315 J315-R016 frame 66,observed or derived as marked
+315,environment,storm,0,indicator,Haze,J315 J315-R016 frame 66,observed or derived as marked
+315,environment,ship_lost,0,indicator,Ship locator status,J315 J315-R016 frame 66,observed or derived as marked
+315,environment,vitality,100,percent,Single crew display,J315 J315-R016 frame 66,observed or derived as marked
+315,environment,energy,100,percent,Surface vehicle,J315 J315-R016 frame 66,observed or derived as marked

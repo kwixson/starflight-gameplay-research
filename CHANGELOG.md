@@ -1,5 +1,9 @@
 # Changelog
 
+## Journal 315 — 2027-01-02 Michigan time
+
+- Bracketed a tropical to temperate change between 29° and 30° in four comparisons on one planet. Recorded weather and ship bearings separately.
+
 ## Journal 314 — 2027-01-02 Michigan time
 
 - Compared Veloxi contact onset on three paired routes. Two apparently silent locations produced greetings after extending the observation window.
